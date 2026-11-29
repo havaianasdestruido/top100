@@ -1,21 +1,21 @@
 # Top 100 Erlang repositories on GitHub
 
-Ranked by stars. GitHub reports **34,498** total repositories matching `language:Erlang`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **34,499** total repositories matching `language:Erlang`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [emqx/emqx](https://github.com/emqx/emqx) | 16,960 | 2,584 | 296 | NOASSERTION | 2026-11-27 | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles |
+| 1 | [emqx/emqx](https://github.com/emqx/emqx) | 16,961 | 2,583 | 296 | NOASSERTION | 2026-11-27 | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles |
 | 2 | [erlang/otp](https://github.com/erlang/otp) | 12,368 | 3,219 | 762 | Apache-2.0 | 2026-11-27 | Erlang/OTP |
 | 3 | [ninenines/cowboy](https://github.com/ninenines/cowboy) | 7,526 | 1,176 | 62 | ISC | 2026-11-27 | Small, fast, modern HTTP server for Erlang/OTP. |
 | 4 | [apache/couchdb](https://github.com/apache/couchdb) | 7,021 | 1,092 | 373 | Apache-2.0 | 2026-11-29 | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability |
 | 5 | [processone/ejabberd](https://github.com/processone/ejabberd) | 6,757 | 1,553 | 230 | NOASSERTION | 2026-11-28 | Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server) |
 | 6 | [dgiot/dgiot](https://github.com/dgiot/dgiot) | 4,874 | 968 | 4 | Apache-2.0 | 2026-10-13 | Open Source Industrial IoT Platform \| 300+ protocols \| 6-min deploy \| Modbus OPC UA MQTT \| 12K Stars |
 | 7 | [happi/theBeamBook](https://github.com/happi/theBeamBook) | 4,117 | 267 | 1 | NOASSERTION | 2026-09-25 | A description of the Erlang Runtime System ERTS and the virtual Machine BEAM. |
-| 8 | [vernemq/vernemq](https://github.com/vernemq/vernemq) | 3,662 | 438 | 191 | Apache-2.0 | 2026-11-27 | A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mis... |
+| 8 | [vernemq/vernemq](https://github.com/vernemq/vernemq) | 3,663 | 438 | 192 | Apache-2.0 | 2026-11-27 | A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mis... |
 | 9 | [processone/tsung](https://github.com/processone/tsung) | 2,629 | 403 | 130 | GPL-2.0 | 2026-03-02 | Tsung is a high-performance benchmark framework for various protocols including HTTP, XMPP, LDAP, etc. |
 | 10 | [lfe/lfe](https://github.com/lfe/lfe) | 2,461 | 145 | 30 | Apache-2.0 | 2026-10-19 | Lisp Flavoured Erlang (LFE) |
 | 11 | [rabbitmq/rabbitmq-delayed-message-exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange) | 2,306 | 158 | 10 | NOASSERTION | 2026-09-24 | Delayed Messaging for RabbitMQ |
-| 12 | [atomvm/AtomVM](https://github.com/atomvm/AtomVM) | 2,274 | 173 | 214 | Apache-2.0 | 2026-11-23 | Tiny Erlang VM |
+| 12 | [atomvm/AtomVM](https://github.com/atomvm/AtomVM) | 2,274 | 173 | 216 | Apache-2.0 | 2026-11-23 | Tiny Erlang VM |
 | 13 | [mochi/mochiweb](https://github.com/mochi/mochiweb) | 1,891 | 459 | 11 | NOASSERTION | 2026-11-13 | MochiWeb is an Erlang library for building lightweight HTTP servers. |
 | 14 | [biokoda/actordb](https://github.com/biokoda/actordb) | 1,889 | 71 | 32 | MPL-2.0 | 2022-11-10 | ActorDB distributed SQL database |
 | 15 | [ChicagoBoss/ChicagoBoss](https://github.com/ChicagoBoss/ChicagoBoss) | 1,848 | 283 | 81 | MIT | 2022-01-10 | Erlang web MVC, now featuring Comet |
@@ -47,7 +47,7 @@ Ranked by stars. GitHub reports **34,498** total repositories matching `language
 | 41 | [gotthardp/lorawan-server](https://github.com/gotthardp/lorawan-server) | 1,008 | 339 | 175 | MIT | 2023-11-25 | Compact server for private LoRaWAN networks |
 | 42 | [2600hz/kazoo](https://github.com/2600hz/kazoo) | 992 | 465 | 29 | MPL-2.0 | 2025-02-11 | The core of an open-source, distributed, highly scalable platform designed to provide robust telecom services |
 | 43 | [nitrogen/nitrogen](https://github.com/nitrogen/nitrogen) | 981 | 160 | 16 | MIT | 2026-07-26 | Nitrogen Web Framework for Erlang (now with websockets!) |
-| 44 | [rabbitmq/ra](https://github.com/rabbitmq/ra) | 979 | 115 | 44 | NOASSERTION | 2026-11-25 | A Multi-Raft implementation for Erlang and Elixir that strives to be efficient and make it easier to use multiple Raf... |
+| 44 | [rabbitmq/ra](https://github.com/rabbitmq/ra) | 979 | 115 | 48 | NOASSERTION | 2026-11-25 | A Multi-Raft implementation for Erlang and Elixir that strives to be efficient and make it easier to use multiple Raf... |
 | 45 | [heroku/logplex](https://github.com/heroku/logplex) | 979 | 92 | 0 | NOASSERTION | 2022-02-14 | [DEPRECATED] Heroku log router |
 | 46 | [ninenines/gun](https://github.com/ninenines/gun) | 949 | 247 | 36 | ISC | 2026-11-28 | HTTP/1.1, HTTP/2, Websocket client (and more) for Erlang/OTP. |
 | 47 | [rebar/rebar](https://github.com/rebar/rebar) | 929 | 290 | 2 | Apache-2.0 | 2018-02-01 | Deprecated Erlang build tool that makes it easy to compile and test Erlang applications, port drivers and releases. W... |
@@ -57,7 +57,7 @@ Ranked by stars. GitHub reports **34,498** total repositories matching `language
 | 51 | [lasp-lang/lasp](https://github.com/lasp-lang/lasp) | 892 | 71 | 6 | Apache-2.0 | 2021-03-02 | Prototype implementation of Lasp in Erlang. |
 | 52 | [zotonic/zotonic](https://github.com/zotonic/zotonic) | 850 | 208 | 151 | Apache-2.0 | 2026-11-28 | Zotonic - The Erlang Web Framework & CMS |
 | 53 | [eproxus/meck](https://github.com/eproxus/meck) | 841 | 232 | 14 | Apache-2.0 | 2026-10-15 | A mocking library for Erlang |
-| 54 | [seriyps/mtproto_proxy](https://github.com/seriyps/mtproto_proxy) | 799 | 133 | 49 | Apache-2.0 | 2026-04-14 | High performance Erlang MTProto proxy that powers https://t.me/socksy_bot |
+| 54 | [seriyps/mtproto_proxy](https://github.com/seriyps/mtproto_proxy) | 798 | 133 | 49 | Apache-2.0 | 2026-04-14 | High performance Erlang MTProto proxy that powers https://t.me/socksy_bot |
 | 55 | [tarcieri/reia](https://github.com/tarcieri/reia) | 775 | 35 | 7 | MIT | 2012-07-05 | Ruby-like hybrid OOP/functional programming language for BEAM, the Erlang VM |
 | 56 | [rustyio/sync](https://github.com/rustyio/sync) | 761 | 156 | 17 | MIT | 2025-06-30 | On-the-fly recompiling and reloading in Erlang. Code without friction. |
 | 57 | [gen-smtp/gen_smtp](https://github.com/gen-smtp/gen_smtp) | 721 | 297 | 51 | NOASSERTION | 2026-10-09 | The extensible Erlang SMTP client and server library. |

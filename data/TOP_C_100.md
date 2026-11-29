@@ -1,106 +1,106 @@
 # Top 100 C repositories on GitHub
 
-Ranked by stars. GitHub reports **4,512,918** total repositories matching `language:C`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,513,685** total repositories matching `language:C`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [torvalds/linux](https://github.com/torvalds/linux) | 256,984 | 66,775 | 3 | NOASSERTION | 2026-11-28 | Linux kernel source tree |
-| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156,025 | 14,291 | 2,966 | Apache-2.0 | 2026-11-26 | Display and control your Android device |
-| 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141,516 | 8,741 | 7,209 | MIT | 2026-11-28 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
-| 4 | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | 81,180 | 5,084 | 1,023 | GPL-3.0 | 2026-11-24 | A new bootable USB solution. |
-| 5 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 80,180 | 11,398 | 1,212 | GPL-2.0 | 2026-11-28 | OBS Studio - Free and open source software for live streaming and screen recording |
-| 6 | [redis/redis](https://github.com/redis/redis) | 77,676 | 24,974 | 3,159 | NOASSERTION | 2026-11-28 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
-| 7 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 68,321 | 14,767 | 3 | NOASSERTION | 2026-11-28 | Mirror of https://git.ffmpeg.org/ffmpeg.git |
-| 8 | [git/git](https://github.com/git/git) | 64,545 | 28,716 | 427 | NOASSERTION | 2026-11-28 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailin... |
-| 9 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 53,889 | 6,519 | 136 | Apache-2.0 | 2026-11-28 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, col... |
-| 10 | [tmux/tmux](https://github.com/tmux/tmux) | 50,613 | 3,047 | 28 | ISC | 2026-11-28 | tmux source code |
-| 11 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,296 | 4,123 | 568 | MIT | 2026-11-28 | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, wi... |
-| 12 | [curl/curl](https://github.com/curl/curl) | 43,728 | 7,527 | 84 | NOASSERTION | 2026-11-28 | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPH... |
-| 13 | [php/php-src](https://github.com/php/php-src) | 41,876 | 8,544 | 2,468 | BSD-3-Clause | 2026-11-28 | The PHP Interpreter |
+| 1 | [torvalds/linux](https://github.com/torvalds/linux) | 257,100 | 66,779 | 3 | NOASSERTION | 2026-11-29 | Linux kernel source tree |
+| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156,052 | 14,295 | 2,965 | Apache-2.0 | 2026-11-26 | Display and control your Android device |
+| 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141,525 | 8,741 | 7,213 | MIT | 2026-11-29 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
+| 4 | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | 81,183 | 5,086 | 1,023 | GPL-3.0 | 2026-11-24 | A new bootable USB solution. |
+| 5 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 80,195 | 11,402 | 1,211 | GPL-2.0 | 2026-11-29 | OBS Studio - Free and open source software for live streaming and screen recording |
+| 6 | [redis/redis](https://github.com/redis/redis) | 77,753 | 24,974 | 3,160 | NOASSERTION | 2026-11-28 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
+| 7 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 68,347 | 14,774 | 3 | NOASSERTION | 2026-11-28 | Mirror of https://git.ffmpeg.org/ffmpeg.git |
+| 8 | [git/git](https://github.com/git/git) | 64,547 | 28,717 | 427 | NOASSERTION | 2026-11-29 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailin... |
+| 9 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 53,924 | 6,525 | 104 | Apache-2.0 | 2026-11-29 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, col... |
+| 10 | [tmux/tmux](https://github.com/tmux/tmux) | 50,680 | 3,048 | 29 | ISC | 2026-11-28 | tmux source code |
+| 11 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,313 | 4,134 | 568 | MIT | 2026-11-29 | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, wi... |
+| 12 | [curl/curl](https://github.com/curl/curl) | 43,734 | 7,529 | 87 | NOASSERTION | 2026-11-28 | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPH... |
+| 13 | [php/php-src](https://github.com/php/php-src) | 41,876 | 8,544 | 2,467 | BSD-3-Clause | 2026-11-29 | The PHP Interpreter |
 | 14 | [wg/wrk](https://github.com/wg/wrk) | 40,427 | 3,021 | 202 | NOASSERTION | 2023-12-30 | Modern HTTP benchmarking tool |
-| 15 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,529 | 3,213 | 12 | GPL-3.0 | 2026-11-26 | The Reliable USB Formatting Utility |
-| 16 | [mpv-player/mpv](https://github.com/mpv-player/mpv) | 38,339 | 3,702 | 1,202 | NOASSERTION | 2026-11-28 | 🎥 Command line media player |
-| 17 | [jqlang/jq](https://github.com/jqlang/jq) | 36,388 | 2,255 | 473 | NOASSERTION | 2026-11-02 | Command-line JSON processor |
-| 18 | [raysan5/raylib](https://github.com/raysan5/raylib) | 35,824 | 3,414 | 7 | Zlib | 2026-11-27 | A simple and easy-to-use library to enjoy videogames programming |
-| 19 | [nothings/stb](https://github.com/nothings/stb) | 35,122 | 8,133 | 20 | NOASSERTION | 2026-11-28 | stb single-file public domain libraries for C/C++ |
-| 20 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,454 | 1,396 | 391 | GPL-2.0 | 2026-11-20 | This project aims to enhance the working environment on Windows |
-| 21 | [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33,792 | 4,678 | 27 | GPL-3.0 | 2026-11-28 | A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux. |
-| 22 | [nginx/nginx](https://github.com/nginx/nginx) | 33,760 | 8,539 | 499 | BSD-2-Clause | 2026-11-27 | The official NGINX Open Source repository. |
-| 23 | [bilibili/ijkplayer](https://github.com/bilibili/ijkplayer) | 33,232 | 8,240 | 2,909 | GPL-2.0 | 2024-08-13 | Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support. |
-| 24 | [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm) | 32,753 | 2,514 | 2,464 | — | 2025-03-11 | A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal. |
-| 25 | [lizongying/my-tv](https://github.com/lizongying/my-tv) | 31,952 | 3,577 | 149 | — | 2024-06-20 | 我的电视 电视直播软件，安装即可使用 |
-| 26 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,624 | 18,989 | 9 | NOASSERTION | 2026-11-28 | Lean's LEDE source |
-| 27 | [openssl/openssl](https://github.com/openssl/openssl) | 31,570 | 11,657 | 1,720 | Apache-2.0 | 2026-11-27 | General purpose TLS and crypto library |
-| 28 | [cfenollosa/os-tutorial](https://github.com/cfenollosa/os-tutorial) | 30,837 | 3,546 | 129 | BSD-3-Clause | 2026-02-04 | How to create an OS from scratch |
-| 29 | [asmvik/yabai](https://github.com/asmvik/yabai) | 29,876 | 831 | 276 | MIT | 2026-11-24 | A tiling window manager for macOS based on binary space partitioning |
-| 30 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | 29,681 | 793 | 556 | NOASSERTION | 2026-11-24 | ehviewer，用爱发电，快乐前行 |
-| 31 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,396 | 13,546 | 5,008 | NOASSERTION | 2026-11-28 | This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active... |
-| 32 | [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) | 28,905 | 2,270 | 152 | Apache-2.0 | 2026-01-19 | GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows) |
-| 33 | [meta/zstd](https://github.com/meta/zstd) | 28,372 | 2,713 | 394 | NOASSERTION | 2026-11-27 | Zstandard - Fast real-time compression algorithm |
-| 34 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | 27,918 | 1,504 | 1,110 | BSD-3-Clause | 2026-11-29 | A flexible distributed key-value database that is optimized for caching and other realtime workloads. |
-| 35 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | 27,436 | 3,648 | 13 | — | 2026-11-28 | World's fastest and most advanced password recovery utility |
-| 36 | [libuv/libuv](https://github.com/libuv/libuv) | 27,359 | 4,005 | 290 | MIT | 2026-11-25 | Cross-platform asynchronous I/O |
+| 15 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,534 | 3,214 | 12 | GPL-3.0 | 2026-11-26 | The Reliable USB Formatting Utility |
+| 16 | [mpv-player/mpv](https://github.com/mpv-player/mpv) | 38,347 | 3,704 | 1,202 | NOASSERTION | 2026-11-28 | 🎥 Command line media player |
+| 17 | [jqlang/jq](https://github.com/jqlang/jq) | 36,470 | 2,247 | 475 | NOASSERTION | 2026-11-02 | Command-line JSON processor |
+| 18 | [raysan5/raylib](https://github.com/raysan5/raylib) | 35,824 | 3,416 | 9 | Zlib | 2026-11-27 | A simple and easy-to-use library to enjoy videogames programming |
+| 19 | [nothings/stb](https://github.com/nothings/stb) | 35,120 | 8,134 | 20 | NOASSERTION | 2026-11-28 | stb single-file public domain libraries for C/C++ |
+| 20 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,458 | 1,396 | 391 | GPL-2.0 | 2026-11-20 | This project aims to enhance the working environment on Windows |
+| 21 | [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33,798 | 4,677 | 25 | GPL-3.0 | 2026-11-28 | A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux. |
+| 22 | [nginx/nginx](https://github.com/nginx/nginx) | 33,797 | 8,550 | 501 | BSD-2-Clause | 2026-11-27 | The official NGINX Open Source repository. |
+| 23 | [bilibili/ijkplayer](https://github.com/bilibili/ijkplayer) | 33,231 | 8,241 | 2,909 | GPL-2.0 | 2024-08-13 | Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support. |
+| 24 | [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm) | 32,755 | 2,515 | 2,464 | — | 2025-03-11 | A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal. |
+| 25 | [lizongying/my-tv](https://github.com/lizongying/my-tv) | 31,955 | 3,577 | 149 | — | 2024-06-20 | 我的电视 电视直播软件，安装即可使用 |
+| 26 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,625 | 18,985 | 10 | NOASSERTION | 2026-11-28 | Lean's LEDE source |
+| 27 | [openssl/openssl](https://github.com/openssl/openssl) | 31,572 | 11,656 | 1,719 | Apache-2.0 | 2026-11-27 | General purpose TLS and crypto library |
+| 28 | [cfenollosa/os-tutorial](https://github.com/cfenollosa/os-tutorial) | 30,836 | 3,546 | 129 | BSD-3-Clause | 2026-02-04 | How to create an OS from scratch |
+| 29 | [asmvik/yabai](https://github.com/asmvik/yabai) | 29,874 | 831 | 276 | MIT | 2026-11-24 | A tiling window manager for macOS based on binary space partitioning |
+| 30 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | 29,696 | 793 | 556 | NOASSERTION | 2026-11-24 | ehviewer，用爱发电，快乐前行 |
+| 31 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,401 | 13,552 | 5,010 | NOASSERTION | 2026-11-29 | This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active... |
+| 32 | [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) | 28,903 | 2,270 | 152 | Apache-2.0 | 2026-01-19 | GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows) |
+| 33 | [meta/zstd](https://github.com/meta/zstd) | 28,376 | 2,716 | 396 | NOASSERTION | 2026-11-27 | Zstandard - Fast real-time compression algorithm |
+| 34 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | 27,918 | 1,504 | 1,105 | BSD-3-Clause | 2026-11-29 | A flexible distributed key-value database that is optimized for caching and other realtime workloads. |
+| 35 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | 27,435 | 3,648 | 13 | — | 2026-11-29 | World's fastest and most advanced password recovery utility |
+| 36 | [libuv/libuv](https://github.com/libuv/libuv) | 27,360 | 4,005 | 290 | MIT | 2026-11-25 | Cross-platform asynchronous I/O |
 | 37 | [ggreer/the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | 27,121 | 1,432 | 565 | Apache-2.0 | 2024-06-16 | A code-searching tool similar to ack, but faster. |
 | 38 | [pjreddie/darknet](https://github.com/pjreddie/darknet) | 26,523 | 20,936 | 1,977 | NOASSERTION | 2024-05-03 | Convolutional Neural Networks |
-| 39 | [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan) | 26,192 | 3,250 | 415 | AGPL-3.0 | 2026-10-05 | TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes. |
-| 40 | [radareorg/radare2](https://github.com/radareorg/radare2) | 25,529 | 3,465 | 801 | NOASSERTION | 2026-11-28 | UNIX-like reverse engineering framework and command-line toolset |
-| 41 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | 25,492 | 959 | 143 | MIT | 2026-11-28 | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
-| 42 | [lvgl/lvgl](https://github.com/lvgl/lvgl) | 25,276 | 4,463 | 232 | MIT | 2026-11-27 | LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a profess... |
+| 39 | [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan) | 26,193 | 3,251 | 416 | AGPL-3.0 | 2026-10-05 | TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes. |
+| 40 | [radareorg/radare2](https://github.com/radareorg/radare2) | 25,533 | 3,468 | 805 | NOASSERTION | 2026-11-28 | UNIX-like reverse engineering framework and command-line toolset |
+| 41 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | 25,492 | 961 | 143 | MIT | 2026-11-29 | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
+| 42 | [lvgl/lvgl](https://github.com/lvgl/lvgl) | 25,281 | 4,464 | 233 | MIT | 2026-11-27 | LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a profess... |
 | 43 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25,214 | 5,010 | 455 | AGPL-3.0 | 2026-11-27 | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios |
-| 44 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 25,165 | 1,772 | 299 | NOASSERTION | 2026-11-27 | HandBrake's development repository |
+| 44 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 25,167 | 1,773 | 299 | NOASSERTION | 2026-11-27 | HandBrake's development repository |
 | 45 | [arendst/Tasmota](https://github.com/arendst/Tasmota) | 25,045 | 5,223 | 17 | GPL-3.0 | 2026-11-28 | Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation... |
-| 46 | [antirez/ds4](https://github.com/antirez/ds4) | 24,480 | 2,394 | 885 | MIT | 2026-11-08 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 47 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | 23,907 | 1,188 | 479 | NOASSERTION | 2026-11-28 | A time-series database for high-performance real-time analytics packaged as a Postgres extension |
-| 48 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | 23,856 | 1,415 | 25 | NOASSERTION | 2026-11-27 | Open-source vector similarity search for Postgres |
-| 49 | [postgres/postgres](https://github.com/postgres/postgres) | 22,988 | 6,085 | 0 | NOASSERTION | 2026-11-28 | Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull request... |
-| 50 | [DarkFlippers/unleashed-firmware](https://github.com/DarkFlippers/unleashed-firmware) | 22,895 | 2,004 | 41 | GPL-3.0 | 2026-11-28 | Flipper Zero Unleashed Firmware |
+| 46 | [antirez/ds4](https://github.com/antirez/ds4) | 24,481 | 2,395 | 885 | MIT | 2026-11-08 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 47 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | 23,906 | 1,189 | 474 | NOASSERTION | 2026-11-28 | A time-series database for high-performance real-time analytics packaged as a Postgres extension |
+| 48 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | 23,859 | 1,418 | 23 | NOASSERTION | 2026-11-29 | Open-source vector similarity search for Postgres |
+| 49 | [postgres/postgres](https://github.com/postgres/postgres) | 22,991 | 6,086 | 0 | NOASSERTION | 2026-11-29 | Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull request... |
+| 50 | [DarkFlippers/unleashed-firmware](https://github.com/DarkFlippers/unleashed-firmware) | 22,896 | 2,006 | 41 | GPL-3.0 | 2026-11-28 | Flipper Zero Unleashed Firmware |
 | 51 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,770 | 4,099 | 1,096 | Apache-2.0 | 2026-11-26 | BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more |
-| 52 | [TheAlgorithms/C](https://github.com/TheAlgorithms/C) | 22,682 | 4,817 | 32 | GPL-3.0 | 2024-08-07 | Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C fo... |
-| 53 | [SamyPesse/How-to-Make-a-Computer-Operating-System](https://github.com/SamyPesse/How-to-Make-a-Computer-Operating-System) | 22,395 | 3,436 | 86 | Apache-2.0 | 2021-12-16 | How to Make a Computer Operating System in C++ |
+| 52 | [TheAlgorithms/C](https://github.com/TheAlgorithms/C) | 22,681 | 4,816 | 31 | GPL-3.0 | 2024-08-07 | Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C fo... |
+| 53 | [SamyPesse/How-to-Make-a-Computer-Operating-System](https://github.com/SamyPesse/How-to-Make-a-Computer-Operating-System) | 22,396 | 3,436 | 86 | Apache-2.0 | 2021-12-16 | How to Make a Computer Operating System in C++ |
 | 54 | [micropython/micropython](https://github.com/micropython/micropython) | 22,246 | 9,076 | 1,599 | NOASSERTION | 2026-11-27 | MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems |
-| 55 | [jarun/nnn](https://github.com/jarun/nnn) | 22,153 | 837 | 1 | BSD-2-Clause | 2026-11-22 | n³ The unorthodox terminal file manager |
-| 56 | [gentilkiwi/mimikatz](https://github.com/gentilkiwi/mimikatz) | 22,004 | 4,192 | 199 | — | 2026-10-30 | A little tool to play with Windows security |
-| 57 | [julycoding/The-Art-Of-Programming-By-July-2nd](https://github.com/julycoding/The-Art-Of-Programming-By-July-2nd) | 21,502 | 6,937 | 64 | — | 2023-02-26 | 本项目曾冲到全球第一，干货集锦见本页面最底部，另完整精致的纸质版《编程之法：面试和算法心得》已在京东/当当上销售 |
-| 58 | [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,460 | 790 | 228 | ISC | 2026-11-28 | build-once run-anywhere c library |
-| 59 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 21,439 | 2,264 | 155 | — | 2026-11-18 | Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throu... |
-| 60 | [allinurl/goaccess](https://github.com/allinurl/goaccess) | 21,163 | 1,213 | 449 | MIT | 2026-11-26 | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through yo... |
-| 61 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20,841 | 44,413 | 593 | GPL-2.0 | 2026-11-27 | Open-source keyboard firmware for Atmel AVR and Arm USB families |
-| 62 | [ish-app/ish](https://github.com/ish-app/ish) | 20,807 | 1,641 | 655 | NOASSERTION | 2026-11-07 | Linux shell for iOS |
-| 63 | [videolan/vlc](https://github.com/videolan/vlc) | 20,630 | 6,471 | 2 | GPL-2.0 | 2026-11-27 | VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc |
-| 64 | [karpathy/llama2.c](https://github.com/karpathy/llama2.c) | 20,340 | 2,682 | 191 | MIT | 2024-08-06 | Inference Llama 2 in one file of pure C |
-| 65 | [brunodev85/winlator](https://github.com/brunodev85/winlator) | 20,255 | 2,056 | 402 | LGPL-2.1 | 2026-11-02 | Android application for running Windows applications with Wine and Box86/Box64 |
-| 66 | [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) | 20,131 | 856 | 8 | NOASSERTION | 2026-11-07 | BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with z... |
-| 67 | [Awesome-HarmonyOS/HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) | 20,041 | 3,250 | 51 | — | 2024-07-19 | A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。 |
-| 68 | [espressif/esp-idf](https://github.com/espressif/esp-idf) | 19,630 | 8,620 | 1,875 | Apache-2.0 | 2026-11-28 | Espressif IoT Development Framework. Official development framework for Espressif SoCs. |
-| 69 | [reactos/reactos](https://github.com/reactos/reactos) | 18,600 | 2,379 | 166 | GPL-2.0 | 2026-11-28 | A free Windows-compatible Operating System |
-| 70 | [nicbarker/clay](https://github.com/nicbarker/clay) | 18,488 | 749 | 288 | Zlib | 2026-05-20 | High performance UI layout library in C. |
-| 71 | [sumatrapdfreader/sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) | 18,084 | 2,111 | 41 | GPL-3.0 | 2026-11-28 | SumatraPDF reader |
-| 72 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,049 | 1,228 | 1,015 | LGPL-2.1 | 2026-11-27 | Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. |
-| 73 | [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) | 17,998 | 1,131 | 459 | MIT | 2026-09-29 | FFmpeg for browser, powered by WebAssembly |
-| 74 | [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) | 17,963 | 1,717 | 205 | NOASSERTION | 2026-11-28 | ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It suppor... |
-| 75 | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) | 17,890 | 3,940 | 10 | GPL-3.0 | 2026-07-28 | Playground (and dump) of stuff I make or modify for the Flipper Zero |
-| 76 | [bol-van/zapret](https://github.com/bol-van/zapret) | 17,708 | 1,327 | 3 | — | 2026-11-13 | DPI bypass multi platform |
-| 77 | [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) | 17,655 | 2,013 | 705 | NOASSERTION | 2026-11-23 | NVIDIA Linux open GPU kernel module source |
-| 78 | [swaywm/sway](https://github.com/swaywm/sway) | 17,568 | 1,335 | 1,444 | MIT | 2026-11-28 | i3-compatible Wayland compositor |
-| 79 | [tursodatabase/libsql](https://github.com/tursodatabase/libsql) | 17,402 | 569 | 501 | MIT | 2026-11-20 | libSQL is a fork of SQLite that is both Open Source, and Open Contributions. |
-| 80 | [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | 17,206 | 10,604 | 5,018 | Apache-2.0 | 2026-11-28 | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multi... |
-| 81 | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | 17,088 | 3,193 | 804 | Zlib | 2026-11-28 | Simple DirectMedia Layer |
+| 55 | [jarun/nnn](https://github.com/jarun/nnn) | 22,154 | 837 | 1 | BSD-2-Clause | 2026-11-22 | n³ The unorthodox terminal file manager |
+| 56 | [gentilkiwi/mimikatz](https://github.com/gentilkiwi/mimikatz) | 22,004 | 4,193 | 199 | — | 2026-10-30 | A little tool to play with Windows security |
+| 57 | [julycoding/The-Art-Of-Programming-By-July-2nd](https://github.com/julycoding/The-Art-Of-Programming-By-July-2nd) | 21,501 | 6,937 | 64 | — | 2023-02-26 | 本项目曾冲到全球第一，干货集锦见本页面最底部，另完整精致的纸质版《编程之法：面试和算法心得》已在京东/当当上销售 |
+| 58 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 21,486 | 2,266 | 155 | — | 2026-11-18 | Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throu... |
+| 59 | [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,461 | 790 | 228 | ISC | 2026-11-28 | build-once run-anywhere c library |
+| 60 | [allinurl/goaccess](https://github.com/allinurl/goaccess) | 21,164 | 1,213 | 449 | MIT | 2026-11-26 | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through yo... |
+| 61 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20,840 | 44,411 | 593 | GPL-2.0 | 2026-11-27 | Open-source keyboard firmware for Atmel AVR and Arm USB families |
+| 62 | [ish-app/ish](https://github.com/ish-app/ish) | 20,808 | 1,643 | 655 | NOASSERTION | 2026-11-07 | Linux shell for iOS |
+| 63 | [videolan/vlc](https://github.com/videolan/vlc) | 20,632 | 6,473 | 2 | GPL-2.0 | 2026-11-29 | VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc |
+| 64 | [karpathy/llama2.c](https://github.com/karpathy/llama2.c) | 20,339 | 2,683 | 191 | MIT | 2024-08-06 | Inference Llama 2 in one file of pure C |
+| 65 | [brunodev85/winlator](https://github.com/brunodev85/winlator) | 20,261 | 2,061 | 402 | LGPL-2.1 | 2026-11-02 | Android application for running Windows applications with Wine and Box86/Box64 |
+| 66 | [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) | 20,130 | 856 | 8 | NOASSERTION | 2026-11-07 | BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with z... |
+| 67 | [Awesome-HarmonyOS/HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) | 20,042 | 3,250 | 51 | — | 2024-07-19 | A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。 |
+| 68 | [espressif/esp-idf](https://github.com/espressif/esp-idf) | 19,632 | 8,622 | 1,875 | Apache-2.0 | 2026-11-28 | Espressif IoT Development Framework. Official development framework for Espressif SoCs. |
+| 69 | [reactos/reactos](https://github.com/reactos/reactos) | 18,602 | 2,383 | 166 | GPL-2.0 | 2026-11-28 | A free Windows-compatible Operating System |
+| 70 | [nicbarker/clay](https://github.com/nicbarker/clay) | 18,490 | 749 | 289 | Zlib | 2026-05-20 | High performance UI layout library in C. |
+| 71 | [sumatrapdfreader/sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) | 18,087 | 2,111 | 43 | GPL-3.0 | 2026-11-28 | SumatraPDF reader |
+| 72 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,056 | 1,228 | 1,015 | LGPL-2.1 | 2026-11-27 | Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. |
+| 73 | [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) | 17,999 | 1,131 | 459 | MIT | 2026-09-29 | FFmpeg for browser, powered by WebAssembly |
+| 74 | [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) | 17,963 | 1,718 | 205 | NOASSERTION | 2026-11-28 | ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It suppor... |
+| 75 | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) | 17,892 | 3,940 | 10 | GPL-3.0 | 2026-07-28 | Playground (and dump) of stuff I make or modify for the Flipper Zero |
+| 76 | [bol-van/zapret](https://github.com/bol-van/zapret) | 17,708 | 1,330 | 3 | — | 2026-11-13 | DPI bypass multi platform |
+| 77 | [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) | 17,659 | 2,015 | 706 | NOASSERTION | 2026-11-23 | NVIDIA Linux open GPU kernel module source |
+| 78 | [swaywm/sway](https://github.com/swaywm/sway) | 17,567 | 1,335 | 1,468 | MIT | 2026-11-28 | i3-compatible Wayland compositor |
+| 79 | [tursodatabase/libsql](https://github.com/tursodatabase/libsql) | 17,404 | 570 | 501 | MIT | 2026-11-20 | libSQL is a fork of SQLite that is both Open Source, and Open Contributions. |
+| 80 | [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | 17,207 | 10,603 | 5,019 | Apache-2.0 | 2026-11-28 | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multi... |
+| 81 | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | 17,090 | 3,193 | 804 | Zlib | 2026-11-29 | Simple DirectMedia Layer |
 | 82 | [woltapp/blurhash](https://github.com/woltapp/blurhash) | 17,087 | 378 | 51 | MIT | 2024-07-08 | A very compact representation of a placeholder for an image. |
-| 83 | [systemd/systemd](https://github.com/systemd/systemd) | 17,075 | 4,871 | 3,407 | GPL-2.0 | 2026-11-28 | The systemd System and Service Manager |
-| 84 | [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | 17,022 | 3,556 | 290 | GPL-3.0 | 2026-11-27 | Flipper Zero firmware source code |
-| 85 | [skywind3000/kcp](https://github.com/skywind3000/kcp) | 16,974 | 2,630 | 201 | MIT | 2026-06-23 | :zap: KCP - A Fast and Reliable ARQ Protocol |
-| 86 | [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) | 16,606 | 1,830 | 316 | MIT | 2026-11-27 | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brou... |
-| 87 | [davatorium/rofi](https://github.com/davatorium/rofi) | 16,568 | 706 | 120 | NOASSERTION | 2026-11-23 | Rofi: A window switcher, application launcher and dmenu replacement |
-| 88 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | 16,479 | 2,817 | 425 | NOASSERTION | 2026-04-21 | 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. |
-| 89 | [peng-zhihui/Dummy-Robot](https://github.com/peng-zhihui/Dummy-Robot) | 15,834 | 3,218 | 124 | — | 2024-03-14 | 我的超迷你机械臂机器人项目。 |
-| 90 | [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) | 15,708 | 2,323 | 22 | BSD-3-Clause | 2026-11-08 | OpenCore bootloader |
-| 91 | [gojue/ecapture](https://github.com/gojue/ecapture) | 15,591 | 1,661 | 4 | Apache-2.0 | 2026-11-28 | Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm... |
-| 92 | [haiwen/seafile](https://github.com/haiwen/seafile) | 15,505 | 1,679 | 108 | NOASSERTION | 2026-11-25 | Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views |
+| 83 | [systemd/systemd](https://github.com/systemd/systemd) | 17,075 | 4,872 | 3,409 | GPL-2.0 | 2026-11-29 | The systemd System and Service Manager |
+| 84 | [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | 17,023 | 3,556 | 290 | GPL-3.0 | 2026-11-27 | Flipper Zero firmware source code |
+| 85 | [skywind3000/kcp](https://github.com/skywind3000/kcp) | 16,976 | 2,630 | 201 | MIT | 2026-06-23 | :zap: KCP - A Fast and Reliable ARQ Protocol |
+| 86 | [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) | 16,606 | 1,831 | 316 | MIT | 2026-11-27 | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brou... |
+| 87 | [davatorium/rofi](https://github.com/davatorium/rofi) | 16,570 | 706 | 120 | NOASSERTION | 2026-11-23 | Rofi: A window switcher, application launcher and dmenu replacement |
+| 88 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | 16,479 | 2,818 | 425 | NOASSERTION | 2026-04-21 | 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. |
+| 89 | [peng-zhihui/Dummy-Robot](https://github.com/peng-zhihui/Dummy-Robot) | 15,835 | 3,218 | 124 | — | 2024-03-14 | 我的超迷你机械臂机器人项目。 |
+| 90 | [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) | 15,709 | 2,323 | 22 | BSD-3-Clause | 2026-11-08 | OpenCore bootloader |
+| 91 | [gojue/ecapture](https://github.com/gojue/ecapture) | 15,592 | 1,661 | 4 | Apache-2.0 | 2026-11-28 | Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm... |
+| 92 | [haiwen/seafile](https://github.com/haiwen/seafile) | 15,504 | 1,681 | 108 | NOASSERTION | 2026-11-25 | Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views |
 | 93 | [glfw/glfw](https://github.com/glfw/glfw) | 15,478 | 5,990 | 798 | Zlib | 2026-08-04 | A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input |
 | 94 | [SpacehuhnTech/esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) | 15,140 | 2,777 | 99 | NOASSERTION | 2024-08-14 | Affordable WiFi hacking platform for testing and learning |
-| 95 | [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) | 14,887 | 3,446 | 239 | NOASSERTION | 2026-11-28 | OpenVPN  is  an open source VPN daemon |
-| 96 | [libretro/RetroArch](https://github.com/libretro/RetroArch) | 14,737 | 2,401 | 2,966 | GPL-3.0 | 2026-11-29 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
-| 97 | [coturn/coturn](https://github.com/coturn/coturn) | 14,603 | 2,286 | 314 | NOASSERTION | 2026-11-27 | coturn TURN server project |
+| 95 | [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) | 14,888 | 3,446 | 239 | NOASSERTION | 2026-11-28 | OpenVPN  is  an open source VPN daemon |
+| 96 | [libretro/RetroArch](https://github.com/libretro/RetroArch) | 14,738 | 2,402 | 2,966 | GPL-3.0 | 2026-11-29 | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. |
+| 97 | [coturn/coturn](https://github.com/coturn/coturn) | 14,605 | 2,287 | 315 | NOASSERTION | 2026-11-27 | coturn TURN server project |
 | 98 | [memcached/memcached](https://github.com/memcached/memcached) | 14,316 | 3,350 | 144 | BSD-3-Clause | 2026-11-28 | memcached development tree |
 | 99 | [cloudwu/skynet](https://github.com/cloudwu/skynet) | 14,212 | 4,274 | 29 | MIT | 2026-11-24 | A lightweight online game framework |
 | 100 | [openresty/openresty](https://github.com/openresty/openresty) | 14,183 | 1,653 | 325 | NOASSERTION | 2026-11-26 | High Performance Web Platform Based on Nginx and LuaJIT |

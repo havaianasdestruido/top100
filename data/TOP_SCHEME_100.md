@@ -1,6 +1,6 @@
 # Top 100 Scheme repositories on GitHub
 
-Ranked by stars. GitHub reports **22,164** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,163** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **22,164** total repositories matching `language
 | 16 | [justinethier/cyclone](https://github.com/justinethier/cyclone) | 886 | 49 | 83 | MIT | 2026-03-13 | :cyclone: A brand-new compiler that allows practical application development using R7RS Scheme. We provide modern fea... |
 | 17 | [huangzworks/SICP-answers](https://github.com/huangzworks/SICP-answers) | 877 | 182 | 55 | — | 2022-04-01 | 我的 SICP 解题集 |
 | 18 | [Phantas0s/.dotfiles](https://github.com/Phantas0s/.dotfiles) | 738 | 75 | 1 | — | 2026-10-16 | :fireworks: Arch Linux with i3 / nvim / tmux / urxvt / zsh / ... |
-| 19 | [pkrumins/the-little-schemer](https://github.com/pkrumins/the-little-schemer) | 685 | 138 | 4 | — | 2016-07-24 | All the Scheme code examples from the book "The Little Schemer" |
+| 19 | [pkrumins/the-little-schemer](https://github.com/pkrumins/the-little-schemer) | 684 | 138 | 4 | — | 2016-07-24 | All the Scheme code examples from the book "The Little Schemer" |
 | 20 | [MoganLab/mogan](https://github.com/MoganLab/mogan) | 586 | 119 | 422 | GPL-3.0 | 2026-11-27 | Mogan STEM Suite (based on GNU TeXmacs): Enjoy exploring science and technology! |
 | 21 | [udem-dlteam/ribbit](https://github.com/udem-dlteam/ribbit) | 577 | 66 | 24 | BSD-3-Clause | 2026-11-17 | A portable, compact and extensible Scheme implementation to 25 targets. R4RS compliant. |
 | 22 | [nanopass/nanopass-framework-scheme](https://github.com/nanopass/nanopass-framework-scheme) | 570 | 68 | 17 | MIT | 2026-09-28 | The new nanopass framework; an embedded DSL for writing compilers in Scheme |
@@ -35,8 +35,8 @@ Ranked by stars. GitHub reports **22,164** total repositories matching `language
 | 29 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 436 | 19 | 6 | Apache-2.0 | 2026-11-25 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
 | 30 | [scheme/scsh](https://github.com/scheme/scsh) | 431 | 47 | 17 | NOASSERTION | 2024-03-10 | A Unix shell embedded in scheme |
 | 31 | [picrin-scheme/picrin](https://github.com/picrin-scheme/picrin) | 422 | 36 | 0 | MIT | 2024-03-26 | lightweight scheme interpreter |
-| 32 | [theGuildHall/pwnbox](https://github.com/theGuildHall/pwnbox) | 422 | 79 | 4 | — | 2022-09-22 | Instructions on how to create your very own Pwnbox, originally created by HTB |
-| 33 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 418 | 33 | 29 | EPL-2.0 | 2026-11-29 | A Clojure compiler implemented on top of Chez Scheme |
+| 32 | [theGuildHall/pwnbox](https://github.com/theGuildHall/pwnbox) | 422 | 80 | 4 | — | 2022-09-22 | Instructions on how to create your very own Pwnbox, originally created by HTB |
+| 33 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 419 | 33 | 28 | EPL-2.0 | 2026-11-29 | A Clojure compiler implemented on top of Chez Scheme |
 | 34 | [IronScheme/IronScheme](https://github.com/IronScheme/IronScheme) | 416 | 45 | 26 | NOASSERTION | 2026-01-15 | IronScheme |
 | 35 | [ivanjovanovic/sicp](https://github.com/ivanjovanovic/sicp) | 404 | 71 | 2 | — | 2022-02-11 | Structure and Interpretation of Computer Programs study notes with exercise solutions |
 | 36 | [scality/metalk8s](https://github.com/scality/metalk8s) | 395 | 47 | 507 | Apache-2.0 | 2026-11-27 | An opinionated Kubernetes distribution with a focus on long-term on-prem deployments |
@@ -53,7 +53,7 @@ Ranked by stars. GitHub reports **22,164** total repositories matching `language
 | 47 | [Calysto/calysto_scheme](https://github.com/Calysto/calysto_scheme) | 298 | 27 | 0 | BSD-3-Clause | 2026-07-25 | A Scheme kernel for Jupyter that can use Python libraries |
 | 48 | [SystemCrafters/guix-installer](https://github.com/SystemCrafters/guix-installer) | 290 | 43 | 18 | GPL-3.0 | 2026-03-25 | A GNU Guix installer image with the full Linux kernel! |
 | 49 | [yuriy-chumak/ol](https://github.com/yuriy-chumak/ol) | 285 | 14 | 9 | NOASSERTION | 2026-11-26 | Otus Lisp (Ol) is a purely functional multi-platform Scheme dialect with built-in FFI and infix math. |
-| 50 | [uim/uim](https://github.com/uim/uim) | 285 | 76 | 35 | NOASSERTION | 2026-11-28 | A multilingual input method framework |
+| 50 | [uim/uim](https://github.com/uim/uim) | 285 | 76 | 36 | NOASSERTION | 2026-11-29 | A multilingual input method framework |
 | 51 | [abcdw/rde](https://github.com/abcdw/rde) | 270 | 18 | 0 | GPL-3.0 | 2026-05-05 | Tools for managing reproducible development environments. Mirror of https://sr.ht/~abcdw/rde/ |
 | 52 | [NalaGinrut/artanis](https://github.com/NalaGinrut/artanis) | 269 | 36 | 12 | LGPL-3.0 | 2026-11-27 | Mirror only, please visit https://gitlab.com/NalaGinrut/artanis |
 | 53 | [fluentpython/lispy](https://github.com/fluentpython/lispy) | 264 | 40 | 0 | MIT | 2024-07-06 | Learning with Peter Norvig's lis.py interpreter |
