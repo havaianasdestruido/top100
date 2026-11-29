@@ -1,10 +1,10 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,728** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,736** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,499 | 159 | 9 | Apache-2.0 | 2026-11-29 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,498 | 159 | 9 | Apache-2.0 | 2026-11-29 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,706 | 100 | 20 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,514 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,008 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **40,728** total repositories matching `language
 | 59 | [rsennrich/ParZu](https://github.com/rsennrich/ParZu) | 92 | 24 | 1 | GPL-2.0 | 2025-08-27 | The Zurich Dependency Parser for German |
 | 60 | [friguzzi/cplint](https://github.com/friguzzi/cplint) | 89 | 16 | 0 | NOASSERTION | 2026-08-30 | cplint is a suite of programs for reasoning with probabilistic logic programs |
 | 61 | [wouterbeek/prolog_library_collection](https://github.com/wouterbeek/prolog_library_collection) | 87 | 15 | 0 | MIT | 2024-08-31 | A collection of Prolog libraries. |
-| 62 | [QuantumVillage/EntropyLoop](https://github.com/QuantumVillage/EntropyLoop) | 82 | 13 | 7 | MPL-2.0 | 2026-09-01 | A Fully Open Source, Low Cost Phase-Diffusion Quantum Random Number Generator Using Off the Shelf Parts, Brought to y... |
+| 62 | [QuantumVillage/EntropyLoop](https://github.com/QuantumVillage/EntropyLoop) | 82 | 13 | 8 | MPL-2.0 | 2026-09-01 | A Fully Open Source, Low Cost Phase-Diffusion Quantum Random Number Generator Using Off the Shelf Parts, Brought to y... |
 | 63 | [OpenSprinkler/OpenSprinkler-Hardware](https://github.com/OpenSprinkler/OpenSprinkler-Hardware) | 79 | 46 | 1 | CERN-OHL-S-2.0 | 2026-04-25 | OpenSprinkler Hardware Design files |
 | 64 | [alhassy/PrologCheatSheet](https://github.com/alhassy/PrologCheatSheet) | 78 | 4 | 0 | — | 2020-09-16 | Basics of relational programming with Prolog —PROgramming in LOGic ^_^ |
 | 65 | [xmonader/prolog-rands](https://github.com/xmonader/prolog-rands) | 78 | 34 | 0 | — | 2018-12-26 | random stuff in prolog |

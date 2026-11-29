@@ -1,6 +1,6 @@
 # Top 100 R repositories on GitHub
 
-Ranked by stars. GitHub reports **1,162,216** total repositories matching `language:R`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,162,351** total repositories matching `language:R`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **1,162,216** total repositories matching `langu
 | 7 | [swirldev/swirl_courses](https://github.com/swirldev/swirl_courses) | 4,624 | 7,187 | 210 | NOASSERTION | 2024-01-10 | :mortar_board: A collection of interactive courses for the swirl R package. |
 | 8 | [briatte/awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) | 4,161 | 642 | 21 | — | 2026-08-20 | A curated list of awesome network analysis resources. |
 | 9 | [rmcelreath/stat_rethinking_2022](https://github.com/rmcelreath/stat_rethinking_2022) | 4,104 | 432 | 12 | — | 2022-03-15 | Statistical Rethinking course winter 2022 |
-| 10 | [Rdatatable/data.table](https://github.com/Rdatatable/data.table) | 3,929 | 1,061 | 976 | MPL-2.0 | 2026-11-23 | R's data.table package extends data.frame: |
+| 10 | [Rdatatable/data.table](https://github.com/Rdatatable/data.table) | 3,929 | 1,062 | 973 | MPL-2.0 | 2026-11-29 | R's data.table package extends data.frame: |
 | 11 | [johnmyleswhite/ML_for_Hackers](https://github.com/johnmyleswhite/ML_for_Hackers) | 3,730 | 2,170 | 35 | — | 2019-05-26 | Code accompanying the book "Machine Learning for Hackers" |
 | 12 | [twitter/AnomalyDetection](https://github.com/twitter/AnomalyDetection) | 3,604 | 758 | 71 | GPL-3.0 | 2019-08-30 | Anomaly Detection with R |
 | 13 | [rstudio/rmarkdown](https://github.com/rstudio/rmarkdown) | 3,071 | 990 | 258 | NOASSERTION | 2026-11-24 | Dynamic Documents for R |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **1,162,216** total repositories matching `langu
 | 46 | [tidymodels/broom](https://github.com/tidymodels/broom) | 1,530 | 300 | 20 | NOASSERTION | 2026-05-14 | Convert statistical analysis objects from R into tidy format |
 | 47 | [tidyverse/rvest](https://github.com/tidyverse/rvest) | 1,525 | 350 | 23 | NOASSERTION | 2026-10-27 | Simple web scraping for R |
 | 48 | [fossasia/tofsims](https://github.com/fossasia/tofsims) | 1,486 | 6 | 0 | — | 2017-11-29 |  |
-| 49 | [sfirke/janitor](https://github.com/sfirke/janitor) | 1,462 | 134 | 42 | NOASSERTION | 2026-11-25 | simple tools for data cleaning in R |
+| 49 | [sfirke/janitor](https://github.com/sfirke/janitor) | 1,462 | 134 | 41 | NOASSERTION | 2026-11-29 | simple tools for data cleaning in R |
 | 50 | [r-spatial/sf](https://github.com/r-spatial/sf) | 1,461 | 307 | 62 | NOASSERTION | 2026-11-23 | Simple Features for R |
 | 51 | [tidyverse/tidyr](https://github.com/tidyverse/tidyr) | 1,447 | 418 | 64 | NOASSERTION | 2026-06-02 | Tidy Messy Data |
 | 52 | [paul-buerkner/brms](https://github.com/paul-buerkner/brms) | 1,442 | 232 | 165 | GPL-2.0 | 2026-11-27 | brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan |
@@ -72,19 +72,19 @@ Ranked by stars. GitHub reports **1,162,216** total repositories matching `langu
 | 66 | [wch/r-source](https://github.com/wch/r-source) | 1,264 | 330 | 2 | GPL-2.0 | 2026-11-28 | Read-only mirror of R source code from https://svn.r-project.org/R/, updated hourly. See the build instructions on th... |
 | 67 | [YuLab-SMU/clusterProfiler](https://github.com/YuLab-SMU/clusterProfiler) | 1,252 | 269 | 211 | — | 2026-11-29 | :bar_chart: A universal enrichment tool for interpreting omics data |
 | 68 | [andrewgbruce/statistics-for-data-scientists](https://github.com/andrewgbruce/statistics-for-data-scientists) | 1,238 | 659 | 14 | — | 2022-12-16 | Code and data associated with the book "Statistics for Data Scientists: 50 Essential Concepts" |
-| 69 | [TheAlgorithms/R](https://github.com/TheAlgorithms/R) | 1,227 | 363 | 1 | MIT | 2026-11-29 | Collection of various algorithms implemented in R. |
+| 69 | [TheAlgorithms/R](https://github.com/TheAlgorithms/R) | 1,227 | 363 | 0 | MIT | 2026-11-29 | Collection of various algorithms implemented in R. |
 | 70 | [swirldev/swirl](https://github.com/swirldev/swirl) | 1,226 | 594 | 327 | NOASSERTION | 2023-10-27 | :cyclone: Learn R, in R. |
 | 71 | [ddsjoberg/gtsummary](https://github.com/ddsjoberg/gtsummary) | 1,222 | 153 | 6 | NOASSERTION | 2026-11-28 | Presentation-Ready Data Summary and Analytic Result Tables |
 | 72 | [daattali/advanced-shiny](https://github.com/daattali/advanced-shiny) | 1,216 | 377 | 1 | — | 2025-12-21 | 🤹 Shiny tips & tricks for improving your apps and solving common problems |
 | 73 | [juliasilge/tidytext](https://github.com/juliasilge/tidytext) | 1,208 | 184 | 9 | NOASSERTION | 2026-08-02 | Text mining using tidy tools :sparkles::page_facing_up::sparkles: |
-| 74 | [rstudio/tinytex](https://github.com/rstudio/tinytex) | 1,194 | 129 | 24 | NOASSERTION | 2026-11-25 | A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live |
+| 74 | [rstudio/tinytex](https://github.com/rstudio/tinytex) | 1,193 | 129 | 24 | NOASSERTION | 2026-11-25 | A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live |
 | 75 | [robjhyndman/forecast](https://github.com/robjhyndman/forecast) | 1,186 | 335 | 11 | — | 2026-11-28 | Forecasting Functions for Time Series and Linear Models |
 | 76 | [matloff/fasteR](https://github.com/matloff/fasteR) | 1,174 | 196 | 15 | — | 2026-01-03 | Fast Lane to Learning R! |
 | 77 | [rstudio/renv](https://github.com/rstudio/renv) | 1,167 | 171 | 100 | MIT | 2026-11-29 | renv: Project environments for R. |
 | 78 | [easystats/performance](https://github.com/easystats/performance) | 1,161 | 113 | 74 | GPL-3.0 | 2026-11-28 | :muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...) |
 | 79 | [easystats/easystats](https://github.com/easystats/easystats) | 1,161 | 89 | 45 | NOASSERTION | 2026-11-28 | :milky_way: The R easystats-project |
 | 80 | [thomasp85/ggraph](https://github.com/thomasp85/ggraph) | 1,121 | 114 | 59 | NOASSERTION | 2025-08-25 | Grammar of Graph Graphics |
-| 81 | [ropensci/targets](https://github.com/ropensci/targets) | 1,106 | 86 | 2 | NOASSERTION | 2026-11-19 | Function-oriented Make-like declarative workflows for R |
+| 81 | [ropensci/targets](https://github.com/ropensci/targets) | 1,106 | 86 | 0 | NOASSERTION | 2026-11-29 | Function-oriented Make-like declarative workflows for R |
 | 82 | [stan-dev/rstan](https://github.com/stan-dev/rstan) | 1,091 | 264 | 358 | — | 2026-11-23 | RStan, the R interface to Stan |
 | 83 | [mlr-org/mlr3](https://github.com/mlr-org/mlr3) | 1,081 | 99 | 43 | LGPL-3.0 | 2026-11-23 | mlr3: Machine Learning in R - next generation |
 | 84 | [rstudio/pointblank](https://github.com/rstudio/pointblank) | 1,057 | 63 | 105 | NOASSERTION | 2026-08-21 | Data quality assessment and metadata reporting for data frames and database tables |
@@ -98,8 +98,8 @@ Ranked by stars. GitHub reports **1,162,216** total repositories matching `langu
 | 92 | [MichelNivard/gptstudio](https://github.com/MichelNivard/gptstudio) | 988 | 115 | 10 | NOASSERTION | 2026-01-03 | GPT RStudio addins that enable GPT assisted coding, writing & analysis |
 | 93 | [r-lib/httr](https://github.com/r-lib/httr) | 984 | 1,951 | 12 | NOASSERTION | 2026-09-01 | httr: a friendly http package for R |
 | 94 | [tidyverse/magrittr](https://github.com/tidyverse/magrittr) | 971 | 161 | 28 | NOASSERTION | 2026-04-05 | Improve the readability of R code with the pipe |
-| 95 | [sparklyr/sparklyr](https://github.com/sparklyr/sparklyr) | 970 | 310 | 356 | Apache-2.0 | 2026-11-09 | R interface for Apache Spark |
-| 96 | [gesiscss/awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) | 966 | 108 | 5 | CC0-1.0 | 2026-10-13 | A list of awesome resources for Computational Social Science |
+| 95 | [sparklyr/sparklyr](https://github.com/sparklyr/sparklyr) | 970 | 310 | 357 | Apache-2.0 | 2026-11-09 | R interface for Apache Spark |
+| 96 | [gesiscss/awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) | 967 | 108 | 5 | CC0-1.0 | 2026-10-13 | A list of awesome resources for Computational Social Science |
 | 97 | [cutterkom/generativeart](https://github.com/cutterkom/generativeart) | 964 | 159 | 5 | GPL-3.0 | 2022-04-27 | Create Generative Art with R |
 | 98 | [hadley/r-pkgs](https://github.com/hadley/r-pkgs) | 958 | 648 | 65 | NOASSERTION | 2026-11-29 | Building R packages |
 | 99 | [easystats/see](https://github.com/easystats/see) | 958 | 50 | 27 | NOASSERTION | 2026-11-28 | :art: Visualisation toolbox for beautiful and publication-ready figures |

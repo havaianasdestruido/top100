@@ -1,17 +1,17 @@
 # Top 100 Fortran repositories on GitHub
 
-Ranked by stars. GitHub reports **47,033** total repositories matching `language:Fortran`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **47,039** total repositories matching `language:Fortran`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Reference-LAPACK/lapack](https://github.com/Reference-LAPACK/lapack) | 1,927 | 523 | 172 | NOASSERTION | 2026-11-29 | LAPACK development repository |
+| 1 | [Reference-LAPACK/lapack](https://github.com/Reference-LAPACK/lapack) | 1,927 | 523 | 173 | NOASSERTION | 2026-11-29 | LAPACK development repository |
 | 2 | [wrf-model/WRF](https://github.com/wrf-model/WRF) | 1,815 | 908 | 285 | NOASSERTION | 2026-11-23 | The official repository for the Weather Research and Forecasting (WRF) model |
-| 3 | [ElmerCSC/elmerfem](https://github.com/ElmerCSC/elmerfem) | 1,796 | 416 | 98 | NOASSERTION | 2026-11-27 | Official git repository of Elmer FEM software |
+| 3 | [ElmerCSC/elmerfem](https://github.com/ElmerCSC/elmerfem) | 1,796 | 416 | 99 | NOASSERTION | 2026-11-27 | Official git repository of Elmer FEM software |
 | 4 | [fortran-lang/stdlib](https://github.com/fortran-lang/stdlib) | 1,372 | 244 | 318 | MIT | 2026-11-29 | Fortran Standard Library |
-| 5 | [cp2k/cp2k](https://github.com/cp2k/cp2k) | 1,251 | 529 | 156 | GPL-2.0 | 2026-11-29 | Quantum chemistry and solid state physics software package |
+| 5 | [cp2k/cp2k](https://github.com/cp2k/cp2k) | 1,251 | 529 | 157 | GPL-2.0 | 2026-11-29 | Quantum chemistry and solid state physics software package |
 | 6 | [fortran-lang/fpm](https://github.com/fortran-lang/fpm) | 1,087 | 148 | 259 | MIT | 2026-11-20 | Fortran Package Manager (fpm) |
 | 7 | [OpenFAST/openfast](https://github.com/OpenFAST/openfast) | 994 | 553 | 589 | Apache-2.0 | 2026-11-26 | Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes. |
-| 8 | [firemodels/fds](https://github.com/firemodels/fds) | 924 | 700 | 63 | NOASSERTION | 2026-11-29 | Fire Dynamics Simulator |
+| 8 | [firemodels/fds](https://github.com/firemodels/fds) | 924 | 700 | 58 | NOASSERTION | 2026-11-29 | Fire Dynamics Simulator |
 | 9 | [grimme-lab/xtb](https://github.com/grimme-lab/xtb) | 891 | 222 | 101 | LGPL-3.0 | 2026-11-25 | Semiempirical Extended Tight-Binding Program Package |
 | 10 | [pymc-devs/pymc2](https://github.com/pymc-devs/pymc2) | 876 | 224 | 18 | NOASSERTION | 2020-07-30 | THIS IS THE **OLD** PYMC PROJECT (VERSION 2). PLEASE USE PYMC INSTEAD: |
 | 11 | [mapmeld/fortran-machine](https://github.com/mapmeld/fortran-machine) | 810 | 44 | 2 | BSD-3-Clause | 2021-09-14 | Finally a Fortran MVC web platform |
@@ -28,17 +28,17 @@ Ranked by stars. GitHub reports **47,033** total repositories matching `language
 | 22 | [dftbplus/dftbplus](https://github.com/dftbplus/dftbplus) | 445 | 194 | 93 | NOASSERTION | 2026-11-27 | DFTB+ general package for performing fast atomistic simulations |
 | 23 | [Foadsf/Cmathtuts](https://github.com/Foadsf/Cmathtuts) | 444 | 47 | 4 | GPL-3.0 | 2026-02-19 | trying to collect all useful tutorials for famous C math and linear algebra libraries such as CBLAS, CLAPACK, GSL... |
 | 24 | [wavebitscientific/functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 440 | 41 | 4 | BSD-3-Clause | 2023-02-13 | Functional programming for modern Fortran |
-| 25 | [libprima/prima](https://github.com/libprima/prima) | 420 | 54 | 75 | BSD-3-Clause | 2026-09-11 | PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the ref... |
+| 25 | [libprima/prima](https://github.com/libprima/prima) | 420 | 55 | 75 | BSD-3-Clause | 2026-09-11 | PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the ref... |
 | 26 | [scivision/fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 420 | 72 | 1 | MIT | 2026-11-02 | Fortran 2018 standard examples with broad applications |
 | 27 | [MITgcm/MITgcm](https://github.com/MITgcm/MITgcm) | 414 | 299 | 152 | MIT | 2026-11-23 | M.I.T General Circulation Model master code and documentation repository |
-| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 410 | 812 | 309 | NOASSERTION | 2026-11-29 | Collection of builder repositories for BinaryBuilder.jl |
+| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 410 | 812 | 311 | NOASSERTION | 2026-11-29 | Collection of builder repositories for BinaryBuilder.jl |
 | 29 | [libAtoms/QUIP](https://github.com/libAtoms/QUIP) | 406 | 131 | 119 | — | 2026-08-22 | libAtoms/QUIP molecular dynamics framework: https://libatoms.github.io |
 | 30 | [MODFLOW-ORG/modflow6](https://github.com/MODFLOW-ORG/modflow6) | 391 | 174 | 122 | NOASSERTION | 2026-11-29 | USGS Modular Hydrologic Model |
 | 31 | [FluidityProject/fluidity](https://github.com/FluidityProject/fluidity) | 389 | 120 | 32 | NOASSERTION | 2026-11-27 | Fluidity |
 | 32 | [m3g/packmol](https://github.com/m3g/packmol) | 384 | 66 | 0 | MIT | 2026-11-17 | Packmol - Initial configurations for molecular dynamics simulations |
 | 33 | [jacobwilliams/json-fortran](https://github.com/jacobwilliams/json-fortran) | 384 | 100 | 27 | NOASSERTION | 2026-11-03 | A Modern Fortran JSON API |
 | 34 | [rouyang2017/SISSO](https://github.com/rouyang2017/SISSO) | 381 | 94 | 18 | Apache-2.0 | 2026-01-26 | A data-driven method combining symbolic regression and compressed sensing for accurate & interpretable models. |
-| 35 | [USEPA/CMAQ](https://github.com/USEPA/CMAQ) | 372 | 236 | 7 | MIT | 2026-10-09 | Code for U.S. EPA’s Community Multiscale Air Quality Model (CMAQ) for estimating ozone, particulates, toxics, and dep... |
+| 35 | [USEPA/CMAQ](https://github.com/USEPA/CMAQ) | 372 | 235 | 7 | MIT | 2026-10-09 | Code for U.S. EPA’s Community Multiscale Air Quality Model (CMAQ) for estimating ozone, particulates, toxics, and dep... |
 | 36 | [crest-lab/crest](https://github.com/crest-lab/crest) | 370 | 80 | 50 | LGPL-3.0 | 2026-06-16 | CREST - A program for the automated exploration of low-energy molecular chemical space. |
 | 37 | [ucns3d-team/UCNS3D](https://github.com/ucns3d-team/UCNS3D) | 368 | 109 | 50 | GPL-3.0 | 2026-11-29 | Unstructured Compressible Navier Stokes 3D code (UCNS3D) |
 | 38 | [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3) | 365 | 685 | 246 | NOASSERTION | 2026-11-19 | WAVEWATCH III |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **47,033** total repositories matching `language
 | 45 | [mdolab/adflow](https://github.com/mdolab/adflow) | 341 | 127 | 57 | NOASSERTION | 2026-11-27 | ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization. |
 | 46 | [TarletonGroup/CrystalPlasticity](https://github.com/TarletonGroup/CrystalPlasticity) | 333 | 105 | 6 | — | 2026-09-28 | CP UMAT and CZM UEL for Abaqus |
 | 47 | [UnderUk/ewptool](https://github.com/UnderUk/ewptool) | 331 | 63 | 0 | BSD-2-Clause | 2026-07-12 | Productivity tool for populating an IAR Embedded Workbench project |
-| 48 | [MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model) | 325 | 440 | 204 | — | 2026-11-24 | Repository for MPAS models and shared framework releases. |
+| 48 | [MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model) | 325 | 441 | 204 | — | 2026-11-24 | Repository for MPAS models and shared framework releases. |
 | 49 | [astrofrog/fortranlib](https://github.com/astrofrog/fortranlib) | 322 | 73 | 2 | BSD-2-Clause | 2026-07-26 | Collection of personal scientific routines in Fortran :book: |
 | 50 | [cdslaborg/paramonte](https://github.com/cdslaborg/paramonte) | 307 | 36 | 20 | NOASSERTION | 2026-11-20 | ParaMonte: Parallel Monte Carlo and Machine Learning Library for Python, MATLAB, Fortran, C++, C. |
 | 51 | [ct6502/wavelets](https://github.com/ct6502/wavelets) | 305 | 169 | 4 | MIT | 2022-07-09 | Torrence & Compo Wavelet Analysis Software |
@@ -76,7 +76,7 @@ Ranked by stars. GitHub reports **47,033** total repositories matching `language
 | 70 | [pencil-code/pencil-code](https://github.com/pencil-code/pencil-code) | 244 | 113 | 0 | — | 2026-11-29 | A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles |
 | 71 | [jgomezc1/ABAQUS-US](https://github.com/jgomezc1/ABAQUS-US) | 243 | 97 | 1 | MIT | 2015-06-15 | A variety of ABAQUS user element (UELs) and user material (UMATs) subroutines |
 | 72 | [geoschem/geos-chem](https://github.com/geoschem/geos-chem) | 243 | 201 | 97 | NOASSERTION | 2026-11-24 | GEOS-Chem "Science Codebase" repository.  Contains GEOS-Chem science routines, run directory generation scripts, and ... |
-| 73 | [Dhondtguido/CalculiX](https://github.com/Dhondtguido/CalculiX) | 242 | 85 | 213 | GPL-2.0 | 2026-11-25 | This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de). |
+| 73 | [Dhondtguido/CalculiX](https://github.com/Dhondtguido/CalculiX) | 242 | 85 | 214 | GPL-2.0 | 2026-11-25 | This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de). |
 | 74 | [ylikx/forpy](https://github.com/ylikx/forpy) | 242 | 50 | 17 | LGPL-3.0 | 2020-07-04 | Forpy - use Python from Fortran |
 | 75 | [DSSAT/dssat-csm-os](https://github.com/DSSAT/dssat-csm-os) | 240 | 220 | 62 | BSD-3-Clause | 2026-10-03 | DSSAT Cropping System Model |
 | 76 | [nasa/cea](https://github.com/nasa/cea) | 239 | 50 | 52 | Apache-2.0 | 2026-09-25 | CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product con... |
@@ -85,7 +85,7 @@ Ranked by stars. GitHub reports **47,033** total repositories matching `language
 | 79 | [tblite/tblite](https://github.com/tblite/tblite) | 230 | 78 | 39 | LGPL-3.0 | 2026-11-24 | Light-weight tight-binding framework |
 | 80 | [certik/fortran-utils](https://github.com/certik/fortran-utils) | 229 | 70 | 6 | MIT | 2019-10-16 | Various utilities for Fortran programs |
 | 81 | [mom-ocean/MOM6](https://github.com/mom-ocean/MOM6) | 226 | 295 | 70 | Apache-2.0 | 2026-11-20 | Modular Ocean Model |
-| 82 | [jacobwilliams/pyplot-fortran](https://github.com/jacobwilliams/pyplot-fortran) | 225 | 55 | 2 | NOASSERTION | 2026-09-20 | For generating plots from Fortran using Python's matplotlib.pyplot 📈 |
+| 82 | [jacobwilliams/pyplot-fortran](https://github.com/jacobwilliams/pyplot-fortran) | 226 | 55 | 2 | NOASSERTION | 2026-09-20 | For generating plots from Fortran using Python's matplotlib.pyplot 📈 |
 | 83 | [davidrpugh/pyeconomics](https://github.com/davidrpugh/pyeconomics) | 224 | 82 | 0 | — | 2014-01-16 | Computational economics in Python |
 | 84 | [xzhang66/MPM3D-F90](https://github.com/xzhang66/MPM3D-F90) | 222 | 69 | 0 | — | 2026-09-04 | MPM3D-F90: An open source code for three dimensional material point method. |
 | 85 | [xcompact3d/Incompact3d](https://github.com/xcompact3d/Incompact3d) | 220 | 147 | 13 | BSD-3-Clause | 2026-01-28 | Current CPU version of our solver for the Navier-Stokes equations |
@@ -98,7 +98,7 @@ Ranked by stars. GitHub reports **47,033** total repositories matching `language
 | 92 | [Goddard-Fortran-Ecosystem/pFUnit](https://github.com/Goddard-Fortran-Ecosystem/pFUnit) | 207 | 64 | 87 | Apache-2.0 | 2026-11-14 | Parallel Fortran Unit Testing Framework |
 | 93 | [brli3/CFD](https://github.com/brli3/CFD) | 201 | 73 | 3 | — | 2020-07-25 | Basic Computational Fluid Dynamics (CFD) schemes implemented in FORTRAN using Finite-Volume and Finite-Difference Met... |
 | 94 | [certik/fastGPT](https://github.com/certik/fastGPT) | 200 | 23 | 20 | MIT | 2026-02-14 | Fast GPT-2 inference written in Fortran |
-| 95 | [ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) | 199 | 289 | 128 | NOASSERTION | 2026-11-24 | UFS Weather Model |
+| 95 | [ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) | 199 | 289 | 129 | NOASSERTION | 2026-11-24 | UFS Weather Model |
 | 96 | [camaramm/tennessee-eastman-profBraatz](https://github.com/camaramm/tennessee-eastman-profBraatz) | 194 | 71 | 4 | NOASSERTION | 2022-05-30 | The Fortran 77 codes for the open-loop  and the closed-loop simulations for the Tennessee Eastman process (TEP) as we... |
 | 97 | [jacobwilliams/bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) | 190 | 63 | 7 | NOASSERTION | 2026-11-07 | Multidimensional B-Spline Interpolation of Data on a Regular Grid |
 | 98 | [CliMT/climt](https://github.com/CliMT/climt) | 189 | 49 | 40 | NOASSERTION | 2026-11-27 | The official home of climt, a Python based climate modelling toolkit. |

@@ -1,13 +1,13 @@
 # Top 100 Perl repositories on GitHub
 
-Ranked by stars. GitHub reports **189,470** total repositories matching `language:Perl`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **189,476** total repositories matching `language:Perl`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,697 | 1,125 | 26 | GPL-2.0 | 2026-11-28 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. |
-| 2 | [brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph) | 19,861 | 2,109 | 174 | — | 2024-10-20 | Stack trace visualizer |
-| 3 | [so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) | 18,130 | 354 | 3 | MIT | 2026-11-20 | Make your diffs human readable for improved code quality and faster defect detection. :tada: |
-| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,893 | 1,486 | 0 | NOASSERTION | 2026-11-15 | Nikto web server scanner |
+| 1 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,698 | 1,125 | 26 | GPL-2.0 | 2026-11-28 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. |
+| 2 | [brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph) | 19,861 | 2,108 | 174 | — | 2024-10-20 | Stack trace visualizer |
+| 3 | [so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) | 18,128 | 354 | 3 | MIT | 2026-11-20 | Make your diffs human readable for improved code quality and faster defect detection. :tada: |
+| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,893 | 1,487 | 0 | NOASSERTION | 2026-11-15 | Nikto web server scanner |
 | 5 | [major/MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9,476 | 1,281 | 31 | GPL-3.0 | 2026-11-24 | MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations fo... |
 | 6 | [sitaramc/gitolite](https://github.com/sitaramc/gitolite) | 8,599 | 1,000 | 6 | GPL-2.0 | 2026-09-29 | Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained acce... |
 | 7 | [astrid-runtime/book](https://github.com/astrid-runtime/book) | 7,448 | 32 | 1 | Apache-2.0 | 2026-11-16 | The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model. |
@@ -17,9 +17,9 @@ Ranked by stars. GitHub reports **189,470** total repositories matching `languag
 | 11 | [sarabander/sicp-pdf](https://github.com/sarabander/sicp-pdf) | 4,417 | 553 | 21 | — | 2024-06-27 | SICP PDF with Texinfo and LaTeX source |
 | 12 | [x0rz/EQGRP](https://github.com/x0rz/EQGRP) | 4,207 | 2,070 | 18 | — | 2017-05-24 | Decrypted content of eqgrp-auction-file.tar.xz |
 | 13 | [darold/pgbadger](https://github.com/darold/pgbadger) | 4,080 | 377 | 12 | PostgreSQL | 2026-11-29 | A fast PostgreSQL Log Analyzer |
-| 14 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,052 | 235 | 658 | BSD-3-Clause | 2026-11-29 | A terminal for iOS, with multiple windows |
+| 14 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,052 | 235 | 657 | BSD-3-Clause | 2026-11-29 | A terminal for iOS, with multiple windows |
 | 15 | [jimsalterjrs/sanoid](https://github.com/jimsalterjrs/sanoid) | 3,922 | 350 | 167 | GPL-3.0 | 2026-06-05 | These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. ... |
-| 16 | [rsnapshot/rsnapshot](https://github.com/rsnapshot/rsnapshot) | 3,692 | 271 | 55 | GPL-2.0 | 2026-10-10 | a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinf... |
+| 16 | [rsnapshot/rsnapshot](https://github.com/rsnapshot/rsnapshot) | 3,693 | 271 | 55 | GPL-2.0 | 2026-10-10 | a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinf... |
 | 17 | [ddclient/ddclient](https://github.com/ddclient/ddclient) | 3,594 | 403 | 148 | GPL-2.0 | 2026-06-22 | ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services. |
 | 18 | [ThePrimeagen/.dotfiles](https://github.com/ThePrimeagen/.dotfiles) | 3,473 | 309 | 36 | — | 2024-04-24 |  |
 | 19 | [curl/trurl](https://github.com/curl/trurl) | 3,377 | 120 | 7 | NOASSERTION | 2026-11-24 | a command line tool for URL parsing and manipulation. |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **189,470** total repositories matching `languag
 | 40 | [jondonas/linux-exploit-suggester-2](https://github.com/jondonas/linux-exploit-suggester-2) | 1,977 | 298 | 0 | GPL-2.0 | 2023-01-28 | Next-Generation Linux Kernel Exploit Suggester |
 | 41 | [tobie/ua-parser](https://github.com/tobie/ua-parser) | 1,959 | 479 | 0 | NOASSERTION | 2016-12-26 | A multi-language port of Browserscope's user agent parser. |
 | 42 | [owasp-modsecurity/ModSecurity-nginx](https://github.com/owasp-modsecurity/ModSecurity-nginx) | 1,865 | 311 | 86 | Apache-2.0 | 2026-11-25 | ModSecurity v3 Nginx Connector |
-| 43 | [LMS-Community/slimserver](https://github.com/LMS-Community/slimserver) | 1,833 | 389 | 98 | NOASSERTION | 2026-11-29 | Server for Squeezebox and compatible players. This server is also called Lyrion Music Server. |
+| 43 | [LMS-Community/slimserver](https://github.com/LMS-Community/slimserver) | 1,834 | 389 | 98 | NOASSERTION | 2026-11-29 | Server for Squeezebox and compatible players. This server is also called Lyrion Music Server. |
 | 44 | [InteliSecureLabs/Linux_Exploit_Suggester](https://github.com/InteliSecureLabs/Linux_Exploit_Suggester) | 1,814 | 395 | 4 | GPL-2.0 | 2014-05-19 | Linux Exploit Suggester; based on operating system release number |
 | 45 | [duckduckgo/duckduckgo](https://github.com/duckduckgo/duckduckgo) | 1,812 | 238 | 0 | NOASSERTION | 2022-10-14 | DuckDuckGo Instant Answer Infrastructure |
 | 46 | [kost/dvcs-ripper](https://github.com/kost/dvcs-ripper) | 1,788 | 313 | 11 | GPL-2.0 | 2024-07-19 | Rip web accessible (distributed) version control systems: SVN/GIT/HG... |
@@ -59,7 +59,7 @@ Ranked by stars. GitHub reports **189,470** total repositories matching `languag
 | 53 | [backuppc/backuppc](https://github.com/backuppc/backuppc) | 1,628 | 207 | 51 | GPL-3.0 | 2026-05-31 | BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk. |
 | 54 | [AlisamTechnology/ATSCAN](https://github.com/AlisamTechnology/ATSCAN) | 1,597 | 347 | 7 | MIT | 2024-08-10 | Advanced dork Search & Mass Exploit Scanner |
 | 55 | [percona/percona-toolkit](https://github.com/percona/percona-toolkit) | 1,570 | 380 | 41 | GPL-2.0 | 2026-11-23 | Percona Toolkit: a collection of advanced open source command-line tools. |
-| 56 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,558 | 1,234 | 53 | NOASSERTION | 2026-11-29 | A free/open source client and automation tool for Ragnarok Online |
+| 56 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,558 | 1,234 | 55 | NOASSERTION | 2026-11-29 | A free/open source client and automation tool for Ragnarok Online |
 | 57 | [yoshinorim/mha4mysql-manager](https://github.com/yoshinorim/mha4mysql-manager) | 1,509 | 505 | 73 | GPL-2.0 | 2026-11-23 | Development tree of Master High Availability Manager and tools for MySQL (MHA), Manager part |
 | 58 | [mrash/fwknop](https://github.com/mrash/fwknop) | 1,501 | 260 | 126 | GPL-2.0 | 2026-06-01 | Single Packet Authorization > Port Knocking |
 | 59 | [beyondgrep/ack2](https://github.com/beyondgrep/ack2) | 1,462 | 138 | 9 | NOASSERTION | 2019-03-19 | **ack 2 is no longer being maintained.  ack 3 is the latest version.** |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **189,470** total repositories matching `languag
 | 95 | [sipwise/rtpengine](https://github.com/sipwise/rtpengine) | 1,014 | 482 | 106 | GPL-3.0 | 2026-11-26 | The Sipwise media proxy for Kamailio |
 | 96 | [tseemann/prokka](https://github.com/tseemann/prokka) | 1,005 | 239 | 246 | GPL-3.0 | 2026-01-06 | :zap: :aquarius: Rapid prokaryotic genome annotation |
 | 97 | [skx/sysadmin-util](https://github.com/skx/sysadmin-util) | 1,004 | 112 | 0 | NOASSERTION | 2020-03-30 | Tools for Linux/Unix sysadmins. |
-| 98 | [duncs/clusterssh](https://github.com/duncs/clusterssh) | 988 | 75 | 28 | — | 2026-11-28 | Cluster SSH - Cluster Admin Via SSH |
+| 98 | [duncs/clusterssh](https://github.com/duncs/clusterssh) | 988 | 75 | 29 | — | 2026-11-28 | Cluster SSH - Cluster Admin Via SSH |
 | 99 | [duckduckgo/zeroclickinfo-goodies](https://github.com/duckduckgo/zeroclickinfo-goodies) | 985 | 1,717 | 0 | NOASSERTION | 2022-10-14 | DuckDuckGo Instant Answers based on Perl & JavaScript |
 | 100 | [webmin/authentic-theme](https://github.com/webmin/authentic-theme) | 962 | 166 | 2 | MIT | 2026-11-27 | Official theme for the best server management panel of the 21st Century |

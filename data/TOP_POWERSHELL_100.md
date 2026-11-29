@@ -1,60 +1,60 @@
 # Top 100 PowerShell repositories on GitHub
 
-Ranked by stars. GitHub reports **405,970** total repositories matching `language:PowerShell`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **406,065** total repositories matching `language:PowerShell`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 66,900 | 3,932 | 60 | MIT | 2026-11-23 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
-| 2 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 63,975 | 2,861 | 35 | MIT | 2026-11-15 | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as p... |
-| 3 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45,443 | 6,813 | 102 | MIT | 2026-11-14 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-de... |
+| 1 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 66,909 | 3,934 | 60 | MIT | 2026-11-23 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
+| 2 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 63,991 | 2,862 | 35 | MIT | 2026-11-15 | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as p... |
+| 3 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45,450 | 6,811 | 102 | MIT | 2026-11-14 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-de... |
 | 4 | [cmderdev/cmder](https://github.com/cmderdev/cmder) | 27,013 | 2,073 | 78 | MIT | 2026-11-24 | Lovely console emulator package for Windows |
 | 5 | [ScoopInstaller/Scoop](https://github.com/ScoopInstaller/Scoop) | 24,849 | 1,548 | 508 | NOASSERTION | 2026-11-27 | A command-line installer for Windows. |
-| 6 | [SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX) | 23,557 | 1,169 | 2 | MIT | 2026-11-28 | SpotX patcher used for patching the desktop version of Spotify |
-| 7 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,336 | 787 | 20 | GPL-3.0 | 2026-11-28 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
-| 8 | [dotnet/core](https://github.com/dotnet/core) | 22,074 | 4,924 | 369 | MIT | 2026-11-26 | .NET news, announcements, release notes, and more! |
-| 9 | [Sycnex/Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | 18,790 | 2,049 | 299 | MIT | 2023-03-10 | Script to remove Windows 10 bloatware. |
+| 6 | [SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX) | 23,564 | 1,169 | 2 | MIT | 2026-11-28 | SpotX patcher used for patching the desktop version of Spotify |
+| 7 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,341 | 787 | 21 | GPL-3.0 | 2026-11-28 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
+| 8 | [dotnet/core](https://github.com/dotnet/core) | 22,074 | 4,923 | 369 | MIT | 2026-11-26 | .NET news, announcements, release notes, and more! |
+| 9 | [Sycnex/Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | 18,791 | 2,049 | 299 | MIT | 2023-03-10 | Script to remove Windows 10 bloatware. |
 | 10 | [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool) | 14,835 | 1,103 | 1 | MIT | 2026-11-29 | Office Tool Plus localization projects. |
-| 11 | [actions/runner-images](https://github.com/actions/runner-images) | 13,631 | 4,003 | 203 | MIT | 2026-11-27 | GitHub Actions runner images |
+| 11 | [actions/runner-images](https://github.com/actions/runner-images) | 13,631 | 4,003 | 204 | MIT | 2026-11-27 | GitHub Actions runner images |
 | 12 | [PowerShellMafia/PowerSploit](https://github.com/PowerShellMafia/PowerSploit) | 13,075 | 4,708 | 102 | NOASSERTION | 2020-08-17 | PowerSploit - A PowerShell Post-Exploitation Framework |
 | 13 | [microsoft/sql-server-samples](https://github.com/microsoft/sql-server-samples) | 11,320 | 9,062 | 283 | NOASSERTION | 2026-11-19 | Azure Data SQL Samples - Official Microsoft GitHub Repository containing code samples for SQL Server, Azure SQL, Azur... |
-| 14 | [SpecterOps/BloodHound-Legacy](https://github.com/SpecterOps/BloodHound-Legacy) | 10,641 | 1,781 | 93 | GPL-3.0 | 2026-03-02 | Six Degrees of Domain Admin |
-| 15 | [samratashok/nishang](https://github.com/samratashok/nishang) | 10,233 | 2,539 | 22 | NOASSERTION | 2024-04-25 | Nishang - Offensive PowerShell for red team, penetration testing and offensive security. |
-| 16 | [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 9,999 | 647 | 0 | MIT | 2026-11-28 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
-| 17 | [mandiant/flare-vm](https://github.com/mandiant/flare-vm) | 9,378 | 1,132 | 29 | Apache-2.0 | 2026-10-07 | A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a rev... |
+| 14 | [SpecterOps/BloodHound-Legacy](https://github.com/SpecterOps/BloodHound-Legacy) | 10,642 | 1,781 | 93 | GPL-3.0 | 2026-03-02 | Six Degrees of Domain Admin |
+| 15 | [samratashok/nishang](https://github.com/samratashok/nishang) | 10,234 | 2,540 | 22 | NOASSERTION | 2024-04-25 | Nishang - Offensive PowerShell for red team, penetration testing and offensive security. |
+| 16 | [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 10,002 | 647 | 0 | MIT | 2026-11-28 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
+| 17 | [mandiant/flare-vm](https://github.com/mandiant/flare-vm) | 9,380 | 1,132 | 29 | Apache-2.0 | 2026-10-07 | A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a rev... |
 | 18 | [dotnet/blazor](https://github.com/dotnet/blazor) | 9,240 | 634 | 0 | Apache-2.0 | 2021-02-23 | Blazor moved to https://github.com/dotnet/aspnetcore |
-| 19 | [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) | 8,965 | 434 | 2 | MIT | 2026-11-27 | Claude Desktop Chinese Patch (macOS & Windows & Linux) |
+| 19 | [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) | 8,964 | 434 | 2 | MIT | 2026-11-27 | Claude Desktop Chinese Patch (macOS & Windows & Linux) |
 | 20 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | 8,681 | 1,197 | 154 | GPL-3.0 | 2026-10-23 | game of active directory |
-| 21 | [dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) | 8,282 | 819 | 119 | MIT | 2024-09-02 | A PowerShell environment for Git |
-| 22 | [mandiant/commando-vm](https://github.com/mandiant/commando-vm) | 7,854 | 1,373 | 13 | Apache-2.0 | 2025-10-16 | Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual machine distribut... |
+| 21 | [dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) | 8,282 | 819 | 118 | MIT | 2024-09-02 | A PowerShell environment for Git |
+| 22 | [mandiant/commando-vm](https://github.com/mandiant/commando-vm) | 7,856 | 1,373 | 13 | Apache-2.0 | 2025-10-16 | Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual machine distribut... |
 | 23 | [EmpireProject/Empire](https://github.com/EmpireProject/Empire) | 7,854 | 2,926 | 101 | BSD-3-Clause | 2020-01-19 | Empire is a PowerShell and Python post-exploitation agent. |
 | 24 | [jenkinsci/docker](https://github.com/jenkinsci/docker) | 7,707 | 4,580 | 29 | MIT | 2026-11-29 | Docker official jenkins repo |
-| 25 | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) | 7,243 | 892 | 66 | — | 2024-06-15 | Repository for my flipper zero badUSB payloads. Now almost entirely plug and play. |
+| 25 | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) | 7,245 | 892 | 66 | — | 2024-06-15 | Repository for my flipper zero badUSB payloads. Now almost entirely plug and play. |
 | 26 | [LeDragoX/Win-Debloat-Tools](https://github.com/LeDragoX/Win-Debloat-Tools) | 6,341 | 318 | 24 | MIT | 2026-10-29 | Re-imagining Windows like a minimal OS install, already debloated with minimal impact for most functionality. |
 | 27 | [k8gege/K8tools](https://github.com/k8gege/K8tools) | 6,257 | 2,047 | 10 | MIT | 2026-11-25 | K8工具集(内网渗透/提权工具/远程溢出/漏洞利用/端口扫描/密码破解/免杀/Exploit/RCE/LPE/0day/Shellcode/Payload/BypassUAC/OverFlow/WebShell/PenTest/hac... |
-| 28 | [hak5/usbrubberducky-payloads](https://github.com/hak5/usbrubberducky-payloads) | 6,206 | 1,694 | 57 | — | 2026-09-01 | The Official USB Rubber Ducky Payload Repository |
+| 28 | [hak5/usbrubberducky-payloads](https://github.com/hak5/usbrubberducky-payloads) | 6,207 | 1,694 | 57 | — | 2026-09-01 | The Official USB Rubber Ducky Payload Repository |
 | 29 | [W4RH4WK/Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10) | 6,129 | 776 | 43 | NOASSERTION | 2025-09-23 | A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps |
 | 30 | [jamesstringer90/Easy-GPU-PV](https://github.com/jamesstringer90/Easy-GPU-PV) | 5,573 | 573 | 13 | — | 2026-11-17 | A Project dedicated to making GPU Partitioning on Windows easier! |
 | 31 | [janikvonrotz/awesome-powershell](https://github.com/janikvonrotz/awesome-powershell) | 5,426 | 445 | 14 | AGPL-3.0 | 2025-04-14 | This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powershell. Please visit the new location... |
 | 32 | [JanDeDobbeleer/oh-my-posh2](https://github.com/JanDeDobbeleer/oh-my-posh2) | 5,207 | 274 | 0 | MIT | 2021-02-16 | A prompt theming engine for Powershell |
 | 33 | [denverdino/k8s-for-docker-desktop](https://github.com/denverdino/k8s-for-docker-desktop) | 5,028 | 1,099 | 36 | — | 2026-05-19 | 为Docker Desktop for Mac/Windows开启Kubernetes和Istio。 |
 | 34 | [mantvydasb/RedTeaming-Tactics-and-Techniques](https://github.com/mantvydasb/RedTeaming-Tactics-and-Techniques) | 4,754 | 1,144 | 12 | — | 2026-06-13 | Red Teaming Tactics and Techniques |
-| 35 | [dotnet/machinelearning-samples](https://github.com/dotnet/machinelearning-samples) | 4,681 | 2,653 | 210 | MIT | 2026-09-03 | Samples for ML.NET, an open source and cross-platform machine learning framework for .NET. |
+| 35 | [dotnet/machinelearning-samples](https://github.com/dotnet/machinelearning-samples) | 4,683 | 2,653 | 210 | MIT | 2026-09-03 | Samples for ML.NET, an open source and cross-platform machine learning framework for .NET. |
 | 36 | [Disassembler0/Win10-Initial-Setup-Script](https://github.com/Disassembler0/Win10-Initial-Setup-Script) | 4,625 | 1,012 | 37 | MIT | 2021-05-28 | PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server... |
 | 37 | [love2d-community/awesome-love2d](https://github.com/love2d-community/awesome-love2d) | 4,576 | 249 | 2 | CC0-1.0 | 2026-09-26 | A curated list of amazingly awesome LÖVE libraries, resources and shiny things. |
 | 38 | [danielbohannon/Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation) | 4,354 | 815 | 13 | Apache-2.0 | 2023-08-10 | PowerShell Obfuscator |
 | 39 | [itm4n/PrivescCheck](https://github.com/itm4n/PrivescCheck) | 4,029 | 508 | 2 | BSD-3-Clause | 2026-10-28 | Privilege Escalation Enumeration Script for Windows |
-| 40 | [psmux/psmux](https://github.com/psmux/psmux) | 3,916 | 261 | 50 | MIT | 2026-11-29 | Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands.... |
+| 40 | [psmux/psmux](https://github.com/psmux/psmux) | 3,917 | 261 | 41 | MIT | 2026-11-29 | Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands.... |
 | 41 | [0xsyr0/OSCP](https://github.com/0xsyr0/OSCP) | 3,891 | 774 | 0 | — | 2026-11-22 | OSCP Cheat Sheet |
 | 42 | [omerbsezer/Fast-Kubernetes](https://github.com/omerbsezer/Fast-Kubernetes) | 3,880 | 1,443 | 5 | MIT | 2025-04-14 | This repo covers Kubernetes with LABs: Kubectl, Pod, Deployment, Service, PV, PVC, Rollout, Multicontainer, Daemonset... |
-| 43 | [tibold/svg-explorer-extension](https://github.com/tibold/svg-explorer-extension) | 3,729 | 199 | 51 | NOASSERTION | 2020-06-01 | Extension module for Windows Explorer to render SVG thumbnails, so that you can have an overview of your SVG files |
+| 43 | [tibold/svg-explorer-extension](https://github.com/tibold/svg-explorer-extension) | 3,730 | 199 | 51 | NOASSERTION | 2020-06-01 | Extension module for Windows Explorer to render SVG thumbnails, so that you can have an overview of your SVG files |
 | 44 | [S3cur3Th1sSh1t/WinPwn](https://github.com/S3cur3Th1sSh1t/WinPwn) | 3,712 | 538 | 3 | BSD-3-Clause | 2025-08-28 | Automation for internal Windows Penetrationtest / AD-Security |
-| 45 | [microsoft/WindowsDeveloperConfig](https://github.com/microsoft/WindowsDeveloperConfig) | 3,622 | 249 | 38 | MIT | 2026-11-24 | Automate the setup and configuration of your Windows development environment. |
+| 45 | [microsoft/WindowsDeveloperConfig](https://github.com/microsoft/WindowsDeveloperConfig) | 3,621 | 249 | 38 | MIT | 2026-11-24 | Automate the setup and configuration of your Windows development environment. |
 | 46 | [ChrisTitusTech/win10script](https://github.com/ChrisTitusTech/win10script) | 3,476 | 988 | 121 | MIT | 2022-06-24 | This is the Ultimate Windows 10 Script from a creation from multiple debloat scripts and gists from github. |
 | 47 | [pester/Pester](https://github.com/pester/Pester) | 3,389 | 478 | 54 | NOASSERTION | 2026-11-26 | Pester is the ubiquitous test and mock framework for PowerShell. |
 | 48 | [fleschutz/PowerShell](https://github.com/fleschutz/PowerShell) | 3,314 | 554 | 1 | CC0-1.0 | 2026-11-27 | 600+ free PowerShell scripts (.ps1) for Linux, macOS, and Windows. |
 | 49 | [dafthack/MailSniper](https://github.com/dafthack/MailSniper) | 3,299 | 593 | 21 | MIT | 2026-09-21 | MailSniper is a penetration testing tool for searching through email in a Microsoft Exchange environment for specific... |
 | 50 | [mgeeky/Penetration-Testing-Tools](https://github.com/mgeeky/Penetration-Testing-Tools) | 3,051 | 547 | 3 | MIT | 2023-06-27 | A collection of more than 170+ tools, scripts, cheatsheets and other loots that I've developed over years for Red Tea... |
-| 51 | [hak5/bashbunny-payloads](https://github.com/hak5/bashbunny-payloads) | 2,990 | 1,473 | 110 | — | 2026-06-13 | The Official Bash Bunny Payload Repository |
+| 51 | [hak5/bashbunny-payloads](https://github.com/hak5/bashbunny-payloads) | 2,991 | 1,472 | 110 | — | 2026-06-13 | The Official Bash Bunny Payload Repository |
 | 52 | [devblackops/Terminal-Icons](https://github.com/devblackops/Terminal-Icons) | 2,960 | 137 | 64 | MIT | 2024-08-06 | A PowerShell module to show file and folder icons in the terminal |
 | 53 | [hotvulcan/Thanos.sh](https://github.com/hotvulcan/Thanos.sh) | 2,956 | 279 | 45 | MIT | 2026-02-12 | if you are Thanos(root), this command could delete half your files randomly |
 | 54 | [pbatard/Fido](https://github.com/pbatard/Fido) | 2,939 | 254 | 0 | GPL-3.0 | 2026-11-03 | A PowerShell script to download Windows or UEFI Shell ISOs |
@@ -75,23 +75,23 @@ Ranked by stars. GitHub reports **405,970** total repositories matching `languag
 | 69 | [NetSPI/MicroBurst](https://github.com/NetSPI/MicroBurst) | 2,474 | 345 | 5 | BSD-3-Clause | 2026-06-29 | A collection of scripts for assessing Microsoft Azure security |
 | 70 | [sans-blue-team/DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) | 2,447 | 373 | 14 | GPL-3.0 | 2023-10-14 |  |
 | 71 | [besimorhino/powercat](https://github.com/besimorhino/powercat) | 2,404 | 476 | 12 | Apache-2.0 | 2024-03-05 | netshell features all in version 2 powershell |
-| 72 | [safebuffer/vulnerable-AD](https://github.com/safebuffer/vulnerable-AD) | 2,351 | 446 | 11 | MIT | 2024-04-12 | Create a vulnerable active directory that's allowing you to test most of the active directory attacks in a local lab |
+| 72 | [safebuffer/vulnerable-AD](https://github.com/safebuffer/vulnerable-AD) | 2,352 | 446 | 11 | MIT | 2024-04-12 | Create a vulnerable active directory that's allowing you to test most of the active directory attacks in a local lab |
 | 73 | [davidprowe/BadBlood](https://github.com/davidprowe/BadBlood) | 2,285 | 290 | 8 | GPL-3.0 | 2023-06-07 | BadBlood by @davidprowe, Secframe.com, fills a Microsoft Active Directory Domain with a structure and thousands of ob... |
-| 74 | [DarkCoderSc/PowerRemoteDesktop](https://github.com/DarkCoderSc/PowerRemoteDesktop) | 2,246 | 264 | 10 | Apache-2.0 | 2024-08-01 | Remote Desktop entirely coded in PowerShell. |
+| 74 | [DarkCoderSc/PowerRemoteDesktop](https://github.com/DarkCoderSc/PowerRemoteDesktop) | 2,246 | 263 | 10 | Apache-2.0 | 2024-08-01 | Remote Desktop entirely coded in PowerShell. |
 | 75 | [AutomatedLab/AutomatedLab](https://github.com/AutomatedLab/AutomatedLab) | 2,240 | 385 | 29 | MIT | 2026-11-23 | AutomatedLab is a provisioning solution and framework that lets you deploy complex labs on HyperV and Azure with simp... |
 | 76 | [PowerShellEmpire/PowerTools](https://github.com/PowerShellEmpire/PowerTools) | 2,214 | 816 | 7 | NOASSERTION | 2021-12-28 | PowerTools is a collection of PowerShell projects with a focus on offensive operations. |
 | 77 | [peewpw/Invoke-PSImage](https://github.com/peewpw/Invoke-PSImage) | 2,187 | 381 | 7 | MIT | 2019-09-23 | Encodes a PowerShell script in the pixels of a PNG file and generates a oneliner to execute |
-| 78 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2,183 | 1,922 | 975 | Unlicense | 2026-11-29 | 📦 The Extras bucket for Scoop. |
+| 78 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2,183 | 1,922 | 978 | Unlicense | 2026-11-29 | 📦 The Extras bucket for Scoop. |
 | 79 | [last-byte/PersistenceSniper](https://github.com/last-byte/PersistenceSniper) | 2,157 | 220 | 8 | NOASSERTION | 2024-12-11 | Powershell module that can be used by Blue Teams, Incident Responders and System Administrators to hunt persistences ... |
 | 80 | [meetrevision/playbook](https://github.com/meetrevision/playbook) | 2,147 | 126 | 5 | CC-BY-SA-4.0 | 2026-11-23 | A lightweight, stable, and performance-focused customized version of Windows that enhances privacy and compatibility |
 | 81 | [nettitude/PoshC2](https://github.com/nettitude/PoshC2) | 2,147 | 353 | 26 | BSD-3-Clause | 2026-11-26 | A proxy aware C2 framework used to aid red teamers with post-exploitation and lateral movement. |
 | 82 | [Micke-K/IntuneManagement](https://github.com/Micke-K/IntuneManagement) | 2,143 | 390 | 16 | MIT | 2026-11-22 | Copy, export, import, delete, document and compare policies and profiles in Intune and Azure with PowerShell script a... |
-| 83 | [Tavris1/ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) | 2,140 | 193 | 0 | MIT | 2026-11-19 | One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU suppor... |
+| 83 | [Tavris1/ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) | 2,141 | 193 | 0 | MIT | 2026-11-19 | One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU suppor... |
 | 84 | [dafthack/DomainPasswordSpray](https://github.com/dafthack/DomainPasswordSpray) | 2,106 | 410 | 23 | MIT | 2024-07-11 | DomainPasswordSpray is a tool written in PowerShell to perform a password spray attack against users of a domain. By ... |
 | 85 | [api0cradle/UltimateAppLockerByPassList](https://github.com/api0cradle/UltimateAppLockerByPassList) | 2,095 | 360 | 10 | — | 2023-09-11 | The goal of this repository is to document the most common techniques to bypass AppLocker. |
 | 86 | [ThioJoe/Windows-Super-God-Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) | 2,081 | 146 | 2 | GPL-3.0 | 2026-11-08 | Creates shortcuts to virtually every special location or action built into Windows |
-| 87 | [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop) | 2,064 | 77 | 11 | MIT | 2026-11-28 | Install Linux next to Windows without a USB stick |
-| 88 | [FalsePhilosopher/badusb](https://github.com/FalsePhilosopher/badusb) | 2,055 | 282 | 0 | NOASSERTION | 2026-11-01 | Flipper Zero badusb payload library |
+| 87 | [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop) | 2,067 | 77 | 12 | MIT | 2026-11-28 | Install Linux next to Windows without a USB stick |
+| 88 | [FalsePhilosopher/badusb](https://github.com/FalsePhilosopher/badusb) | 2,057 | 282 | 0 | NOASSERTION | 2026-11-01 | Flipper Zero badusb payload library |
 | 89 | [Romanitho/Winget-AutoUpdate](https://github.com/Romanitho/Winget-AutoUpdate) | 2,051 | 207 | 13 | MIT | 2026-11-16 | WAU daily updates apps as system and notify connected users. (Allowlist and Blocklist support) |
 | 90 | [admindroid-community/powershell-scripts](https://github.com/admindroid-community/powershell-scripts) | 2,048 | 488 | 3 | — | 2026-11-20 | Office 365 Reporting PowerShell Scripts |
 | 91 | [rasta-mouse/Sherlock](https://github.com/rasta-mouse/Sherlock) | 2,029 | 413 | 2 | GPL-3.0 | 2018-10-10 | PowerShell script to quickly find missing software patches for local privilege escalation vulnerabilities. |
@@ -100,7 +100,7 @@ Ranked by stars. GitHub reports **405,970** total repositories matching `languag
 | 94 | [Azure/Enterprise-Scale](https://github.com/Azure/Enterprise-Scale) | 1,973 | 1,068 | 8 | MIT | 2026-11-27 | The Azure Landing Zones (Enterprise-Scale) architecture provides prescriptive guidance coupled with Azure best practi... |
 | 95 | [Azure/Microsoft-Defender-for-Cloud](https://github.com/Azure/Microsoft-Defender-for-Cloud) | 1,960 | 875 | 64 | MIT | 2026-11-17 | Welcome to the Microsoft Defender for Cloud community repository |
 | 96 | [MicrosoftDocs/Virtualization-Documentation](https://github.com/MicrosoftDocs/Virtualization-Documentation) | 1,924 | 1,498 | 69 | CC-BY-4.0 | 2026-11-10 | Place to store our documentation, code samples, etc for public consumption. |
-| 97 | [scipag/HardeningKitty](https://github.com/scipag/HardeningKitty) | 1,899 | 216 | 5 | MIT | 2026-07-21 | HardeningKitty - Checks and hardens your Windows configuration |
+| 97 | [scipag/HardeningKitty](https://github.com/scipag/HardeningKitty) | 1,898 | 216 | 5 | MIT | 2026-07-21 | HardeningKitty - Checks and hardens your Windows configuration |
 | 98 | [ScoopInstaller/Main](https://github.com/ScoopInstaller/Main) | 1,893 | 1,211 | 98 | Unlicense | 2026-11-29 | 📦 The default bucket for Scoop. |
 | 99 | [builtbybel/bloatbox](https://github.com/builtbybel/bloatbox) | 1,890 | 116 | 23 | GPL-3.0 | 2024-02-07 | ☑️🌠 Remove Bloatwares from Windows 10 |
 | 100 | [PowerShellOrg/PSKoans](https://github.com/PowerShellOrg/PSKoans) | 1,887 | 188 | 7 | GPL-3.0 | 2026-10-03 | A simple, fun, and interactive way to learn the PowerShell language through Pester unit testing. |

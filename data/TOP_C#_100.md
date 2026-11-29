@@ -1,106 +1,106 @@
 # Top 100 C# repositories on GitHub
 
-Ranked by stars. GitHub reports **7,931,155** total repositories matching `language:C#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **7,932,375** total repositories matching `language:C#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | 121,738 | 16,433 | 29 | GPL-3.0 | 2026-11-28 | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
-| 2 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 59,890 | 5,901 | 955 | GPL-2.0 | 2026-11-29 | The Free Software Media System - Server Backend & API |
+| 1 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | 121,744 | 16,433 | 31 | GPL-3.0 | 2026-11-28 | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
+| 2 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 59,902 | 5,903 | 958 | GPL-2.0 | 2026-11-29 | The Free Software Media System - Server Backend & API |
 | 3 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59,479 | 16,095 | 201 | NOASSERTION | 2025-01-01 | A C# port of shadowsocks |
-| 4 | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 56,374 | 8,568 | 1,720 | MIT | 2026-11-29 | PowerShell for every system! |
-| 5 | [files-community/Files](https://github.com/files-community/Files) | 46,882 | 3,064 | 451 | MIT | 2026-11-26 | A modern file manager that helps users organize their files and folders. |
-| 6 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | 41,497 | 4,120 | 652 | GPL-3.0 | 2026-11-29 | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a ... |
-| 7 | [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39,456 | 4,123 | 60 | GPL-3.0 | 2026-11-17 | :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） |
+| 4 | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 56,375 | 8,567 | 1,721 | MIT | 2026-11-29 | PowerShell for every system! |
+| 5 | [files-community/Files](https://github.com/files-community/Files) | 46,882 | 3,066 | 431 | MIT | 2026-11-29 | A modern file manager that helps users organize their files and folders. |
+| 6 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | 41,498 | 4,121 | 653 | GPL-3.0 | 2026-11-29 | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a ... |
+| 7 | [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39,457 | 4,123 | 60 | GPL-3.0 | 2026-11-17 | :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） |
 | 8 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38,553 | 11,435 | 4,560 | MIT | 2026-11-29 | ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or ... |
-| 9 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,666 | 2,306 | 152 | Apache-2.0 | 2026-11-20 | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, an... |
-| 10 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33,657 | 1,524 | 15 | Apache-2.0 | 2026-11-20 | Advanced UX and interoperability extension for Wand (WeMod) app |
-| 11 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 32,504 | 1,871 | 182 | MIT | 2026-11-29 | Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, ... |
+| 9 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,668 | 2,306 | 152 | Apache-2.0 | 2026-11-20 | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, an... |
+| 10 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33,657 | 1,553 | 15 | Apache-2.0 | 2026-11-20 | Advanced UX and interoperability extension for Wand (WeMod) app |
+| 11 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 32,539 | 1,871 | 188 | MIT | 2026-11-29 | Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, ... |
 | 12 | [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) | 32,332 | 1,800 | 340 | MIT | 2026-09-29 | A Swiss Army knife for developers. |
-| 13 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | 31,894 | 2,917 | 2,046 | MIT | 2026-11-28 | Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI |
+| 13 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | 31,898 | 2,917 | 2,047 | MIT | 2026-11-28 | Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI |
 | 14 | [microsoft/calculator](https://github.com/microsoft/calculator) | 31,103 | 5,837 | 487 | MIT | 2026-10-23 | Windows Calculator: A simple yet powerful calculator that ships with Windows |
-| 15 | [dnSpy/dnSpy](https://github.com/dnSpy/dnSpy) | 29,652 | 5,738 | 185 | — | 2020-12-20 | .NET debugger and assembly editor |
-| 16 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28,816 | 4,888 | 441 | MIT | 2026-11-27 | Integrate cutting-edge LLM technology quickly and easily into your apps |
+| 15 | [dnSpy/dnSpy](https://github.com/dnSpy/dnSpy) | 29,653 | 5,739 | 185 | — | 2020-12-20 | .NET debugger and assembly editor |
+| 16 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28,816 | 4,889 | 444 | MIT | 2026-11-27 | Integrate cutting-edge LLM technology quickly and easily into your apps |
 | 17 | [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | 28,016 | 2,396 | 352 | MS-PL | 2026-10-14 | 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. |
-| 18 | [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 27,873 | 1,775 | 1,184 | GPL-3.0 | 2026-11-29 | 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 |
-| 19 | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 27,329 | 999 | 276 | MIT | 2026-11-27 | UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager... |
-| 20 | [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) | 27,211 | 3,852 | 209 | MIT | 2026-11-29 | .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform! |
-| 21 | [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 25,955 | 1,388 | 244 | GPL-3.0 | 2026-11-28 | Bring macOS “Quick Look” feature to Windows |
-| 22 | [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | 25,582 | 1,373 | 11 | NOASSERTION | 2026-10-15 | Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics |
-| 23 | [dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers) | 24,264 | 9,996 | 71 | — | 2023-11-15 | Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powere... |
-| 24 | [dotnet/maui](https://github.com/dotnet/maui) | 23,320 | 2,004 | 1,248 | MIT | 2026-11-29 | .NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tab... |
-| 25 | [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | 22,830 | 994 | 189 | Apache-2.0 | 2026-09-07 | Remove large amounts of unwanted applications quickly. |
-| 26 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22,784 | 5,479 | 344 | Apache-2.0 | 2026-11-27 | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
-| 27 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 22,677 | 1,713 | 77 | — | 2026-10-30 | WinUI app for building smaller, customized Windows 11 images. |
+| 18 | [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 27,874 | 1,775 | 1,184 | GPL-3.0 | 2026-11-29 | 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 |
+| 19 | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 27,334 | 999 | 277 | MIT | 2026-11-27 | UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager... |
+| 20 | [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) | 27,215 | 3,852 | 208 | MIT | 2026-11-29 | .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform! |
+| 21 | [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 25,956 | 1,388 | 244 | GPL-3.0 | 2026-11-28 | Bring macOS “Quick Look” feature to Windows |
+| 22 | [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | 25,584 | 1,373 | 11 | NOASSERTION | 2026-10-15 | Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics |
+| 23 | [dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers) | 24,265 | 9,996 | 71 | — | 2023-11-15 | Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powere... |
+| 24 | [dotnet/maui](https://github.com/dotnet/maui) | 23,320 | 2,004 | 1,263 | MIT | 2026-11-29 | .NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tab... |
+| 25 | [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | 22,835 | 994 | 190 | Apache-2.0 | 2026-09-07 | Remove large amounts of unwanted applications quickly. |
+| 26 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22,787 | 5,478 | 346 | Apache-2.0 | 2026-11-27 | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
+| 27 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 22,684 | 1,713 | 78 | — | 2026-10-30 | WinUI app for building smaller, customized Windows 11 images. |
 | 28 | [CodeHubApp/CodeHub](https://github.com/CodeHubApp/CodeHub) | 22,537 | 606 | 237 | — | 2022-06-22 | CodeHub is an iOS application written using Xamarin |
 | 29 | [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) | 21,469 | 2,946 | 235 | — | 2026-02-27 | :honeybee: A collection of awesome .NET core libraries, tools, frameworks and software |
-| 30 | [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | 20,912 | 3,415 | 2 | NOASSERTION | 2026-11-29 | PEASS - Privilege Escalation Awesome Scripts SUITE (with colors) |
-| 31 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,801 | 4,387 | 6,835 | MIT | 2026-11-29 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
-| 32 | [bitwarden/server](https://github.com/bitwarden/server) | 20,761 | 1,846 | 312 | NOASSERTION | 2026-11-28 | Bitwarden infrastructure/backend (API, database, Docker, etc). |
-| 33 | [jasontaylordev/CleanArchitecture](https://github.com/jasontaylordev/CleanArchitecture) | 20,744 | 4,302 | 11 | MIT | 2026-11-29 | Clean Architecture Solution Template for ASP.NET Core |
-| 34 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,505 | 906 | 179 | GPL-3.0 | 2024-08-17 | 🖱️ 纯粹的Windows右键菜单管理程序 |
-| 35 | [lively-community/lively](https://github.com/lively-community/lively) | 20,253 | 1,432 | 413 | GPL-3.0 | 2026-09-30 | Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3. |
-| 36 | [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | 19,914 | 4,520 | 26 | NOASSERTION | 2026-11-25 | The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to... |
+| 30 | [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | 20,913 | 3,415 | 2 | NOASSERTION | 2026-11-29 | PEASS - Privilege Escalation Awesome Scripts SUITE (with colors) |
+| 31 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,802 | 4,388 | 6,837 | MIT | 2026-11-29 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
+| 32 | [bitwarden/server](https://github.com/bitwarden/server) | 20,762 | 1,846 | 312 | NOASSERTION | 2026-11-28 | Bitwarden infrastructure/backend (API, database, Docker, etc). |
+| 33 | [jasontaylordev/CleanArchitecture](https://github.com/jasontaylordev/CleanArchitecture) | 20,744 | 4,301 | 10 | MIT | 2026-11-29 | Clean Architecture Solution Template for ASP.NET Core |
+| 34 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,504 | 906 | 179 | GPL-3.0 | 2024-08-17 | 🖱️ 纯粹的Windows右键菜单管理程序 |
+| 35 | [lively-community/lively](https://github.com/lively-community/lively) | 20,256 | 1,433 | 413 | GPL-3.0 | 2026-09-30 | Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3. |
+| 36 | [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | 19,915 | 4,520 | 26 | NOASSERTION | 2026-11-25 | The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to... |
 | 37 | [TGSAN/CMWTAT_Digital_Edition](https://github.com/TGSAN/CMWTAT_Digital_Edition) | 19,787 | 2,197 | 33 | NOASSERTION | 2026-09-20 | CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. Gi... |
-| 38 | [ppy/osu](https://github.com/ppy/osu) | 19,587 | 2,927 | 1,833 | MIT | 2026-11-27 | rhythm is just a *click* away! |
-| 39 | [ardalis/CleanArchitecture](https://github.com/ardalis/CleanArchitecture) | 18,551 | 3,144 | 4 | MIT | 2026-11-26 | Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 10 |
-| 40 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18,474 | 5,778 | 8,436 | MIT | 2026-11-29 | .NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps. |
-| 41 | [DapperLib/Dapper](https://github.com/DapperLib/Dapper) | 18,418 | 3,646 | 538 | NOASSERTION | 2026-11-24 | Dapper - a simple object mapper for .Net |
-| 42 | [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) | 18,418 | 1,379 | 587 | GPL-3.0 | 2026-11-29 | 📦BetterGI · 更好的原神 - 自动拾取 \| 自动剧情 \| 全自动钓鱼(AI) \| 全自动七圣召唤 \| 自动伐木 \| 自动刷本 \| 自动采集/挖矿/锄地 \| 一条龙 \| 全连音游 \| 自动烹饪 \| 桌面分身... |
+| 38 | [ppy/osu](https://github.com/ppy/osu) | 19,589 | 2,927 | 1,833 | MIT | 2026-11-27 | rhythm is just a *click* away! |
+| 39 | [ardalis/CleanArchitecture](https://github.com/ardalis/CleanArchitecture) | 18,552 | 3,145 | 4 | MIT | 2026-11-26 | Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 10 |
+| 40 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18,474 | 5,779 | 8,437 | MIT | 2026-11-29 | .NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps. |
+| 41 | [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) | 18,419 | 1,379 | 587 | GPL-3.0 | 2026-11-29 | 📦BetterGI · 更好的原神 - 自动拾取 \| 自动剧情 \| 全自动钓鱼(AI) \| 全自动七圣召唤 \| 自动伐木 \| 自动刷本 \| 自动采集/挖矿/锄地 \| 一条龙 \| 全连音游 \| 自动烹饪 \| 桌面分身... |
+| 42 | [DapperLib/Dapper](https://github.com/DapperLib/Dapper) | 18,418 | 3,646 | 538 | NOASSERTION | 2026-11-24 | Dapper - a simple object mapper for .Net |
 | 43 | [hellzerg/optimizer](https://github.com/hellzerg/optimizer) | 18,368 | 1,240 | 88 | GPL-3.0 | 2026-11-29 | The finest Windows Optimizer |
-| 44 | [netchx/netch](https://github.com/netchx/netch) | 17,937 | 2,847 | 0 | GPL-3.0 | 2026-11-29 | A simple proxy client |
-| 45 | [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) | 17,891 | 2,102 | 108 | GPL-3.0 | 2026-11-23 | Smart PVR for newsgroup and bittorrent users. |
-| 46 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 17,869 | 3,131 | 1,650 | GPL-3.0 | 2026-11-22 | Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C... |
-| 47 | [Tyrrrz/YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | 16,827 | 2,120 | 11 | MIT | 2026-11-29 | Downloads videos and playlists from YouTube |
-| 48 | [Jackett/Jackett](https://github.com/Jackett/Jackett) | 16,431 | 1,614 | 223 | GPL-2.0 | 2026-11-29 | API Support for your favorite torrent trackers |
+| 44 | [netchx/netch](https://github.com/netchx/netch) | 17,938 | 2,846 | 0 | GPL-3.0 | 2026-11-29 | A simple proxy client |
+| 45 | [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) | 17,896 | 2,102 | 109 | GPL-3.0 | 2026-11-23 | Smart PVR for newsgroup and bittorrent users. |
+| 46 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 17,871 | 3,131 | 1,650 | GPL-3.0 | 2026-11-22 | Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C... |
+| 47 | [Tyrrrz/YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | 16,828 | 2,120 | 11 | MIT | 2026-11-29 | Downloads videos and playlists from YouTube |
+| 48 | [Jackett/Jackett](https://github.com/Jackett/Jackett) | 16,432 | 1,614 | 222 | GPL-2.0 | 2026-11-29 | API Support for your favorite torrent trackers |
 | 49 | [MaterialDesignInXAML/MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) | 16,309 | 3,485 | 139 | MIT | 2026-11-23 | Google's Material Design in XAML & WPF, for C# & VB.Net. |
-| 50 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 16,280 | 1,662 | 135 | MIT | 2026-11-17 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control... |
-| 51 | [seerge/g-helper](https://github.com/seerge/g-helper) | 16,244 | 709 | 157 | GPL-3.0 | 2026-11-25 | Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, F... |
-| 52 | [nilaoda/N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | 16,166 | 2,273 | 256 | MIT | 2023-06-03 | [.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported. |
-| 53 | [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16,129 | 693 | 342 | MIT | 2026-11-29 | :mag: Quick file search & app launcher for Windows with community-made plugins |
-| 54 | [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | 15,821 | 969 | 387 | GPL-3.0 | 2026-10-22 | File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows... |
-| 55 | [Perfare/AssetStudio](https://github.com/Perfare/AssetStudio) | 15,593 | 3,001 | 181 | MIT | 2022-12-08 | AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. |
-| 56 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15,234 | 1,097 | 358 | NOASSERTION | 2026-11-29 | Store securely encrypted backups in the cloud! |
-| 57 | [memstechtips/Winhance](https://github.com/memstechtips/Winhance) | 15,205 | 710 | 5 | NOASSERTION | 2026-11-29 | Application designed to optimize, customize and enhance your Windows experience. |
-| 58 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,163 | 1,406 | 199 | MIT | 2026-11-29 | the subtitle editor :) |
-| 59 | [srwi/EverythingToolbar](https://github.com/srwi/EverythingToolbar) | 15,144 | 574 | 37 | NOASSERTION | 2026-11-29 | Everything integration for the Windows taskbar. |
-| 60 | [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) | 15,090 | 776 | 220 | NOASSERTION | 2026-11-28 | 🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – bui... |
-| 61 | [Radarr/Radarr](https://github.com/Radarr/Radarr) | 14,909 | 1,276 | 832 | GPL-3.0 | 2026-11-29 | Movie organizer/manager for usenet and torrent users. |
-| 62 | [dotnet/efcore](https://github.com/dotnet/efcore) | 14,827 | 3,463 | 2,371 | MIT | 2026-11-28 | EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema m... |
-| 63 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14,684 | 3,119 | 786 | NOASSERTION | 2026-11-28 | One framework for creating powerful cross-platform games. |
-| 64 | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 14,635 | 720 | 631 | MIT | 2026-11-29 | Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing o... |
-| 65 | [abpframework/abp](https://github.com/abpframework/abp) | 14,472 | 3,704 | 303 | LGPL-3.0 | 2026-11-29 | Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise softwa... |
-| 66 | [winsw/winsw](https://github.com/winsw/winsw) | 14,469 | 1,720 | 226 | MIT | 2026-11-24 | A wrapper executable that can run any executable as a Windows service, in a permissive license. |
-| 67 | [App-vNext/Polly](https://github.com/App-vNext/Polly) | 14,258 | 1,305 | 7 | BSD-3-Clause | 2026-11-27 | Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Re... |
-| 68 | [QuestPDF/QuestPDF](https://github.com/QuestPDF/QuestPDF) | 14,233 | 775 | 39 | NOASSERTION | 2026-11-28 | QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clea... |
-| 69 | [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) | 14,159 | 2,198 | 68 | MIT | 2024-06-04 | Full Modular Monolith application with Domain-Driven Design approach. |
-| 70 | [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | 13,925 | 1,216 | 77 | MIT | 2026-11-10 |  |
+| 50 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 16,285 | 1,662 | 135 | MIT | 2026-11-17 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control... |
+| 51 | [seerge/g-helper](https://github.com/seerge/g-helper) | 16,249 | 710 | 158 | GPL-3.0 | 2026-11-25 | Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, F... |
+| 52 | [nilaoda/N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | 16,165 | 2,273 | 256 | MIT | 2023-06-03 | [.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported. |
+| 53 | [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16,131 | 694 | 342 | MIT | 2026-11-29 | :mag: Quick file search & app launcher for Windows with community-made plugins |
+| 54 | [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | 15,822 | 969 | 387 | GPL-3.0 | 2026-10-22 | File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows... |
+| 55 | [Perfare/AssetStudio](https://github.com/Perfare/AssetStudio) | 15,593 | 3,002 | 181 | MIT | 2022-12-08 | AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. |
+| 56 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15,233 | 1,097 | 359 | NOASSERTION | 2026-11-29 | Store securely encrypted backups in the cloud! |
+| 57 | [memstechtips/Winhance](https://github.com/memstechtips/Winhance) | 15,211 | 710 | 5 | NOASSERTION | 2026-11-29 | Application designed to optimize, customize and enhance your Windows experience. |
+| 58 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,164 | 1,407 | 200 | MIT | 2026-11-29 | the subtitle editor :) |
+| 59 | [srwi/EverythingToolbar](https://github.com/srwi/EverythingToolbar) | 15,147 | 574 | 37 | NOASSERTION | 2026-11-29 | Everything integration for the Windows taskbar. |
+| 60 | [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) | 15,090 | 776 | 221 | NOASSERTION | 2026-11-28 | 🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – bui... |
+| 61 | [Radarr/Radarr](https://github.com/Radarr/Radarr) | 14,910 | 1,277 | 832 | GPL-3.0 | 2026-11-29 | Movie organizer/manager for usenet and torrent users. |
+| 62 | [dotnet/efcore](https://github.com/dotnet/efcore) | 14,828 | 3,464 | 2,380 | MIT | 2026-11-28 | EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema m... |
+| 63 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14,686 | 3,119 | 786 | NOASSERTION | 2026-11-28 | One framework for creating powerful cross-platform games. |
+| 64 | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 14,639 | 721 | 631 | MIT | 2026-11-29 | Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing o... |
+| 65 | [abpframework/abp](https://github.com/abpframework/abp) | 14,473 | 3,704 | 303 | LGPL-3.0 | 2026-11-29 | Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise softwa... |
+| 66 | [winsw/winsw](https://github.com/winsw/winsw) | 14,469 | 1,720 | 223 | MIT | 2026-11-29 | A wrapper executable that can run any executable as a Windows service, in a permissive license. |
+| 67 | [App-vNext/Polly](https://github.com/App-vNext/Polly) | 14,259 | 1,305 | 7 | BSD-3-Clause | 2026-11-27 | Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Re... |
+| 68 | [QuestPDF/QuestPDF](https://github.com/QuestPDF/QuestPDF) | 14,234 | 776 | 39 | NOASSERTION | 2026-11-28 | QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clea... |
+| 69 | [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) | 14,160 | 2,198 | 68 | MIT | 2024-06-04 | Full Modular Monolith application with Domain-Driven Design approach. |
+| 70 | [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | 13,924 | 1,217 | 77 | MIT | 2026-11-10 |  |
 | 71 | [JustArchiNET/ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm) | 13,852 | 1,126 | 0 | Apache-2.0 | 2026-11-29 | C# application with primary purpose of farming Steam cards from multiple accounts simultaneously. |
 | 72 | [nilaoda/BBDown](https://github.com/nilaoda/BBDown) | 13,815 | 1,771 | 245 | MIT | 2026-05-14 | Bilibili Downloader. 一个命令行式哔哩哔哩下载器. |
-| 73 | [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | 13,401 | 597 | 4 | NOASSERTION | 2026-11-29 | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
+| 73 | [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | 13,425 | 599 | 4 | NOASSERTION | 2026-11-29 | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
 | 74 | [dotnet/AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs) | 13,158 | 24,466 | 479 | CC-BY-4.0 | 2026-11-26 | Documentation for ASP.NET Core |
 | 75 | [Unity-Technologies/UnityCsReference](https://github.com/Unity-Technologies/UnityCsReference) | 13,093 | 2,545 | 19 | NOASSERTION | 2026-11-26 | Unity C# reference source code. |
 | 76 | [OdysseusYuan/LKY_OfficeTools](https://github.com/OdysseusYuan/LKY_OfficeTools) | 13,063 | 1,249 | 6 | GPL-3.0 | 2024-02-22 | 一键自动化 下载、安装、激活 Office 的利器。 |
-| 77 | [wmjordan/PDFPatcher](https://github.com/wmjordan/PDFPatcher) | 12,785 | 1,585 | 111 | — | 2026-11-28 | PDF补丁丁——PDF工具箱，可以编辑书签、剪裁旋转页面、解除限制、提取或合并文档，探查文档结构，提取图片、转成图片等等 |
+| 77 | [wmjordan/PDFPatcher](https://github.com/wmjordan/PDFPatcher) | 12,786 | 1,585 | 111 | — | 2026-11-28 | PDF补丁丁——PDF工具箱，可以编辑书签、剪裁旋转页面、解除限制、提取或合并文档，探查文档结构，提取图片、转成图片等等 |
 | 78 | [dotnet/csharplang](https://github.com/dotnet/csharplang) | 12,740 | 1,076 | 290 | — | 2026-11-25 | The official repo for the design of the C# programming language |
-| 79 | [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter) | 12,482 | 1,058 | 19 | MIT | 2026-11-28 | Saves Discord chat logs to a file |
-| 80 | [lostindark/DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) | 12,252 | 573 | 19 | GPL-2.0 | 2026-11-24 | Driver Store Explorer |
-| 81 | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) | 12,207 | 710 | 169 | GPL-3.0 | 2026-11-28 | Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all y... |
+| 79 | [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter) | 12,483 | 1,058 | 19 | MIT | 2026-11-28 | Saves Discord chat logs to a file |
+| 80 | [lostindark/DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) | 12,253 | 573 | 19 | GPL-2.0 | 2026-11-24 | Driver Store Explorer |
+| 81 | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) | 12,209 | 710 | 169 | GPL-3.0 | 2026-11-28 | Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all y... |
 | 82 | [microsoft/garnet](https://github.com/microsoft/garnet) | 12,107 | 728 | 104 | MIT | 2026-11-29 | Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scala... |
-| 83 | [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) | 12,003 | 3,795 | 61 | MIT | 2026-10-26 | ASP.NET Boilerplate - Web Application Framework |
-| 84 | [lucasg/Dependencies](https://github.com/lucasg/Dependencies) | 11,974 | 956 | 142 | MIT | 2024-05-15 | A rewrite of the old legacy software "depends.exe" in C# for Windows devs to troubleshoot dll load dependencies issues. |
-| 85 | [LuckyPennySoftware/MediatR](https://github.com/LuckyPennySoftware/MediatR) | 11,852 | 2,174 | 0 | NOASSERTION | 2026-11-12 | Simple, unambitious mediator implementation in .NET |
-| 86 | [spectreconsole/spectre.console](https://github.com/spectreconsole/spectre.console) | 11,725 | 696 | 160 | MIT | 2026-11-22 | A .NET library that makes it easier to create beautiful console applications. |
+| 83 | [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) | 12,004 | 3,795 | 61 | MIT | 2026-10-26 | ASP.NET Boilerplate - Web Application Framework |
+| 84 | [lucasg/Dependencies](https://github.com/lucasg/Dependencies) | 11,974 | 957 | 142 | MIT | 2024-05-15 | A rewrite of the old legacy software "depends.exe" in C# for Windows devs to troubleshoot dll load dependencies issues. |
+| 85 | [LuckyPennySoftware/MediatR](https://github.com/LuckyPennySoftware/MediatR) | 11,851 | 2,173 | 0 | NOASSERTION | 2026-11-12 | Simple, unambitious mediator implementation in .NET |
+| 86 | [spectreconsole/spectre.console](https://github.com/spectreconsole/spectre.console) | 11,726 | 696 | 160 | MIT | 2026-11-22 | A .NET library that makes it easier to create beautiful console applications. |
 | 87 | [xupefei/Locale-Emulator](https://github.com/xupefei/Locale-Emulator) | 11,667 | 854 | 212 | LGPL-3.0 | 2022-04-15 | Yet Another System Region and Language Simulator |
-| 88 | [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | 11,606 | 617 | 124 | NOASSERTION | 2026-11-29 | EarTrumpet - Volume Control for Windows |
+| 88 | [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | 11,608 | 617 | 124 | NOASSERTION | 2026-11-29 | EarTrumpet - Volume Control for Windows |
 | 89 | [chocolatey/choco](https://github.com/chocolatey/choco) | 11,581 | 967 | 533 | NOASSERTION | 2026-11-20 | Chocolatey - the package manager for Windows |
 | 90 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 11,539 | 1,080 | 167 | MIT | 2026-11-27 | Powerful .NET library for benchmarking |
 | 91 | [mono/mono](https://github.com/mono/mono) | 11,475 | 3,805 | 2,266 | NOASSERTION | 2024-08-27 | Mono open source ECMA CLI, C# and .NET implementation. |
 | 92 | [Cysharp/UniTask](https://github.com/Cysharp/UniTask) | 11,325 | 1,017 | 30 | MIT | 2026-10-06 | Provides an efficient allocation free async/await integration for Unity. |
-| 93 | [JamesNK/Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json) | 11,324 | 3,296 | 831 | MIT | 2026-11-10 | Json.NET is a popular high-performance JSON framework for .NET |
-| 94 | [tui-cs/Terminal.Gui](https://github.com/tui-cs/Terminal.Gui) | 11,323 | 795 | 55 | MIT | 2026-11-26 | Cross Platform Terminal UI toolkit for .NET |
+| 93 | [tui-cs/Terminal.Gui](https://github.com/tui-cs/Terminal.Gui) | 11,324 | 795 | 49 | MIT | 2026-11-29 | Cross Platform Terminal UI toolkit for .NET |
+| 94 | [JamesNK/Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json) | 11,324 | 3,296 | 831 | MIT | 2026-11-10 | Json.NET is a popular high-performance JSON framework for .NET |
 | 95 | [mRemoteNG/mRemoteNG](https://github.com/mRemoteNG/mRemoteNG) | 11,247 | 1,649 | 837 | GPL-2.0 | 2026-11-27 | mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager. |
 | 96 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11,174 | 2,324 | 1 | NOASSERTION | 2026-11-29 | Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cr... |
 | 97 | [YSGStudyHards/DotNetGuide](https://github.com/YSGStudyHards/DotNetGuide) | 11,171 | 1,520 | 13 | MIT | 2026-11-23 | 🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题... |
-| 98 | [coding-horror/basic-computer-games](https://github.com/coding-horror/basic-computer-games) | 11,093 | 1,340 | 8 | Unlicense | 2026-11-01 | An updated version of the classic "Basic Computer Games" book, with well-written examples in a variety of common MEMO... |
-| 99 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 11,081 | 434 | 182 | GPL-3.0 | 2026-11-26 |  |
-| 100 | [dotnet/eShop](https://github.com/dotnet/eShop) | 11,043 | 3,934 | 113 | MIT | 2026-11-24 | A reference .NET application implementing an eCommerce site |
+| 98 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 11,095 | 435 | 182 | GPL-3.0 | 2026-11-26 |  |
+| 99 | [coding-horror/basic-computer-games](https://github.com/coding-horror/basic-computer-games) | 11,092 | 1,340 | 8 | Unlicense | 2026-11-01 | An updated version of the classic "Basic Computer Games" book, with well-written examples in a variety of common MEMO... |
+| 100 | [dotnet/eShop](https://github.com/dotnet/eShop) | 11,044 | 3,932 | 113 | MIT | 2026-11-24 | A reference .NET application implementing an eCommerce site |
