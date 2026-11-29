@@ -15,8 +15,8 @@ Ranked by stars. GitHub reports **3,466** total repositories matching `language:
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
 | 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 886 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
 | 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 76 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
-| 12 | [michaeljsmith/vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | 788 | 57 | 14 | MIT | 2024-01-21 | Vim plugin that defines a new text object representing lines of code at the same indent level. Useful for python/vim ... |
-| 13 | [jamessan/vim-gnupg](https://github.com/jamessan/vim-gnupg) | 745 | 73 | 22 | — | 2026-10-21 | This script implements transparent editing of gpg encrypted files. |
+| 12 | [michaeljsmith/vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | 789 | 57 | 14 | MIT | 2024-01-21 | Vim plugin that defines a new text object representing lines of code at the same indent level. Useful for python/vim ... |
+| 13 | [jamessan/vim-gnupg](https://github.com/jamessan/vim-gnupg) | 746 | 73 | 22 | — | 2026-10-21 | This script implements transparent editing of gpg encrypted files. |
 | 14 | [tpope/vim-scriptease](https://github.com/tpope/vim-scriptease) | 688 | 38 | 5 | — | 2025-11-21 | scriptease.vim: A Vim plugin for Vim plugins |
 | 15 | [bkad/CamelCaseMotion](https://github.com/bkad/CamelCaseMotion) | 616 | 47 | 11 | — | 2025-08-19 | A vim script to provide CamelCase motion through words (fork of inkarkat's camelcasemotion script) |
 | 16 | [rhysd/8cc.vim](https://github.com/rhysd/8cc.vim) | 445 | 8 | 0 | — | 2016-10-22 | C Compiler written in Vim script |
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **3,466** total repositories matching `language:
 | 31 | [vim-skk/eskk.vim](https://github.com/vim-skk/eskk.vim) | 182 | 28 | 63 | — | 2026-05-11 | eskk is pure Vim script implementation of input method engine SKK |
 | 32 | [laktak/tome](https://github.com/laktak/tome) | 178 | 4 | 0 | MIT | 2026-08-22 | 🔁 Interactive Script playbooks for your terminal with Vim/Neovim (and Tmux) |
 | 33 | [ciaranm/detectindent](https://github.com/ciaranm/detectindent) | 176 | 47 | 15 | — | 2023-02-26 | Vim script for automatically detecting indent settings |
-| 34 | [vim-jp/vim-vimlparser](https://github.com/vim-jp/vim-vimlparser) | 173 | 29 | 42 | NOASSERTION | 2026-11-23 | Vim script parser |
+| 34 | [vim-jp/vim-vimlparser](https://github.com/vim-jp/vim-vimlparser) | 173 | 30 | 43 | NOASSERTION | 2026-11-23 | Vim script parser |
 | 35 | [blueyed/dotfiles](https://github.com/blueyed/dotfiles) | 171 | 31 | 2 | MIT | 2021-09-25 | My dotfiles (Zsh / Vim / Neovim / Git / scripts) - (not much in sync / outdated) |
 | 36 | [Shougo/context_filetype.vim](https://github.com/Shougo/context_filetype.vim) | 162 | 20 | 2 | NOASSERTION | 2025-03-11 | Context filetype library for Vim script |
 | 37 | [sophacles/vim-processing](https://github.com/sophacles/vim-processing) | 152 | 12 | 9 | — | 2023-07-03 | Create and run processing sketches in Vim. Development repository for vim script 2115. |

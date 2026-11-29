@@ -1,12 +1,12 @@
 # Top 100 Nim repositories on GitHub
 
-Ranked by stars. GitHub reports **14,365** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **14,368** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | 18,360 | 1,579 | 2,117 | NOASSERTION | 2026-11-28 | Nim is a statically typed compiled systems programming language. It combines successful concepts from mature language... |
-| 2 | [zedeus/nitter](https://github.com/zedeus/nitter) | 14,458 | 1,389 | 153 | AGPL-3.0 | 2026-10-09 | Alternative Twitter front-end |
-| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,202 | 788 | 0 | Unlicense | 2026-11-28 | Effort free video editing! |
+| 1 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | 18,361 | 1,577 | 2,112 | NOASSERTION | 2026-11-28 | Nim is a statically typed compiled systems programming language. It combines successful concepts from mature language... |
+| 2 | [zedeus/nitter](https://github.com/zedeus/nitter) | 14,457 | 1,387 | 153 | AGPL-3.0 | 2026-10-09 | Alternative Twitter front-end |
+| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,203 | 789 | 0 | Unlicense | 2026-11-28 | Effort free video editing! |
 | 4 | [byt3bl33d3r/OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim) | 3,093 | 359 | 14 | BSD-2-Clause | 2024-05-13 | My experiments in weaponizing Nim (https://nim-lang.org/) |
 | 5 | [oakes/vim_cubed](https://github.com/oakes/vim_cubed) | 2,729 | 37 | 34 | Unlicense | 2022-04-15 | Vim rendered on a cube for no reason |
 | 6 | [chvancooten/maldev-for-dummies](https://github.com/chvancooten/maldev-for-dummies) | 1,841 | 237 | 1 | NOASSERTION | 2023-06-02 | A workshop about Malware Development |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **14,365** total repositories matching `language
 | 29 | [aeverj/NimShellCodeLoader](https://github.com/aeverj/NimShellCodeLoader) | 705 | 127 | 5 | — | 2026-02-11 | 免杀，bypassav，免杀框架，nim，shellcode，使用nim编写的shellcode加载器 |
 | 30 | [dom96/choosenim](https://github.com/dom96/choosenim) | 698 | 61 | 62 | BSD-3-Clause | 2024-04-03 | Tool for easily installing and managing multiple versions of the Nim programming language. |
 | 31 | [inim-repl/INim](https://github.com/inim-repl/INim) | 685 | 24 | 28 | MIT | 2026-02-08 | Interactive Nim shell / REPL / Playground |
-| 32 | [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2) | 672 | 357 | 233 | NOASSERTION | 2026-11-28 | Nim implementation of the Ethereum Beacon Chain |
+| 32 | [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2) | 672 | 359 | 235 | NOASSERTION | 2026-11-28 | Nim implementation of the Ethereum Beacon Chain |
 | 33 | [ftsf/nico](https://github.com/ftsf/nico) | 668 | 41 | 23 | MIT | 2024-07-09 | a Game Framework in Nim inspired by Pico-8. |
 | 34 | [HapticX/happyx](https://github.com/HapticX/happyx) | 668 | 23 | 19 | MIT | 2026-06-03 | Macro-oriented asynchronous web-framework written in Nim with ♥ |
 | 35 | [ssleert/nitch](https://github.com/ssleert/nitch) | 647 | 64 | 31 | MIT | 2024-06-22 | nitch - incredibly fast system fetch written in nim |
@@ -56,15 +56,15 @@ Ranked by stars. GitHub reports **14,365** total repositories matching `language
 | 50 | [mratsim/constantine](https://github.com/mratsim/constantine) | 503 | 72 | 103 | NOASSERTION | 2026-11-13 | Constantine: modular, high-performance, zero-dependency  cryptography stack for verifiable computation, proof systems... |
 | 51 | [khaledh/fusion](https://github.com/khaledh/fusion) | 490 | 11 | 1 | MIT | 2025-06-04 | A hobby OS implemented in Nim https://0xc0ffee.netlify.app/osdev |
 | 52 | [chvancooten/NimPackt-v1](https://github.com/chvancooten/NimPackt-v1) | 490 | 74 | 1 | MIT | 2023-02-24 | Nim-based assembly packer and shellcode loader for opsec & profit |
-| 53 | [nim-lang/nimony](https://github.com/nim-lang/nimony) | 488 | 62 | 64 | MIT | 2026-11-28 | Nimony is a new Nim implementation that is in heavy development. |
+| 53 | [nim-lang/nimony](https://github.com/nim-lang/nimony) | 489 | 62 | 66 | MIT | 2026-11-28 | Nimony is a new Nim implementation that is in heavy development. |
 | 54 | [getenu/enu](https://github.com/getenu/enu) | 485 | 13 | 26 | MIT | 2026-11-27 | A Logo-like 3D environment, implemented in Nim |
 | 55 | [dom96/httpbeast](https://github.com/dom96/httpbeast) | 476 | 50 | 19 | MIT | 2024-01-07 | A highly performant, multi-threaded HTTP 1.1 server written in Nim. |
 | 56 | [johnnovak/illwill](https://github.com/johnnovak/illwill) | 473 | 34 | 5 | WTFPL | 2026-05-15 | A curses inspired simple cross-platform console library for Nim |
 | 57 | [sinkingsugar/nimtorch](https://github.com/sinkingsugar/nimtorch) | 473 | 19 | 11 | MIT | 2019-06-08 | PyTorch - Python + Nim |
 | 58 | [can-lehmann/owlkettle](https://github.com/can-lehmann/owlkettle) | 460 | 18 | 19 | MIT | 2026-09-14 | A declarative user interface framework based on GTK 4 |
 | 59 | [itaymigdal/Nimbo-C2](https://github.com/itaymigdal/Nimbo-C2) | 451 | 60 | 1 | MIT | 2026-01-29 | Nimbo-C2 is yet another (simple and lightweight) C2 framework |
-| 60 | [PMunch/nimlsp](https://github.com/PMunch/nimlsp) | 447 | 53 | 44 | MIT | 2026-11-17 | Language Server Protocol implementation for Nim |
-| 61 | [qb-0/pyMeow](https://github.com/qb-0/pyMeow) | 446 | 43 | 5 | MIT | 2026-11-24 | Python Game Hacking Library |
+| 60 | [qb-0/pyMeow](https://github.com/qb-0/pyMeow) | 447 | 43 | 5 | MIT | 2026-11-24 | Python Game Hacking Library |
+| 61 | [PMunch/nimlsp](https://github.com/PMunch/nimlsp) | 447 | 53 | 44 | MIT | 2026-11-17 | Language Server Protocol implementation for Nim |
 | 62 | [crashappsec/chalk](https://github.com/crashappsec/chalk) | 440 | 24 | 60 | GPL-3.0 | 2026-11-25 | Chalk allows you to follow code from development, through builds and into production. |
 | 63 | [jschlatow/taskopen](https://github.com/jschlatow/taskopen) | 440 | 36 | 18 | GPL-2.0 | 2026-05-21 | Tool for taking notes and open urls with taskwarrior (mirror of https://codeberg.org/jschlatow/taskopen) |
 | 64 | [jakobfriedl/conquest](https://github.com/jakobfriedl/conquest) | 430 | 45 | 4 | BSD-3-Clause | 2026-10-27 | Conquest is a feature-rich and malleable command & control/post-exploitation framework developed in Nim. |

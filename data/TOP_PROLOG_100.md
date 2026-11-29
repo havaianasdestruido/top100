@@ -1,10 +1,10 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,710** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,716** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,497 | 158 | 8 | Apache-2.0 | 2026-11-28 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,497 | 158 | 9 | Apache-2.0 | 2026-11-28 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,706 | 99 | 20 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,514 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,008 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **40,710** total repositories matching `language
 | 37 | [jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual](https://github.com/jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual) | 139 | 24 | 3 | — | 2021-02-04 | Translated English Manual for Niz Plum 84EC(S) Pro-Ble Non RGB manual keyboard |
 | 38 | [stassa/louise](https://github.com/stassa/louise) | 137 | 9 | 3 | NOASSERTION | 2025-02-11 | Polynomial-time Meta-Interpretive Learning |
 | 39 | [openpst/openpst](https://github.com/openpst/openpst) | 133 | 28 | 1 | NOASSERTION | 2017-02-21 | A collection of tools for working with Qualcomm MSM devices |
-| 40 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 37 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
+| 40 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 36 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
 | 41 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 131 | 11 | 12 | BSD-2-Clause | 2026-11-22 | Language Server Protocol server for SWI-Prolog |
 | 42 | [kovvalsky/LangPro](https://github.com/kovvalsky/LangPro) | 123 | 13 | 1 | BSD-3-Clause | 2026-09-09 | Tableau-based Theorem Prover for Natural Logic and Language |
 | 43 | [JCumin/Brachylog](https://github.com/JCumin/Brachylog) | 118 | 5 | 11 | MIT | 2020-07-28 | A terse declarative logic programming language |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **40,710** total repositories matching `language
 | 48 | [carloop/hardware](https://github.com/carloop/hardware) | 110 | 25 | 1 | GPL-3.0 | 2019-07-07 | OBD-II CAN adapter for Particle Electron, Photon, and RedBear Duo |
 | 49 | [aartikis/RTEC](https://github.com/aartikis/RTEC) | 109 | 19 | 2 | LGPL-3.0 | 2026-11-03 | RTEC is an Event Calculus implementation optimised for stream reasoning |
 | 50 | [sciguy14/Eagle-Tutorial-Series](https://github.com/sciguy14/Eagle-Tutorial-Series) | 108 | 104 | 2 | GPL-3.0 | 2013-10-10 | These are the supporting materials for my series of tutorials on using the Eagle CAD software for PCB design. |
-| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 78 | 12 | — | 2026-09-28 | A benchmark library for constraints |
+| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 79 | 12 | — | 2026-09-28 | A benchmark library for constraints |
 | 52 | [aarroyoc/postgresql-prolog](https://github.com/aarroyoc/postgresql-prolog) | 107 | 6 | 2 | Apache-2.0 | 2026-10-31 | A Prolog library to connect to PostgreSQL databases |
 | 53 | [stefanrodrigues2/Prolog-Adventure-game](https://github.com/stefanrodrigues2/Prolog-Adventure-game) | 105 | 3 | 0 | — | 2023-08-14 | Text Adventure game in SWI Prolog. |
 | 54 | [brunohorta82/BH_OnOfre](https://github.com/brunohorta82/BH_OnOfre) | 103 | 23 | 2 | MIT | 2021-02-25 | O projeto BH OnOfre, é uma solução IoT baseada em ESP8266 com o objetivo de tornar a automação domiciliar muito mais ... |
@@ -86,8 +86,8 @@ Ranked by stars. GitHub reports **40,710** total repositories matching `language
 | 80 | [jan-Lope/Toki_Pona-Parser](https://github.com/jan-Lope/Toki_Pona-Parser) | 54 | 6 | 5 | GPL-3.0 | 2024-10-21 | Toki Pona is a constructed, minimal language. This parser based on swi-prolog and definite clause grammars (dcg) and ... |
 | 81 | [mikeroyal/Expert-Systems-Guide](https://github.com/mikeroyal/Expert-Systems-Guide) | 53 | 8 | 0 | — | 2022-01-09 | Expert Systems Guide |
 | 82 | [LogicalContractsOrg/LogicalEnglish](https://github.com/LogicalContractsOrg/LogicalEnglish) | 53 | 10 | 14 | Apache-2.0 | 2026-05-14 |  |
-| 83 | [kiedtl/dotfiles](https://github.com/kiedtl/dotfiles) | 52 | 1 | 0 | NOASSERTION | 2025-07-23 | Some items in /home/kiedtl/etc |
-| 84 | [Ttreintaysiete/chaves](https://github.com/Ttreintaysiete/chaves) | 52 | 4 | 1 | — | 2019-10-31 | Cheap Hacky Audio/Video - Glitch VGA synth based on jonasbers.com/chav/ |
+| 83 | [Ttreintaysiete/chaves](https://github.com/Ttreintaysiete/chaves) | 53 | 4 | 1 | — | 2019-10-31 | Cheap Hacky Audio/Video - Glitch VGA synth based on jonasbers.com/chav/ |
+| 84 | [kiedtl/dotfiles](https://github.com/kiedtl/dotfiles) | 52 | 1 | 0 | NOASSERTION | 2025-07-23 | Some items in /home/kiedtl/etc |
 | 85 | [Wilm0rien/EveOnlineMiningYield](https://github.com/Wilm0rien/EveOnlineMiningYield) | 52 | 8 | 0 | — | 2022-01-22 | formulars and numbers for mining yield in Eve Online |
 | 86 | [triska/clpb](https://github.com/triska/clpb) | 50 | 6 | 1 | — | 2024-12-08 | Boolean Constraint Solving in Prolog |
 | 87 | [SWI-Prolog/sCASP](https://github.com/SWI-Prolog/sCASP) | 50 | 8 | 10 | Apache-2.0 | 2026-11-11 | Top-down interpreter for ASP programs with Constraints |

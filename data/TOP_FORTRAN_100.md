@@ -1,17 +1,17 @@
 # Top 100 Fortran repositories on GitHub
 
-Ranked by stars. GitHub reports **47,020** total repositories matching `language:Fortran`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **47,024** total repositories matching `language:Fortran`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [Reference-LAPACK/lapack](https://github.com/Reference-LAPACK/lapack) | 1,927 | 524 | 174 | NOASSERTION | 2026-11-28 | LAPACK development repository |
-| 2 | [wrf-model/WRF](https://github.com/wrf-model/WRF) | 1,815 | 908 | 281 | NOASSERTION | 2026-11-23 | The official repository for the Weather Research and Forecasting (WRF) model |
-| 3 | [ElmerCSC/elmerfem](https://github.com/ElmerCSC/elmerfem) | 1,792 | 416 | 98 | NOASSERTION | 2026-11-27 | Official git repository of Elmer FEM software |
-| 4 | [fortran-lang/stdlib](https://github.com/fortran-lang/stdlib) | 1,372 | 243 | 320 | MIT | 2026-11-28 | Fortran Standard Library |
-| 5 | [cp2k/cp2k](https://github.com/cp2k/cp2k) | 1,251 | 528 | 148 | GPL-2.0 | 2026-11-28 | Quantum chemistry and solid state physics software package |
+| 2 | [wrf-model/WRF](https://github.com/wrf-model/WRF) | 1,815 | 908 | 282 | NOASSERTION | 2026-11-23 | The official repository for the Weather Research and Forecasting (WRF) model |
+| 3 | [ElmerCSC/elmerfem](https://github.com/ElmerCSC/elmerfem) | 1,793 | 416 | 98 | NOASSERTION | 2026-11-27 | Official git repository of Elmer FEM software |
+| 4 | [fortran-lang/stdlib](https://github.com/fortran-lang/stdlib) | 1,372 | 244 | 320 | MIT | 2026-11-28 | Fortran Standard Library |
+| 5 | [cp2k/cp2k](https://github.com/cp2k/cp2k) | 1,251 | 528 | 150 | GPL-2.0 | 2026-11-28 | Quantum chemistry and solid state physics software package |
 | 6 | [fortran-lang/fpm](https://github.com/fortran-lang/fpm) | 1,087 | 148 | 259 | MIT | 2026-11-20 | Fortran Package Manager (fpm) |
 | 7 | [OpenFAST/openfast](https://github.com/OpenFAST/openfast) | 994 | 553 | 589 | Apache-2.0 | 2026-11-26 | Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes. |
-| 8 | [firemodels/fds](https://github.com/firemodels/fds) | 922 | 700 | 43 | NOASSERTION | 2026-11-27 | Fire Dynamics Simulator |
+| 8 | [firemodels/fds](https://github.com/firemodels/fds) | 923 | 700 | 43 | NOASSERTION | 2026-11-27 | Fire Dynamics Simulator |
 | 9 | [grimme-lab/xtb](https://github.com/grimme-lab/xtb) | 890 | 222 | 101 | LGPL-3.0 | 2026-11-25 | Semiempirical Extended Tight-Binding Program Package |
 | 10 | [pymc-devs/pymc2](https://github.com/pymc-devs/pymc2) | 876 | 224 | 18 | NOASSERTION | 2020-07-30 | THIS IS THE **OLD** PYMC PROJECT (VERSION 2). PLEASE USE PYMC INSTEAD: |
 | 11 | [mapmeld/fortran-machine](https://github.com/mapmeld/fortran-machine) | 810 | 44 | 2 | BSD-3-Clause | 2021-09-14 | Finally a Fortran MVC web platform |
@@ -23,15 +23,15 @@ Ranked by stars. GitHub reports **47,020** total repositories matching `language
 | 17 | [Nek5000/Nek5000](https://github.com/Nek5000/Nek5000) | 492 | 267 | 80 | NOASSERTION | 2026-10-04 | our classic |
 | 18 | [modern-fortran/neural-fortran](https://github.com/modern-fortran/neural-fortran) | 480 | 109 | 48 | MIT | 2026-10-30 | A parallel framework for deep learning |
 | 19 | [OpenCourant/OpenCourant](https://github.com/OpenCourant/OpenCourant) | 454 | 122 | 32 | AGPL-3.0 | 2026-11-19 | Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events. |
-| 20 | [E3SM-Project/E3SM](https://github.com/E3SM-Project/E3SM) | 452 | 491 | 709 | NOASSERTION | 2026-11-28 | Energy Exascale Earth System Model source code.  NOTE:  use "maint" branches for your work.  Head of master is not va... |
-| 21 | [MFlowCode/MFC](https://github.com/MFlowCode/MFC) | 446 | 192 | 168 | MIT | 2026-11-28 | Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist \| 200T grid points on 43K+ GPUs |
+| 20 | [E3SM-Project/E3SM](https://github.com/E3SM-Project/E3SM) | 452 | 492 | 710 | NOASSERTION | 2026-11-28 | Energy Exascale Earth System Model source code.  NOTE:  use "maint" branches for your work.  Head of master is not va... |
+| 21 | [MFlowCode/MFC](https://github.com/MFlowCode/MFC) | 446 | 192 | 157 | MIT | 2026-11-28 | Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist \| 200T grid points on 43K+ GPUs |
 | 22 | [dftbplus/dftbplus](https://github.com/dftbplus/dftbplus) | 445 | 194 | 93 | NOASSERTION | 2026-11-27 | DFTB+ general package for performing fast atomistic simulations |
 | 23 | [Foadsf/Cmathtuts](https://github.com/Foadsf/Cmathtuts) | 443 | 47 | 4 | GPL-3.0 | 2026-02-19 | trying to collect all useful tutorials for famous C math and linear algebra libraries such as CBLAS, CLAPACK, GSL... |
 | 24 | [wavebitscientific/functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 440 | 41 | 4 | BSD-3-Clause | 2023-02-13 | Functional programming for modern Fortran |
 | 25 | [libprima/prima](https://github.com/libprima/prima) | 420 | 54 | 75 | BSD-3-Clause | 2026-09-11 | PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the ref... |
 | 26 | [scivision/fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 420 | 72 | 1 | MIT | 2026-11-02 | Fortran 2018 standard examples with broad applications |
 | 27 | [MITgcm/MITgcm](https://github.com/MITgcm/MITgcm) | 414 | 299 | 152 | MIT | 2026-11-23 | M.I.T General Circulation Model master code and documentation repository |
-| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 410 | 812 | 309 | NOASSERTION | 2026-11-27 | Collection of builder repositories for BinaryBuilder.jl |
+| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 410 | 812 | 310 | NOASSERTION | 2026-11-27 | Collection of builder repositories for BinaryBuilder.jl |
 | 29 | [libAtoms/QUIP](https://github.com/libAtoms/QUIP) | 406 | 131 | 119 | — | 2026-08-22 | libAtoms/QUIP molecular dynamics framework: https://libatoms.github.io |
 | 30 | [MODFLOW-ORG/modflow6](https://github.com/MODFLOW-ORG/modflow6) | 391 | 174 | 121 | NOASSERTION | 2026-11-28 | USGS Modular Hydrologic Model |
 | 31 | [FluidityProject/fluidity](https://github.com/FluidityProject/fluidity) | 389 | 120 | 32 | NOASSERTION | 2026-11-27 | Fluidity |
@@ -66,11 +66,11 @@ Ranked by stars. GitHub reports **47,020** total repositories matching `language
 | 60 | [wrf-model/WPS](https://github.com/wrf-model/WPS) | 267 | 204 | 48 | — | 2026-07-06 | The official repository for the WRF Preprocessing System (WPS) |
 | 61 | [epochpic/epoch](https://github.com/epochpic/epoch) | 267 | 83 | 161 | GPL-3.0 | 2026-10-06 | Particle-in-cell code for plasma physics simulations |
 | 62 | [MESAHub/mesa](https://github.com/MESAHub/mesa) | 266 | 88 | 154 | LGPL-3.0 | 2026-11-28 | Modules for Experiments in Stellar Astrophysics |
-| 63 | [cmbant/CAMB](https://github.com/cmbant/CAMB) | 265 | 198 | 6 | NOASSERTION | 2026-11-28 | Code for Anisotropies in the Microwave Background |
+| 63 | [cmbant/CAMB](https://github.com/cmbant/CAMB) | 265 | 198 | 5 | NOASSERTION | 2026-11-28 | Code for Anisotropies in the Microwave Background |
 | 64 | [pierrehirel/atomsk](https://github.com/pierrehirel/atomsk) | 260 | 83 | 4 | GPL-3.0 | 2026-11-20 | Atomsk: A Tool For Manipulating And Converting Atomic Data Files - |
 | 65 | [flame/libflame](https://github.com/flame/libflame) | 256 | 95 | 37 | NOASSERTION | 2024-05-20 | High-performance object-based library for DLA computations |
-| 66 | [sundmanbo/opencalphad](https://github.com/sundmanbo/opencalphad) | 254 | 86 | 1 | — | 2026-11-20 | Open Calphad, thermodynamic calculation code |
-| 67 | [ExtremeFLOW/neko](https://github.com/ExtremeFLOW/neko) | 253 | 60 | 134 | NOASSERTION | 2026-11-28 | /ᐠ. ｡.ᐟ\ᵐᵉᵒʷˎˊ˗ |
+| 66 | [sundmanbo/opencalphad](https://github.com/sundmanbo/opencalphad) | 254 | 86 | 1 | — | 2026-11-28 | Open Calphad, thermodynamic calculation code |
+| 67 | [ExtremeFLOW/neko](https://github.com/ExtremeFLOW/neko) | 253 | 60 | 135 | NOASSERTION | 2026-11-28 | /ᐠ. ｡.ᐟ\ᵐᵉᵒʷˎˊ˗ |
 | 68 | [NCAR/wrf_hydro_nwm_public](https://github.com/NCAR/wrf_hydro_nwm_public) | 250 | 157 | 141 | NOASSERTION | 2026-11-19 | WRF-Hydro model code |
 | 69 | [ROCm/aomp](https://github.com/ROCm/aomp) | 246 | 66 | 68 | Apache-2.0 | 2026-11-28 | AOMP is an open source Clang/LLVM based compiler with added support for the OpenMP® API on Radeon™ GPUs.   Use this r... |
 | 70 | [pencil-code/pencil-code](https://github.com/pencil-code/pencil-code) | 244 | 113 | 0 | — | 2026-11-28 | A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles |
