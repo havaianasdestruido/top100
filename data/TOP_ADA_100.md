@@ -1,6 +1,6 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,678** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,681** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **10,678** total repositories matching `language
 | 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 308 | 70 | 30 | GPL-3.0 | 2026-11-26 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
 | 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 288 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
 | 9 | [AdaCore/Ada_Drivers_Library](https://github.com/AdaCore/Ada_Drivers_Library) | 286 | 166 | 23 | BSD-3-Clause | 2026-08-19 | Ada source code and complete sample GNAT projects for selected bare-board platforms supported by GNAT. |
-| 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 12 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
+| 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 8 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
 | 11 | [AdaCore/gnat-llvm](https://github.com/AdaCore/gnat-llvm) | 239 | 33 | 5 | — | 2026-11-24 | LLVM based GNAT compiler |
 | 12 | [pesa1234/MT6000_cust_build](https://github.com/pesa1234/MT6000_cust_build) | 205 | 17 | 0 | — | 2026-11-07 | Repo for GL.iNet MT6000 custom build |
 | 13 | [zertovitch/hac](https://github.com/zertovitch/hac) | 179 | 21 | 7 | MIT | 2026-11-27 | HAC Ada Compiler - a small, quick Ada compiler fully in Ada |
@@ -54,16 +54,16 @@ Ranked by stars. GitHub reports **10,678** total repositories matching `language
 | 48 | [UnstableDesign/AdaCAD-UI](https://github.com/UnstableDesign/AdaCAD-UI) | 65 | 18 | 61 | — | 2026-03-01 | MIGRATED - AdaCAD is an experimental workspace that applies parametric design to the domain of weave drafting. It sup... |
 | 49 | [cubesatlab/cubedos](https://github.com/cubesatlab/cubedos) | 65 | 13 | 31 | — | 2025-11-17 | A flight software framework in SPARK/Ada |
 | 50 | [Fabien-Chouteau/ACNC](https://github.com/Fabien-Chouteau/ACNC) | 65 | 13 | 0 | GPL-3.0 | 2019-06-21 | A G-code parser and CNC controller (in Ada) |
-| 51 | [ovenpasta/adi2](https://github.com/ovenpasta/adi2) | 62 | 4 | 5 | Apache-2.0 | 2026-11-16 | A modern GUI library for Ada: CSS styling, XML UI, SDL3 |
-| 52 | [AdaCore/VSS](https://github.com/AdaCore/VSS) | 61 | 7 | 0 | NOASSERTION | 2025-09-01 | High level string and text processing library |
-| 53 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 61 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
+| 51 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 62 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
+| 52 | [ovenpasta/adi2](https://github.com/ovenpasta/adi2) | 62 | 4 | 5 | Apache-2.0 | 2026-11-16 | A modern GUI library for Ada: CSS styling, XML UI, SDL3 |
+| 53 | [AdaCore/VSS](https://github.com/AdaCore/VSS) | 61 | 7 | 0 | NOASSERTION | 2025-09-01 | High level string and text processing library |
 | 54 | [jgrivera67/HiRTOS](https://github.com/jgrivera67/HiRTOS) | 58 | 3 | 5 | Apache-2.0 | 2026-01-29 | HiRTOS: a high-integrity multi-core RTOS kernel and separation kernel written in SPARK Ada |
 | 55 | [wee-noise-makers/WNM-PGB1-firmware](https://github.com/wee-noise-makers/WNM-PGB1-firmware) | 57 | 6 | 1 | GPL-3.0 | 2026-06-02 | The open-source pocket groovebox |
 | 56 | [AdaCoreU/Courses](https://github.com/AdaCoreU/Courses) | 57 | 19 | 0 | — | 2020-03-16 | This repository contains course material published to the AdaCore University website |
 | 57 | [AdaCore/gnatcoll-core](https://github.com/AdaCore/gnatcoll-core) | 56 | 36 | 14 | NOASSERTION | 2026-11-24 | GNAT Components Collection – Core packages |
 | 58 | [parasail-lang/parasail](https://github.com/parasail-lang/parasail) | 54 | 5 | 2 | Apache-2.0 | 2026-11-27 | Parallel Specification and Implementation Language |
 | 59 | [lasp/adamant](https://github.com/lasp/adamant) | 53 | 13 | 7 | Apache-2.0 | 2026-11-22 | A model-based flight software framework for Ada |
-| 60 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 53 | 6 | 0 | NOASSERTION | 2026-11-27 | Ada-language framework |
+| 60 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 53 | 6 | 0 | NOASSERTION | 2026-11-29 | Ada-language framework |
 | 61 | [yaml/AdaYaml](https://github.com/yaml/AdaYaml) | 49 | 10 | 5 | MIT | 2026-03-05 | experimental YAML implementation in Ada |
 | 62 | [AdaCore/gnatcoverage](https://github.com/AdaCore/gnatcoverage) | 48 | 12 | 5 | — | 2026-11-27 | GNATcoverage: Coverage Analysis Tool |
 | 63 | [onox/json-ada](https://github.com/onox/json-ada) | 48 | 8 | 5 | Apache-2.0 | 2024-07-28 | An Ada 2012 library for parsing JSON |
@@ -93,7 +93,7 @@ Ranked by stars. GitHub reports **10,678** total repositories matching `language
 | 87 | [zertovitch/zip-ada](https://github.com/zertovitch/zip-ada) | 38 | 8 | 1 | — | 2026-10-25 | Zip-Ada: a standalone, portable pure Ada library for .zip archives. Includes LZMA and BZip2 byte stream encoder & dec... |
 | 88 | [kqr/qweyboard](https://github.com/kqr/qweyboard) | 38 | 3 | 3 | ISC | 2017-03-11 | [HOLD] Qweyboard aims to be a Velotype/Veyboard like experience on a regular standard computer keyboard. I really lik... |
 | 89 | [Fabien-Chouteau/Wee-Noise-Maker](https://github.com/Fabien-Chouteau/Wee-Noise-Maker) | 37 | 3 | 0 | GPL-3.0 | 2024-04-25 | Open source pocket synthesizer |
-| 90 | [stcarrez/ada-keystore](https://github.com/stcarrez/ada-keystore) | 37 | 5 | 4 | Apache-2.0 | 2026-11-11 | Ada Keystore - protect your sensitive data with secure storage |
+| 90 | [stcarrez/ada-keystore](https://github.com/stcarrez/ada-keystore) | 37 | 5 | 4 | Apache-2.0 | 2026-11-29 | Ada Keystore - protect your sensitive data with secure storage |
 | 91 | [raph-amiard/ada-synth-lib](https://github.com/raph-amiard/ada-synth-lib) | 36 | 6 | 7 | — | 2020-05-31 | Simple audio synthesis library |
 | 92 | [jrcarter/PragmARC](https://github.com/jrcarter/PragmARC) | 36 | 7 | 0 | — | 2026-10-17 | The PragmAda Reusable Components |
 | 93 | [stcarrez/sql-benchmark](https://github.com/stcarrez/sql-benchmark) | 35 | 2 | 3 | Apache-2.0 | 2022-09-08 | Tool to make SQL benchmark on different drivers, languages and databases |

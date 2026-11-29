@@ -1,43 +1,43 @@
 # Top 100 Assembly repositories on GitHub
 
-Ranked by stars. GitHub reports **221,828** total repositories matching `language:Assembly`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **221,886** total repositories matching `language:Assembly`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) | 76,882 | 8,308 | 149 | NOASSERTION | 2026-10-29 | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. |
-| 2 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | 32,256 | 4,693 | 3 | MIT | 2024-04-25 | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes |
-| 3 | [vxunderground/MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) | 18,970 | 2,110 | 15 | — | 2026-05-30 | Collection of malware source code for a variety of platforms in an array of different programming languages. |
-| 4 | [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) | 15,279 | 1,705 | 0 | Apache-2.0 | 2026-11-28 | A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V a... |
+| 1 | [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) | 76,881 | 8,308 | 149 | NOASSERTION | 2026-10-29 | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. |
+| 2 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | 32,256 | 4,694 | 3 | MIT | 2024-04-25 | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes |
+| 3 | [vxunderground/MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) | 18,971 | 2,110 | 15 | — | 2026-05-30 | Collection of malware source code for a variety of platforms in an array of different programming languages. |
+| 4 | [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) | 15,283 | 1,706 | 0 | Apache-2.0 | 2026-11-29 | A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V a... |
 | 5 | [leachim6/hello-world](https://github.com/leachim6/hello-world) | 12,056 | 2,117 | 120 | MIT | 2026-01-19 | Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md... |
 | 6 | [corkami/pics](https://github.com/corkami/pics) | 11,519 | 792 | 5 | — | 2024-02-18 | File formats dissections and more... |
-| 7 | [kanaka/mal](https://github.com/kanaka/mal) | 10,775 | 2,717 | 58 | NOASSERTION | 2025-10-22 | mal - Make a Lisp |
+| 7 | [kanaka/mal](https://github.com/kanaka/mal) | 10,776 | 2,717 | 58 | NOASSERTION | 2025-10-22 | mal - Make a Lisp |
 | 8 | [dspinellis/unix-history-repo](https://github.com/dspinellis/unix-history-repo) | 7,325 | 506 | 0 | NOASSERTION | 2026-01-05 | Continuous Unix commit history from 1970 until today |
 | 9 | [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II) | 6,930 | 749 | 6 | NOASSERTION | 2024-09-27 | A running-jumping-swordfighting game I made on the Apple II from 1985-89 |
-| 10 | [BLAKE3-team/BLAKE3](https://github.com/BLAKE3-team/BLAKE3) | 6,538 | 502 | 219 | Apache-2.0 | 2026-11-29 | the official Rust and C implementations of the BLAKE3 cryptographic hash function |
+| 10 | [BLAKE3-team/BLAKE3](https://github.com/BLAKE3-team/BLAKE3) | 6,538 | 501 | 219 | Apache-2.0 | 2026-11-29 | the official Rust and C implementations of the BLAKE3 cryptographic hash function |
 | 11 | [cirosantilli/x86-bare-metal-examples](https://github.com/cirosantilli/x86-bare-metal-examples) | 5,467 | 432 | 7 | NOASSERTION | 2022-07-18 | Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and rea... |
-| 12 | [pret/pokered](https://github.com/pret/pokered) | 5,049 | 1,368 | 22 | — | 2026-11-24 | Disassembly of Pokémon Red/Blue |
+| 12 | [pret/pokered](https://github.com/pret/pokered) | 5,051 | 1,368 | 22 | — | 2026-11-24 | Disassembly of Pokémon Red/Blue |
 | 13 | [below/HelloSilicon](https://github.com/below/HelloSilicon) | 5,015 | 329 | 9 | MIT | 2026-05-15 | An introduction to ARM64 assembly on Apple Silicon Macs |
 | 14 | [microsoft/BASIC-M6502](https://github.com/microsoft/BASIC-M6502) | 4,507 | 521 | 0 | MIT | 2025-09-03 | Microsoft BASIC for 6502 Microprocessor - Version 1.1 |
-| 15 | [briansmith/ring](https://github.com/briansmith/ring) | 4,179 | 813 | 56 | NOASSERTION | 2026-11-07 | An experiment. |
-| 16 | [xiph/rav1e](https://github.com/xiph/rav1e) | 4,171 | 301 | 259 | BSD-2-Clause | 2026-11-25 | The fastest and safest AV1 encoder. |
+| 15 | [briansmith/ring](https://github.com/briansmith/ring) | 4,180 | 814 | 57 | NOASSERTION | 2026-11-07 | An experiment. |
+| 16 | [xiph/rav1e](https://github.com/xiph/rav1e) | 4,171 | 302 | 259 | BSD-2-Clause | 2026-11-25 | The fastest and safest AV1 encoder. |
 | 17 | [ebitengine/purego](https://github.com/ebitengine/purego) | 4,140 | 144 | 36 | Apache-2.0 | 2026-11-26 | A library for calling C functions from Go without Cgo |
-| 18 | [ThirteenAG/GTAIV.EFLC.FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix) | 3,707 | 134 | 81 | GPL-3.0 | 2026-11-27 | This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition |
+| 18 | [ThirteenAG/GTAIV.EFLC.FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix) | 3,710 | 135 | 82 | GPL-3.0 | 2026-11-27 | This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition |
 | 19 | [hackclub/some-assembly-required](https://github.com/hackclub/some-assembly-required) | 3,558 | 151 | 2 | NOASSERTION | 2026-02-02 | 📖 An approachable introduction to Assembly. |
-| 20 | [netwide-assembler/nasm](https://github.com/netwide-assembler/nasm) | 3,370 | 432 | 113 | NOASSERTION | 2026-08-19 | A cross-platform x86 assembler with an Intel-like syntax |
-| 21 | [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc) | 3,369 | 430 | 31 | NOASSERTION | 2026-11-29 | Virtual Apollo Guidance Computer (AGC) software |
-| 22 | [pkivolowitz/asm_book](https://github.com/pkivolowitz/asm_book) | 3,353 | 185 | 2 | NOASSERTION | 2026-04-20 | A book teaching assembly language programming on the ARM 64 bit ISA. Along the way, good programming practices and in... |
-| 23 | [SpinalHDL/VexRiscv](https://github.com/SpinalHDL/VexRiscv) | 3,314 | 525 | 159 | MIT | 2026-10-13 | A FPGA friendly 32 bit RISC-V CPU implementation |
-| 24 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 3,244 | 498 | 32 | MIT | 2026-11-29 | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI... |
-| 25 | [openhwfoundation/cva6](https://github.com/openhwfoundation/cva6) | 3,219 | 1,070 | 358 | NOASSERTION | 2026-11-27 | The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Applica... |
+| 20 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 3,542 | 548 | 16 | MIT | 2026-11-29 | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI... |
+| 21 | [netwide-assembler/nasm](https://github.com/netwide-assembler/nasm) | 3,371 | 432 | 113 | NOASSERTION | 2026-08-19 | A cross-platform x86 assembler with an Intel-like syntax |
+| 22 | [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc) | 3,370 | 430 | 31 | NOASSERTION | 2026-11-29 | Virtual Apollo Guidance Computer (AGC) software |
+| 23 | [pkivolowitz/asm_book](https://github.com/pkivolowitz/asm_book) | 3,353 | 185 | 2 | NOASSERTION | 2026-04-20 | A book teaching assembly language programming on the ARM 64 bit ISA. Along the way, good programming practices and in... |
+| 24 | [SpinalHDL/VexRiscv](https://github.com/SpinalHDL/VexRiscv) | 3,314 | 525 | 159 | MIT | 2026-10-13 | A FPGA friendly 32 bit RISC-V CPU implementation |
+| 25 | [openhwfoundation/cva6](https://github.com/openhwfoundation/cva6) | 3,218 | 1,070 | 358 | NOASSERTION | 2026-11-27 | The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Applica... |
 | 26 | [nemasu/asmttpd](https://github.com/nemasu/asmttpd) | 3,094 | 203 | 12 | GPL-2.0 | 2025-03-01 | Web server for Linux written in amd64 assembly. |
-| 27 | [pooler/cpuminer](https://github.com/pooler/cpuminer) | 3,009 | 1,247 | 34 | NOASSERTION | 2023-04-05 | CPU miner for Litecoin and Bitcoin |
+| 27 | [pooler/cpuminer](https://github.com/pooler/cpuminer) | 3,008 | 1,247 | 34 | NOASSERTION | 2023-04-05 | CPU miner for Litecoin and Bitcoin |
 | 28 | [SheerSt/pokewilds](https://github.com/SheerSt/pokewilds) | 2,931 | 225 | 319 | — | 2026-08-16 | PokeWilds - A Gen 2 Game/Engine using libGDX |
-| 29 | [dwelch67/raspberrypi](https://github.com/dwelch67/raspberrypi) | 2,824 | 479 | 34 | — | 2023-07-14 | Raspberry Pi ARM based bare metal examples |
-| 30 | [pret/pokecrystal](https://github.com/pret/pokecrystal) | 2,558 | 1,009 | 59 | — | 2026-11-26 | Disassembly of Pokémon Crystal |
+| 29 | [dwelch67/raspberrypi](https://github.com/dwelch67/raspberrypi) | 2,823 | 479 | 34 | — | 2023-07-14 | Raspberry Pi ARM based bare metal examples |
+| 30 | [pret/pokecrystal](https://github.com/pret/pokecrystal) | 2,561 | 1,009 | 59 | — | 2026-11-26 | Disassembly of Pokémon Crystal |
 | 31 | [grimdoomer/Xbox360BadUpdate](https://github.com/grimdoomer/Xbox360BadUpdate) | 2,250 | 234 | 4 | — | 2026-08-05 | Software only hypervisor exploit for Xbox 360 |
 | 32 | [bitdump/BLHeli](https://github.com/bitdump/BLHeli) | 2,239 | 1,157 | 410 | GPL-3.0 | 2025-08-21 | BLHeli for brushless ESC firmware |
 | 33 | [nanochess/bootOS](https://github.com/nanochess/bootOS) | 2,165 | 121 | 0 | BSD-2-Clause | 2026-09-24 | bootOS is a monolithic operating system in 512 bytes of x86 machine code. |
-| 34 | [mschwartz/assembly-tutorial](https://github.com/mschwartz/assembly-tutorial) | 2,131 | 143 | 0 | — | 2026-05-03 | Programming in assembly language tutorial |
+| 34 | [mschwartz/assembly-tutorial](https://github.com/mschwartz/assembly-tutorial) | 2,132 | 143 | 0 | — | 2026-05-03 | Programming in assembly language tutorial |
 | 35 | [hasherezade/malware_training_vol1](https://github.com/hasherezade/malware_training_vol1) | 2,110 | 209 | 10 | — | 2024-07-01 | Materials for Windows Malware Analysis training (volume 1) |
 | 36 | [klauspost/reedsolomon](https://github.com/klauspost/reedsolomon) | 2,099 | 281 | 3 | MIT | 2026-11-03 | Reed-Solomon Erasure Coding in Go |
 | 37 | [jthuraisamy/SysWhispers](https://github.com/jthuraisamy/SysWhispers) | 2,031 | 276 | 6 | Apache-2.0 | 2023-01-01 | AV/EDR evasion via direct system calls. |
@@ -55,8 +55,8 @@ Ranked by stars. GitHub reports **221,828** total repositories matching `languag
 | 49 | [fcambus/spleen](https://github.com/fcambus/spleen) | 1,433 | 38 | 5 | BSD-2-Clause | 2026-11-23 | Monospaced bitmap fonts |
 | 50 | [donno2048/snake](https://github.com/donno2048/snake) | 1,432 | 45 | 0 | MIT | 2026-10-03 | A 54 bytes snake game in x86 assembly |
 | 51 | [KnightOS/KnightOS](https://github.com/KnightOS/KnightOS) | 1,323 | 179 | 108 | NOASSERTION | 2021-05-02 | OS for z80 calculators |
-| 52 | [obdev/v-usb](https://github.com/obdev/v-usb) | 1,321 | 263 | 13 | — | 2026-11-23 | A Firmware-Only USB implementation for Atmel's AVR Microcontrollers |
-| 53 | [RibShark/OmniDrive](https://github.com/RibShark/OmniDrive) | 1,270 | 64 | 32 | NOASSERTION | 2026-07-18 |  |
+| 52 | [obdev/v-usb](https://github.com/obdev/v-usb) | 1,320 | 263 | 13 | — | 2026-11-23 | A Firmware-Only USB implementation for Atmel's AVR Microcontrollers |
+| 53 | [RibShark/OmniDrive](https://github.com/RibShark/OmniDrive) | 1,271 | 64 | 32 | NOASSERTION | 2026-07-18 |  |
 | 54 | [riscv-software-src/riscv-tests](https://github.com/riscv-software-src/riscv-tests) | 1,268 | 574 | 144 | NOASSERTION | 2026-11-29 |  |
 | 55 | [mtuomi/SecondReality](https://github.com/mtuomi/SecondReality) | 1,254 | 143 | 2 | Unlicense | 2022-06-27 | Source code and data of Second Reality by Future Crew in 1993 |
 | 56 | [RandalLinden/DOOM-FX](https://github.com/RandalLinden/DOOM-FX) | 1,253 | 124 | 1 | GPL-3.0 | 2022-06-19 | Doom/FX for Super Nintendo with SuperFX GSU2A |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **221,828** total repositories matching `languag
 | 59 | [ROCm/MIOpen](https://github.com/ROCm/MIOpen) | 1,193 | 270 | 14 | NOASSERTION | 2026-11-13 | [DEPRECATED] Moved to ROCm/rocm-libraries repo |
 | 60 | [z88dk/z88dk](https://github.com/z88dk/z88dk) | 1,160 | 214 | 95 | NOASSERTION | 2026-11-29 | The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries. |
 | 61 | [DOS-History/Paterson-Listings](https://github.com/DOS-History/Paterson-Listings) | 1,141 | 136 | 1 | MIT | 2026-09-06 | Transcription of Tim Paterson's DOS printouts. |
-| 62 | [nornagon/jonesforth](https://github.com/nornagon/jonesforth) | 1,140 | 160 | 4 | — | 2023-04-04 | Mirror of JONESFORTH |
+| 62 | [nornagon/jonesforth](https://github.com/nornagon/jonesforth) | 1,141 | 160 | 4 | — | 2023-04-04 | Mirror of JONESFORTH |
 | 63 | [adriancable/8086tiny](https://github.com/adriancable/8086tiny) | 1,130 | 223 | 13 | MIT | 2022-09-07 | Official repository for 8086tiny: a tiny PC emulator/virtual machine |
 | 64 | [100thCoin/AccuracyCoin](https://github.com/100thCoin/AccuracyCoin) | 1,092 | 22 | 2 | MIT | 2026-11-23 | A large collection of NES accuracy tests on a single NROM cartridge. |
 | 65 | [riscvarchive/riscv-v-spec](https://github.com/riscvarchive/riscv-v-spec) | 1,087 | 279 | 129 | CC-BY-4.0 | 2024-03-17 | Working draft of the proposed RISC-V V vector extension |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **221,828** total repositories matching `languag
 | 67 | [oriansj/stage0](https://github.com/oriansj/stage0) | 1,083 | 68 | 6 | GPL-3.0 | 2026-06-17 | A set of minimal dependency bootstrap binaries |
 | 68 | [JSsixtyfour/smashremix](https://github.com/JSsixtyfour/smashremix) | 977 | 81 | 33 | — | 2026-03-08 |  |
 | 69 | [PDP-10/its](https://github.com/PDP-10/its) | 964 | 100 | 506 | NOASSERTION | 2026-10-13 | Incompatible Timesharing System |
-| 70 | [bluewaysw/pcgeos](https://github.com/bluewaysw/pcgeos) | 947 | 113 | 210 | Apache-2.0 | 2026-11-28 | #FreeGEOS source codes. The offical home of the PC/GEOS operating system technology. For personal computing fans. For... |
+| 70 | [bluewaysw/pcgeos](https://github.com/bluewaysw/pcgeos) | 947 | 113 | 216 | Apache-2.0 | 2026-11-29 | #FreeGEOS source codes. The offical home of the PC/GEOS operating system technology. For personal computing fans. For... |
 | 71 | [TunSafe/TunSafe](https://github.com/TunSafe/TunSafe) | 945 | 232 | 57 | — | 2021-06-07 | Source code of the TunSafe client |
 | 72 | [icebreaker/floppybird](https://github.com/icebreaker/floppybird) | 935 | 62 | 3 | MIT | 2020-04-01 | Floppy Bird (OS) |
 | 73 | [ReturnInfinity/BareMetal](https://github.com/ReturnInfinity/BareMetal) | 934 | 115 | 1 | MIT | 2026-06-12 | A very minimal, resource efficient exo-kernel |
@@ -83,20 +83,20 @@ Ranked by stars. GitHub reports **221,828** total repositories matching `languag
 | 77 | [Apress/low-level-programming](https://github.com/Apress/low-level-programming) | 897 | 217 | 30 | NOASSERTION | 2023-11-27 | Source code for 'Low-Level Programming' by Igor Zhirkov |
 | 78 | [cirosantilli/x86-assembly-cheat](https://github.com/cirosantilli/x86-assembly-cheat) | 896 | 123 | 0 | — | 2019-06-25 | MOVED TO: https://cirosantilli.com/linux-kernel-module-cheat/userland-assembly with code at https://github.com/cirosa... |
 | 79 | [nmlgc/ReC98](https://github.com/nmlgc/ReC98) | 890 | 37 | 4 | — | 2026-03-16 | The Touhou PC-98 Restoration Project |
-| 80 | [aws/aws-lc](https://github.com/aws/aws-lc) | 871 | 247 | 128 | NOASSERTION | 2026-11-28 | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers... |
+| 80 | [aws/aws-lc](https://github.com/aws/aws-lc) | 871 | 247 | 129 | NOASSERTION | 2026-11-28 | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers... |
 | 81 | [Unity-Technologies/com.unity.webrtc](https://github.com/Unity-Technologies/com.unity.webrtc) | 857 | 244 | 135 | NOASSERTION | 2026-08-18 | WebRTC package for Unity |
 | 82 | [PrincetonUniversity/openpiton](https://github.com/PrincetonUniversity/openpiton) | 849 | 289 | 61 | — | 2026-10-30 | The OpenPiton Platform |
 | 83 | [niekiran/Embedded-C](https://github.com/niekiran/Embedded-C) | 833 | 495 | 6 | — | 2025-06-13 | Repository for udemy Embedded-C course |
-| 84 | [videolan/dav1d](https://github.com/videolan/dav1d) | 832 | 116 | 0 | BSD-2-Clause | 2026-11-26 | A read-only mirror of dav1d source code repository. The origin is at https://code.videolan.org/videolan/dav1d/ |
-| 85 | [riscv/riscv-arch-test](https://github.com/riscv/riscv-arch-test) | 820 | 393 | 203 | Apache-2.0 | 2026-11-28 | The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a d... |
+| 84 | [videolan/dav1d](https://github.com/videolan/dav1d) | 833 | 116 | 0 | BSD-2-Clause | 2026-11-26 | A read-only mirror of dav1d source code repository. The origin is at https://code.videolan.org/videolan/dav1d/ |
+| 85 | [riscv/riscv-arch-test](https://github.com/riscv/riscv-arch-test) | 820 | 394 | 205 | Apache-2.0 | 2026-11-29 | The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a d... |
 | 86 | [videolan/x265](https://github.com/videolan/x265) | 814 | 324 | 6 | GPL-2.0 | 2023-09-11 | https://bitbucket.org/multicoreware/x265/ git mirror |
 | 87 | [HazyResearch/hyena-dna](https://github.com/HazyResearch/hyena-dna) | 812 | 112 | 39 | Apache-2.0 | 2025-04-22 | Official implementation for HyenaDNA, a long-range genomic foundation model built with Hyena |
 | 88 | [PluMGMK/vbesvga.drv](https://github.com/PluMGMK/vbesvga.drv) | 808 | 20 | 27 | — | 2026-11-27 | Modern Generic SVGA driver for Windows 3.1 |
 | 89 | [intel/optimization-manual](https://github.com/intel/optimization-manual) | 806 | 90 | 3 | 0BSD | 2024-05-03 | Contains the source code examples described in the "Intel® 64 and IA-32 Architectures Optimization Reference Manual" |
 | 90 | [mirrorer/libbpg](https://github.com/mirrorer/libbpg) | 803 | 110 | 0 | — | 2022-01-30 | libbpg (copy of the source code for easy access) |
-| 91 | [PRoX2011/x16-PRos](https://github.com/PRoX2011/x16-PRos) | 785 | 57 | 12 | MIT | 2026-11-21 | Simple 16 bit (real mode) operating system writen in NASM from scratch |
+| 91 | [PRoX2011/x16-PRos](https://github.com/PRoX2011/x16-PRos) | 785 | 57 | 13 | MIT | 2026-11-21 | Simple 16 bit (real mode) operating system writen in NASM from scratch |
 | 92 | [daniel-e/tetros](https://github.com/daniel-e/tetros) | 780 | 38 | 0 | MIT | 2016-12-18 | Tetris that fits into the boot sector. |
-| 93 | [pret/pokeheartgold](https://github.com/pret/pokeheartgold) | 772 | 244 | 23 | — | 2026-11-27 | Decompilation of Pokemon HeartGold/SoulSilver |
+| 93 | [pret/pokeheartgold](https://github.com/pret/pokeheartgold) | 772 | 245 | 23 | — | 2026-11-27 | Decompilation of Pokemon HeartGold/SoulSilver |
 | 94 | [openhwfoundation/core-v-verif](https://github.com/openhwfoundation/core-v-verif) | 744 | 332 | 169 | NOASSERTION | 2026-11-23 | Functional verification project for the CORE-V family of RISC-V cores. |
 | 95 | [pret/pokegold](https://github.com/pret/pokegold) | 742 | 213 | 6 | — | 2026-11-16 | Disassembly of Pokémon Gold/Silver |
 | 96 | [bytecode77/pe-union](https://github.com/bytecode77/pe-union) | 742 | 144 | 2 | MIT | 2025-06-28 | Crypter, binder & downloader with native & .NET stub, evasive by design, user friendly UI |

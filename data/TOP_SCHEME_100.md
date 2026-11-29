@@ -1,15 +1,15 @@
 # Top 100 Scheme repositories on GitHub
 
-Ranked by stars. GitHub reports **22,163** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,162** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [cisco/ChezScheme](https://github.com/cisco/ChezScheme) | 7,388 | 1,037 | 153 | Apache-2.0 | 2026-11-26 | Chez Scheme |
+| 1 | [cisco/ChezScheme](https://github.com/cisco/ChezScheme) | 7,388 | 1,037 | 154 | Apache-2.0 | 2026-11-26 | Chez Scheme |
 | 2 | [opencog/opencog](https://github.com/opencog/opencog) | 2,485 | 738 | 47 | NOASSERTION | 2025-08-26 | A framework for integrated Artificial Intelligence & Artificial General Intelligence (AGI) |
 | 3 | [JeffBezanson/femtolisp](https://github.com/JeffBezanson/femtolisp) | 1,726 | 123 | 21 | BSD-3-Clause | 2020-02-26 | a lightweight, robust, scheme-like lisp implementation |
 | 4 | [addy-dclxvi/i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack) | 1,662 | 167 | 12 | — | 2026-11-23 | A simple guide (and example of configuration) about how to install i3 & its and essentials packages, then make them l... |
-| 5 | [gambit/gambit](https://github.com/gambit/gambit) | 1,444 | 207 | 295 | — | 2026-11-26 | Gambit is an efficient implementation of the Scheme programming language. |
-| 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,425 | 91 | 71 | NOASSERTION | 2026-11-28 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
+| 5 | [gambit/gambit](https://github.com/gambit/gambit) | 1,445 | 207 | 295 | — | 2026-11-26 | Gambit is an efficient implementation of the Scheme programming language. |
+| 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,425 | 92 | 71 | NOASSERTION | 2026-11-28 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
 | 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,413 | 167 | 98 | NOASSERTION | 2026-11-27 | Official chibi-scheme repository |
 | 8 | [google/schism](https://github.com/google/schism) | 1,276 | 65 | 24 | Apache-2.0 | 2021-08-30 | A self-hosting Scheme to WebAssembly compiler |
 | 9 | [mighty-gerbils/gerbil](https://github.com/mighty-gerbils/gerbil) | 1,268 | 120 | 170 | LGPL-2.1 | 2026-07-22 | Gerbil Scheme public release mirror; development happens at https://gerbil.cons.io |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **22,163** total repositories matching `language
 | 12 | [eholk/harlan](https://github.com/eholk/harlan) | 1,189 | 81 | 68 | NOASSERTION | 2015-11-04 | A language for GPU computing. |
 | 13 | [webyrd/Barliman](https://github.com/webyrd/Barliman) | 1,086 | 31 | 4 | MIT | 2026-08-16 | Prototype smart text editor |
 | 14 | [namin/inc](https://github.com/namin/inc) | 978 | 116 | 1 | MIT | 2019-10-09 | an incremental approach to compiler construction |
-| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 912 | 91 | 183 | NOASSERTION | 2026-11-26 | Scheme Scripting Engine |
+| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 912 | 91 | 182 | NOASSERTION | 2026-11-26 | Scheme Scripting Engine |
 | 16 | [justinethier/cyclone](https://github.com/justinethier/cyclone) | 886 | 49 | 83 | MIT | 2026-03-13 | :cyclone: A brand-new compiler that allows practical application development using R7RS Scheme. We provide modern fea... |
 | 17 | [huangzworks/SICP-answers](https://github.com/huangzworks/SICP-answers) | 877 | 182 | 55 | — | 2022-04-01 | 我的 SICP 解题集 |
 | 18 | [Phantas0s/.dotfiles](https://github.com/Phantas0s/.dotfiles) | 738 | 75 | 1 | — | 2026-10-16 | :fireworks: Arch Linux with i3 / nvim / tmux / urxvt / zsh / ... |
@@ -30,13 +30,13 @@ Ranked by stars. GitHub reports **22,163** total repositories matching `language
 | 24 | [evilbinary/scheme-lib](https://github.com/evilbinary/scheme-lib) | 474 | 45 | 0 | MIT | 2024-02-27 | 鸭库 duck lib scheme for gui gles gl slib openal socket web mongodb box2d game glfw mysql libevent  libuv uv json http ... |
 | 25 | [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) | 474 | 41 | 6 | Apache-2.0 | 2022-07-05 | Simple statusline component that shows what scope you are working inside |
 | 26 | [ChrisTitusTech/Debian-titus](https://github.com/ChrisTitusTech/Debian-titus) | 471 | 151 | 27 | GPL-3.0 | 2024-04-21 | Debian customizations from Chris Titus Tech |
-| 27 | [bintracker/bintracker](https://github.com/bintracker/bintracker) | 444 | 10 | 4 | MIT | 2025-05-25 | A hackable Chiptune Audio Workstation. https://bintracker.org |
+| 27 | [bintracker/bintracker](https://github.com/bintracker/bintracker) | 445 | 10 | 4 | MIT | 2025-05-25 | A hackable Chiptune Audio Workstation. https://bintracker.org |
 | 28 | [the-little-prover/j-bob](https://github.com/the-little-prover/j-bob) | 437 | 69 | 5 | BSD-2-Clause | 2024-02-08 |  |
 | 29 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 436 | 19 | 6 | Apache-2.0 | 2026-11-25 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
 | 30 | [scheme/scsh](https://github.com/scheme/scsh) | 431 | 47 | 17 | NOASSERTION | 2024-03-10 | A Unix shell embedded in scheme |
 | 31 | [picrin-scheme/picrin](https://github.com/picrin-scheme/picrin) | 422 | 36 | 0 | MIT | 2024-03-26 | lightweight scheme interpreter |
 | 32 | [theGuildHall/pwnbox](https://github.com/theGuildHall/pwnbox) | 422 | 80 | 4 | — | 2022-09-22 | Instructions on how to create your very own Pwnbox, originally created by HTB |
-| 33 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 419 | 33 | 28 | EPL-2.0 | 2026-11-29 | A Clojure compiler implemented on top of Chez Scheme |
+| 33 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 421 | 33 | 22 | EPL-2.0 | 2026-11-29 | A Clojure compiler implemented on top of Chez Scheme |
 | 34 | [IronScheme/IronScheme](https://github.com/IronScheme/IronScheme) | 416 | 45 | 26 | NOASSERTION | 2026-01-15 | IronScheme |
 | 35 | [ivanjovanovic/sicp](https://github.com/ivanjovanovic/sicp) | 404 | 71 | 2 | — | 2022-02-11 | Structure and Interpretation of Computer Programs study notes with exercise solutions |
 | 36 | [scality/metalk8s](https://github.com/scality/metalk8s) | 395 | 47 | 507 | Apache-2.0 | 2026-11-27 | An opinionated Kubernetes distribution with a focus on long-term on-prem deployments |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **22,163** total repositories matching `language
 | 56 | [qiao/sicp-solutions](https://github.com/qiao/sicp-solutions) | 247 | 47 | 6 | — | 2020-05-13 | My solutions to Structure and Interpretation of Computer Programs |
 | 57 | [microbit-foundation/microbit-reference-design](https://github.com/microbit-foundation/microbit-reference-design) | 245 | 82 | 10 | — | 2021-03-29 | micro:bit Reference Design |
 | 58 | [lokke-org/lokke](https://github.com/lokke-org/lokke) | 220 | 12 | 8 | NOASSERTION | 2024-03-18 | Lokke: Clojure for Guile |
-| 59 | [larcenists/larceny](https://github.com/larcenists/larceny) | 215 | 35 | 107 | NOASSERTION | 2026-11-28 | Larceny Scheme implementation |
+| 59 | [larcenists/larceny](https://github.com/larcenists/larceny) | 215 | 35 | 107 | NOASSERTION | 2026-11-29 | Larceny Scheme implementation |
 | 60 | [samrushing/irken-compiler](https://github.com/samrushing/irken-compiler) | 212 | 15 | 14 | BSD-2-Clause | 2026-11-25 | Irken is a statically typed variant of Scheme.  Or a lisp-like variant of ML. |
 | 61 | [opencog/learn](https://github.com/opencog/learn) | 205 | 43 | 2 | NOASSERTION | 2026-11-26 | Neuro-symbolic interpretation learning (mostly just language-learning, for now) |
 | 62 | [gwatt/chez-exe](https://github.com/gwatt/chez-exe) | 201 | 46 | 4 | NOASSERTION | 2024-08-09 | Chez Scheme self hosting executable |
@@ -84,7 +84,7 @@ Ranked by stars. GitHub reports **22,163** total repositories matching `language
 | 78 | [schemedoc/bibliography](https://github.com/schemedoc/bibliography) | 167 | 24 | 15 | — | 2023-03-09 | Bibliography of Scheme research (readscheme.org and beyond) |
 | 79 | [webyrd/miniKanren-with-symbolic-constraints](https://github.com/webyrd/miniKanren-with-symbolic-constraints) | 167 | 24 | 1 | MIT | 2017-04-01 | Version of miniKanren I normally use.  Has ==, =/=, symbolo, numbero, generalized absento constraints. |
 | 80 | [nlextract/NLExtract](https://github.com/nlextract/NLExtract) | 166 | 81 | 28 | GPL-3.0 | 2026-01-14 | Convert (ETL) and visualize free Dutch geo-datasets. |
-| 81 | [justinmeiners/lisp-interpreter](https://github.com/justinmeiners/lisp-interpreter) | 165 | 15 | 1 | — | 2025-11-06 | Embeddable lisp/scheme interpreter written in C. |
+| 81 | [justinmeiners/lisp-interpreter](https://github.com/justinmeiners/lisp-interpreter) | 166 | 15 | 1 | — | 2025-11-06 | Embeddable lisp/scheme interpreter written in C. |
 | 82 | [strint/sicpAns](https://github.com/strint/sicpAns) | 165 | 45 | 13 | — | 2018-03-08 | 《计算机程序的构造和解释》编程题解 |
 | 83 | [manuel-serrano/hop](https://github.com/manuel-serrano/hop) | 165 | 21 | 15 | NOASSERTION | 2026-11-18 | Multitier JavaScript |
 | 84 | [becls/swish](https://github.com/becls/swish) | 161 | 28 | 0 | MIT | 2026-11-05 | Swish Concurrency Engine |
