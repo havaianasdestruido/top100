@@ -11,52 +11,52 @@ Top100 answers "what are the top GitHub repositories by stars right now?" for 46
 
 ## Top 100 lists by language
 
-- [Top 100 TypeScript repositories](https://havaianasdestruido.github.io/top100/languages/typescript.html): led by morluto/rea with 483,798 stars
-- [Top 100 Python repositories](https://havaianasdestruido.github.io/top100/languages/python.html): led by public-apis/public-apis with 502,139 stars
-- [Top 100 JavaScript repositories](https://havaianasdestruido.github.io/top100/languages/javascript.html): led by affaan-m/ECC with 313,175 stars
-- [Top 100 Java repositories](https://havaianasdestruido.github.io/top100/languages/java.html): led by NationalSecurityAgency/ghidra with 101,732 stars
-- [Top 100 C# repositories](https://havaianasdestruido.github.io/top100/languages/csharp.html): led by 2dust/v2rayN with 121,780 stars
-- [Top 100 C++ repositories](https://havaianasdestruido.github.io/top100/languages/cpp.html): led by tensorflow/tensorflow with 201,857 stars
-- [Top 100 PHP repositories](https://havaianasdestruido.github.io/top100/languages/php.html): led by danielmiessler/SecLists with 75,045 stars
-- [Top 100 Shell repositories](https://havaianasdestruido.github.io/top100/languages/shell.html): led by mattpocock/skills with 335,819 stars
-- [Top 100 C repositories](https://havaianasdestruido.github.io/top100/languages/c.html): led by torvalds/linux with 257,226 stars
-- [Top 100 Go repositories](https://havaianasdestruido.github.io/top100/languages/go.html): led by avelino/awesome-go with 196,789 stars
-- [Top 100 Rust repositories](https://havaianasdestruido.github.io/top100/languages/rust.html): led by ultraworkers/claw-code with 194,696 stars
-- [Top 100 Ruby repositories](https://havaianasdestruido.github.io/top100/languages/ruby.html): led by rails/rails with 59,109 stars
-- [Top 100 Kotlin repositories](https://havaianasdestruido.github.io/top100/languages/kotlin.html): led by 2dust/v2rayNG with 66,829 stars
-- [Top 100 Swift repositories](https://havaianasdestruido.github.io/top100/languages/swift.html): led by jaywcjlove/awesome-mac with 119,873 stars
-- [Top 100 Dart repositories](https://havaianasdestruido.github.io/top100/languages/dart.html): led by flutter/flutter with 181,477 stars
-- [Top 100 HTML repositories](https://havaianasdestruido.github.io/top100/languages/html.html): led by ossu/computer-science with 211,687 stars
-- [Top 100 CSS repositories](https://havaianasdestruido.github.io/top100/languages/css.html): led by animate-css/animate.css with 83,090 stars
+- [Top 100 TypeScript repositories](https://havaianasdestruido.github.io/top100/languages/typescript.html): led by morluto/rea with 484,665 stars
+- [Top 100 Python repositories](https://havaianasdestruido.github.io/top100/languages/python.html): led by public-apis/public-apis with 502,260 stars
+- [Top 100 JavaScript repositories](https://havaianasdestruido.github.io/top100/languages/javascript.html): led by affaan-m/ECC with 313,578 stars
+- [Top 100 Java repositories](https://havaianasdestruido.github.io/top100/languages/java.html): led by NationalSecurityAgency/ghidra with 101,804 stars
+- [Top 100 C# repositories](https://havaianasdestruido.github.io/top100/languages/csharp.html): led by 2dust/v2rayN with 121,817 stars
+- [Top 100 C++ repositories](https://havaianasdestruido.github.io/top100/languages/cpp.html): led by tensorflow/tensorflow with 201,880 stars
+- [Top 100 PHP repositories](https://havaianasdestruido.github.io/top100/languages/php.html): led by danielmiessler/SecLists with 75,055 stars
+- [Top 100 Shell repositories](https://havaianasdestruido.github.io/top100/languages/shell.html): led by mattpocock/skills with 336,337 stars
+- [Top 100 C repositories](https://havaianasdestruido.github.io/top100/languages/c.html): led by torvalds/linux with 257,290 stars
+- [Top 100 Go repositories](https://havaianasdestruido.github.io/top100/languages/go.html): led by avelino/awesome-go with 196,914 stars
+- [Top 100 Rust repositories](https://havaianasdestruido.github.io/top100/languages/rust.html): led by ultraworkers/claw-code with 194,690 stars
+- [Top 100 Ruby repositories](https://havaianasdestruido.github.io/top100/languages/ruby.html): led by rails/rails with 59,121 stars
+- [Top 100 Kotlin repositories](https://havaianasdestruido.github.io/top100/languages/kotlin.html): led by 2dust/v2rayNG with 66,872 stars
+- [Top 100 Swift repositories](https://havaianasdestruido.github.io/top100/languages/swift.html): led by jaywcjlove/awesome-mac with 119,918 stars
+- [Top 100 Dart repositories](https://havaianasdestruido.github.io/top100/languages/dart.html): led by flutter/flutter with 181,497 stars
+- [Top 100 HTML repositories](https://havaianasdestruido.github.io/top100/languages/html.html): led by ossu/computer-science with 211,714 stars
+- [Top 100 CSS repositories](https://havaianasdestruido.github.io/top100/languages/css.html): led by animate-css/animate.css with 83,091 stars
 - [Top 100 SQL repositories](https://havaianasdestruido.github.io/top100/languages/sql.html): led by ben-nour/SQL-tips-and-tricks with 2,310 stars
 - [Top 100 Scala repositories](https://havaianasdestruido.github.io/top100/languages/scala.html): led by twitter/the-algorithm with 74,125 stars
-- [Top 100 Lua repositories](https://havaianasdestruido.github.io/top100/languages/lua.html): led by Kong/kong with 44,432 stars
-- [Top 100 Groovy repositories](https://havaianasdestruido.github.io/top100/languages/groovy.html): led by gradle/gradle with 18,959 stars
+- [Top 100 Lua repositories](https://havaianasdestruido.github.io/top100/languages/lua.html): led by Kong/kong with 44,433 stars
+- [Top 100 Groovy repositories](https://havaianasdestruido.github.io/top100/languages/groovy.html): led by gradle/gradle with 18,960 stars
 - [Top 100 Objective-C repositories](https://havaianasdestruido.github.io/top100/languages/objective-c.html): led by AFNetworking/AFNetworking with 33,312 stars
-- [Top 100 Perl repositories](https://havaianasdestruido.github.io/top100/languages/perl.html): led by AlDanial/cloc with 23,698 stars
-- [Top 100 Haskell repositories](https://havaianasdestruido.github.io/top100/languages/haskell.html): led by jgm/pandoc with 47,131 stars
-- [Top 100 Assembly repositories](https://havaianasdestruido.github.io/top100/languages/assembly.html): led by chrislgarry/Apollo-11 with 76,886 stars
+- [Top 100 Perl repositories](https://havaianasdestruido.github.io/top100/languages/perl.html): led by AlDanial/cloc with 23,700 stars
+- [Top 100 Haskell repositories](https://havaianasdestruido.github.io/top100/languages/haskell.html): led by jgm/pandoc with 47,148 stars
+- [Top 100 Assembly repositories](https://havaianasdestruido.github.io/top100/languages/assembly.html): led by chrislgarry/Apollo-11 with 76,907 stars
 - [Top 100 R repositories](https://havaianasdestruido.github.io/top100/languages/r.html): led by cxli233/FriendsDontLetFriends with 7,225 stars
-- [Top 100 Julia repositories](https://havaianasdestruido.github.io/top100/languages/julia.html): led by JuliaLang/julia with 49,313 stars
-- [Top 100 Elixir repositories](https://havaianasdestruido.github.io/top100/languages/elixir.html): led by anoma/anoma with 33,515 stars
-- [Top 100 PowerShell repositories](https://havaianasdestruido.github.io/top100/languages/powershell.html): led by ChrisTitusTech/winutil with 66,916 stars
-- [Top 100 Nix repositories](https://havaianasdestruido.github.io/top100/languages/nix.html): led by NixOS/nixpkgs with 27,003 stars
-- [Top 100 Zig repositories](https://havaianasdestruido.github.io/top100/languages/zig.html): led by ghostty-org/ghostty with 64,623 stars
-- [Top 100 Clojure repositories](https://havaianasdestruido.github.io/top100/languages/clojure.html): led by tonsky/FiraCode with 82,215 stars
-- [Top 100 Erlang repositories](https://havaianasdestruido.github.io/top100/languages/erlang.html): led by emqx/emqx with 16,964 stars
-- [Top 100 OCaml repositories](https://havaianasdestruido.github.io/top100/languages/ocaml.html): led by meta/infer with 15,774 stars
-- [Top 100 Solidity repositories](https://havaianasdestruido.github.io/top100/languages/solidity.html): led by OpenZeppelin/openzeppelin-contracts with 27,370 stars
+- [Top 100 Julia repositories](https://havaianasdestruido.github.io/top100/languages/julia.html): led by JuliaLang/julia with 49,312 stars
+- [Top 100 Elixir repositories](https://havaianasdestruido.github.io/top100/languages/elixir.html): led by anoma/anoma with 33,513 stars
+- [Top 100 PowerShell repositories](https://havaianasdestruido.github.io/top100/languages/powershell.html): led by ChrisTitusTech/winutil with 66,952 stars
+- [Top 100 Nix repositories](https://havaianasdestruido.github.io/top100/languages/nix.html): led by NixOS/nixpkgs with 27,008 stars
+- [Top 100 Zig repositories](https://havaianasdestruido.github.io/top100/languages/zig.html): led by ghostty-org/ghostty with 64,646 stars
+- [Top 100 Clojure repositories](https://havaianasdestruido.github.io/top100/languages/clojure.html): led by tonsky/FiraCode with 82,221 stars
+- [Top 100 Erlang repositories](https://havaianasdestruido.github.io/top100/languages/erlang.html): led by emqx/emqx with 16,967 stars
+- [Top 100 OCaml repositories](https://havaianasdestruido.github.io/top100/languages/ocaml.html): led by meta/infer with 15,777 stars
+- [Top 100 Solidity repositories](https://havaianasdestruido.github.io/top100/languages/solidity.html): led by OpenZeppelin/openzeppelin-contracts with 27,371 stars
 - [Top 100 Fortran repositories](https://havaianasdestruido.github.io/top100/languages/fortran.html): led by Reference-LAPACK/lapack with 1,928 stars
 - [Top 100 Vim Script repositories](https://havaianasdestruido.github.io/top100/languages/vim-script.html): led by mileszs/ack.vim with 3,072 stars
 - [Top 100 F# repositories](https://havaianasdestruido.github.io/top100/languages/fsharp.html): led by dotnet/fsharp with 4,357 stars
 - [Top 100 Ada repositories](https://havaianasdestruido.github.io/top100/languages/ada.html): led by AdaCore/gnatstudio with 538 stars
-- [Top 100 COBOL repositories](https://havaianasdestruido.github.io/top100/languages/cobol.html): led by openmainframeproject/cobol-programming-course with 3,674 stars
-- [Top 100 Crystal repositories](https://havaianasdestruido.github.io/top100/languages/crystal.html): led by iv-org/invidious with 26,175 stars
-- [Top 100 MATLAB repositories](https://havaianasdestruido.github.io/top100/languages/matlab.html): led by MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning with 18,612 stars
-- [Top 100 Nim repositories](https://havaianasdestruido.github.io/top100/languages/nim.html): led by nim-lang/Nim with 18,371 stars
-- [Top 100 Prolog repositories](https://havaianasdestruido.github.io/top100/languages/prolog.html): led by terminusdb/terminusdb with 3,499 stars
+- [Top 100 COBOL repositories](https://havaianasdestruido.github.io/top100/languages/cobol.html): led by openmainframeproject/cobol-programming-course with 3,675 stars
+- [Top 100 Crystal repositories](https://havaianasdestruido.github.io/top100/languages/crystal.html): led by iv-org/invidious with 26,178 stars
+- [Top 100 MATLAB repositories](https://havaianasdestruido.github.io/top100/languages/matlab.html): led by MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning with 18,620 stars
+- [Top 100 Nim repositories](https://havaianasdestruido.github.io/top100/languages/nim.html): led by nim-lang/Nim with 18,379 stars
+- [Top 100 Prolog repositories](https://havaianasdestruido.github.io/top100/languages/prolog.html): led by terminusdb/terminusdb with 3,500 stars
 - [Top 100 Scheme repositories](https://havaianasdestruido.github.io/top100/languages/scheme.html): led by cisco/ChezScheme with 7,387 stars
-- [Top 100 Common Lisp repositories](https://havaianasdestruido.github.io/top100/languages/common-lisp.html): led by atlas-engineer/nyxt with 11,083 stars
+- [Top 100 Common Lisp repositories](https://havaianasdestruido.github.io/top100/languages/common-lisp.html): led by atlas-engineer/nyxt with 11,085 stars
 
 ## Reference
 

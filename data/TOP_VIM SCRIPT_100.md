@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **3,465** total repositories matching `language:
 | 95 | [docteurklein/php-getter-setter.vim](https://github.com/docteurklein/php-getter-setter.vim) | 28 | 13 | 7 | — | 2020-09-30 | a vim plugin to generate php getters and setters from class properties -- http://www.vim.org/scripts/script.php?scrip... |
 | 96 | [pgilad/vim-skeletons](https://github.com/pgilad/vim-skeletons) | 28 | 6 | 5 | MIT | 2021-01-18 | Quickly scaffold template files in your favorite editor using UltiSnips templates |
 | 97 | [vobornik/vim-mql4](https://github.com/vobornik/vim-mql4) | 28 | 13 | 2 | — | 2013-12-10 | Vim syntax definition for MQL4 programming language (Metatrader 4 *.mq4 scripts) |
-| 98 | [sagotsky/.dotfiles](https://github.com/sagotsky/.dotfiles) | 28 | 1 | 0 | — | 2026-09-01 | sagotsky's dotfiles and scripts |
+| 98 | [sagotsky/.dotfiles](https://github.com/sagotsky/.dotfiles) | 28 | 1 | 0 | — | 2026-11-30 | sagotsky's dotfiles and scripts |
 | 99 | [h1mesuke/vim-unittest](https://github.com/h1mesuke/vim-unittest) | 28 | 1 | 4 | — | 2023-11-02 | Unit Testing Framework for Vim script |
 | 100 | [motemen/hatena-vim](https://github.com/motemen/hatena-vim) | 27 | 4 | 1 | — | 2014-04-04 | Vim scripts for posting/updating hatena diary/group |
