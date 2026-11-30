@@ -1,29 +1,29 @@
 # Top 100 Crystal repositories on GitHub
 
-Ranked by stars. GitHub reports **10,734** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,735** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [iv-org/invidious](https://github.com/iv-org/invidious) | 26,174 | 2,926 | 479 | AGPL-3.0 | 2026-11-29 | Invidious is an alternative front-end to YouTube |
-| 2 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,522 | 1,806 | 2,157 | Apache-2.0 | 2026-11-29 | The Crystal Programming Language |
+| 1 | [iv-org/invidious](https://github.com/iv-org/invidious) | 26,175 | 2,926 | 480 | AGPL-3.0 | 2026-11-29 | Invidious is an alternative front-end to YouTube |
+| 2 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,522 | 1,796 | 2,159 | Apache-2.0 | 2026-11-29 | The Crystal Programming Language |
 | 3 | [mint-lang/mint](https://github.com/mint-lang/mint) | 4,269 | 152 | 13 | BSD-3-Clause | 2026-11-24 | 🍃 A refreshing programming language for the front-end web. |
-| 4 | [kemalcr/kemal](https://github.com/kemalcr/kemal) | 3,933 | 207 | 4 | MIT | 2026-11-18 | Fast, Effective, Simple Web Framework |
+| 4 | [kemalcr/kemal](https://github.com/kemalcr/kemal) | 3,933 | 206 | 4 | MIT | 2026-11-18 | Fast, Effective, Simple Web Framework |
 | 5 | [vitobotta/hetzner-k3s](https://github.com/vitobotta/hetzner-k3s) | 3,737 | 232 | 1 | MIT | 2026-11-29 | The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud |
 | 6 | [veelenga/awesome-crystal](https://github.com/veelenga/awesome-crystal) | 3,576 | 333 | 2 | MIT | 2026-11-23 | :gem: A collection of awesome Crystal libraries, tools, frameworks and software |
 | 7 | [luckyframework/lucky](https://github.com/luckyframework/lucky) | 2,736 | 176 | 91 | MIT | 2026-11-24 | A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that ... |
-| 8 | [amberframework/amber](https://github.com/amberframework/amber) | 2,606 | 205 | 44 | MIT | 2026-11-29 | A Crystal web framework that makes building applications fast, simple, and enjoyable. Get started with quick prototyp... |
+| 8 | [amberframework/amber](https://github.com/amberframework/amber) | 2,606 | 205 | 45 | MIT | 2026-11-30 | A Crystal web framework that makes building applications fast, simple, and enjoyable. Get started with quick prototyp... |
 | 9 | [getmango/Mango](https://github.com/getmango/Mango) | 1,770 | 129 | 78 | MIT | 2025-03-23 | Mango is a self-hosted manga server and web reader |
-| 10 | [owasp-noir/noir](https://github.com/owasp-noir/noir) | 1,517 | 201 | 52 | MIT | 2026-11-29 | Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface. |
+| 10 | [owasp-noir/noir](https://github.com/owasp-noir/noir) | 1,520 | 201 | 52 | MIT | 2026-11-29 | Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface. |
 | 11 | [hendisantika/List-All-Programming-Telegram-Group](https://github.com/hendisantika/List-All-Programming-Telegram-Group) | 1,496 | 361 | 1 | CC0-1.0 | 2026-11-14 | List of All Programming Telegram Group |
 | 12 | [Morantron/tmux-fingers](https://github.com/Morantron/tmux-fingers) | 1,491 | 78 | 11 | MIT | 2026-06-22 | copy pasting in terminal with vimium/vimperator like hints. |
 | 13 | [ffwff/lilith](https://github.com/ffwff/lilith) | 1,174 | 26 | 11 | NOASSERTION | 2020-10-01 | x86-64 os made in crystal |
-| 14 | [cloudamqp/lavinmq](https://github.com/cloudamqp/lavinmq) | 1,043 | 69 | 246 | Apache-2.0 | 2026-11-28 | Ultra quick message queue and streaming server |
+| 14 | [cloudamqp/lavinmq](https://github.com/cloudamqp/lavinmq) | 1,043 | 69 | 246 | Apache-2.0 | 2026-11-30 | Ultra quick message queue and streaming server |
 | 15 | [phil294/AHK_X11](https://github.com/phil294/AHK_X11) | 1,022 | 29 | 40 | GPL-2.0 | 2026-01-03 | AutoHotkey for Linux (X11-based systems) |
-| 16 | [oprypin/nightly.link](https://github.com/oprypin/nightly.link) | 1,020 | 41 | 22 | AGPL-3.0 | 2026-10-22 | Downloads the latest "nightly" build/artifact from a continuous testing workflow |
+| 16 | [oprypin/nightly.link](https://github.com/oprypin/nightly.link) | 1,021 | 41 | 22 | AGPL-3.0 | 2026-10-22 | Downloads the latest "nightly" build/artifact from a continuous testing workflow |
 | 17 | [crystal-lang/shards](https://github.com/crystal-lang/shards) | 797 | 115 | 100 | Apache-2.0 | 2026-11-25 | Dependency manager for the Crystal language |
 | 18 | [hugopl/sidekiq.cr](https://github.com/hugopl/sidekiq.cr) | 779 | 75 | 5 | LGPL-3.0 | 2026-07-31 | Simple, efficient job processing for Crystal |
 | 19 | [amethyst-framework/amethyst](https://github.com/amethyst-framework/amethyst) | 649 | 42 | 12 | MIT | 2025-08-10 | Amethyst is a Rails inspired web-framework for Crystal language |
-| 20 | [crystal-ameba/ameba](https://github.com/crystal-ameba/ameba) | 572 | 46 | 38 | MIT | 2026-11-27 | A static code analysis tool for Crystal |
+| 20 | [crystal-ameba/ameba](https://github.com/crystal-ameba/ameba) | 572 | 46 | 39 | MIT | 2026-11-27 | A static code analysis tool for Crystal |
 | 21 | [askn/crystal-by-example](https://github.com/askn/crystal-by-example) | 556 | 37 | 6 | MIT | 2020-06-21 | Crystal By Example |
 | 22 | [elbywan/crystalline](https://github.com/elbywan/crystalline) | 533 | 39 | 20 | MIT | 2026-09-18 | A Language Server Protocol implementation for Crystal. 🔮 |
 | 23 | [crystal-community/icr](https://github.com/crystal-community/icr) | 508 | 41 | 14 | MIT | 2021-09-26 | Interactive console for Crystal programming language |
@@ -96,8 +96,8 @@ Ranked by stars. GitHub reports **10,734** total repositories matching `language
 | 90 | [crystallabs/crysterm](https://github.com/crystallabs/crysterm) | 153 | 11 | 0 | AGPL-3.0 | 2026-11-16 | Console / terminal GUI toolkit for Crystal. |
 | 91 | [ysbaddaden/prax.cr](https://github.com/ysbaddaden/prax.cr) | 153 | 18 | 16 | NOASSERTION | 2023-03-15 | Rack proxy server for development (Crystal port) |
 | 92 | [codacy/git-version](https://github.com/codacy/git-version) | 149 | 48 | 30 | Apache-2.0 | 2026-10-06 | Git versioning used in Codacy |
-| 93 | [straight-shoota/crinja](https://github.com/straight-shoota/crinja) | 149 | 16 | 24 | NOASSERTION | 2026-07-21 | Implementation of Jinja2 template language in Crystal |
-| 94 | [hahwul/gori](https://github.com/hahwul/gori) | 148 | 20 | 3 | Apache-2.0 | 2026-11-29 | A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agent... |
+| 93 | [hahwul/gori](https://github.com/hahwul/gori) | 149 | 20 | 3 | Apache-2.0 | 2026-11-30 | A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agent... |
+| 94 | [straight-shoota/crinja](https://github.com/straight-shoota/crinja) | 149 | 16 | 24 | NOASSERTION | 2026-07-21 | Implementation of Jinja2 template language in Crystal |
 | 95 | [soveran/toro](https://github.com/soveran/toro) | 148 | 4 | 0 | MIT | 2024-01-27 | Tree oriented routing |
 | 96 | [hugopl/tijolo](https://github.com/hugopl/tijolo) | 145 | 9 | 3 | MIT | 2024-12-11 | Simple and fast keyboard focused IDE written in Crystal and GTK. |
 | 97 | [crystal-community/msgpack-crystal](https://github.com/crystal-community/msgpack-crystal) | 144 | 18 | 3 | — | 2025-11-24 | MessagePack implementation in Crystal msgpack.org[Crystal] |
