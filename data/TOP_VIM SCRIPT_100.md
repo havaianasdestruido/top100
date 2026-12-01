@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **3,465** total repositories matching `language:
 | 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 980 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
 | 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 886 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
-| 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 76 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
+| 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 77 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
 | 12 | [michaeljsmith/vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | 789 | 57 | 14 | MIT | 2024-01-21 | Vim plugin that defines a new text object representing lines of code at the same indent level. Useful for python/vim ... |
 | 13 | [jamessan/vim-gnupg](https://github.com/jamessan/vim-gnupg) | 747 | 73 | 22 | — | 2026-10-21 | This script implements transparent editing of gpg encrypted files. |
 | 14 | [tpope/vim-scriptease](https://github.com/tpope/vim-scriptease) | 688 | 38 | 5 | — | 2025-11-21 | scriptease.vim: A Vim plugin for Vim plugins |

@@ -1,6 +1,6 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,756** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,872** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,12 +11,12 @@ Ranked by stars. GitHub reports **40,756** total repositories matching `language
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,030 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 591 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
-| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 564 | 149 | 42 | NOASSERTION | 2026-11-24 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
+| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 565 | 149 | 42 | NOASSERTION | 2026-11-24 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 523 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 387 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
-| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 49 | LGPL-3.0 | 2025-06-21 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
+| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 49 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 16 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **40,756** total repositories matching `language
 | 97 | [norswap/prolog-dry](https://github.com/norswap/prolog-dry) | 44 | 3 | 0 | — | 2019-02-14 | A terse Prolog course |
 | 98 | [mndrix/microkanren-prolog](https://github.com/mndrix/microkanren-prolog) | 44 | 3 | 0 | Unlicense | 2015-02-20 | Prolog implementation of microKanren |
 | 99 | [EricLu1218/Physical_Design_Automation](https://github.com/EricLu1218/Physical_Design_Automation) | 43 | 5 | 0 | — | 2025-09-07 | NTHU CS6135 VLSI Physical Design Automation Course Projects (include Two-way Min-cut Partitioning, Fixed-outline Slic... |
-| 100 | [Kaljurand/owl-verbalizer](https://github.com/Kaljurand/owl-verbalizer) | 43 | 8 | 10 | NOASSERTION | 2023-10-01 | OWL verbalizer: making machine-readable knowledge also human-readable |
+| 100 | [AAAI-DISIM-UnivAQ/DALI](https://github.com/AAAI-DISIM-UnivAQ/DALI) | 43 | 11 | 15 | Apache-2.0 | 2026-03-24 | DALI Multi Agent System Framework |
