@@ -1,61 +1,61 @@
 # Top 100 R repositories on GitHub
 
-Ranked by stars. GitHub reports **1,163,275** total repositories matching `language:R`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,163,865** total repositories matching `language:R`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [cxli233/FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7,225 | 294 | 12 | MIT | 2025-09-03 | Friends don't let friends make certain types of data visualization - What are they and why are they bad. |
-| 2 | [tidyverse/ggplot2](https://github.com/tidyverse/ggplot2) | 7,031 | 2,129 | 126 | NOASSERTION | 2026-11-16 | An implementation of the Grammar of Graphics in R |
+| 1 | [cxli233/FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7,227 | 294 | 12 | MIT | 2025-09-03 | Friends don't let friends make certain types of data visualization - What are they and why are they bad. |
+| 2 | [tidyverse/ggplot2](https://github.com/tidyverse/ggplot2) | 7,031 | 2,130 | 129 | NOASSERTION | 2026-12-01 | An implementation of the Grammar of Graphics in R |
 | 3 | [qinwf/awesome-R](https://github.com/qinwf/awesome-R) | 6,547 | 1,509 | 30 | — | 2025-09-18 | A curated list of awesome R packages, frameworks and software. |
 | 4 | [rstudio/shiny](https://github.com/rstudio/shiny) | 5,708 | 1,892 | 884 | NOASSERTION | 2026-11-30 | Easy interactive web applications with R |
-| 5 | [hadley/r4ds](https://github.com/hadley/r4ds) | 5,213 | 4,449 | 46 | NOASSERTION | 2026-10-23 | R for data science: a book |
-| 6 | [tidyverse/dplyr](https://github.com/tidyverse/dplyr) | 5,089 | 2,109 | 115 | NOASSERTION | 2026-11-02 | dplyr: A grammar of data manipulation |
-| 7 | [swirldev/swirl_courses](https://github.com/swirldev/swirl_courses) | 4,624 | 7,187 | 210 | NOASSERTION | 2024-01-10 | :mortar_board: A collection of interactive courses for the swirl R package. |
+| 5 | [hadley/r4ds](https://github.com/hadley/r4ds) | 5,214 | 4,449 | 46 | NOASSERTION | 2026-10-23 | R for data science: a book |
+| 6 | [tidyverse/dplyr](https://github.com/tidyverse/dplyr) | 5,089 | 2,110 | 117 | NOASSERTION | 2026-11-02 | dplyr: A grammar of data manipulation |
+| 7 | [swirldev/swirl_courses](https://github.com/swirldev/swirl_courses) | 4,625 | 7,186 | 210 | NOASSERTION | 2024-01-10 | :mortar_board: A collection of interactive courses for the swirl R package. |
 | 8 | [briatte/awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) | 4,161 | 643 | 23 | — | 2026-08-20 | A curated list of awesome network analysis resources. |
 | 9 | [rmcelreath/stat_rethinking_2022](https://github.com/rmcelreath/stat_rethinking_2022) | 4,104 | 432 | 12 | — | 2022-03-15 | Statistical Rethinking course winter 2022 |
-| 10 | [Rdatatable/data.table](https://github.com/Rdatatable/data.table) | 3,930 | 1,062 | 973 | MPL-2.0 | 2026-11-29 | R's data.table package extends data.frame: |
+| 10 | [Rdatatable/data.table](https://github.com/Rdatatable/data.table) | 3,931 | 1,062 | 973 | MPL-2.0 | 2026-11-29 | R's data.table package extends data.frame: |
 | 11 | [johnmyleswhite/ML_for_Hackers](https://github.com/johnmyleswhite/ML_for_Hackers) | 3,730 | 2,170 | 35 | — | 2019-05-26 | Code accompanying the book "Machine Learning for Hackers" |
 | 12 | [twitter/AnomalyDetection](https://github.com/twitter/AnomalyDetection) | 3,604 | 758 | 71 | GPL-3.0 | 2019-08-30 | Anomaly Detection with R |
 | 13 | [rstudio/rmarkdown](https://github.com/rstudio/rmarkdown) | 3,072 | 990 | 258 | NOASSERTION | 2026-11-30 | Dynamic Documents for R |
 | 14 | [satijalab/seurat](https://github.com/satijalab/seurat) | 2,822 | 1,002 | 217 | NOASSERTION | 2026-11-30 | R toolkit for single cell genomics |
 | 15 | [plotly/plotly.R](https://github.com/plotly/plotly.R) | 2,686 | 642 | 766 | NOASSERTION | 2026-07-25 | An interactive graphing library for R |
-| 16 | [thomasp85/patchwork](https://github.com/thomasp85/patchwork) | 2,621 | 170 | 86 | NOASSERTION | 2025-08-25 | The Composer of ggplots |
+| 16 | [thomasp85/patchwork](https://github.com/thomasp85/patchwork) | 2,622 | 170 | 86 | NOASSERTION | 2025-08-25 | The Composer of ggplots |
 | 17 | [r-lib/devtools](https://github.com/r-lib/devtools) | 2,528 | 763 | 11 | NOASSERTION | 2026-11-18 | Tools to make an R developer's life easier |
 | 18 | [yihui/knitr](https://github.com/yihui/knitr) | 2,473 | 875 | 4 | — | 2026-11-02 | A general-purpose tool for dynamic report generation in R |
-| 19 | [rmcelreath/rethinking](https://github.com/rmcelreath/rethinking) | 2,439 | 632 | 289 | — | 2026-11-20 | Statistical Rethinking course and book package |
+| 19 | [rmcelreath/rethinking](https://github.com/rmcelreath/rethinking) | 2,440 | 632 | 289 | — | 2026-11-20 | Statistical Rethinking course and book package |
 | 20 | [rmcelreath/stat_rethinking_2023](https://github.com/rmcelreath/stat_rethinking_2023) | 2,385 | 268 | 13 | CC0-1.0 | 2023-11-28 | Statistical Rethinking Course for Jan-Mar 2023 |
 | 21 | [IndrajeetPatil/ggstatsplot](https://github.com/IndrajeetPatil/ggstatsplot) | 2,210 | 199 | 0 | NOASSERTION | 2026-11-25 | Enhancing {ggplot2} plots with statistical analysis 📊📣 |
-| 22 | [tylermorganwall/rayshader](https://github.com/tylermorganwall/rayshader) | 2,204 | 222 | 2 | — | 2026-12-01 | R Package for 2D and 3D mapping and data visualization |
-| 23 | [genomicsclass/labs](https://github.com/genomicsclass/labs) | 2,182 | 1,948 | 23 | MIT | 2024-02-12 | Rmd source files for the HarvardX series PH525x |
-| 24 | [karthik/wesanderson](https://github.com/karthik/wesanderson) | 2,177 | 152 | 22 | NOASSERTION | 2026-11-10 | A Wes Anderson color palette for R |
+| 22 | [tylermorganwall/rayshader](https://github.com/tylermorganwall/rayshader) | 2,204 | 222 | 3 | — | 2026-12-02 | R Package for 2D and 3D mapping and data visualization |
+| 23 | [genomicsclass/labs](https://github.com/genomicsclass/labs) | 2,183 | 1,948 | 23 | MIT | 2024-02-12 | Rmd source files for the HarvardX series PH525x |
+| 24 | [karthik/wesanderson](https://github.com/karthik/wesanderson) | 2,178 | 152 | 22 | NOASSERTION | 2026-11-10 | A Wes Anderson color palette for R |
 | 25 | [rstudio/gt](https://github.com/rstudio/gt) | 2,163 | 229 | 269 | NOASSERTION | 2026-10-15 | Easily generate information-rich, publication-quality tables from R |
 | 26 | [ujjwalkarn/DataScienceR](https://github.com/ujjwalkarn/DataScienceR) | 2,152 | 872 | 7 | MIT | 2023-03-10 | a curated list of R tutorials for Data Science, NLP and Machine Learning |
-| 27 | [toddwschneider/nyc-taxi-data](https://github.com/toddwschneider/nyc-taxi-data) | 2,084 | 556 | 2 | MIT | 2026-09-25 | Import public NYC taxi and for-hire vehicle (Uber, Lyft) trip data into a PostgreSQL or ClickHouse database |
+| 27 | [toddwschneider/nyc-taxi-data](https://github.com/toddwschneider/nyc-taxi-data) | 2,084 | 555 | 2 | MIT | 2026-09-25 | Import public NYC taxi and for-hire vehicle (Uber, Lyft) trip data into a PostgreSQL or ClickHouse database |
 | 28 | [thomasp85/gganimate](https://github.com/thomasp85/gganimate) | 1,986 | 317 | 90 | NOASSERTION | 2025-09-04 | A Grammar of Animated Graphics |
 | 29 | [szilard/benchm-ml](https://github.com/szilard/benchm-ml) | 1,893 | 325 | 12 | MIT | 2022-09-16 | A minimal benchmark for scalability, speed and accuracy of commonly used open source implementations (R packages, Pyt... |
 | 30 | [dreamRs/esquisse](https://github.com/dreamRs/esquisse) | 1,868 | 241 | 55 | NOASSERTION | 2025-02-21 | RStudio add-in to make plots interactively with ggplot2 |
-| 31 | [google/CausalImpact](https://github.com/google/CausalImpact) | 1,867 | 263 | 31 | Apache-2.0 | 2026-03-31 | An R package for causal inference in time series |
-| 32 | [rmcelreath/stat_rethinking_2024](https://github.com/rmcelreath/stat_rethinking_2024) | 1,845 | 215 | 3 | CC0-1.0 | 2024-03-08 |  |
-| 33 | [tidyverse/tidyverse](https://github.com/tidyverse/tidyverse) | 1,808 | 292 | 15 | NOASSERTION | 2025-06-18 | Easily install and load packages from the tidyverse |
+| 31 | [google/CausalImpact](https://github.com/google/CausalImpact) | 1,868 | 263 | 31 | Apache-2.0 | 2026-03-31 | An R package for causal inference in time series |
+| 32 | [rmcelreath/stat_rethinking_2024](https://github.com/rmcelreath/stat_rethinking_2024) | 1,846 | 215 | 3 | CC0-1.0 | 2024-03-08 |  |
+| 33 | [tidyverse/tidyverse](https://github.com/tidyverse/tidyverse) | 1,809 | 292 | 15 | NOASSERTION | 2025-06-18 | Easily install and load packages from the tidyverse |
 | 34 | [geocompx/geocompr](https://github.com/geocompx/geocompr) | 1,801 | 618 | 12 | NOASSERTION | 2026-09-14 | Geocomputation with R: an open source book |
 | 35 | [rstudio/blogdown](https://github.com/rstudio/blogdown) | 1,793 | 325 | 30 | — | 2026-11-30 | Create Blogs and Websites with R Markdown |
 | 36 | [rstudio/reticulate](https://github.com/rstudio/reticulate) | 1,767 | 354 | 478 | Apache-2.0 | 2026-11-23 | R Interface to Python |
 | 37 | [rich-iannone/DiagrammeR](https://github.com/rich-iannone/DiagrammeR) | 1,750 | 243 | 172 | NOASSERTION | 2026-04-27 | Graph and network visualization using tabular data in R |
 | 38 | [zonination/investing](https://github.com/zonination/investing) | 1,743 | 107 | 0 | MIT | 2016-12-27 | Investing Returns on the Market as a Whole |
-| 39 | [EmilHvitfeldt/r-color-palettes](https://github.com/EmilHvitfeldt/r-color-palettes) | 1,732 | 148 | 19 | — | 2026-06-01 | Comprehensive list of color palettes available in R ❤️🧡💛💚💙💜 |
+| 39 | [EmilHvitfeldt/r-color-palettes](https://github.com/EmilHvitfeldt/r-color-palettes) | 1,733 | 148 | 19 | — | 2026-06-01 | Comprehensive list of color palettes available in R ❤️🧡💛💚💙💜 |
 | 40 | [nanxstats/awesome-shiny-extensions](https://github.com/nanxstats/awesome-shiny-extensions) | 1,696 | 187 | 0 | CC0-1.0 | 2026-11-13 | 🐝 Awesome R and Python packages offering extended UI or server components for the web framework Shiny |
 | 41 | [mlr-org/mlr](https://github.com/mlr-org/mlr) | 1,686 | 400 | 15 | NOASSERTION | 2026-10-11 | Machine Learning in R |
 | 42 | [topepo/caret](https://github.com/topepo/caret) | 1,668 | 626 | 241 | — | 2026-11-16 | caret (Classification And Regression Training) R package that contains misc functions for training and plotting class... |
 | 43 | [bbc/bbplot](https://github.com/bbc/bbplot) | 1,645 | 270 | 14 | — | 2021-07-02 | R package that helps create and export ggplot2 charts in the style used by the BBC News data team |
 | 44 | [hadley/stats337](https://github.com/hadley/stats337) | 1,605 | 221 | 7 | CC-BY-SA-4.0 | 2018-06-21 | Readings in applied data science |
 | 45 | [jokergoo/ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap) | 1,567 | 258 | 233 | NOASSERTION | 2026-04-02 | Make Complex Heatmaps |
-| 46 | [tidymodels/broom](https://github.com/tidymodels/broom) | 1,530 | 300 | 20 | NOASSERTION | 2026-05-14 | Convert statistical analysis objects from R into tidy format |
+| 46 | [tidymodels/broom](https://github.com/tidymodels/broom) | 1,530 | 301 | 21 | NOASSERTION | 2026-05-14 | Convert statistical analysis objects from R into tidy format |
 | 47 | [tidyverse/rvest](https://github.com/tidyverse/rvest) | 1,525 | 350 | 12 | NOASSERTION | 2026-12-01 | Simple web scraping for R |
 | 48 | [fossasia/tofsims](https://github.com/fossasia/tofsims) | 1,486 | 6 | 0 | — | 2017-11-29 |  |
-| 49 | [sfirke/janitor](https://github.com/sfirke/janitor) | 1,462 | 134 | 41 | NOASSERTION | 2026-11-29 | simple tools for data cleaning in R |
-| 50 | [r-spatial/sf](https://github.com/r-spatial/sf) | 1,461 | 308 | 62 | NOASSERTION | 2026-11-23 | Simple Features for R |
-| 51 | [tidyverse/tidyr](https://github.com/tidyverse/tidyr) | 1,447 | 419 | 65 | NOASSERTION | 2026-06-02 | Tidy Messy Data |
-| 52 | [paul-buerkner/brms](https://github.com/paul-buerkner/brms) | 1,442 | 232 | 165 | GPL-2.0 | 2026-12-01 | brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan |
+| 49 | [sfirke/janitor](https://github.com/sfirke/janitor) | 1,462 | 135 | 41 | NOASSERTION | 2026-12-01 | simple tools for data cleaning in R |
+| 50 | [r-spatial/sf](https://github.com/r-spatial/sf) | 1,461 | 308 | 62 | NOASSERTION | 2026-12-01 | Simple Features for R |
+| 51 | [tidyverse/tidyr](https://github.com/tidyverse/tidyr) | 1,447 | 420 | 66 | NOASSERTION | 2026-06-02 | Tidy Messy Data |
+| 52 | [paul-buerkner/brms](https://github.com/paul-buerkner/brms) | 1,442 | 232 | 166 | GPL-2.0 | 2026-12-01 | brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan |
 | 53 | [rstudio/plumber](https://github.com/rstudio/plumber) | 1,440 | 258 | 128 | NOASSERTION | 2026-02-09 | Turn your R code into a web API. |
 | 54 | [griffithlab/rnaseq_tutorial](https://github.com/griffithlab/rnaseq_tutorial) | 1,437 | 612 | 6 | NOASSERTION | 2023-05-31 | Informatics for RNA-seq: A web resource for analysis on the cloud. Educational tutorials and working pipelines for RN... |
 | 55 | [tidyverse/purrr](https://github.com/tidyverse/purrr) | 1,411 | 297 | 15 | NOASSERTION | 2026-12-01 | A functional programming toolkit for R |
@@ -80,27 +80,27 @@ Ranked by stars. GitHub reports **1,163,275** total repositories matching `langu
 | 74 | [rstudio/tinytex](https://github.com/rstudio/tinytex) | 1,193 | 129 | 24 | NOASSERTION | 2026-11-30 | A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live |
 | 75 | [robjhyndman/forecast](https://github.com/robjhyndman/forecast) | 1,187 | 335 | 11 | — | 2026-11-28 | Forecasting Functions for Time Series and Linear Models |
 | 76 | [matloff/fasteR](https://github.com/matloff/fasteR) | 1,174 | 196 | 15 | — | 2026-01-03 | Fast Lane to Learning R! |
-| 77 | [rstudio/renv](https://github.com/rstudio/renv) | 1,167 | 171 | 82 | MIT | 2026-12-01 | renv: Project environments for R. |
-| 78 | [easystats/performance](https://github.com/easystats/performance) | 1,161 | 113 | 75 | GPL-3.0 | 2026-12-01 | :muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...) |
+| 77 | [rstudio/renv](https://github.com/rstudio/renv) | 1,167 | 171 | 82 | MIT | 2026-12-02 | renv: Project environments for R. |
+| 78 | [easystats/performance](https://github.com/easystats/performance) | 1,161 | 113 | 73 | GPL-3.0 | 2026-12-02 | :muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...) |
 | 79 | [easystats/easystats](https://github.com/easystats/easystats) | 1,161 | 89 | 45 | NOASSERTION | 2026-11-28 | :milky_way: The R easystats-project |
 | 80 | [thomasp85/ggraph](https://github.com/thomasp85/ggraph) | 1,121 | 114 | 59 | NOASSERTION | 2025-08-25 | Grammar of Graph Graphics |
 | 81 | [ropensci/targets](https://github.com/ropensci/targets) | 1,106 | 86 | 0 | NOASSERTION | 2026-11-29 | Function-oriented Make-like declarative workflows for R |
-| 82 | [stan-dev/rstan](https://github.com/stan-dev/rstan) | 1,091 | 264 | 358 | — | 2026-11-30 | RStan, the R interface to Stan |
-| 83 | [mlr-org/mlr3](https://github.com/mlr-org/mlr3) | 1,081 | 99 | 42 | LGPL-3.0 | 2026-11-30 | mlr3: Machine Learning in R - next generation |
+| 82 | [stan-dev/rstan](https://github.com/stan-dev/rstan) | 1,091 | 264 | 358 | — | 2026-12-01 | RStan, the R interface to Stan |
+| 83 | [mlr-org/mlr3](https://github.com/mlr-org/mlr3) | 1,082 | 100 | 43 | LGPL-3.0 | 2026-11-30 | mlr3: Machine Learning in R - next generation |
 | 84 | [rstudio/pointblank](https://github.com/rstudio/pointblank) | 1,057 | 63 | 105 | NOASSERTION | 2026-08-21 | Data quality assessment and metadata reporting for data frames and database tables |
 | 85 | [EmilHvitfeldt/paletteer](https://github.com/EmilHvitfeldt/paletteer) | 1,046 | 53 | 4 | NOASSERTION | 2026-01-08 | 🎨🎨🎨 Collection of most color palettes in a single R package |
-| 86 | [tidyverse/readr](https://github.com/tidyverse/readr) | 1,042 | 299 | 111 | NOASSERTION | 2026-04-10 | Read flat files (csv, tsv, fwf) into R |
+| 86 | [tidyverse/readr](https://github.com/tidyverse/readr) | 1,042 | 300 | 112 | NOASSERTION | 2026-04-10 | Read flat files (csv, tsv, fwf) into R |
 | 87 | [jokergoo/circlize](https://github.com/jokergoo/circlize) | 1,031 | 147 | 67 | NOASSERTION | 2023-11-11 | Circular visualization in R |
-| 88 | [allisonhorst/palmerpenguins](https://github.com/allisonhorst/palmerpenguins) | 1,029 | 267 | 19 | CC0-1.0 | 2024-09-19 | A great intro dataset for data exploration & visualization (alternative to iris). |
+| 88 | [allisonhorst/palmerpenguins](https://github.com/allisonhorst/palmerpenguins) | 1,030 | 268 | 19 | CC0-1.0 | 2024-09-19 | A great intro dataset for data exploration & visualization (alternative to iris). |
 | 89 | [futureverse/future](https://github.com/futureverse/future) | 1,015 | 94 | 78 | Apache-2.0 | 2026-11-30 | :rocket: R package: future: Unified Parallel and Distributed Processing in R for Everyone |
-| 90 | [rmcelreath/stat_rethinking_2026](https://github.com/rmcelreath/stat_rethinking_2026) | 1,007 | 118 | 6 | CC0-1.0 | 2026-03-20 | Statistical Rethinking Course 2026 |
+| 90 | [rmcelreath/stat_rethinking_2026](https://github.com/rmcelreath/stat_rethinking_2026) | 1,010 | 118 | 6 | CC0-1.0 | 2026-03-20 | Statistical Rethinking Course 2026 |
 | 91 | [klmr/box](https://github.com/klmr/box) | 993 | 49 | 72 | MIT | 2026-08-16 | Write reusable, composable and modular R code |
-| 92 | [MichelNivard/gptstudio](https://github.com/MichelNivard/gptstudio) | 990 | 115 | 10 | NOASSERTION | 2026-01-03 | GPT RStudio addins that enable GPT assisted coding, writing & analysis |
+| 92 | [MichelNivard/gptstudio](https://github.com/MichelNivard/gptstudio) | 991 | 115 | 10 | NOASSERTION | 2026-01-03 | GPT RStudio addins that enable GPT assisted coding, writing & analysis |
 | 93 | [r-lib/httr](https://github.com/r-lib/httr) | 984 | 1,951 | 12 | NOASSERTION | 2026-09-01 | httr: a friendly http package for R |
-| 94 | [tidyverse/magrittr](https://github.com/tidyverse/magrittr) | 971 | 161 | 28 | NOASSERTION | 2026-04-05 | Improve the readability of R code with the pipe |
+| 94 | [tidyverse/magrittr](https://github.com/tidyverse/magrittr) | 971 | 162 | 29 | NOASSERTION | 2026-04-05 | Improve the readability of R code with the pipe |
 | 95 | [sparklyr/sparklyr](https://github.com/sparklyr/sparklyr) | 970 | 310 | 357 | Apache-2.0 | 2026-11-09 | R interface for Apache Spark |
-| 96 | [gesiscss/awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) | 968 | 108 | 5 | CC0-1.0 | 2026-10-13 | A list of awesome resources for Computational Social Science |
+| 96 | [gesiscss/awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) | 969 | 108 | 5 | CC0-1.0 | 2026-10-13 | A list of awesome resources for Computational Social Science |
 | 97 | [cutterkom/generativeart](https://github.com/cutterkom/generativeart) | 964 | 159 | 5 | GPL-3.0 | 2022-04-27 | Create Generative Art with R |
-| 98 | [hadley/r-pkgs](https://github.com/hadley/r-pkgs) | 958 | 648 | 65 | NOASSERTION | 2026-12-01 | Building R packages |
-| 99 | [easystats/see](https://github.com/easystats/see) | 958 | 50 | 28 | NOASSERTION | 2026-12-01 | :art: Visualisation toolbox for beautiful and publication-ready figures |
+| 98 | [hadley/r-pkgs](https://github.com/hadley/r-pkgs) | 958 | 648 | 65 | NOASSERTION | 2026-12-02 | Building R packages |
+| 99 | [easystats/see](https://github.com/easystats/see) | 958 | 50 | 24 | NOASSERTION | 2026-12-02 | :art: Visualisation toolbox for beautiful and publication-ready figures |
 | 100 | [thomasp85/ggforce](https://github.com/thomasp85/ggforce) | 956 | 110 | 65 | NOASSERTION | 2026-11-25 | Accelerating ggplot2 |

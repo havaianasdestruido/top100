@@ -1,11 +1,11 @@
 # Top 100 Vim Script repositories on GitHub
 
-Ranked by stars. GitHub reports **3,465** total repositories matching `language:Vim Script`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,466** total repositories matching `language:Vim Script`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [mileszs/ack.vim](https://github.com/mileszs/ack.vim) | 3,072 | 385 | 85 | NOASSERTION | 2024-03-12 | Vim plugin for the Perl module / CLI script 'ack' |
-| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,653 | 160 | 30 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
+| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,653 | 161 | 30 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
 | 3 | [msanders/snipmate.vim](https://github.com/msanders/snipmate.vim) | 2,007 | 722 | 40 | — | 2020-08-20 | snipMate.vim aims to be a concise vim script that implements some of TextMate's snippets features in Vim. |
 | 4 | [garybernhardt/dotfiles](https://github.com/garybernhardt/dotfiles) | 1,907 | 390 | 0 | — | 2023-05-05 | ~grb. Things in here are often interdependent. A lot of stuff relies on scripts in bin/. |
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,753 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **3,465** total repositories matching `language:
 | 48 | [qpkorr/vim-renamer](https://github.com/qpkorr/vim-renamer) | 91 | 13 | 3 | MIT | 2026-11-28 | Git repo for http://www.vim.org/scripts/script.php?script_id=1721 |
 | 49 | [vim-scripts/bash-support.vim](https://github.com/vim-scripts/bash-support.vim) | 91 | 27 | 0 | — | 2014-04-23 | BASH IDE -- Write and run BASH-scripts using menus and hotkeys. |
 | 50 | [itspriddle/vim-shellcheck](https://github.com/itspriddle/vim-shellcheck) | 91 | 4 | 1 | MIT | 2025-07-06 | Vim wrapper for ShellCheck, a static analysis tool for shell scripts. |
-| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 58 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
+| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 57 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
 | 52 | [WolfgangMehner/bash-support](https://github.com/WolfgangMehner/bash-support) | 90 | 14 | 2 | — | 2020-11-22 | Edit Bash scripts in Vim/gVim. Insert code snippets, run, check, and debug the code and look up help. |
 | 53 | [vim-scripts/indentpython.vim](https://github.com/vim-scripts/indentpython.vim) | 88 | 21 | 1 | — | 2020-08-07 | An alternative indentation script for python |
 | 54 | [MilesCranmer/gso](https://github.com/MilesCranmer/gso) | 83 | 4 | 1 | MIT | 2020-08-02 | 🏃  Google StackOverflow in Vim. Copy-pastes the code directly in your script. |

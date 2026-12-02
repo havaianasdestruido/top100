@@ -1,6 +1,6 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **9,939** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **9,949** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Ranked by stars. GitHub reports **9,939** total repositories matching `language:
 | 3 | [IonicaBizau/node-cobol](https://github.com/IonicaBizau/node-cobol) | 729 | 88 | 1 | MIT | 2025-02-13 | :tv: COBOL bridge for NodeJS which allows you to run COBOL code from NodeJS. |
 | 4 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 706 | 64 | 21 | MIT | 2026-06-28 | A Minecraft server written in COBOL |
 | 5 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 401 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
-| 6 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 305 | 438 | 107 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
+| 6 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 305 | 441 | 107 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
 | 7 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 114 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 8 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 9 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 169 | 35 | 62 | MIT | 2026-10-27 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
@@ -17,7 +17,7 @@ Ranked by stars. GitHub reports **9,939** total repositories matching `language:
 | 11 | [lauryndbrown/Cisp](https://github.com/lauryndbrown/Cisp) | 144 | 12 | 3 | MIT | 2017-04-28 | A Common Lisp Interpreter Built in COBOL |
 | 12 | [opensourcecobol/opensourcecobol4j](https://github.com/opensourcecobol/opensourcecobol4j) | 128 | 45 | 142 | GPL-3.0 | 2026-11-30 | A new version of opensourcecobol. Translate COBOL to Java. |
 | 13 | [neopragma/cobol-unit-test](https://github.com/neopragma/cobol-unit-test) | 123 | 35 | 36 | GPL-3.0 | 2021-03-26 | Unit testing framework and sample code for batch Cobol programs. |
-| 14 | [eclipse-che4z/che-che4z-lsp-for-cobol](https://github.com/eclipse-che4z/che-che4z-lsp-for-cobol) | 121 | 73 | 54 | NOASSERTION | 2026-12-01 | COBOL Language Support provides autocomplete, highlighting and diagnostics for COBOL code and copybooks |
+| 14 | [eclipse-che4z/che-che4z-lsp-for-cobol](https://github.com/eclipse-che4z/che-che4z-lsp-for-cobol) | 122 | 73 | 55 | NOASSERTION | 2026-12-01 | COBOL Language Support provides autocomplete, highlighting and diagnostics for COBOL code and copybooks |
 | 15 | [moxon6/cobol-js-emscripten](https://github.com/moxon6/cobol-js-emscripten) | 116 | 5 | 11 | — | 2023-03-04 |  |
 | 16 | [Apress/beg-cobol-for-programmers](https://github.com/Apress/beg-cobol-for-programmers) | 116 | 38 | 0 | NOASSERTION | 2017-03-28 | Source code for 'Beginning COBOL for Programmers' by Michael  Coughlan |
 | 17 | [Martinfx/Cobol](https://github.com/Martinfx/Cobol) | 108 | 37 | 1 | GPL-3.0 | 2019-10-22 | Open library with source code for OpenCobol, GnuCobol AS 400 COBOL, CL, CLP, CLLE, CBLLE |
@@ -38,9 +38,9 @@ Ranked by stars. GitHub reports **9,939** total repositories matching `language:
 | 32 | [skills/modernize-your-legacy-code-with-github-copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) | 39 | 25 | 1 | MIT | 2026-04-15 | Modernize a school's legacy accounting system from Cobol to Node.js with the help of GitHub Copilot. |
 | 33 | [shamrice/COBOL-Examples](https://github.com/shamrice/COBOL-Examples) | 38 | 44 | 0 | MIT | 2024-07-30 | A collection of example COBOL programs I wrote demonstrating different syntaxes and features. |
 | 34 | [qgevans/WOPO](https://github.com/qgevans/WOPO) | 38 | 5 | 3 | BSD-2-Clause | 2024-02-15 | IRC bot in COBOL-74 |
-| 35 | [ShaunLawrie/TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) | 33 | 5 | 0 | MIT | 2023-05-25 | ❎ A basic "game" in COBOL for learning |
-| 36 | [ibm-wsc/zCONNEE-Wildfire-Workshop](https://github.com/ibm-wsc/zCONNEE-Wildfire-Workshop) | 32 | 18 | 0 | — | 2026-11-17 | Collateral related to the Washington System Center z/OS Connect Wildfire Workshops |
-| 37 | [sentientsergio/COBOL-Legacy-Benchmark-Suite](https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite) | 32 | 38 | 2 | — | 2024-10-30 | A production-grade implementation of an Investment Portfolio Management System created for testing LLM translation of... |
+| 35 | [sentientsergio/COBOL-Legacy-Benchmark-Suite](https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite) | 33 | 38 | 2 | — | 2024-10-30 | A production-grade implementation of an Investment Portfolio Management System created for testing LLM translation of... |
+| 36 | [ShaunLawrie/TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) | 33 | 5 | 0 | MIT | 2023-05-25 | ❎ A basic "game" in COBOL for learning |
+| 37 | [ibm-wsc/zCONNEE-Wildfire-Workshop](https://github.com/ibm-wsc/zCONNEE-Wildfire-Workshop) | 32 | 18 | 0 | — | 2026-11-17 | Collateral related to the Washington System Center z/OS Connect Wildfire Workshops |
 | 38 | [xawt/cobold-cli](https://github.com/xawt/cobold-cli) | 31 | 0 | 0 | MIT | 2026-04-07 | Summon AI from the depths of legacy systems. |
 | 39 | [RocketSoftware/cobol-fundamentals-training](https://github.com/RocketSoftware/cobol-fundamentals-training) | 30 | 5 | 1 | — | 2025-05-23 |  |
 | 40 | [RocketSoftwareCOBOLandMainframe/BankDemo](https://github.com/RocketSoftwareCOBOLandMainframe/BankDemo) | 30 | 41 | 2 | NOASSERTION | 2026-11-05 | This project provides tutorials and demonstrations of features in the Rocket® Enterprise Developer and Rocket® Enterp... |
@@ -59,17 +59,17 @@ Ranked by stars. GitHub reports **9,939** total repositories matching `language:
 | 53 | [morecobol/docker-gnucobol](https://github.com/morecobol/docker-gnucobol) | 24 | 10 | 1 | — | 2018-07-15 | :floppy_disk: Docker Container with GNU Cobol pre-built |
 | 54 | [lucapiccinelli/array](https://github.com/lucapiccinelli/array) | 24 | 3 | 0 | — | 2022-07-21 | COBOL implementation of dynamic array data structure |
 | 55 | [ttaulli/Modern-mainframe-development](https://github.com/ttaulli/Modern-mainframe-development) | 23 | 5 | 0 | — | 2021-12-05 | This includes the coding and resources for the book, Modern Mainframe Development. |
-| 56 | [TheHittosLab/COBOL-Files-Program](https://github.com/TheHittosLab/COBOL-Files-Program) | 22 | 10 | 0 | — | 2022-04-20 | COBOL COURSE |
-| 57 | [melmonfre/kofbank](https://github.com/melmonfre/kofbank) | 22 | 4 | 4 | GPL-3.0 | 2026-10-12 |  |
+| 56 | [melmonfre/kofbank](https://github.com/melmonfre/kofbank) | 23 | 4 | 4 | GPL-3.0 | 2026-10-12 |  |
+| 57 | [TheHittosLab/COBOL-Files-Program](https://github.com/TheHittosLab/COBOL-Files-Program) | 22 | 10 | 0 | — | 2022-04-20 | COBOL COURSE |
 | 58 | [gbeine/COBOLUnit](https://github.com/gbeine/COBOLUnit) | 21 | 2 | 0 | GPL-3.0 | 2015-05-28 | COBOLUnit is a unit testing framework for OpenCOBOL (fork) |
 | 59 | [deniseyu/learning-cobol](https://github.com/deniseyu/learning-cobol) | 21 | 1 | 0 | — | 2020-09-22 |  |
-| 60 | [addinall/COBWEB](https://github.com/addinall/COBWEB) | 20 | 4 | 0 | — | 2017-04-20 | A RESPONSIVE HTML5/CSS3 Javascript free Framework for COBOL systems |
-| 61 | [majormilan/cobweb](https://github.com/majormilan/cobweb) | 20 | 2 | 3 | MIT | 2025-03-05 |  |
-| 62 | [BluAge/ServerlessCOBOLforAWS](https://github.com/BluAge/ServerlessCOBOLforAWS) | 20 | 4 | 0 | — | 2021-03-12 | Documentation, samples and VSCode plugin for the Serverless COBOL for AWS solution from BluAge |
-| 63 | [vernieri/CoBanking](https://github.com/vernieri/CoBanking) | 20 | 16 | 0 | — | 2024-12-06 | Some Cobol Code |
-| 64 | [ve3wwg/cobcurses](https://github.com/ve3wwg/cobcurses) | 19 | 1 | 4 | LGPL-2.1 | 2017-11-05 | Cobcurses (migrated from SF) |
+| 60 | [ve3wwg/cobcurses](https://github.com/ve3wwg/cobcurses) | 20 | 1 | 4 | LGPL-2.1 | 2017-11-05 | Cobcurses (migrated from SF) |
+| 61 | [addinall/COBWEB](https://github.com/addinall/COBWEB) | 20 | 4 | 0 | — | 2017-04-20 | A RESPONSIVE HTML5/CSS3 Javascript free Framework for COBOL systems |
+| 62 | [majormilan/cobweb](https://github.com/majormilan/cobweb) | 20 | 2 | 3 | MIT | 2025-03-05 |  |
+| 63 | [BluAge/ServerlessCOBOLforAWS](https://github.com/BluAge/ServerlessCOBOLforAWS) | 20 | 4 | 0 | — | 2021-03-12 | Documentation, samples and VSCode plugin for the Serverless COBOL for AWS solution from BluAge |
+| 64 | [vernieri/CoBanking](https://github.com/vernieri/CoBanking) | 20 | 16 | 0 | — | 2024-12-06 | Some Cobol Code |
 | 65 | [DillonDepeel/Cobol-Programming-Collection](https://github.com/DillonDepeel/Cobol-Programming-Collection) | 19 | 5 | 1 | MIT | 2023-05-01 | The COBOL Program Collection is dedicated to preserving games and software written in COBOL and the COBOL Programming... |
-| 66 | [GaloisGirl/Coding](https://github.com/GaloisGirl/Coding) | 18 | 1 | 0 | MIT | 2021-12-25 | Coding for fun |
+| 66 | [GaloisGirl/Coding](https://github.com/GaloisGirl/Coding) | 18 | 1 | 0 | MIT | 2026-12-01 | Coding for fun |
 | 67 | [INFINITE-TECHNOLOGY/COBOL](https://github.com/INFINITE-TECHNOLOGY/COBOL) | 18 | 2 | 0 | Apache-2.0 | 2024-11-21 | Groovy Cobol Transpiler, Runtime environment and API |
 | 68 | [whatweretheythinking/the-most-unexpected-project-ever](https://github.com/whatweretheythinking/the-most-unexpected-project-ever) | 18 | 0 | 3 | — | 2021-11-11 | Discord bot written entirely* in Cobol.  For science. |
 | 69 | [fzn0x/core-banking-system](https://github.com/fzn0x/core-banking-system) | 18 | 6 | 0 | MIT | 2026-03-02 | This is a demonstration of a simplified Core Banking System implemented in COBOL. |

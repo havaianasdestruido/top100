@@ -1,27 +1,27 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,872** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,886** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,500 | 159 | 8 | Apache-2.0 | 2026-11-30 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,500 | 159 | 11 | Apache-2.0 | 2026-12-01 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,708 | 100 | 20 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,516 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,009 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
-| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,030 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
+| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,029 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 591 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
-| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 565 | 149 | 42 | NOASSERTION | 2026-11-24 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
+| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 565 | 150 | 42 | NOASSERTION | 2026-11-24 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 523 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 387 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
-| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 49 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
+| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 50 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 16 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |
 | 17 | [c-cube/datalog](https://github.com/c-cube/datalog) | 287 | 27 | 2 | BSD-2-Clause | 2026-11-02 | An in-memory datalog implementation for OCaml. |
-| 18 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 270 | 85 | 12 | LGPL-3.0 | 2026-11-20 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
+| 18 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 272 | 87 | 12 | LGPL-3.0 | 2026-12-01 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
 | 19 | [SuperDisk/tar.pl](https://github.com/SuperDisk/tar.pl) | 263 | 7 | 0 | — | 2023-01-22 | tar creator+extractor in ~100 lines of prolog |
 | 20 | [pebri86/esplay_micro_hardware](https://github.com/pebri86/esplay_micro_hardware) | 262 | 54 | 1 | — | 2019-11-26 | Micro version of esplay hardware, ESP32 based gaming console |
 | 21 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **40,872** total repositories matching `language
 | 35 | [fnogatz/xsd2json](https://github.com/fnogatz/xsd2json) | 159 | 28 | 23 | MIT | 2026-01-21 | Translate XML Schema into equivalent JSON Schema |
 | 36 | [triska/lisprolog](https://github.com/triska/lisprolog) | 156 | 13 | 0 | — | 2023-02-22 | Interpreter for a simple Lisp. Written in Prolog. |
 | 37 | [jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual](https://github.com/jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual) | 139 | 24 | 3 | — | 2021-02-04 | Translated English Manual for Niz Plum 84EC(S) Pro-Ble Non RGB manual keyboard |
-| 38 | [stassa/louise](https://github.com/stassa/louise) | 137 | 9 | 3 | NOASSERTION | 2025-02-11 | Polynomial-time Meta-Interpretive Learning |
+| 38 | [stassa/louise](https://github.com/stassa/louise) | 137 | 9 | 3 | NOASSERTION | 2026-12-01 | Polynomial-time Meta-Interpretive Learning |
 | 39 | [openpst/openpst](https://github.com/openpst/openpst) | 133 | 28 | 1 | NOASSERTION | 2017-02-21 | A collection of tools for working with Qualcomm MSM devices |
 | 40 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 36 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
 | 41 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 131 | 11 | 12 | BSD-2-Clause | 2026-11-30 | Language Server Protocol server for SWI-Prolog |
@@ -70,7 +70,7 @@ Ranked by stars. GitHub reports **40,872** total repositories matching `language
 | 64 | [alhassy/PrologCheatSheet](https://github.com/alhassy/PrologCheatSheet) | 78 | 4 | 0 | — | 2020-09-16 | Basics of relational programming with Prolog —PROgramming in LOGic ^_^ |
 | 65 | [xmonader/prolog-rands](https://github.com/xmonader/prolog-rands) | 78 | 34 | 0 | — | 2018-12-26 | random stuff in prolog |
 | 66 | [spectector/spectector](https://github.com/spectector/spectector) | 76 | 9 | 1 | Apache-2.0 | 2021-07-14 | Automatic detection of speculative information flows |
-| 67 | [LHNCBC/SemRep](https://github.com/LHNCBC/SemRep) | 72 | 15 | 8 | — | 2026-09-03 |  |
+| 67 | [LHNCBC/SemRep](https://github.com/LHNCBC/SemRep) | 73 | 15 | 8 | — | 2026-09-03 |  |
 | 68 | [rachelwiles/GoT-Check](https://github.com/rachelwiles/GoT-Check) | 71 | 13 | 0 | — | 2019-04-15 | :crossed_swords: Game of Thrones character database and family trees in Prolog |
 | 69 | [YanaRGeorgieva/Logic-programming](https://github.com/YanaRGeorgieva/Logic-programming) | 65 | 4 | 1 | — | 2023-07-29 |  |
 | 70 | [CarlosGS/Open-Radiation-Detector](https://github.com/CarlosGS/Open-Radiation-Detector) | 65 | 8 | 0 | — | 2023-12-31 | Portable radiation detector based on an ionization chamber |
