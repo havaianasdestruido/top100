@@ -1,11 +1,11 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **4,978** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,982** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [ben-nour/SQL-tips-and-tricks](https://github.com/ben-nour/SQL-tips-and-tricks) | 2,312 | 109 | 2 | MIT | 2025-11-23 | SQL tips and tricks |
-| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,355 | 433 | 1 | MIT | 2026-12-01 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
+| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,356 | 433 | 1 | MIT | 2026-12-01 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
 | 3 | [Thomas-George-T/HackerRank-SQL-Challenges-Solutions](https://github.com/Thomas-George-T/HackerRank-SQL-Challenges-Solutions) | 818 | 239 | 6 | MIT | 2024-04-30 | The solutions of all SQL hackerrank challenges using MySQL environment |
 | 4 | [basedosdados/sdk](https://github.com/basedosdados/sdk) | 435 | 90 | 34 | MIT | 2026-07-24 | ⚙️ Código de manutenção do datalake (metadados e pacotes de acesso) \| 📖 Docs: https://basedosdados.org/docs/home |
 | 5 | [brunocampos01/banco-de-dados](https://github.com/brunocampos01/banco-de-dados) | 425 | 62 | 0 | MIT | 2024-09-07 | Aulas, exercícios e resumos sobre banco de dados |
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **4,978** total repositories matching `language:
 | 8 | [ClickHouse/NoiSQL](https://github.com/ClickHouse/NoiSQL) | 294 | 4 | 1 | Apache-2.0 | 2024-01-01 | NoiSQL — Generating Music With SQL Queries |
 | 9 | [faizanxmulla/sql-portfolio](https://github.com/faizanxmulla/sql-portfolio) | 291 | 54 | 1 | MIT | 2025-04-28 | Repository of SQL projects, case studies, platform solutions, and learning resources to enhance SQL skills through pr... |
 | 10 | [dhaval1406/SQL](https://github.com/dhaval1406/SQL) | 230 | 82 | 3 | — | 2024-07-07 | sql related stuff, interview questions, mySQL complex queries |
-| 11 | [Snowflake-Labs/dbt_constraints](https://github.com/Snowflake-Labs/dbt_constraints) | 180 | 44 | 1 | Apache-2.0 | 2026-10-21 | This package generates database constraints based on the tests in a dbt project |
+| 11 | [Snowflake-Labs/dbt_constraints](https://github.com/Snowflake-Labs/dbt_constraints) | 181 | 45 | 2 | Apache-2.0 | 2026-10-21 | This package generates database constraints based on the tests in a dbt project |
 | 12 | [tnightengale/dbt-meta-testing](https://github.com/tnightengale/dbt-meta-testing) | 133 | 20 | 10 | GPL-3.0 | 2026-04-16 | A dbt SQL package for ensuring documentation and test coverage, with granular control. |
 | 13 | [leehach/census-postgres](https://github.com/leehach/census-postgres) | 122 | 70 | 0 | — | 2014-05-22 | PostgreSQL schema and import scripts for recent US Census data |
 | 14 | [SparkhoundSQL/sql-server-toolbox](https://github.com/SparkhoundSQL/sql-server-toolbox) | 118 | 47 | 0 | — | 2021-02-10 | SQL Server Toolbox by the Sparkhound SQL Team |
@@ -39,8 +39,8 @@ Ranked by stars. GitHub reports **4,978** total repositories matching `language:
 | 33 | [fab-geocommuns/RNB](https://github.com/fab-geocommuns/RNB) | 29 | 6 | 7 | Apache-2.0 | 2026-06-03 | Construire le Référentiel National des Bâtiments (RNB) en France |
 | 34 | [shivamgarg444/Cyclistic-Case-Study](https://github.com/shivamgarg444/Cyclistic-Case-Study) | 24 | 3 | 0 | — | 2021-06-10 | Case study under capstone project of Google Data Analytics Certificate |
 | 35 | [nataliapaulino/byte-by-byte](https://github.com/nataliapaulino/byte-by-byte) | 22 | 1 | 0 | — | 2025-06-09 | SQL, C#, and programming exercises for learning and practice. |
-| 36 | [Alexsandro-01/mysql](https://github.com/Alexsandro-01/mysql) | 20 | 2 | 0 | — | 2022-09-03 |  |
-| 37 | [ndleah/northwind](https://github.com/ndleah/northwind) | 20 | 5 | 0 | — | 2021-11-12 | 💼 SQL, company data analysis |
+| 36 | [ndleah/northwind](https://github.com/ndleah/northwind) | 21 | 5 | 0 | — | 2021-11-12 | 💼 SQL, company data analysis |
+| 37 | [Alexsandro-01/mysql](https://github.com/Alexsandro-01/mysql) | 20 | 2 | 0 | — | 2022-09-03 |  |
 | 38 | [ndleah/people-data-analysis](https://github.com/ndleah/people-data-analysis) | 19 | 9 | 0 | — | 2021-09-14 | 👥 Employee analysis #DWD |
 | 39 | [FL-Marine/8-Week-SQL-Challenge](https://github.com/FL-Marine/8-Week-SQL-Challenge) | 19 | 7 | 0 | — | 2022-08-04 | Case Study's from Danny Ma's Serious SQL Course |
 | 40 | [Oyebamiji-Micheal/100-Days-of-SQL-Beginner-to-Advance](https://github.com/Oyebamiji-Micheal/100-Days-of-SQL-Beginner-to-Advance) | 19 | 8 | 0 | — | 2023-01-13 | MySQL and Oracle in 100 days |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **4,978** total repositories matching `language:
 | 63 | [grahamwetzler/advent-of-code-dbt-2022](https://github.com/grahamwetzler/advent-of-code-dbt-2022) | 13 | 0 | 0 | — | 2023-02-05 | Advent of Code solutions using dbt, duckdb, dbt-duckdb |
 | 64 | [fhoffa/AdventOfCodeSQL](https://github.com/fhoffa/AdventOfCodeSQL) | 12 | 4 | 0 | Apache-2.0 | 2020-12-16 | advent of code with SQL |
 | 65 | [piotrsobecki/jSQLtuner](https://github.com/piotrsobecki/jSQLtuner) | 12 | 4 | 2 | — | 2014-05-28 | SQL tuner for  improving Java applications ORM performance using NoSQL technologies. |
-| 66 | [tacohirosystems/remotehiro](https://github.com/tacohirosystems/remotehiro) | 12 | 0 | 1 | EUPL-1.2 | 2026-10-17 | find work, anywhere |
+| 66 | [remotehiro/remotehiro](https://github.com/remotehiro/remotehiro) | 12 | 0 | 1 | EUPL-1.2 | 2026-10-17 | find work, anywhere |
 | 67 | [Emon-ProCoder7/sql-Command-Repository](https://github.com/Emon-ProCoder7/sql-Command-Repository) | 11 | 1 | 0 | — | 2021-05-24 | Some of my sql projects with sqlite. |
 | 68 | [vipul-shinde/marketing-analytics-cs](https://github.com/vipul-shinde/marketing-analytics-cs) | 11 | 9 | 0 | MIT | 2021-09-25 | DVD Rental Co Marketing Analytics Case Study - Serious SQL ✨ |
 | 69 | [simandebvu/SQL-Zoo](https://github.com/simandebvu/SQL-Zoo) | 11 | 0 | 0 | MIT | 2020-07-08 | My Solution Set for the SQL Zoo Challenges and quizzes. Written in SQL. |

@@ -45,7 +45,7 @@ Ranked by stars. GitHub reports **3,466** total repositories matching `language:
 | 39 | [Integralist/ProVim](https://github.com/Integralist/ProVim) | 130 | 64 | 3 | — | 2016-08-02 | Repository to hold dotfiles and scripts specific to ProVim |
 | 40 | [2072/PHP-Indenting-for-VIm](https://github.com/2072/PHP-Indenting-for-VIm) | 130 | 29 | 3 | — | 2026-02-27 | The official VIm indent script for PHP |
 | 41 | [ahw/vim-hooks](https://github.com/ahw/vim-hooks) | 130 | 1 | 17 | MIT | 2021-05-30 | Easily hook shell scripts into Vim autocmd events. |
-| 42 | [anzhihe/Efficient-office](https://github.com/anzhihe/Efficient-office) | 128 | 25 | 0 | — | 2025-03-05 | Alfred-Workflows，Vim，Script，Mac |
+| 42 | [anzhihe/Efficient-office](https://github.com/anzhihe/Efficient-office) | 127 | 25 | 0 | — | 2025-03-05 | Alfred-Workflows，Vim，Script，Mac |
 | 43 | [dbakker/vim-projectroot](https://github.com/dbakker/vim-projectroot) | 121 | 13 | 2 | — | 2024-11-05 | Find out which project a file belongs to, easy to use in scripts/mappings |
 | 44 | [Shougo/neco-vim](https://github.com/Shougo/neco-vim) | 109 | 7 | 0 | MIT | 2025-03-06 | The Vim Script completion source for neocomplete/deoplete/ddc |
 | 45 | [mattn/vim-brain](https://github.com/mattn/vim-brain) | 99 | 1 | 0 | — | 2018-12-24 | Neural Networks written in Vim script |
