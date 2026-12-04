@@ -5,8 +5,8 @@ Ranked by stars. GitHub reports **3,466** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [mileszs/ack.vim](https://github.com/mileszs/ack.vim) | 3,072 | 385 | 85 | NOASSERTION | 2024-03-12 | Vim plugin for the Perl module / CLI script 'ack' |
-| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,653 | 161 | 30 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
-| 3 | [msanders/snipmate.vim](https://github.com/msanders/snipmate.vim) | 2,007 | 722 | 40 | — | 2020-08-20 | snipMate.vim aims to be a concise vim script that implements some of TextMate's snippets features in Vim. |
+| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,653 | 160 | 30 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
+| 3 | [msanders/snipmate.vim](https://github.com/msanders/snipmate.vim) | 2,007 | 721 | 40 | — | 2020-08-20 | snipMate.vim aims to be a concise vim script that implements some of TextMate's snippets features in Vim. |
 | 4 | [garybernhardt/dotfiles](https://github.com/garybernhardt/dotfiles) | 1,907 | 390 | 0 | — | 2023-05-05 | ~grb. Things in here are often interdependent. A lot of stuff relies on scripts in bin/. |
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,753 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
 | 6 | [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) | 1,423 | 190 | 0 | — | 2026-07-13 | :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim. |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **3,466** total repositories matching `language:
 | 59 | [nachumk/systemverilog.vim](https://github.com/nachumk/systemverilog.vim) | 69 | 22 | 4 | GPL-2.0 | 2023-01-25 | SystemVerilog vim scripts |
 | 60 | [taq/vim-git-branch-info](https://github.com/taq/vim-git-branch-info) | 69 | 11 | 0 | — | 2015-07-31 | A Vim script to return info about the Git branches. |
 | 61 | [vim-scripts/JavaScript-Indent](https://github.com/vim-scripts/JavaScript-Indent) | 68 | 23 | 1 | — | 2017-08-12 | Javascript indenter (HTML indent is included) |
-| 62 | [dmitmel/dotfiles](https://github.com/dmitmel/dotfiles) | 67 | 6 | 0 | CC0-1.0 | 2026-11-28 | My dotfiles (configurations and settings) for shells, text editors and other terminal programs, plus a collection of ... |
+| 62 | [dmitmel/dotfiles](https://github.com/dmitmel/dotfiles) | 67 | 6 | 0 | CC0-1.0 | 2026-12-03 | My dotfiles (configurations and settings) for shells, text editors and other terminal programs, plus a collection of ... |
 | 63 | [ghewgill/vim-scmdiff](https://github.com/ghewgill/vim-scmdiff) | 65 | 12 | 5 | — | 2016-03-23 | Vim script to highlight lines changed from a base version in SCM |
 | 64 | [cocopon/pgmnt.vim](https://github.com/cocopon/pgmnt.vim) | 64 | 7 | 0 | MIT | 2020-12-25 | :art: Template engine for Vim color schemes, in pure Vim script |
 | 65 | [jayflo/vim-skip](https://github.com/jayflo/vim-skip) | 56 | 3 | 1 | — | 2014-03-17 | simple movement script for vim |
