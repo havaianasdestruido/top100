@@ -1,13 +1,13 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,932** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,944** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,501 | 159 | 9 | Apache-2.0 | 2026-12-04 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
-| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 100 | 20 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,502 | 159 | 6 | Apache-2.0 | 2026-12-04 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 21 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,009 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,011 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,029 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 593 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
@@ -27,11 +27,11 @@ Ranked by stars. GitHub reports **40,932** total repositories matching `language
 | 21 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
 | 22 | [Attempto/APE](https://github.com/Attempto/APE) | 232 | 34 | 16 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
 | 23 | [triska/clpz](https://github.com/triska/clpz) | 215 | 15 | 29 | — | 2024-02-05 | Constraint Logic Programming over Integers |
-| 24 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 214 | 43 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
+| 24 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 215 | 43 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
 | 25 | [metagol/metagol](https://github.com/metagol/metagol) | 212 | 28 | 3 | BSD-3-Clause | 2021-09-13 | Metagol - an inductive logic programming system |
-| 26 | [dtonhofer/prolog_notes](https://github.com/dtonhofer/prolog_notes) | 209 | 26 | 3 | NOASSERTION | 2026-01-29 | Some notes taken while working on Prolog |
+| 26 | [dtonhofer/prolog_notes](https://github.com/dtonhofer/prolog_notes) | 210 | 26 | 3 | NOASSERTION | 2026-01-29 | Some notes taken while working on Prolog |
 | 27 | [Emeryth/iPad3_lcd](https://github.com/Emeryth/iPad3_lcd) | 201 | 50 | 1 | NOASSERTION | 2013-06-01 | A PCB for attaching an iPad retina LCD to a DisplayPort source |
-| 28 | [triska/clpfd](https://github.com/triska/clpfd) | 195 | 13 | 2 | — | 2020-01-07 | Constraint Logic Programming over Finite Domains |
+| 28 | [triska/clpfd](https://github.com/triska/clpfd) | 196 | 13 | 2 | — | 2020-01-07 | Constraint Logic Programming over Finite Domains |
 | 29 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 30 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
 | 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 180 | 20 | 25 | MIT | 2026-09-07 | Euler Yet another proof Engine |

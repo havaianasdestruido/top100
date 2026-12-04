@@ -1,14 +1,14 @@
 # Top 100 Solidity repositories on GitHub
 
-Ranked by stars. GitHub reports **302,674** total repositories matching `language:Solidity`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **302,687** total repositories matching `language:Solidity`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,375 | 12,425 | 345 | MIT | 2026-12-03 | OpenZeppelin Contracts is a library for secure smart contract development. |
-| 2 | [AmazingAng/WTF-Solidity](https://github.com/AmazingAng/WTF-Solidity) | 14,077 | 2,432 | 27 | NOASSERTION | 2026-11-25 | WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy |
+| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,376 | 12,424 | 345 | MIT | 2026-12-03 | OpenZeppelin Contracts is a library for secure smart contract development. |
+| 2 | [AmazingAng/WTF-Solidity](https://github.com/AmazingAng/WTF-Solidity) | 14,076 | 2,432 | 27 | NOASSERTION | 2026-11-25 | WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy |
 | 3 | [QuipNetwork/ethereum-sdk](https://github.com/QuipNetwork/ethereum-sdk) | 11,320 | 74 | 4 | AGPL-3.0 | 2026-11-19 |  |
 | 4 | [QuipNetwork/hashsigs-solidity](https://github.com/QuipNetwork/hashsigs-solidity) | 11,195 | 34 | 1 | AGPL-3.0 | 2026-11-19 | Solidity contracts implementing hash based post quantum signatures |
-| 5 | [SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | 6,855 | 1,493 | 5 | Apache-2.0 | 2026-12-03 | Reproduce DeFi hacked incidents using Foundry. |
+| 5 | [SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | 6,856 | 1,493 | 5 | Apache-2.0 | 2026-12-03 | Reproduce DeFi hacked incidents using Foundry. |
 | 6 | [Dapp-Learning-DAO/Dapp-Learning](https://github.com/Dapp-Learning-DAO/Dapp-Learning) | 5,825 | 1,457 | 30 | MIT | 2026-03-30 | Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organiz... |
 | 7 | [transmissions11/solmate](https://github.com/transmissions11/solmate) | 4,292 | 704 | 130 | NOASSERTION | 2025-07-21 | Modern, opinionated, and gas optimized building blocks for smart contract development. |
 | 8 | [Vectorized/solady](https://github.com/Vectorized/solady) | 3,400 | 503 | 50 | MIT | 2026-12-03 | Optimized Solidity snippets. |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **302,674** total repositories matching `languag
 | 12 | [Uniswap/v4-core](https://github.com/Uniswap/v4-core) | 2,560 | 1,347 | 79 | — | 2026-10-23 | 🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4 |
 | 13 | [crytic/building-secure-contracts](https://github.com/crytic/building-secure-contracts) | 2,488 | 395 | 61 | AGPL-3.0 | 2026-10-22 | Guidelines and training material to write secure smart contracts |
 | 14 | [OpenZeppelin/ethernaut](https://github.com/OpenZeppelin/ethernaut) | 2,349 | 788 | 76 | AGPL-3.0 | 2026-12-02 | Web3/Solidity based wargame |
-| 15 | [ProjectOpenSea/seaport](https://github.com/ProjectOpenSea/seaport) | 2,266 | 663 | 2 | MIT | 2026-11-23 | Seaport is a marketplace protocol for safely and efficiently buying and selling NFTs. |
+| 15 | [ProjectOpenSea/seaport](https://github.com/ProjectOpenSea/seaport) | 2,267 | 663 | 2 | MIT | 2026-11-23 | Seaport is a marketplace protocol for safely and efficiently buying and selling NFTs. |
 | 16 | [crytic/not-so-smart-contracts](https://github.com/crytic/not-so-smart-contracts) | 2,224 | 362 | 10 | Apache-2.0 | 2023-02-24 | Examples of Solidity security issues |
 | 17 | [libevm/subway](https://github.com/libevm/subway) | 2,206 | 521 | 6 | MIT | 2023-08-02 | A practical example on how to perform sandwich attacks on Ethereum |
 | 18 | [willitscale/learning-solidity](https://github.com/willitscale/learning-solidity) | 2,058 | 598 | 13 | — | 2023-10-15 | The companion to the Youtube tutorials |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **302,674** total repositories matching `languag
 | 27 | [dragonfly-xyz/useful-solidity-patterns](https://github.com/dragonfly-xyz/useful-solidity-patterns) | 1,595 | 177 | 2 | MIT | 2025-04-10 |  |
 | 28 | [Ridera-Rwa/Ridera-core](https://github.com/Ridera-Rwa/Ridera-core) | 1,591 | 18 | 2 | MIT | 2025-12-15 | Core protocol repository for Ridera — Mobility RWA on Base.  Includes docs, architecture, smart contracts, and protoc... |
 | 29 | [dukedaily/solidity-expert](https://github.com/dukedaily/solidity-expert) | 1,473 | 274 | 1 | — | 2026-04-21 | 4年打磨-2022年海外一线大厂-以太坊开发教程（a solidity tutorial makes you a dapp expert）WIP |
-| 30 | [smartcontractkit/Web3_tutorial_Chinese](https://github.com/smartcontractkit/Web3_tutorial_Chinese) | 1,448 | 383 | 26 | NOASSERTION | 2026-09-30 | This repo is the sample code that goes with the video tutorials. It’s no longer maintained. 这个仓库（repo）是视频教程的配套代码，目前已经... |
+| 30 | [smartcontractkit/Web3_tutorial_Chinese](https://github.com/smartcontractkit/Web3_tutorial_Chinese) | 1,449 | 383 | 26 | NOASSERTION | 2026-09-30 | This repo is the sample code that goes with the video tutorials. It’s no longer maintained. 这个仓库（repo）是视频教程的配套代码，目前已经... |
 | 31 | [Uniswap/v2-periphery](https://github.com/Uniswap/v2-periphery) | 1,269 | 1,757 | 51 | GPL-3.0 | 2026-10-07 | 🎚 Peripheral smart contracts for interacting with Uniswap V2 |
 | 32 | [ExtropyIO/defi-bot](https://github.com/ExtropyIO/defi-bot) | 1,225 | 441 | 15 | — | 2022-03-22 | Tutorial for building DeFi arbitrage bots |
 | 33 | [0xisk/awesome-solidity-gas-optimization](https://github.com/0xisk/awesome-solidity-gas-optimization) | 1,188 | 102 | 0 | Apache-2.0 | 2023-05-12 | Best resources for Solidity gas optimizations ⛽ |
@@ -60,8 +60,8 @@ Ranked by stars. GitHub reports **302,674** total repositories matching `languag
 | 54 | [PatrickAlphaC/nft-mix](https://github.com/PatrickAlphaC/nft-mix) | 806 | 395 | 14 | MIT | 2024-04-24 |  |
 | 55 | [provable-things/ethereum-api](https://github.com/provable-things/ethereum-api) | 795 | 428 | 18 | MIT | 2024-06-08 | Provable API for Ethereum smart contracts |
 | 56 | [bnb-chain/bsc-genesis-contract](https://github.com/bnb-chain/bsc-genesis-contract) | 781 | 826 | 16 | NOASSERTION | 2026-09-11 | The genesis contracts of BNB Smart Chain. |
-| 57 | [ethereum/ERCs](https://github.com/ethereum/ERCs) | 780 | 1,121 | 327 | CC0-1.0 | 2026-12-03 | The Ethereum Request for Comment repository |
-| 58 | [OpenZeppelin/damn-vulnerable-defi](https://github.com/OpenZeppelin/damn-vulnerable-defi) | 761 | 1,486 | 5 | MIT | 2024-07-25 |  |
+| 57 | [ethereum/ERCs](https://github.com/ethereum/ERCs) | 780 | 1,122 | 328 | CC0-1.0 | 2026-12-04 | The Ethereum Request for Comment repository |
+| 58 | [OpenZeppelin/damn-vulnerable-defi](https://github.com/OpenZeppelin/damn-vulnerable-defi) | 761 | 1,487 | 5 | MIT | 2024-07-25 |  |
 | 59 | [runtimeverification/verified-smart-contracts](https://github.com/runtimeverification/verified-smart-contracts) | 751 | 143 | 11 | NOASSERTION | 2022-08-28 | Smart contracts which are formally verified |
 | 60 | [coinbase/build-onchain-apps](https://github.com/coinbase/build-onchain-apps) | 748 | 149 | 37 | MIT | 2025-02-05 | Accelerate your onchain creativity with the Build Onchain Apps Template. ⛵️ |
 | 61 | [ethereum-optimism/optimism-tutorial](https://github.com/ethereum-optimism/optimism-tutorial) | 745 | 390 | 0 | — | 2023-12-12 | Build your first app on Optimism! |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **302,674** total repositories matching `languag
 | 67 | [Giveth/minime](https://github.com/Giveth/minime) | 675 | 286 | 37 | GPL-3.0 | 2024-06-05 | Minimi Token. ERC20 compatible clonable token |
 | 68 | [WTFAcademy/WTF-Dapp](https://github.com/WTFAcademy/WTF-Dapp) | 665 | 132 | 7 | MIT | 2026-11-24 | ⭐ Minimal tutorials to build Dapps \| DEX Development Tutorial \| Uniswap 代码解析 \| 去中心化交易所实战全栈教程 WTFSwap \| DApp 智能合约和... |
 | 69 | [Cyfrin/sc-exploits-minimized](https://github.com/Cyfrin/sc-exploits-minimized) | 661 | 172 | 0 | — | 2026-06-22 | A repo to showcase web3 hacks |
-| 70 | [0xacme/ERC404](https://github.com/0xacme/ERC404) | 657 | 200 | 13 | — | 2024-02-19 |  |
+| 70 | [0xacme/ERC404](https://github.com/0xacme/ERC404) | 659 | 200 | 13 | — | 2024-02-19 |  |
 | 71 | [safemoonprotocol/Safemoon.sol](https://github.com/safemoonprotocol/Safemoon.sol) | 655 | 848 | 100 | — | 2022-05-27 | safemoon contract |
 | 72 | [Cyfrin/foundry-devops](https://github.com/Cyfrin/foundry-devops) | 654 | 84 | 1 | MIT | 2025-06-13 |  |
 | 73 | [PaulRBerg/foundry-template](https://github.com/PaulRBerg/foundry-template) | 641 | 134 | 5 | MIT | 2026-10-30 | Foundry-based template for developing Solidity smart contracts |
@@ -81,25 +81,25 @@ Ranked by stars. GitHub reports **302,674** total repositories matching `languag
 | 75 | [CodeforDAO/contracts](https://github.com/CodeforDAO/contracts) | 627 | 92 | 2 | — | 2022-08-01 | Solidity smart contracts of CodeforDAO |
 | 76 | [yam-finance/yam-protocol](https://github.com/yam-finance/yam-protocol) | 620 | 239 | 19 | — | 2022-08-28 | A stablizing reserve currency protocol |
 | 77 | [1inch/1inchProtocol](https://github.com/1inch/1inchProtocol) | 617 | 311 | 57 | MIT | 2024-10-21 | 1inch Protocol – fully on-chain DeFi aggregation protocol |
-| 78 | [pcaversaccio/snekmate](https://github.com/pcaversaccio/snekmate) | 607 | 83 | 14 | AGPL-3.0 | 2026-12-01 | State-of-the-art, highly opinionated, hyper-optimised, and secure 🐍Vyper smart contract building blocks. |
+| 78 | [pcaversaccio/snekmate](https://github.com/pcaversaccio/snekmate) | 607 | 83 | 14 | AGPL-3.0 | 2026-12-04 | State-of-the-art, highly opinionated, hyper-optimised, and secure 🐍Vyper smart contract building blocks. |
 | 79 | [andrecronje/rarity](https://github.com/andrecronje/rarity) | 598 | 123 | 48 | NOASSERTION | 2022-05-19 | d20srd reference implementation codified in solidity |
 | 80 | [argentlabs/argent-contracts](https://github.com/argentlabs/argent-contracts) | 598 | 218 | 20 | GPL-3.0 | 2024-07-29 | Smart Contracts for Argent Wallet |
 | 81 | [aave/flashloan-box](https://github.com/aave/flashloan-box) | 589 | 231 | 25 | AGPL-3.0 | 2023-01-24 | A box containing all you need to get started with developing  Aave v1 flash loans |
 | 82 | [solidquant/mev-templates](https://github.com/solidquant/mev-templates) | 587 | 168 | 3 | — | 2023-11-08 | MEV bot templates written in Python/Javascript/Rust. All implementing DEX flashloan arbitrage |
 | 83 | [HashLips/solidity_smart_contracts](https://github.com/HashLips/solidity_smart_contracts) | 583 | 470 | 37 | MIT | 2022-02-05 | A list of smart contracts coded in solidity |
 | 84 | [ethereum-optimism/cannon](https://github.com/ethereum-optimism/cannon) | 582 | 135 | 5 | MIT | 2023-08-03 | On chain interactive fault prover for Ethereum |
-| 85 | [pcaversaccio/createx](https://github.com/pcaversaccio/createx) | 580 | 85 | 0 | AGPL-3.0 | 2026-12-03 | Factory smart contract to make easier and safer usage of the `CREATE` and `CREATE2` EVM opcodes as well as of `CREATE... |
+| 85 | [pcaversaccio/createx](https://github.com/pcaversaccio/createx) | 580 | 85 | 0 | AGPL-3.0 | 2026-12-04 | Factory smart contract to make easier and safer usage of the `CREATE` and `CREATE2` EVM opcodes as well as of `CREATE... |
 | 86 | [Anish-Agnihotri/flashside](https://github.com/Anish-Agnihotri/flashside) | 576 | 107 | 0 | Unlicense | 2022-05-01 | Long-tail MEV contracts to claim Otherside land NFTs |
 | 87 | [ethereum/solidity-examples](https://github.com/ethereum/solidity-examples) | 575 | 159 | 21 | MIT | 2023-01-03 | Loose collection of Solidity example code |
 | 88 | [GNSPS/solidity-bytes-utils](https://github.com/GNSPS/solidity-bytes-utils) | 561 | 113 | 17 | Unlicense | 2025-05-22 | Utility Solidity library composed of basic operations for tightly packed bytes arrays |
-| 89 | [enzymefinance/protocol](https://github.com/enzymefinance/protocol) | 560 | 237 | 6 | NOASSERTION | 2026-09-25 | Enzyme Protocol Implementation |
-| 90 | [Vectorized/dn404](https://github.com/Vectorized/dn404) | 559 | 158 | 18 | MIT | 2025-02-19 | Implementation of a co-joined ERC20 and ERC721 pair. |
+| 89 | [Vectorized/dn404](https://github.com/Vectorized/dn404) | 560 | 158 | 18 | MIT | 2025-02-19 | Implementation of a co-joined ERC20 and ERC721 pair. |
+| 90 | [enzymefinance/protocol](https://github.com/enzymefinance/protocol) | 560 | 237 | 6 | NOASSERTION | 2026-09-25 | Enzyme Protocol Implementation |
 | 91 | [stakewithus/defi-by-example](https://github.com/stakewithus/defi-by-example) | 553 | 217 | 9 | — | 2024-03-17 |  |
 | 92 | [mevcheb/optimal-sandwich](https://github.com/mevcheb/optimal-sandwich) | 550 | 128 | 1 | — | 2022-01-15 | we do a little bit of mathematics to make a little bit of money |
 | 93 | [pedrobergamini/flashloaner-contract](https://github.com/pedrobergamini/flashloaner-contract) | 548 | 298 | 5 | — | 2025-12-04 | This repo introduces a simple example of how to arbitrage trade on-chain using flash loans. |
 | 94 | [paradigmxyz/paradigm-ctf-2021](https://github.com/paradigmxyz/paradigm-ctf-2021) | 544 | 92 | 1 | — | 2022-08-17 | Official repository for Paradigm CTF 2021 |
 | 95 | [base/contract-deployments](https://github.com/base/contract-deployments) | 537 | 428 | 10 | MIT | 2026-12-04 |  |
-| 96 | [matter-labs/era-contracts](https://github.com/matter-labs/era-contracts) | 537 | 430 | 53 | MIT | 2026-12-04 | Smart Contract Submodule For zkSync Era |
+| 96 | [matter-labs/era-contracts](https://github.com/matter-labs/era-contracts) | 537 | 430 | 54 | MIT | 2026-12-04 | Smart Contract Submodule For zkSync Era |
 | 97 | [FraxFinance/frax-solidity](https://github.com/FraxFinance/frax-solidity) | 535 | 206 | 13 | MIT | 2026-11-02 | Solidity implementation of the Frax Protocol |
 | 98 | [genyleap/geny-token](https://github.com/genyleap/geny-token) | 534 | 44 | 0 | — | 2025-12-13 | A Token for Empowering Creators, Fueling Boundless Innovation. |
 | 99 | [FhenixProtocol/fhenix-contracts](https://github.com/FhenixProtocol/fhenix-contracts) | 531 | 75 | 37 | MIT | 2025-01-14 | Solidity Contracts that allow developers to use FHE on Fhenix |
