@@ -35,18 +35,18 @@ Refreshed hourly; these numbers are generated from the live dataset on every bui
 <!-- LEADERS:START -->
 | # | Repository | Language | Stars |
 | --- | --- | --- | --- |
-| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python | 502,946 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 489,306 |
-| 3 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 459,918 |
-| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Python | 403,204 |
-| 5 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 395,640 |
-| 6 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Python | 379,312 |
-| 7 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | TypeScript | 373,315 |
-| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 339,251 |
-| 9 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 337,959 |
-| 10 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 332,690 |
+| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python | 502,981 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 489,566 |
+| 3 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 459,929 |
+| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Python | 403,219 |
+| 5 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 395,646 |
+| 6 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Python | 379,341 |
+| 7 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | TypeScript | 373,322 |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 339,507 |
+| 9 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 338,003 |
+| 10 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 332,828 |
 
-Refreshed 4 December 2026, 16:53 UTC — these ten are the most-starred repositories across every language Top100 tracks.
+Refreshed 4 December 2026, 23:48 UTC — these ten are the most-starred repositories across every language Top100 tracks.
 <!-- LEADERS:END -->
 
 See the [statistics table](https://havaianasdestruido.github.io/top100/#statistics) for

@@ -1,6 +1,6 @@
 # Top 100 Scheme repositories on GitHub
 
-Ranked by stars. GitHub reports **22,212** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,221** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Ranked by stars. GitHub reports **22,212** total repositories matching `language
 | 3 | [JeffBezanson/femtolisp](https://github.com/JeffBezanson/femtolisp) | 1,726 | 123 | 21 | BSD-3-Clause | 2020-02-26 | a lightweight, robust, scheme-like lisp implementation |
 | 4 | [addy-dclxvi/i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack) | 1,663 | 167 | 12 | — | 2026-11-23 | A simple guide (and example of configuration) about how to install i3 & its and essentials packages, then make them l... |
 | 5 | [gambit/gambit](https://github.com/gambit/gambit) | 1,445 | 206 | 294 | — | 2026-11-26 | Gambit is an efficient implementation of the Scheme programming language. |
-| 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,426 | 92 | 73 | NOASSERTION | 2026-11-28 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
+| 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,426 | 92 | 73 | NOASSERTION | 2026-12-04 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
 | 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,414 | 167 | 101 | NOASSERTION | 2026-11-30 | Official chibi-scheme repository |
 | 8 | [google/schism](https://github.com/google/schism) | 1,276 | 66 | 24 | Apache-2.0 | 2021-08-30 | A self-hosting Scheme to WebAssembly compiler |
 | 9 | [mighty-gerbils/gerbil](https://github.com/mighty-gerbils/gerbil) | 1,267 | 120 | 170 | LGPL-2.1 | 2026-07-22 | Gerbil Scheme public release mirror; development happens at https://gerbil.cons.io |
@@ -32,8 +32,8 @@ Ranked by stars. GitHub reports **22,212** total repositories matching `language
 | 26 | [ChrisTitusTech/Debian-titus](https://github.com/ChrisTitusTech/Debian-titus) | 471 | 151 | 27 | GPL-3.0 | 2024-04-21 | Debian customizations from Chris Titus Tech |
 | 27 | [bintracker/bintracker](https://github.com/bintracker/bintracker) | 445 | 10 | 4 | MIT | 2025-05-25 | A hackable Chiptune Audio Workstation. https://bintracker.org |
 | 28 | [the-little-prover/j-bob](https://github.com/the-little-prover/j-bob) | 437 | 69 | 5 | BSD-2-Clause | 2024-02-08 |  |
-| 29 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 436 | 19 | 6 | Apache-2.0 | 2026-11-25 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
-| 30 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 436 | 34 | 22 | EPL-2.0 | 2026-12-04 | A Clojure compiler implemented on top of Chez Scheme |
+| 29 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 437 | 34 | 26 | EPL-2.0 | 2026-12-04 | A Clojure compiler implemented on top of Chez Scheme |
+| 30 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 436 | 19 | 6 | Apache-2.0 | 2026-11-25 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
 | 31 | [scheme/scsh](https://github.com/scheme/scsh) | 431 | 47 | 17 | NOASSERTION | 2024-03-10 | A Unix shell embedded in scheme |
 | 32 | [picrin-scheme/picrin](https://github.com/picrin-scheme/picrin) | 422 | 36 | 0 | MIT | 2024-03-26 | lightweight scheme interpreter |
 | 33 | [theGuildHall/pwnbox](https://github.com/theGuildHall/pwnbox) | 422 | 79 | 4 | — | 2022-09-22 | Instructions on how to create your very own Pwnbox, originally created by HTB |
@@ -53,7 +53,7 @@ Ranked by stars. GitHub reports **22,212** total repositories matching `language
 | 47 | [Calysto/calysto_scheme](https://github.com/Calysto/calysto_scheme) | 298 | 27 | 1 | BSD-3-Clause | 2026-07-25 | A Scheme kernel for Jupyter that can use Python libraries |
 | 48 | [SystemCrafters/guix-installer](https://github.com/SystemCrafters/guix-installer) | 291 | 43 | 18 | GPL-3.0 | 2026-03-25 | A GNU Guix installer image with the full Linux kernel! |
 | 49 | [yuriy-chumak/ol](https://github.com/yuriy-chumak/ol) | 285 | 14 | 9 | NOASSERTION | 2026-11-26 | Otus Lisp (Ol) is a purely functional multi-platform Scheme dialect with built-in FFI and infix math. |
-| 50 | [uim/uim](https://github.com/uim/uim) | 285 | 77 | 35 | NOASSERTION | 2026-12-03 | A multilingual input method framework |
+| 50 | [uim/uim](https://github.com/uim/uim) | 285 | 78 | 34 | NOASSERTION | 2026-12-04 | A multilingual input method framework |
 | 51 | [NalaGinrut/artanis](https://github.com/NalaGinrut/artanis) | 269 | 36 | 12 | LGPL-3.0 | 2026-12-04 | Mirror only, please visit https://gitlab.com/NalaGinrut/artanis |
 | 52 | [abcdw/rde](https://github.com/abcdw/rde) | 269 | 18 | 0 | GPL-3.0 | 2026-05-05 | Tools for managing reproducible development environments. Mirror of https://sr.ht/~abcdw/rde/ |
 | 53 | [fluentpython/lispy](https://github.com/fluentpython/lispy) | 265 | 40 | 0 | MIT | 2024-07-06 | Learning with Peter Norvig's lis.py interpreter |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **22,212** total repositories matching `language
 | 56 | [qiao/sicp-solutions](https://github.com/qiao/sicp-solutions) | 247 | 47 | 6 | — | 2020-05-13 | My solutions to Structure and Interpretation of Computer Programs |
 | 57 | [microbit-foundation/microbit-reference-design](https://github.com/microbit-foundation/microbit-reference-design) | 245 | 82 | 10 | — | 2021-03-29 | micro:bit Reference Design |
 | 58 | [lokke-org/lokke](https://github.com/lokke-org/lokke) | 220 | 12 | 8 | NOASSERTION | 2026-11-29 | Lokke: Clojure for Guile |
-| 59 | [larcenists/larceny](https://github.com/larcenists/larceny) | 215 | 35 | 107 | NOASSERTION | 2026-12-04 | Larceny Scheme implementation |
+| 59 | [larcenists/larceny](https://github.com/larcenists/larceny) | 215 | 35 | 108 | NOASSERTION | 2026-12-04 | Larceny Scheme implementation |
 | 60 | [samrushing/irken-compiler](https://github.com/samrushing/irken-compiler) | 212 | 15 | 14 | BSD-2-Clause | 2026-11-25 | Irken is a statically typed variant of Scheme.  Or a lisp-like variant of ML. |
 | 61 | [opencog/learn](https://github.com/opencog/learn) | 205 | 42 | 2 | NOASSERTION | 2026-12-02 | Neuro-symbolic interpretation learning (mostly just language-learning, for now) |
 | 62 | [gwatt/chez-exe](https://github.com/gwatt/chez-exe) | 202 | 46 | 4 | NOASSERTION | 2024-08-09 | Chez Scheme self hosting executable |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **22,212** total repositories matching `language
 | 67 | [felipap/sicp-code](https://github.com/felipap/sicp-code) | 194 | 21 | 0 | MIT | 2019-04-25 | Digitized code from MIT's 1986 SICP video lectures. |
 | 68 | [evilbinary/duck-editor](https://github.com/evilbinary/duck-editor) | 193 | 15 | 0 | GPL-2.0 | 2020-06-07 | 基于scheme开发的鸭子编辑器 |
 | 69 | [dustmop/co2](https://github.com/dustmop/co2) | 184 | 6 | 2 | — | 2020-08-10 | Lispy language for creating NES / Famicom software |
-| 70 | [manuel-serrano/bigloo](https://github.com/manuel-serrano/bigloo) | 177 | 27 | 8 | NOASSERTION | 2026-12-04 | a practical Scheme compiler |
+| 70 | [manuel-serrano/bigloo](https://github.com/manuel-serrano/bigloo) | 178 | 27 | 8 | NOASSERTION | 2026-12-04 | a practical Scheme compiler |
 | 71 | [guenchi/Igropyr](https://github.com/guenchi/Igropyr) | 175 | 21 | 0 | Apache-2.0 | 2026-10-22 | A distributed, fault-tolerant, high-concurrency backend framework with continuation-based web programming and a remot... |
 | 72 | [fgalassi/cs61a-sp11](https://github.com/fgalassi/cs61a-sp11) | 171 | 40 | 1 | — | 2020-06-21 | course cs61a at berkeley, spring 2011 |
 | 73 | [michaelballantyne/faster-minikanren](https://github.com/michaelballantyne/faster-minikanren) | 171 | 43 | 3 | MIT | 2026-07-11 | A fast implementation of miniKanren with disequality and absento, compatible with Racket, Chez, and Guile. |

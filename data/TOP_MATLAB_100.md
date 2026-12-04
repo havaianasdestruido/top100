@@ -1,6 +1,6 @@
 # Top 100 MATLAB repositories on GitHub
 
-Ranked by stars. GitHub reports **512,344** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **512,398** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Ranked by stars. GitHub reports **512,344** total repositories matching `languag
 | 22 | [petercorke/robotics-toolbox-matlab](https://github.com/petercorke/robotics-toolbox-matlab) | 1,593 | 463 | 94 | LGPL-2.1 | 2026-10-01 | Robotics Toolbox for MATLAB |
 | 23 | [ecmadao/Coding-Guide](https://github.com/ecmadao/Coding-Guide) | 1,452 | 180 | 1 | Apache-2.0 | 2022-07-12 | 自己随手记录的东西 |
 | 24 | [brendenlake/omniglot](https://github.com/brendenlake/omniglot) | 1,425 | 351 | 2 | MIT | 2023-02-01 | Omniglot data set for one-shot learning |
-| 25 | [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1,411 | 159 | 7 | NOASSERTION | 2026-12-04 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflow... |
+| 25 | [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1,414 | 160 | 7 | NOASSERTION | 2026-12-04 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflow... |
 | 26 | [SPIRIT-org/SPIRIT](https://github.com/SPIRIT-org/SPIRIT) | 1,391 | 61 | 37 | NOASSERTION | 2026-11-17 | Smartphone based on the Raspberry Pi CM 5. |
 | 27 | [altmany/export_fig](https://github.com/altmany/export_fig) | 1,356 | 365 | 26 | BSD-3-Clause | 2026-10-29 | A MATLAB toolbox for exporting publication quality figures |
 | 28 | [zuster/EconometricsResources](https://github.com/zuster/EconometricsResources) | 1,348 | 194 | 0 | Apache-2.0 | 2025-11-19 | 经济学相关专业资料集 |
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **512,344** total repositories matching `languag
 | 37 | [Borye/machine-learning-coursera-1](https://github.com/Borye/machine-learning-coursera-1) | 1,113 | 884 | 4 | MIT | 2019-07-28 | This repo is specially created for all the work done my me as a part of Coursera's Machine Learning Course. |
 | 38 | [xioTechnologies/Gait-Tracking-With-x-IMU](https://github.com/xioTechnologies/Gait-Tracking-With-x-IMU) | 1,079 | 420 | 23 | — | 2023-10-14 |  |
 | 39 | [denkywu/SAR-Synthetic-Aperture-Radar](https://github.com/denkywu/SAR-Synthetic-Aperture-Radar) | 1,071 | 285 | 0 | — | 2023-11-19 | 合成孔径雷达 相关。研究生期间学习 SAR/InSAR/PolSAR 相关的代码和总结，毕业后已经离开这个领域了。分享出来，仅此纪念。1）SAR: 成像算法，RD，CS，Radarsat-1数据成像处理。2）InSAR: 人造场景原始... |
-| 40 | [LyricYang/MIMO_OFDM](https://github.com/LyricYang/MIMO_OFDM) | 995 | 296 | 1 | — | 2018-05-11 | 《MIMO-OFDM无线通信技术及MATLAB实现》随书源码 |
+| 40 | [LyricYang/MIMO_OFDM](https://github.com/LyricYang/MIMO_OFDM) | 996 | 296 | 1 | — | 2018-05-11 | 《MIMO-OFDM无线通信技术及MATLAB实现》随书源码 |
 | 41 | [fieldtrip/fieldtrip](https://github.com/fieldtrip/fieldtrip) | 995 | 771 | 107 | GPL-3.0 | 2026-12-04 | The MATLAB toolbox for MEG, EEG and iEEG analysis |
 | 42 | [brendenlake/BPL](https://github.com/brendenlake/BPL) | 988 | 303 | 0 | MIT | 2015-12-28 | Bayesian Program Learning model for one-shot learning |
 | 43 | [yuanhao-cui/Must-Reading-on-ISAC](https://github.com/yuanhao-cui/Must-Reading-on-ISAC) | 958 | 178 | 3 | GPL-3.0 | 2026-01-02 | Must Reading Papers, Research Library, Open-Source Code on Integrated Sensing and Communications (aka. Joint Radar an... |
@@ -53,7 +53,7 @@ Ranked by stars. GitHub reports **512,344** total repositories matching `languag
 | 47 | [trekhleb/machine-learning-octave](https://github.com/trekhleb/machine-learning-octave) | 901 | 250 | 0 | MIT | 2025-11-23 | 🤖 MatLab/Octave examples of popular machine learning algorithms with code examples and mathematics being explained |
 | 48 | [andrewssobral/lrslibrary](https://github.com/andrewssobral/lrslibrary) | 888 | 377 | 3 | — | 2025-11-22 | Low-Rank and Sparse Tools for Background Modeling and Subtraction in Videos |
 | 49 | [shahroudy/NTURGB-D](https://github.com/shahroudy/NTURGB-D) | 888 | 178 | 23 | — | 2022-02-18 | Info and sample codes for "NTU RGB+D Action Recognition Dataset" |
-| 50 | [benfulcher/hctsa](https://github.com/benfulcher/hctsa) | 872 | 368 | 3 | NOASSERTION | 2026-12-03 | Highly comparative time-series analysis |
+| 50 | [benfulcher/hctsa](https://github.com/benfulcher/hctsa) | 872 | 368 | 3 | NOASSERTION | 2026-12-04 | Highly comparative time-series analysis |
 | 51 | [jtkim-kaist/VAD](https://github.com/jtkim-kaist/VAD) | 864 | 231 | 32 | — | 2021-06-09 | Voice activity detection (VAD) toolkit including DNN, bDNN, LSTM and ACAM based VAD. We also provide our directly rec... |
 | 52 | [pdollar/toolbox](https://github.com/pdollar/toolbox) | 861 | 493 | 39 | — | 2019-05-06 | Piotr's Image & Video Matlab Toolbox |
 | 53 | [nanahou/Awesome-Speech-Enhancement](https://github.com/nanahou/Awesome-Speech-Enhancement) | 842 | 151 | 5 | MIT | 2020-12-01 | A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s ... |

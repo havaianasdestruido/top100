@@ -1,41 +1,41 @@
 # Top 100 Zig repositories on GitHub
 
-Ranked by stars. GitHub reports **42,299** total repositories matching `language:Zig`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **42,305** total repositories matching `language:Zig`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 64,852 | 4,012 | 279 | MIT | 2026-12-04 | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU accelera... |
-| 2 | [ziglang/zig](https://github.com/ziglang/zig) | 43,560 | 3,110 | 2,675 | MIT | 2025-11-27 | Moved to Codeberg |
-| 3 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 42,885 | 2,171 | 87 | AGPL-3.0 | 2026-12-04 | Lightpanda: the headless browser designed for AI and automation |
-| 4 | [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17,597 | 950 | 115 | Apache-2.0 | 2026-12-04 | The financial transactions database designed for mission critical safety and performance. |
+| 1 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 64,867 | 4,011 | 275 | MIT | 2026-12-04 | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU accelera... |
+| 2 | [ziglang/zig](https://github.com/ziglang/zig) | 43,562 | 3,110 | 2,673 | MIT | 2025-11-27 | Moved to Codeberg |
+| 3 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 42,887 | 2,172 | 97 | AGPL-3.0 | 2026-12-04 | Lightpanda: the headless browser designed for AI and automation |
+| 4 | [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17,602 | 949 | 110 | Apache-2.0 | 2026-12-04 | The financial transactions database designed for mission critical safety and performance. |
 | 5 | [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | 13,136 | 389 | 138 | MIT | 2026-12-04 | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin. |
 | 6 | [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) | 8,249 | 966 | 113 | MIT | 2026-10-08 | Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig |
-| 7 | [vercel-labs/native](https://github.com/vercel-labs/native) | 7,872 | 335 | 247 | Apache-2.0 | 2026-12-04 | Toolkit for building native desktop apps |
-| 8 | [fairyglade/ly](https://github.com/fairyglade/ly) | 7,699 | 364 | 0 | WTFPL | 2026-11-30 | A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly). |
-| 9 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6,330 | 433 | 459 | UPL-1.0 | 2026-12-04 | A fast, friendly, functional language. |
-| 10 | [zigtools/zls](https://github.com/zigtools/zls) | 5,441 | 486 | 162 | MIT | 2026-12-04 | A language server for Zig supporting developers with features like autocomplete and goto definition |
+| 7 | [vercel-labs/native](https://github.com/vercel-labs/native) | 7,872 | 335 | 246 | Apache-2.0 | 2026-12-04 | Toolkit for building native desktop apps |
+| 8 | [fairyglade/ly](https://github.com/fairyglade/ly) | 7,700 | 364 | 0 | WTFPL | 2026-11-30 | A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly). |
+| 9 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6,331 | 433 | 453 | UPL-1.0 | 2026-12-04 | A fast, friendly, functional language. |
+| 10 | [zigtools/zls](https://github.com/zigtools/zls) | 5,446 | 486 | 162 | MIT | 2026-12-04 | A language server for Zig supporting developers with features like autocomplete and goto definition |
 | 11 | [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc) | 4,905 | 125 | 25 | GPL-3.0 | 2025-01-02 | container image to single executable compiler |
 | 12 | [hexops/mach](https://github.com/hexops/mach) | 4,868 | 207 | 165 | NOASSERTION | 2026-05-23 | zig game engine & graphics toolkit - mirror of https://code.hexops.com/hexops/mach |
-| 13 | [zml/zml](https://github.com/zml/zml) | 4,517 | 225 | 67 | Apache-2.0 | 2026-12-04 | Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild |
-| 14 | [riverwm/river](https://github.com/riverwm/river) | 4,366 | 172 | 67 | — | 2026-12-04 | [mirror] A non-monolithic Wayland compositor |
-| 15 | [vercel-labs/fx](https://github.com/vercel-labs/fx) | 4,127 | 487 | 420 | Apache-2.0 | 2026-12-04 | Unix like coding agent |
-| 16 | [PixelGuys/Cubyz](https://github.com/PixelGuys/Cubyz) | 3,779 | 252 | 953 | GPL-3.0 | 2026-12-04 | Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. |
-| 17 | [mitchellh/libxev](https://github.com/mitchellh/libxev) | 3,620 | 272 | 83 | MIT | 2026-10-20 | libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, event... |
-| 18 | [jstrieb/github-stats](https://github.com/jstrieb/github-stats) | 3,569 | 820 | 23 | GPL-3.0 | 2026-12-04 | Better GitHub statistics images for your profile, with stats from private repos too |
-| 19 | [dmtrKovalenko/odiff](https://github.com/dmtrKovalenko/odiff) | 3,312 | 120 | 21 | MIT | 2026-12-02 | A very fast SIMD-first image comparison library (with nodejs API) |
-| 20 | [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 2,949 | 346 | 2 | MIT | 2026-11-25 | x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functio... |
-| 21 | [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) | 2,899 | 168 | 12 | MIT | 2026-12-03 | A CLI tool to switch and manage Codex accounts |
+| 13 | [zml/zml](https://github.com/zml/zml) | 4,518 | 225 | 68 | Apache-2.0 | 2026-12-04 | Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild |
+| 14 | [riverwm/river](https://github.com/riverwm/river) | 4,367 | 172 | 67 | — | 2026-12-04 | [mirror] A non-monolithic Wayland compositor |
+| 15 | [vercel-labs/fx](https://github.com/vercel-labs/fx) | 4,136 | 487 | 429 | Apache-2.0 | 2026-12-04 | Unix like coding agent |
+| 16 | [PixelGuys/Cubyz](https://github.com/PixelGuys/Cubyz) | 3,780 | 252 | 956 | GPL-3.0 | 2026-12-04 | Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. |
+| 17 | [mitchellh/libxev](https://github.com/mitchellh/libxev) | 3,621 | 273 | 83 | MIT | 2026-10-20 | libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, event... |
+| 18 | [jstrieb/github-stats](https://github.com/jstrieb/github-stats) | 3,569 | 821 | 23 | GPL-3.0 | 2026-12-04 | Better GitHub statistics images for your profile, with stats from private repos too |
+| 19 | [dmtrKovalenko/odiff](https://github.com/dmtrKovalenko/odiff) | 3,312 | 120 | 22 | MIT | 2026-12-02 | A very fast SIMD-first image comparison library (with nodejs API) |
+| 20 | [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 2,951 | 347 | 3 | MIT | 2026-11-25 | x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functio... |
+| 21 | [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) | 2,900 | 168 | 12 | MIT | 2026-12-03 | A CLI tool to switch and manage Codex accounts |
 | 22 | [zig-gamedev/zig-gamedev](https://github.com/zig-gamedev/zig-gamedev) | 2,885 | 198 | 37 | MIT | 2026-10-25 | Dev repo for @zig-gamedev libs and sample applications |
 | 23 | [pedropark99/zig-book](https://github.com/pedropark99/zig-book) | 2,744 | 172 | 26 | NOASSERTION | 2026-12-03 | An open, technical and introductory book for the Zig programming language 📚📖 |
-| 24 | [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) | 2,733 | 322 | 84 | NOASSERTION | 2026-12-04 | Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift front... |
+| 24 | [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) | 2,742 | 322 | 71 | NOASSERTION | 2026-12-04 | Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift front... |
 | 25 | [capy-ui/capy](https://github.com/capy-ui/capy) | 2,720 | 104 | 25 | MPL-2.0 | 2025-12-25 | 💻Build one codebase and get native UI on Windows, Linux and Web |
-| 26 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,606 | 556 | 630 | Apache-2.0 | 2026-12-04 | LLM Inference Engine for Metal, CUDA and Vulkan. |
+| 26 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,608 | 558 | 661 | Apache-2.0 | 2026-12-04 | LLM Inference Engine for Metal, CUDA and Vulkan. |
 | 27 | [neurocyte/flow](https://github.com/neurocyte/flow) | 2,571 | 134 | 69 | MIT | 2026-12-03 | Flow Control: a programmer's text editor |
 | 28 | [ZigEmbeddedGroup/microzig](https://github.com/ZigEmbeddedGroup/microzig) | 2,356 | 220 | 90 | Zlib | 2026-12-02 | MicroZig is a toolbox for building embedded applications in Zig. |
-| 29 | [neurosnap/zmx](https://github.com/neurosnap/zmx) | 2,322 | 191 | 19 | MIT | 2026-12-01 | Session attach/detach for the terminal |
-| 30 | [rockorager/libvaxis](https://github.com/rockorager/libvaxis) | 2,058 | 176 | 32 | MIT | 2026-11-12 | a modern tui library written in zig |
-| 31 | [andrewrk/poop](https://github.com/andrewrk/poop) | 2,056 | 96 | 30 | MIT | 2026-05-04 | Performance Optimizer Observation Platform |
-| 32 | [sleep3r/mtproto.zig](https://github.com/sleep3r/mtproto.zig) | 2,013 | 70 | 8 | MIT | 2026-10-01 | Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS |
+| 29 | [neurosnap/zmx](https://github.com/neurosnap/zmx) | 2,323 | 191 | 19 | MIT | 2026-12-01 | Session attach/detach for the terminal |
+| 30 | [rockorager/libvaxis](https://github.com/rockorager/libvaxis) | 2,058 | 177 | 38 | MIT | 2026-11-12 | a modern tui library written in zig |
+| 31 | [andrewrk/poop](https://github.com/andrewrk/poop) | 2,057 | 96 | 30 | MIT | 2026-05-04 | Performance Optimizer Observation Platform |
+| 32 | [sleep3r/mtproto.zig](https://github.com/sleep3r/mtproto.zig) | 2,014 | 70 | 8 | MIT | 2026-10-01 | Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS |
 | 33 | [raylib-zig/raylib-zig](https://github.com/raylib-zig/raylib-zig) | 1,938 | 275 | 18 | MIT | 2026-10-21 | Manually tweaked, auto-generated raylib bindings for zig. https://github.com/raysan5/raylib |
 | 34 | [Vexu/arocc](https://github.com/Vexu/arocc) | 1,871 | 133 | 62 | MIT | 2026-11-12 | A modern fully featured C compiler. |
 | 35 | [letoram/arcan](https://github.com/letoram/arcan) | 1,837 | 94 | 23 | NOASSERTION | 2026-07-29 | The owls are not what they seem. |
@@ -51,13 +51,13 @@ Ranked by stars. GitHub reports **42,299** total repositories matching `language
 | 45 | [kristoff-it/superhtml](https://github.com/kristoff-it/superhtml) | 1,412 | 77 | 27 | MIT | 2026-10-30 | HTML Validator, Formatter, LSP, and Templating Language Library |
 | 46 | [justrach/codedb](https://github.com/justrach/codedb) | 1,412 | 90 | 20 | BSD-3-Clause | 2026-11-30 | Zig code intelligence server and MCP toolset for AI agents. Fast tree, outline, symbol, search, read, edit, deps, sna... |
 | 47 | [zfl9/chinadns-ng](https://github.com/zfl9/chinadns-ng) | 1,387 | 204 | 8 | AGPL-3.0 | 2025-08-09 | chinadns 重构增强版，支持域名分流、ipset/nftset、UDP/TCP/DoT |
-| 48 | [Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM) | 1,309 | 131 | 58 | GPL-3.0 | 2026-12-03 | Pacman alternative for ArchLinux, designed with you in mind. |
+| 48 | [Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM) | 1,310 | 131 | 57 | GPL-3.0 | 2026-12-04 | Pacman alternative for ArchLinux, designed with you in mind. |
 | 49 | [zigcc/zig-cookbook](https://github.com/zigcc/zig-cookbook) | 1,183 | 50 | 1 | MIT | 2026-10-01 | Simple Zig programs that demonstrate good practices to accomplish common programming tasks. |
 | 50 | [justrach/nanobrew](https://github.com/justrach/nanobrew) | 1,169 | 23 | 18 | Apache-2.0 | 2026-12-03 | The fastest macOS package manager. Written in Zig. 3ms warm installs. |
-| 51 | [marler8997/zigup](https://github.com/marler8997/zigup) | 1,126 | 70 | 54 | MIT-0 | 2025-06-14 | Download and manage zig compilers. |
+| 51 | [marler8997/zigup](https://github.com/marler8997/zigup) | 1,125 | 70 | 54 | MIT-0 | 2025-06-14 | Download and manage zig compilers. |
 | 52 | [E-xyza/zigler](https://github.com/E-xyza/zigler) | 1,068 | 71 | 40 | MIT | 2026-10-26 | zig nifs in elixir |
-| 53 | [justrach/nanoui](https://github.com/justrach/nanoui) | 1,063 | 58 | 17 | MIT | 2026-12-02 | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend |
-| 54 | [tonybanters/oxwm](https://github.com/tonybanters/oxwm) | 1,062 | 86 | 75 | GPL-3.0 | 2026-12-02 |  |
+| 53 | [tonybanters/oxwm](https://github.com/tonybanters/oxwm) | 1,062 | 86 | 75 | GPL-3.0 | 2026-12-02 |  |
+| 54 | [justrach/nanoui](https://github.com/justrach/nanoui) | 1,061 | 58 | 17 | MIT | 2026-12-02 | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend |
 | 55 | [justrach/turboAPI](https://github.com/justrach/turboAPI) | 1,016 | 29 | 9 | MIT | 2026-11-30 | FastAPI-compatible Python framework with Zig HTTP core; 7x faster, free-threading native |
 | 56 | [yuku-toolchain/yuku](https://github.com/yuku-toolchain/yuku) | 1,013 | 35 | 2 | MIT | 2026-12-02 | A correct, efficient compiler toolchain for JavaScript and TypeScript. |
 | 57 | [judofyr/spice](https://github.com/judofyr/spice) | 979 | 36 | 5 | 0BSD | 2026-11-13 | Fine-grained parallelism with sub-nanosecond overhead in Zig |
@@ -87,20 +87,20 @@ Ranked by stars. GitHub reports **42,299** total repositories matching `language
 | 81 | [Hejsil/mecha](https://github.com/Hejsil/mecha) | 615 | 32 | 5 | MIT | 2026-11-05 | A parser combinator library for Zig |
 | 82 | [natecraddock/zf](https://github.com/natecraddock/zf) | 614 | 40 | 10 | MIT | 2026-10-04 | a commandline fuzzy finder and zig module designed for filtering filepaths |
 | 83 | [karlseguin/pg.zig](https://github.com/karlseguin/pg.zig) | 609 | 76 | 8 | MIT | 2026-11-22 | Native PostgreSQL driver / client for Zig |
-| 84 | [Vexu/toy-lang](https://github.com/Vexu/toy-lang) | 607 | 27 | 6 | MIT | 2025-03-10 | Toy language for experimentation and fun. |
-| 85 | [amanthanvi/noctty](https://github.com/amanthanvi/noctty) | 606 | 25 | 19 | MIT | 2026-12-04 | A fast, native terminal for Windows. Formerly winghostty. 🌙 |
-| 86 | [meszmate/zigzag](https://github.com/meszmate/zigzag) | 598 | 42 | 8 | MIT | 2026-10-13 | A Terminal UI framework for Zig |
-| 87 | [beamivalice/sushi](https://github.com/beamivalice/sushi) | 597 | 58 | 14 | NOASSERTION | 2026-12-04 | Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning ... |
-| 88 | [freref/fancy-cat](https://github.com/freref/fancy-cat) | 591 | 44 | 22 | AGPL-3.0 | 2026-08-03 | PDF reader for terminal emulators using the Kitty image protocol |
+| 84 | [amanthanvi/noctty](https://github.com/amanthanvi/noctty) | 607 | 25 | 19 | MIT | 2026-12-04 | A fast, native terminal for Windows. Formerly winghostty. 🌙 |
+| 85 | [Vexu/toy-lang](https://github.com/Vexu/toy-lang) | 607 | 27 | 6 | MIT | 2025-03-10 | Toy language for experimentation and fun. |
+| 86 | [beamivalice/sushi](https://github.com/beamivalice/sushi) | 600 | 59 | 16 | NOASSERTION | 2026-12-04 | Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning ... |
+| 87 | [meszmate/zigzag](https://github.com/meszmate/zigzag) | 598 | 42 | 8 | MIT | 2026-10-13 | A Terminal UI framework for Zig |
+| 88 | [freref/fancy-cat](https://github.com/freref/fancy-cat) | 592 | 44 | 22 | AGPL-3.0 | 2026-08-03 | PDF reader for terminal emulators using the Kitty image protocol |
 | 89 | [JakubSzark/zig-string](https://github.com/JakubSzark/zig-string) | 588 | 44 | 2 | MIT | 2026-06-24 | A String Library made for Zig |
 | 90 | [if-not-nil/revo](https://github.com/if-not-nil/revo) | 585 | 25 | 11 | MIT | 2026-12-03 | a dynamic language for the joy of programming |
 | 91 | [xataio/pgzx](https://github.com/xataio/pgzx) | 584 | 24 | 10 | Apache-2.0 | 2025-03-13 | Create PostgreSQL extensions using Zig. |
 | 92 | [marler8997/anyzig](https://github.com/marler8997/anyzig) | 559 | 41 | 19 | MIT | 2026-11-12 | One zig to rule them all. |
-| 93 | [natecraddock/ziglua](https://github.com/natecraddock/ziglua) | 554 | 147 | 6 | MIT | 2026-11-06 | Zig bindings for the Lua C API |
+| 93 | [natecraddock/ziglua](https://github.com/natecraddock/ziglua) | 554 | 149 | 6 | MIT | 2026-11-06 | Zig bindings for the Lua C API |
 | 94 | [zackradisic/tyvm](https://github.com/zackradisic/tyvm) | 554 | 24 | 1 | — | 2024-11-25 | An experimental bytecode interpreter / type-checker for type-level Typescript |
-| 95 | [zolotukhin/zinc](https://github.com/zolotukhin/zinc) | 553 | 93 | 0 | MIT | 2026-12-04 | Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon |
+| 95 | [zolotukhin/zinc](https://github.com/zolotukhin/zinc) | 553 | 95 | 2 | MIT | 2026-12-04 | Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon |
 | 96 | [kprotty/zap](https://github.com/kprotty/zap) | 552 | 41 | 1 | MIT | 2025-01-02 | An asynchronous runtime with a focus on performance and resource efficiency. |
-| 97 | [AndreaOrru/zen](https://github.com/AndreaOrru/zen) | 538 | 108 | 1 | BSD-3-Clause | 2025-09-21 | Experimental operating system written in Zig |
-| 98 | [antflydb/antfly](https://github.com/antflydb/antfly) | 536 | 51 | 56 | Apache-2.0 | 2026-12-04 |  |
+| 97 | [AndreaOrru/zen](https://github.com/AndreaOrru/zen) | 538 | 109 | 1 | BSD-3-Clause | 2025-09-21 | Experimental operating system written in Zig |
+| 98 | [antflydb/antfly](https://github.com/antflydb/antfly) | 536 | 51 | 60 | Apache-2.0 | 2026-12-04 |  |
 | 99 | [0xsp-SRD/ZigStrike](https://github.com/0xsp-SRD/ZigStrike) | 535 | 83 | 0 | GPL-2.0 | 2026-03-07 | ZigStrike, a powerful Payload Delivery Pipeline developed in Zig, offering a variety of injection techniques and anti... |
-| 100 | [seatedro/glyph](https://github.com/seatedro/glyph) | 532 | 88 | 4 | GPL-2.0 | 2025-09-02 | convert images, video to ascii! |
+| 100 | [seatedro/glyph](https://github.com/seatedro/glyph) | 532 | 90 | 4 | GPL-2.0 | 2025-09-02 | convert images, video to ascii! |

@@ -1,13 +1,13 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,944** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,950** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,502 | 159 | 6 | Apache-2.0 | 2026-12-04 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
-| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 21 | Apache-2.0 | 2026-08-16 | PSLab Hardware Design and Schematics https://pslab.io |
+| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,011 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,012 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,029 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 593 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
@@ -16,16 +16,16 @@ Ranked by stars. GitHub reports **40,944** total repositories matching `language
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 523 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 387 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
-| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 50 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
+| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 47 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 16 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |
 | 17 | [c-cube/datalog](https://github.com/c-cube/datalog) | 287 | 27 | 2 | BSD-2-Clause | 2026-11-02 | An in-memory datalog implementation for OCaml. |
-| 18 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 273 | 87 | 12 | LGPL-3.0 | 2026-12-03 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
+| 18 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 273 | 87 | 12 | LGPL-3.0 | 2026-12-04 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
 | 19 | [SuperDisk/tar.pl](https://github.com/SuperDisk/tar.pl) | 262 | 7 | 0 | — | 2023-01-22 | tar creator+extractor in ~100 lines of prolog |
 | 20 | [pebri86/esplay_micro_hardware](https://github.com/pebri86/esplay_micro_hardware) | 262 | 54 | 1 | — | 2019-11-26 | Micro version of esplay hardware, ESP32 based gaming console |
 | 21 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
-| 22 | [Attempto/APE](https://github.com/Attempto/APE) | 232 | 34 | 16 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
+| 22 | [Attempto/APE](https://github.com/Attempto/APE) | 232 | 34 | 17 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
 | 23 | [triska/clpz](https://github.com/triska/clpz) | 215 | 15 | 29 | — | 2024-02-05 | Constraint Logic Programming over Integers |
 | 24 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 215 | 43 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
 | 25 | [metagol/metagol](https://github.com/metagol/metagol) | 212 | 28 | 3 | BSD-3-Clause | 2021-09-13 | Metagol - an inductive logic programming system |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **40,944** total repositories matching `language
 | 28 | [triska/clpfd](https://github.com/triska/clpfd) | 196 | 13 | 2 | — | 2020-01-07 | Constraint Logic Programming over Finite Domains |
 | 29 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 30 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
-| 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 180 | 20 | 25 | MIT | 2026-09-07 | Euler Yet another proof Engine |
+| 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 180 | 20 | 25 | MIT | 2026-12-04 | Euler Yet another proof Engine |
 | 32 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 176 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
 | 33 | [needleful/c_plus_prolog](https://github.com/needleful/c_plus_prolog) | 170 | 3 | 0 | — | 2026-04-11 | C plus Prolog |
 | 34 | [gooofy/zamia-ai](https://github.com/gooofy/zamia-ai) | 169 | 26 | 0 | Apache-2.0 | 2021-05-13 | Free and open source A.I. system based on Python, TensorFlow and Prolog. |
@@ -47,7 +47,7 @@ Ranked by stars. GitHub reports **40,944** total repositories matching `language
 | 41 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 131 | 11 | 12 | BSD-2-Clause | 2026-11-30 | Language Server Protocol server for SWI-Prolog |
 | 42 | [kovvalsky/LangPro](https://github.com/kovvalsky/LangPro) | 123 | 13 | 1 | BSD-3-Clause | 2026-09-09 | Tableau-based Theorem Prover for Natural Logic and Language |
 | 43 | [JCumin/Brachylog](https://github.com/JCumin/Brachylog) | 118 | 5 | 11 | MIT | 2020-07-28 | A terse declarative logic programming language |
-| 44 | [Anniepoo/swiplwebtut](https://github.com/Anniepoo/swiplwebtut) | 117 | 42 | 15 | — | 2021-02-09 | A tutorial for the swipl web framework |
+| 44 | [Anniepoo/swiplwebtut](https://github.com/Anniepoo/swiplwebtut) | 118 | 42 | 15 | — | 2021-02-09 | A tutorial for the swipl web framework |
 | 45 | [vangelisv/thea](https://github.com/vangelisv/thea) | 114 | 19 | 19 | — | 2019-08-23 | OWL2 library for Prolog |
 | 46 | [evoldoers/biomake](https://github.com/evoldoers/biomake) | 113 | 9 | 27 | BSD-3-Clause | 2023-11-14 | GNU-Make-like utility for managing builds and complex workflows |
 | 47 | [geohot/twitchcoq](https://github.com/geohot/twitchcoq) | 112 | 19 | 1 | — | 2020-08-01 | It's a poorly named metamath verifier |
