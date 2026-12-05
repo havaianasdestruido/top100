@@ -1,6 +1,6 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,950** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,957** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,11 +11,11 @@ Ranked by stars. GitHub reports **40,950** total repositories matching `language
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,029 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 593 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
-| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 565 | 150 | 42 | NOASSERTION | 2026-12-02 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
+| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 150 | 42 | NOASSERTION | 2026-12-02 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
-| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 523 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
+| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 524 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
-| 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 387 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
+| 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 388 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
 | 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 47 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |

@@ -7,34 +7,34 @@ Ranked by stars. GitHub reports **189,635** total repositories matching `languag
 | 1 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,708 | 1,129 | 30 | GPL-2.0 | 2026-11-28 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. |
 | 2 | [brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph) | 19,862 | 2,107 | 174 | — | 2024-10-20 | Stack trace visualizer |
 | 3 | [so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) | 18,132 | 354 | 3 | MIT | 2026-11-20 | Make your diffs human readable for improved code quality and faster defect detection. :tada: |
-| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,904 | 1,491 | 0 | NOASSERTION | 2026-11-15 | Nikto web server scanner |
-| 5 | [major/MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9,480 | 1,282 | 31 | GPL-3.0 | 2026-11-24 | MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations fo... |
+| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,905 | 1,492 | 0 | NOASSERTION | 2026-11-15 | Nikto web server scanner |
+| 5 | [major/MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9,479 | 1,282 | 31 | GPL-3.0 | 2026-11-24 | MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations fo... |
 | 6 | [sitaramc/gitolite](https://github.com/sitaramc/gitolite) | 8,598 | 1,000 | 6 | GPL-2.0 | 2026-09-29 | Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained acce... |
 | 7 | [astrid-runtime/book](https://github.com/astrid-runtime/book) | 7,444 | 32 | 1 | Apache-2.0 | 2026-11-16 | The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model. |
-| 8 | [exiftool/exiftool](https://github.com/exiftool/exiftool) | 5,355 | 509 | 12 | GPL-3.0 | 2026-12-03 | ExifTool meta information reader/writer |
+| 8 | [exiftool/exiftool](https://github.com/exiftool/exiftool) | 5,356 | 509 | 12 | GPL-3.0 | 2026-12-03 | ExifTool meta information reader/writer |
 | 9 | [jlord/git-it-electron](https://github.com/jlord/git-it-electron) | 4,882 | 1,211 | 137 | BSD-2-Clause | 2024-04-10 | :computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub |
 | 10 | [Jack000/Expose](https://github.com/Jack000/Expose) | 4,424 | 256 | 22 | MIT | 2022-03-16 | A simple static site generator for photoessays |
 | 11 | [sarabander/sicp-pdf](https://github.com/sarabander/sicp-pdf) | 4,417 | 554 | 21 | — | 2024-06-27 | SICP PDF with Texinfo and LaTeX source |
 | 12 | [x0rz/EQGRP](https://github.com/x0rz/EQGRP) | 4,209 | 2,067 | 18 | — | 2017-05-24 | Decrypted content of eqgrp-auction-file.tar.xz |
-| 13 | [darold/pgbadger](https://github.com/darold/pgbadger) | 4,080 | 378 | 6 | PostgreSQL | 2026-12-04 | A fast PostgreSQL Log Analyzer |
-| 14 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,059 | 234 | 674 | BSD-3-Clause | 2026-12-04 | A terminal for iOS, with multiple windows |
+| 13 | [darold/pgbadger](https://github.com/darold/pgbadger) | 4,079 | 378 | 6 | PostgreSQL | 2026-12-04 | A fast PostgreSQL Log Analyzer |
+| 14 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,060 | 234 | 673 | BSD-3-Clause | 2026-12-04 | A terminal for iOS, with multiple windows |
 | 15 | [jimsalterjrs/sanoid](https://github.com/jimsalterjrs/sanoid) | 3,924 | 350 | 167 | GPL-3.0 | 2026-06-05 | These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. ... |
 | 16 | [rsnapshot/rsnapshot](https://github.com/rsnapshot/rsnapshot) | 3,695 | 271 | 55 | GPL-2.0 | 2026-10-10 | a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinf... |
 | 17 | [ddclient/ddclient](https://github.com/ddclient/ddclient) | 3,598 | 403 | 148 | GPL-2.0 | 2026-06-22 | ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services. |
 | 18 | [ThePrimeagen/.dotfiles](https://github.com/ThePrimeagen/.dotfiles) | 3,471 | 309 | 36 | — | 2024-04-24 |  |
-| 19 | [curl/trurl](https://github.com/curl/trurl) | 3,379 | 120 | 7 | NOASSERTION | 2026-11-24 | a command line tool for URL parsing and manipulation. |
-| 20 | [GuidoBartoli/sherloq](https://github.com/GuidoBartoli/sherloq) | 3,278 | 318 | 24 | GPL-3.0 | 2026-07-16 | An open-source digital image forensic toolset |
+| 19 | [curl/trurl](https://github.com/curl/trurl) | 3,378 | 120 | 7 | NOASSERTION | 2026-11-24 | a command line tool for URL parsing and manipulation. |
+| 20 | [GuidoBartoli/sherloq](https://github.com/GuidoBartoli/sherloq) | 3,280 | 318 | 24 | GPL-3.0 | 2026-07-16 | An open-source digital image forensic toolset |
 | 21 | [thoughtbot/rcm](https://github.com/thoughtbot/rcm) | 3,272 | 140 | 33 | BSD-3-Clause | 2025-05-23 | rc file (dotfile) management |
-| 22 | [sqitchers/sqitch](https://github.com/sqitchers/sqitch) | 3,178 | 211 | 83 | MIT | 2026-09-26 | Sensible database change management |
+| 22 | [sqitchers/sqitch](https://github.com/sqitchers/sqitch) | 3,177 | 211 | 83 | MIT | 2026-09-26 | Sensible database change management |
 | 23 | [Difegue/LANraragi](https://github.com/Difegue/LANraragi) | 3,163 | 237 | 81 | MIT | 2026-12-01 | Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers. |
 | 24 | [openresty/nginx-tutorials](https://github.com/openresty/nginx-tutorials) | 2,862 | 430 | 5 | — | 2021-03-05 | Nginx Tutorials |
 | 25 | [mojolicious/mojo](https://github.com/mojolicious/mojo) | 2,765 | 593 | 103 | Artistic-2.0 | 2026-11-16 | :sparkles: Mojolicious - Perl real-time web framework |
-| 26 | [jfcoz/postgresqltuner](https://github.com/jfcoz/postgresqltuner) | 2,702 | 191 | 11 | GPL-3.0 | 2026-11-21 | Simple script to analyse your PostgreSQL database configuration, and give tuning advice |
+| 26 | [jfcoz/postgresqltuner](https://github.com/jfcoz/postgresqltuner) | 2,701 | 191 | 11 | GPL-3.0 | 2026-11-21 | Simple script to analyse your PostgreSQL database configuration, and give tuning advice |
 | 27 | [Moham3dRiahi/Th3inspector](https://github.com/Moham3dRiahi/Th3inspector) | 2,686 | 511 | 13 | MIT | 2025-04-21 | Th3Inspector 🕵️ Best Tool For Information Gathering 🔎 |
 | 28 | [get-iplayer/get_iplayer](https://github.com/get-iplayer/get_iplayer) | 2,577 | 251 | 1 | GPL-3.0 | 2026-12-01 | A utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds |
 | 29 | [SpiderLabs/owasp-modsecurity-crs](https://github.com/SpiderLabs/owasp-modsecurity-crs) | 2,488 | 717 | 44 | Apache-2.0 | 2020-06-16 | OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository) |
 | 30 | [htrgouvea/nipe](https://github.com/htrgouvea/nipe) | 2,417 | 340 | 14 | NOASSERTION | 2026-09-13 | An engine to make Tor network your default gateway |
-| 31 | [Perl/perl5](https://github.com/Perl/perl5) | 2,367 | 666 | 2,390 | NOASSERTION | 2026-12-04 | 🐪 The Perl programming language |
+| 31 | [Perl/perl5](https://github.com/Perl/perl5) | 2,368 | 666 | 2,390 | NOASSERTION | 2026-12-04 | 🐪 The Perl programming language |
 | 32 | [CNSRE/ABTestingGateway](https://github.com/CNSRE/ABTestingGateway) | 2,345 | 752 | 75 | MIT | 2018-10-14 |  |
 | 33 | [curl/everything-curl](https://github.com/curl/everything-curl) | 2,279 | 346 | 10 | CC-BY-4.0 | 2026-11-23 | The book documenting the curl project, the curl tool, libcurl and more. Simply put: everything curl. |
 | 34 | [ovh/the-bastion](https://github.com/ovh/the-bastion) | 2,210 | 135 | 49 | NOASSERTION | 2026-11-24 | Authentication, authorization, traceability and auditability for SSH accesses. |
@@ -51,15 +51,15 @@ Ranked by stars. GitHub reports **189,635** total repositories matching `languag
 | 45 | [duckduckgo/duckduckgo](https://github.com/duckduckgo/duckduckgo) | 1,812 | 238 | 0 | NOASSERTION | 2022-10-14 | DuckDuckGo Instant Answer Infrastructure |
 | 46 | [kost/dvcs-ripper](https://github.com/kost/dvcs-ripper) | 1,788 | 313 | 11 | GPL-2.0 | 2024-07-19 | Rip web accessible (distributed) version control systems: SVN/GIT/HG... |
 | 47 | [Moham3dRiahi/XAttacker](https://github.com/Moham3dRiahi/XAttacker) | 1,777 | 469 | 31 | — | 2023-10-08 | X Attacker Tool ☣ Website Vulnerability Scanner & Auto Exploiter |
-| 48 | [inverse-inc/packetfence](https://github.com/inverse-inc/packetfence) | 1,719 | 337 | 482 | GPL-2.0 | 2026-12-04 | PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an im... |
+| 48 | [inverse-inc/packetfence](https://github.com/inverse-inc/packetfence) | 1,719 | 337 | 481 | GPL-2.0 | 2026-12-05 | PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an im... |
 | 49 | [shanleiguang/vRain](https://github.com/shanleiguang/vRain) | 1,700 | 196 | 10 | MIT | 2026-06-14 | 中文古籍刻本風格直排電子書製作工具 Chinese Ancient eBooks Generator |
 | 50 | [hexsum/Mojo-Webqq](https://github.com/hexsum/Mojo-Webqq) | 1,698 | 315 | 13 | BSD-2-Clause | 2019-04-10 | 【重要通知：WebQQ将在2019年1月1日停止服务，此项目目前已停止维护，感谢大家四年来的一路陪伴】使用Perl语言（不会没关系）编写的smartqq/webqq客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其... |
 | 51 | [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) | 1,685 | 715 | 75 | — | 2025-03-12 | ggplot2: elegant graphics for data analysis |
 | 52 | [openresty/openresty-systemtap-toolkit](https://github.com/openresty/openresty-systemtap-toolkit) | 1,664 | 348 | 28 | — | 2023-03-14 | Real-time analysis and diagnostics tools for OpenResty (including NGINX, LuaJIT, ngx_lua, and more) based on SystemTap |
 | 53 | [backuppc/backuppc](https://github.com/backuppc/backuppc) | 1,629 | 206 | 51 | GPL-3.0 | 2026-05-31 | BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk. |
 | 54 | [AlisamTechnology/ATSCAN](https://github.com/AlisamTechnology/ATSCAN) | 1,597 | 347 | 7 | MIT | 2024-08-10 | Advanced dork Search & Mass Exploit Scanner |
-| 55 | [percona/percona-toolkit](https://github.com/percona/percona-toolkit) | 1,571 | 380 | 34 | GPL-2.0 | 2026-12-04 | Percona Toolkit: a collection of advanced open source command-line tools. |
-| 56 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,560 | 1,234 | 57 | NOASSERTION | 2026-12-04 | A free/open source client and automation tool for Ragnarok Online |
+| 55 | [percona/percona-toolkit](https://github.com/percona/percona-toolkit) | 1,570 | 380 | 34 | GPL-2.0 | 2026-12-04 | Percona Toolkit: a collection of advanced open source command-line tools. |
+| 56 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,560 | 1,235 | 59 | NOASSERTION | 2026-12-04 | A free/open source client and automation tool for Ragnarok Online |
 | 57 | [yoshinorim/mha4mysql-manager](https://github.com/yoshinorim/mha4mysql-manager) | 1,509 | 505 | 73 | GPL-2.0 | 2026-11-23 | Development tree of Master High Availability Manager and tools for MySQL (MHA), Manager part |
 | 58 | [mrash/fwknop](https://github.com/mrash/fwknop) | 1,508 | 260 | 126 | GPL-2.0 | 2026-06-01 | Single Packet Authorization > Port Knocking |
 | 59 | [beyondgrep/ack2](https://github.com/beyondgrep/ack2) | 1,462 | 138 | 9 | NOASSERTION | 2019-03-19 | **ack 2 is no longer being maintained.  ack 3 is the latest version.** |
@@ -72,7 +72,7 @@ Ranked by stars. GitHub reports **189,635** total repositories matching `languag
 | 66 | [p0pr0ck5/lua-resty-waf](https://github.com/p0pr0ck5/lua-resty-waf) | 1,325 | 305 | 38 | GPL-3.0 | 2024-01-31 | High-performance WAF built on the OpenResty stack |
 | 67 | [cmatsuoka/asciiquarium](https://github.com/cmatsuoka/asciiquarium) | 1,314 | 112 | 20 | — | 2023-08-25 | Enjoy the mysteries of the sea from the safety of your own terminal! |
 | 68 | [asbru-cm/asbru-cm](https://github.com/asbru-cm/asbru-cm) | 1,312 | 157 | 111 | GPL-3.0 | 2026-08-04 | Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive... |
-| 69 | [sighook/pixload](https://github.com/sighook/pixload) | 1,306 | 252 | 8 | WTFPL | 2023-11-30 | Image Payload Creating/Injecting tools |
+| 69 | [sighook/pixload](https://github.com/sighook/pixload) | 1,307 | 252 | 8 | WTFPL | 2023-11-30 | Image Payload Creating/Injecting tools |
 | 70 | [smxi/inxi](https://github.com/smxi/inxi) | 1,281 | 89 | 15 | GPL-3.0 | 2024-01-12 | inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and doe... |
 | 71 | [pasky/speedread](https://github.com/pasky/speedread) | 1,262 | 105 | 13 | MIT | 2024-06-11 | A simple terminal-based open source Spritz-alike (per-word RSVP aligned on optimal reading points) |
 | 72 | [alx-tools/Betty](https://github.com/alx-tools/Betty) | 1,259 | 1,733 | 30 | GPL-3.0 | 2023-12-01 | Holberton-style C code checker written in Perl |
@@ -97,10 +97,10 @@ Ranked by stars. GitHub reports **189,635** total repositories matching `languag
 | 91 | [munin-monitoring/contrib](https://github.com/munin-monitoring/contrib) | 1,045 | 662 | 58 | — | 2026-11-06 | Contributed stuff for munin (plugins, tools, etc...) |
 | 92 | [idevz/vanilla](https://github.com/idevz/vanilla) | 1,038 | 214 | 3 | MIT | 2019-01-09 | An OpenResty Lua MVC Web Framework |
 | 93 | [webfrogs/xcode_shell](https://github.com/webfrogs/xcode_shell) | 1,031 | 389 | 1 | — | 2019-09-07 | shell script that used to auto-build xcode project |
-| 94 | [rjust/defects4j](https://github.com/rjust/defects4j) | 1,016 | 385 | 57 | MIT | 2026-04-07 | A Database of Real Faults and an Experimental Infrastructure to Enable Controlled Experiments in Software Engineering... |
+| 94 | [rjust/defects4j](https://github.com/rjust/defects4j) | 1,017 | 386 | 57 | MIT | 2026-04-07 | A Database of Real Faults and an Experimental Infrastructure to Enable Controlled Experiments in Software Engineering... |
 | 95 | [sipwise/rtpengine](https://github.com/sipwise/rtpengine) | 1,015 | 484 | 106 | GPL-3.0 | 2026-12-04 | The Sipwise media proxy for Kamailio |
 | 96 | [tseemann/prokka](https://github.com/tseemann/prokka) | 1,006 | 239 | 247 | GPL-3.0 | 2026-01-06 | :zap: :aquarius: Rapid prokaryotic genome annotation |
 | 97 | [skx/sysadmin-util](https://github.com/skx/sysadmin-util) | 1,004 | 112 | 0 | NOASSERTION | 2020-03-30 | Tools for Linux/Unix sysadmins. |
-| 98 | [duncs/clusterssh](https://github.com/duncs/clusterssh) | 987 | 75 | 28 | — | 2026-12-04 | Cluster SSH - Cluster Admin Via SSH |
+| 98 | [duncs/clusterssh](https://github.com/duncs/clusterssh) | 987 | 75 | 29 | — | 2026-12-04 | Cluster SSH - Cluster Admin Via SSH |
 | 99 | [duckduckgo/zeroclickinfo-goodies](https://github.com/duckduckgo/zeroclickinfo-goodies) | 985 | 1,717 | 0 | NOASSERTION | 2022-10-14 | DuckDuckGo Instant Answers based on Perl & JavaScript |
 | 100 | [webmin/authentic-theme](https://github.com/webmin/authentic-theme) | 959 | 166 | 2 | MIT | 2026-12-01 | Official theme for the best server management panel of the 21st Century |

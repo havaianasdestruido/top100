@@ -1,30 +1,30 @@
 # Top 100 MATLAB repositories on GitHub
 
-Ranked by stars. GitHub reports **512,398** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **512,429** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18,646 | 1,748 | 1 | — | 2026-12-01 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
-| 2 | [luanfujun/deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9,976 | 1,360 | 34 | — | 2021-08-02 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511 |
+| 1 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18,647 | 1,748 | 1 | — | 2026-12-01 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
+| 2 | [luanfujun/deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9,975 | 1,360 | 34 | — | 2021-08-02 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511 |
 | 3 | [TadasBaltrusaitis/OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) | 7,807 | 1,910 | 361 | NOASSERTION | 2024-06-01 | OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit r... |
 | 4 | [PRML/PRMLT](https://github.com/PRML/PRMLT) | 6,203 | 2,116 | 1 | MIT | 2020-03-04 | Matlab code of machine learning algorithms in book PRML |
 | 5 | [personqianduixue/Math_Model](https://github.com/personqianduixue/Math_Model) | 5,413 | 789 | 2 | — | 2023-12-01 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学... |
 | 6 | [AaronJackson/vrn](https://github.com/AaronJackson/vrn) | 4,522 | 737 | 7 | MIT | 2022-07-26 | :man:  Code for "Large Pose 3D Face Reconstruction from a Single Image via Direct Volumetric CNN Regression" |
-| 7 | [rasmusbergpalm/DeepLearnToolbox](https://github.com/rasmusbergpalm/DeepLearnToolbox) | 3,869 | 2,250 | 83 | BSD-2-Clause | 2018-10-13 | Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, ... |
+| 7 | [rasmusbergpalm/DeepLearnToolbox](https://github.com/rasmusbergpalm/DeepLearnToolbox) | 3,870 | 2,250 | 83 | BSD-2-Clause | 2018-10-13 | Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, ... |
 | 8 | [cycleuser/Stanford-CS-229](https://github.com/cycleuser/Stanford-CS-229) | 3,468 | 848 | 5 | GPL-3.0 | 2022-03-01 | A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译 |
 | 9 | [kpzhang93/MTCNN_face_detection_alignment](https://github.com/kpzhang93/MTCNN_face_detection_alignment) | 2,859 | 978 | 48 | MIT | 2022-10-11 | Joint Face Detection and Alignment using Multi-task Cascaded Convolutional Neural Networks |
-| 10 | [ShaoqingRen/faster_rcnn](https://github.com/ShaoqingRen/faster_rcnn) | 2,836 | 1,215 | 143 | NOASSERTION | 2018-07-26 | Faster R-CNN |
+| 10 | [ShaoqingRen/faster_rcnn](https://github.com/ShaoqingRen/faster_rcnn) | 2,837 | 1,215 | 143 | NOASSERTION | 2018-07-26 | Faster R-CNN |
 | 11 | [googollee/eviltransform](https://github.com/googollee/eviltransform) | 2,599 | 477 | 16 | NOASSERTION | 2024-01-15 | Transport coordinate between earth(WGS-84) and mars in china(GCJ-02). |
 | 12 | [HuangCongQing/Algorithms_MathModels](https://github.com/HuangCongQing/Algorithms_MathModels) | 2,459 | 532 | 1 | MIT | 2022-12-25 | 【国赛】【美赛】数学建模相关算法 MATLAB实现（2018年初整理） |
-| 13 | [rbgirshick/rcnn](https://github.com/rbgirshick/rcnn) | 2,415 | 968 | 54 | BSD-2-Clause | 2017-04-03 | R-CNN: Regions with Convolutional Neural Network Features |
-| 14 | [dick20/MCM-ICM](https://github.com/dick20/MCM-ICM) | 2,367 | 392 | 2 | — | 2025-07-23 | 2004-2020美赛O奖论文 |
+| 13 | [rbgirshick/rcnn](https://github.com/rbgirshick/rcnn) | 2,416 | 968 | 54 | BSD-2-Clause | 2017-04-03 | R-CNN: Regions with Convolutional Neural Network Features |
+| 14 | [dick20/MCM-ICM](https://github.com/dick20/MCM-ICM) | 2,368 | 392 | 2 | — | 2025-07-23 | 2004-2020美赛O奖论文 |
 | 15 | [BIMK/PlatEMO](https://github.com/BIMK/PlatEMO) | 2,237 | 531 | 101 | — | 2026-12-03 | Evolutionary multi-objective optimization platform |
 | 16 | [zk00006/OpenTLD](https://github.com/zk00006/OpenTLD) | 2,098 | 1,249 | 38 | GPL-3.0 | 2022-05-18 | OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no longer... |
 | 17 | [Ayatans/Machine-Learning-homework](https://github.com/Ayatans/Machine-Learning-homework) | 2,028 | 654 | 0 | — | 2020-04-28 | Matlab Coding homework for Machine Learning |
 | 18 | [zhoubolei/CAM](https://github.com/zhoubolei/CAM) | 1,882 | 458 | 21 | MIT | 2022-09-13 | Class Activation Mapping |
 | 19 | [zhihongz/awesome-low-light-image-enhancement](https://github.com/zhihongz/awesome-low-light-image-enhancement) | 1,860 | 238 | 0 | — | 2026-11-02 | This is a resouce list for low light image enhancement |
 | 20 | [matlab2tikz/matlab2tikz](https://github.com/matlab2tikz/matlab2tikz) | 1,774 | 340 | 265 | BSD-2-Clause | 2026-05-31 | This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX. |
-| 21 | [cszn/DnCNN](https://github.com/cszn/DnCNN) | 1,746 | 551 | 42 | — | 2021-10-09 | Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017) |
+| 21 | [cszn/DnCNN](https://github.com/cszn/DnCNN) | 1,746 | 552 | 42 | — | 2021-10-09 | Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017) |
 | 22 | [petercorke/robotics-toolbox-matlab](https://github.com/petercorke/robotics-toolbox-matlab) | 1,593 | 463 | 94 | LGPL-2.1 | 2026-10-01 | Robotics Toolbox for MATLAB |
 | 23 | [ecmadao/Coding-Guide](https://github.com/ecmadao/Coding-Guide) | 1,452 | 180 | 1 | Apache-2.0 | 2022-07-12 | 自己随手记录的东西 |
 | 24 | [brendenlake/omniglot](https://github.com/brendenlake/omniglot) | 1,425 | 351 | 2 | MIT | 2023-02-01 | Omniglot data set for one-shot learning |
@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **512,398** total repositories matching `languag
 | 77 | [rpng/kalibr_allan](https://github.com/rpng/kalibr_allan) | 665 | 220 | 11 | — | 2020-06-21 | IMU Allan standard deviation charts for use with Kalibr and inertial kalman filters. |
 | 78 | [kyamagu/mexopencv](https://github.com/kyamagu/mexopencv) | 660 | 316 | 39 | NOASSERTION | 2020-10-23 | Collection and a development kit of matlab mex functions for OpenCV library |
 | 79 | [cs-chan/Exclusively-Dark-Image-Dataset](https://github.com/cs-chan/Exclusively-Dark-Image-Dataset) | 657 | 116 | 9 | BSD-3-Clause | 2026-09-30 | Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images t... |
-| 80 | [ai-winter/matlab_motion_planning](https://github.com/ai-winter/matlab_motion_planning) | 655 | 92 | 2 | GPL-3.0 | 2025-04-03 | Motion planning and Navigation of AGV/AMR：matlab implementation of Dijkstra, A*, Theta*, JPS, D*, LPA*, D* Lite, RRT,... |
+| 80 | [ai-winter/matlab_motion_planning](https://github.com/ai-winter/matlab_motion_planning) | 654 | 92 | 2 | GPL-3.0 | 2025-04-03 | Motion planning and Navigation of AGV/AMR：matlab implementation of Dijkstra, A*, Theta*, JPS, D*, LPA*, D* Lite, RRT,... |
 | 81 | [rodralez/NaveGo](https://github.com/rodralez/NaveGo) | 645 | 224 | 12 | NOASSERTION | 2024-02-24 | NaveGo: an open-source MATLAB/GNU Octave toolbox for processing integrated navigation systems and performing inertial... |
 | 82 | [jbhuang0604/SelfExSR](https://github.com/jbhuang0604/SelfExSR) | 641 | 272 | 9 | — | 2016-05-31 | Single Image Super-Resolution from Transformed Self-Exemplars (CVPR 2015) |
 | 83 | [ZJULearning/MatlabFunc](https://github.com/ZJULearning/MatlabFunc) | 638 | 267 | 3 | — | 2020-10-02 | Matlab codes for feature learning |
@@ -96,11 +96,11 @@ Ranked by stars. GitHub reports **512,398** total repositories matching `languag
 | 90 | [Relja/netvlad](https://github.com/Relja/netvlad) | 614 | 118 | 0 | MIT | 2017-07-22 | NetVLAD: CNN architecture for weakly supervised place recognition |
 | 91 | [cszn/IRCNN](https://github.com/cszn/IRCNN) | 612 | 170 | 11 | — | 2021-10-09 | Learning Deep CNN Denoiser Prior for Image Restoration (CVPR, 2017) (Matlab) |
 | 92 | [hszhao/ICNet](https://github.com/hszhao/ICNet) | 609 | 192 | 27 | — | 2022-04-15 | ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018 |
-| 93 | [MATPOWER/matpower](https://github.com/MATPOWER/matpower) | 609 | 186 | 19 | NOASSERTION | 2026-11-16 | MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave |
+| 93 | [MATPOWER/matpower](https://github.com/MATPOWER/matpower) | 609 | 186 | 18 | NOASSERTION | 2026-11-16 | MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave |
 | 94 | [guosheng/refinenet](https://github.com/guosheng/refinenet) | 607 | 157 | 0 | NOASSERTION | 2019-06-01 | RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation |
 | 95 | [mahmoudnafifi/Exposure_Correction](https://github.com/mahmoudnafifi/Exposure_Correction) | 595 | 70 | 7 | NOASSERTION | 2023-12-24 | Project page of the paper "Learning Multi-Scale Photo Exposure Correction" (CVPR 2021). |
 | 96 | [rbgirshick/voc-dpm](https://github.com/rbgirshick/voc-dpm) | 576 | 301 | 19 | MIT | 2017-04-03 | Object detection system using deformable part models (DPMs) and latent SVM (voc-release5). You may want to use the la... |
 | 97 | [ravenxrz/Mathematical-Modeling](https://github.com/ravenxrz/Mathematical-Modeling) | 576 | 68 | 0 | Apache-2.0 | 2019-07-17 | 数学建模算法学习 |
 | 98 | [scruel/Notes-ML-AndrewNg](https://github.com/scruel/Notes-ML-AndrewNg) | 574 | 161 | 0 | — | 2024-03-18 | Coursera吴恩达机器学习课程笔记及资源整理 |
 | 99 | [yalmip/YALMIP](https://github.com/yalmip/YALMIP) | 569 | 150 | 41 | NOASSERTION | 2026-12-02 | MATLAB toolbox for optimization modeling |
-| 100 | [cszn/FFDNet](https://github.com/cszn/FFDNet) | 567 | 134 | 25 | — | 2021-10-09 | FFDNet: Toward a Fast and Flexible Solution for CNN based Image Denoising (TIP, 2018) |
+| 100 | [cszn/FFDNet](https://github.com/cszn/FFDNet) | 567 | 135 | 25 | — | 2021-10-09 | FFDNet: Toward a Fast and Flexible Solution for CNN based Image Denoising (TIP, 2018) |
