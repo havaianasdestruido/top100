@@ -1,6 +1,6 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,723** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,725** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Ranked by stars. GitHub reports **10,723** total repositories matching `language
 | 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 8 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
 | 11 | [AdaCore/gnat-llvm](https://github.com/AdaCore/gnat-llvm) | 238 | 33 | 5 | — | 2026-12-03 | LLVM based GNAT compiler |
 | 12 | [pesa1234/MT6000_cust_build](https://github.com/pesa1234/MT6000_cust_build) | 205 | 17 | 0 | — | 2026-11-07 | Repo for GL.iNet MT6000 custom build |
-| 13 | [zertovitch/hac](https://github.com/zertovitch/hac) | 178 | 22 | 7 | MIT | 2026-12-04 | HAC Ada Compiler - a small, quick Ada compiler fully in Ada |
+| 13 | [zertovitch/hac](https://github.com/zertovitch/hac) | 178 | 22 | 7 | MIT | 2026-12-05 | HAC Ada Compiler - a small, quick Ada compiler fully in Ada |
 | 14 | [AdaCore/libadalang](https://github.com/AdaCore/libadalang) | 174 | 48 | 21 | NOASSERTION | 2026-12-04 | Ada semantic analysis library. |
 | 15 | [tofgarion/spark-by-example](https://github.com/tofgarion/spark-by-example) | 168 | 19 | 2 | — | 2022-08-16 | SPARK by Example is an adaptation of ACSL by Example for SPARK 2014, a programming language which is a formally verif... |
 | 16 | [AdaCore/aws](https://github.com/AdaCore/aws) | 165 | 49 | 41 | NOASSERTION | 2026-11-19 | AWS is a complete framework to develop Web based applications in Ada. |

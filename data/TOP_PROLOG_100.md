@@ -1,13 +1,13 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,957** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,964** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,502 | 159 | 6 | Apache-2.0 | 2026-12-04 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,502 | 159 | 5 | Apache-2.0 | 2026-12-05 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,012 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,013 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,029 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 593 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
@@ -16,7 +16,7 @@ Ranked by stars. GitHub reports **40,957** total repositories matching `language
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 524 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 388 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
-| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 47 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
+| 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 51 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 16 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **40,957** total repositories matching `language
 | 29 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 30 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
 | 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 180 | 20 | 25 | MIT | 2026-12-04 | Euler Yet another proof Engine |
-| 32 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 176 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
+| 32 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 177 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
 | 33 | [needleful/c_plus_prolog](https://github.com/needleful/c_plus_prolog) | 170 | 3 | 0 | — | 2026-04-11 | C plus Prolog |
 | 34 | [gooofy/zamia-ai](https://github.com/gooofy/zamia-ai) | 169 | 26 | 0 | Apache-2.0 | 2021-05-13 | Free and open source A.I. system based on Python, TensorFlow and Prolog. |
 | 35 | [fnogatz/xsd2json](https://github.com/fnogatz/xsd2json) | 159 | 28 | 23 | MIT | 2026-01-21 | Translate XML Schema into equivalent JSON Schema |

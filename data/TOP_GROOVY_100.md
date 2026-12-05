@@ -1,22 +1,22 @@
 # Top 100 Groovy repositories on GitHub
 
-Ranked by stars. GitHub reports **112,086** total repositories matching `language:Groovy`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **112,083** total repositories matching `language:Groovy`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [gradle/gradle](https://github.com/gradle/gradle) | 18,968 | 5,259 | 3,524 | Apache-2.0 | 2026-12-05 | Adaptable, fast automation for all |
-| 2 | [bregman-arie/devops-resources](https://github.com/bregman-arie/devops-resources) | 9,748 | 2,427 | 30 | — | 2024-07-12 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenSta... |
+| 1 | [gradle/gradle](https://github.com/gradle/gradle) | 18,969 | 5,258 | 3,526 | Apache-2.0 | 2026-12-05 | Adaptable, fast automation for all |
+| 2 | [bregman-arie/devops-resources](https://github.com/bregman-arie/devops-resources) | 9,749 | 2,427 | 30 | — | 2024-07-12 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenSta... |
 | 3 | [rundeck/rundeck](https://github.com/rundeck/rundeck) | 6,388 | 991 | 92 | Apache-2.0 | 2026-12-05 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts |
-| 4 | [apache/groovy](https://github.com/apache/groovy) | 5,499 | 1,917 | 27 | Apache-2.0 | 2026-12-05 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform |
+| 4 | [apache/groovy](https://github.com/apache/groovy) | 5,499 | 1,916 | 27 | Apache-2.0 | 2026-12-05 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform |
 | 5 | [jenkinsci/pipeline-examples](https://github.com/jenkinsci/pipeline-examples) | 4,281 | 3,560 | 15 | MIT | 2023-08-31 | A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin |
 | 6 | [ben-manes/gradle-versions-plugin](https://github.com/ben-manes/gradle-versions-plugin) | 4,092 | 205 | 60 | Apache-2.0 | 2026-11-21 | Gradle plugin to discover dependency updates |
 | 7 | [HujiangTechnology/gradle_plugin_android_aspectjx](https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx) | 3,948 | 569 | 153 | Apache-2.0 | 2021-09-15 | A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file. |
-| 8 | [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | 3,542 | 832 | 438 | Apache-2.0 | 2026-12-04 | A workflow language for data-driven computational pipelines |
+| 8 | [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | 3,541 | 833 | 442 | Apache-2.0 | 2026-12-05 | A workflow language for data-driven computational pipelines |
 | 9 | [kezong/fat-aar-android](https://github.com/kezong/fat-aar-android) | 3,283 | 702 | 166 | MIT | 2024-07-25 | A gradle plugin that merge dependencies into the final aar file works with AGP 3.+ |
-| 10 | [apache/grails-core](https://github.com/apache/grails-core) | 2,940 | 976 | 1,028 | Apache-2.0 | 2026-12-05 | Grails - the Web Application Framework |
-| 11 | [SmartThingsCommunity/SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2,673 | 85,738 | 2,503 | — | 2023-07-18 | SmartThings open-source DeviceType Handlers and SmartApps code |
+| 10 | [apache/grails-core](https://github.com/apache/grails-core) | 2,940 | 976 | 1,030 | Apache-2.0 | 2026-12-05 | Grails - the Web Application Framework |
+| 11 | [SmartThingsCommunity/SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2,673 | 85,737 | 2,503 | — | 2023-07-18 | SmartThings open-source DeviceType Handlers and SmartApps code |
 | 12 | [Netflix/asgard](https://github.com/Netflix/asgard) | 2,221 | 389 | 15 | Apache-2.0 | 2023-04-10 | [Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments a... |
-| 13 | [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin) | 1,923 | 820 | 188 | Apache-2.0 | 2026-12-01 | A Groovy DSL for Jenkins Jobs |
+| 13 | [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin) | 1,923 | 820 | 187 | Apache-2.0 | 2026-12-05 | A Groovy DSL for Jenkins Jobs |
 | 14 | [google/protobuf-gradle-plugin](https://github.com/google/protobuf-gradle-plugin) | 1,834 | 294 | 98 | NOASSERTION | 2026-11-26 | Protobuf Plugin for Gradle |
 | 15 | [novoda/bintray-release](https://github.com/novoda/bintray-release) | 1,833 | 208 | 0 | NOASSERTION | 2022-02-11 | A helper for releasing from gradle up to bintray |
 | 16 | [jenkinsci/JenkinsPipelineUnit](https://github.com/jenkinsci/JenkinsPipelineUnit) | 1,587 | 391 | 116 | MIT | 2026-12-01 | Framework for unit testing Jenkins pipelines |
@@ -51,13 +51,13 @@ Ranked by stars. GitHub reports **112,086** total repositories matching `languag
 | 45 | [ultraq/thymeleaf-layout-dialect](https://github.com/ultraq/thymeleaf-layout-dialect) | 744 | 109 | 9 | Apache-2.0 | 2026-03-25 | A dialect for Thymeleaf that lets you build layouts and reusable templates in order to improve code reuse |
 | 46 | [melix/jmh-gradle-plugin](https://github.com/melix/jmh-gradle-plugin) | 724 | 85 | 81 | Apache-2.0 | 2026-10-29 | Integrates the JMH benchmarking framework with Gradle |
 | 47 | [zzz40500/Tinker_imitator](https://github.com/zzz40500/Tinker_imitator) | 720 | 102 | 6 | — | 2017-02-07 | (UNMAINTAINED)微信热更新方案实践 |
-| 48 | [NationalSecurityAgency/skills-service](https://github.com/NationalSecurityAgency/skills-service) | 711 | 139 | 197 | Apache-2.0 | 2026-12-04 | SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training appr... |
+| 48 | [NationalSecurityAgency/skills-service](https://github.com/NationalSecurityAgency/skills-service) | 712 | 139 | 197 | Apache-2.0 | 2026-12-04 | SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training appr... |
 | 49 | [hydraxman/hibeaver](https://github.com/hydraxman/hibeaver) | 708 | 93 | 15 | GPL-2.0 | 2026-01-30 | HiBeaver is a gradle plugin for java byte code manipulation and AOP design by modifying project byte code during buil... |
 | 50 | [ihub-pub/plugins](https://github.com/ihub-pub/plugins) | 703 | 13 | 17 | Apache-2.0 | 2026-11-27 | A set of Gradle plugins that greatly simplify project management / 一套极大简化项目管理的Gradle插件集 |
 | 51 | [marcoRS/lint-cleaner-plugin](https://github.com/marcoRS/lint-cleaner-plugin) | 700 | 102 | 11 | Apache-2.0 | 2019-02-04 | A Gradle Plugin that removes unused resources in Android projects. |
 | 52 | [cloudbees/jenkins-scripts](https://github.com/cloudbees/jenkins-scripts) | 690 | 409 | 20 | MIT | 2026-02-18 |  |
 | 53 | [eleme/Mess](https://github.com/eleme/Mess) | 685 | 110 | 11 | MIT | 2020-10-01 | a gradle plugin for minifying activities, services, receivers, providers and custom view |
-| 54 | [apache/bigtop](https://github.com/apache/bigtop) | 681 | 529 | 210 | Apache-2.0 | 2026-12-03 | Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive pac... |
+| 54 | [apache/bigtop](https://github.com/apache/bigtop) | 682 | 530 | 210 | Apache-2.0 | 2026-12-03 | Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive pac... |
 | 55 | [node-gradle/gradle-node-plugin](https://github.com/node-gradle/gradle-node-plugin) | 678 | 122 | 103 | Apache-2.0 | 2026-12-01 | Gradle plugin for integrating NodeJS in your build. :rocket: |
 | 56 | [akhikhl/gretty](https://github.com/akhikhl/gretty) | 648 | 179 | 234 | MIT | 2023-12-28 | Advanced gradle plugin for running web-apps on jetty and tomcat. |
 | 57 | [Transmode/gradle-docker](https://github.com/Transmode/gradle-docker) | 648 | 134 | 83 | Apache-2.0 | 2020-08-20 | A Gradle plugin to build Docker images from the build script. |
@@ -72,11 +72,11 @@ Ranked by stars. GitHub reports **112,086** total repositories matching `languag
 | 66 | [etiennestuder/gradle-jooq-plugin](https://github.com/etiennestuder/gradle-jooq-plugin) | 548 | 79 | 5 | Apache-2.0 | 2026-11-01 | Gradle plugin that integrates jOOQ. |
 | 67 | [mkuchin/docker-registry-web](https://github.com/mkuchin/docker-registry-web) | 545 | 132 | 46 | GPL-2.0 | 2022-02-08 | Web UI for private docker registry v2 |
 | 68 | [krlaframboise/SmartThings](https://github.com/krlaframboise/SmartThings) | 541 | 1,418 | 1 | — | 2022-08-19 |  |
-| 69 | [fizzed/font-mfizz](https://github.com/fizzed/font-mfizz) | 537 | 103 | 52 | — | 2021-05-11 | Font Mfizz - Vector Icons for Technology and Software Geeks |
+| 69 | [fizzed/font-mfizz](https://github.com/fizzed/font-mfizz) | 536 | 103 | 52 | — | 2021-05-11 | Font Mfizz - Vector Icons for Technology and Software Geeks |
 | 70 | [bmuschko/gradle-tomcat-plugin](https://github.com/bmuschko/gradle-tomcat-plugin) | 525 | 113 | 28 | Apache-2.0 | 2023-10-12 | Gradle plugin supporting deployment of your web application to an embedded Tomcat web container |
 | 71 | [gradle/android-cache-fix-gradle-plugin](https://github.com/gradle/android-cache-fix-gradle-plugin) | 523 | 57 | 3 | Apache-2.0 | 2026-12-05 | Gradle plugin that fixes Android build caching problems. |
 | 72 | [ajoberstar/grgit](https://github.com/ajoberstar/grgit) | 521 | 92 | 2 | Apache-2.0 | 2025-09-03 | The Groovy way to use Git. |
-| 73 | [pongasoft/glu](https://github.com/pongasoft/glu) | 520 | 95 | 75 | Apache-2.0 | 2016-03-08 | Deployment Automation Platform |
+| 73 | [pongasoft/glu](https://github.com/pongasoft/glu) | 520 | 94 | 75 | Apache-2.0 | 2016-03-08 | Deployment Automation Platform |
 | 74 | [rdk/p2rank](https://github.com/rdk/p2rank) | 485 | 70 | 15 | MIT | 2026-09-11 | P2Rank: Protein-ligand binding site prediction from protein structure based on machine learning. |
 | 75 | [betamaxteam/betamax](https://github.com/betamaxteam/betamax) | 471 | 129 | 16 | Apache-2.0 | 2017-05-28 | Betamax is a tool for mocking external HTTP resources such as web services and REST APIs in your tests. The project w... |
 | 76 | [samrocketman/jenkins-script-console-scripts](https://github.com/samrocketman/jenkins-script-console-scripts) | 464 | 231 | 0 | MIT | 2026-07-23 | A repository of one-off script console scripts for Jenkins. |
@@ -88,9 +88,9 @@ Ranked by stars. GitHub reports **112,086** total repositories matching `languag
 | 82 | [spinnaker/clouddriver](https://github.com/spinnaker/clouddriver) | 443 | 994 | 14 | Apache-2.0 | 2025-12-20 | read and write operations across cloud providers |
 | 83 | [fabric8io/fabric8-pipeline-library](https://github.com/fabric8io/fabric8-pipeline-library) | 433 | 204 | 64 | Apache-2.0 | 2024-04-09 | Fabric8 Pipeline for Jenkins |
 | 84 | [fabiomsr/drawable-optimizer](https://github.com/fabiomsr/drawable-optimizer) | 432 | 42 | 4 | Apache-2.0 | 2016-05-19 | Gradle plugin to optimize png files and reduce resultant apk size within an Android project. |
-| 85 | [avast/gradle-docker-compose-plugin](https://github.com/avast/gradle-docker-compose-plugin) | 429 | 103 | 33 | MIT | 2026-06-18 | Simplifies usage of Docker Compose for integration testing in Gradle environment. |
+| 85 | [avast/gradle-docker-compose-plugin](https://github.com/avast/gradle-docker-compose-plugin) | 429 | 104 | 33 | MIT | 2026-06-18 | Simplifies usage of Docker Compose for integration testing in Gradle environment. |
 | 86 | [beryx/badass-jlink-plugin](https://github.com/beryx/badass-jlink-plugin) | 429 | 30 | 19 | Apache-2.0 | 2026-12-04 | Create a custom runtime image of your modular application |
-| 87 | [embeddedartistry/templates](https://github.com/embeddedartistry/templates) | 427 | 1,351 | 2 | MIT | 2023-10-10 | Document templates for open-source projects (README, CONTRIBUTING, GitHub templates) |
+| 87 | [embeddedartistry/templates](https://github.com/embeddedartistry/templates) | 427 | 1,350 | 2 | MIT | 2023-10-10 | Document templates for open-source projects (README, CONTRIBUTING, GitHub templates) |
 | 88 | [hierynomus/license-gradle-plugin](https://github.com/hierynomus/license-gradle-plugin) | 426 | 118 | 95 | NOASSERTION | 2023-08-26 | Manage your license(s) |
 | 89 | [robolectric/robolectric-gradle-plugin](https://github.com/robolectric/robolectric-gradle-plugin) | 419 | 60 | 0 | Apache-2.0 | 2015-07-08 | Gradle plugin for Robolectric. |
 | 90 | [renxh4/CompressPng](https://github.com/renxh4/CompressPng) | 406 | 74 | 2 | — | 2022-08-31 |  |

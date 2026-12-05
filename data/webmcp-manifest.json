@@ -1,6 +1,6 @@
 {
  "schema": "top100.webmcp/1",
- "generated_at": "2026-12-05T07:19:30Z",
+ "generated_at": "2026-12-05T17:03:00Z",
  "site": {
   "name": "Top100",
   "url": "https://havaianasdestruido.github.io/top100/",
@@ -638,8 +638,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/typescript.jsonl",
    "local_url": "data/JSONL/typescript.jsonl",
    "records": 100,
-   "bytes": 575332,
-   "sha256": "5887c24a00f1d3dac6829f9e908a3155ca8ae4a9a5a897d3c8f86bdb974ba920",
+   "bytes": 575334,
+   "sha256": "3eed54c36e8e446349d0ea23d9462f08424353a6ce2eee56d903f1e7b46c0e40",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_TYPESCRIPT_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/typescript.html",
    "exists": true
@@ -651,8 +651,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/python.jsonl",
    "local_url": "data/JSONL/python.jsonl",
    "records": 100,
-   "bytes": 602065,
-   "sha256": "76dba2b71143905fa5fdc849861661ff70da6ecbe66597f6acbb70271b47b694",
+   "bytes": 601687,
+   "sha256": "1b7641528fcef0297c1eb01f99c7f8148727b4fae61543c6e278565b25532981",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_PYTHON_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/python.html",
    "exists": true
@@ -664,8 +664,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/javascript.jsonl",
    "local_url": "data/JSONL/javascript.jsonl",
    "records": 100,
-   "bytes": 581277,
-   "sha256": "545a8e32cd09fcc29184c53cd6bdcaecf6c1fd40022c56dcd92189655b15d264",
+   "bytes": 581280,
+   "sha256": "1925ade4cbb9e0e1f051f7a6c0a2f83f4dccf3c08eced034117497cea87ef72d",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_JAVASCRIPT_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/javascript.html",
    "exists": true
@@ -678,7 +678,7 @@
    "local_url": "data/JSONL/java.jsonl",
    "records": 100,
    "bytes": 576512,
-   "sha256": "c84a12b6f2ccb0b4868128983f3fac0c513eb47fdc01679b2ab919fb2a9d73da",
+   "sha256": "600e4be2c729e1577053ef20aa82590788e4ded6218120854dbec10ff285e027",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_JAVA_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/java.html",
    "exists": true
@@ -690,8 +690,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/c%23.jsonl",
    "local_url": "data/JSONL/c%23.jsonl",
    "records": 100,
-   "bytes": 581962,
-   "sha256": "65aa4cd352fbb728d27cb348a0d0d7e0160f43fdaf9465e22f4eeedbd14d38eb",
+   "bytes": 581964,
+   "sha256": "eb3fc260b1f987c8cf9eeb558b8147ab82ac18ddc44740c71d722721fe4fc5a7",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_C%23_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/csharp.html",
    "exists": true
@@ -703,8 +703,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/c%2B%2B.jsonl",
    "local_url": "data/JSONL/c%2B%2B.jsonl",
    "records": 100,
-   "bytes": 569721,
-   "sha256": "2ebc553a01b8373d3c7d9f121e56928cb6777548e4027881b68c17f0400df9e4",
+   "bytes": 569722,
+   "sha256": "1363922e7f3ec415c661598e4d49ea9e82d5b6ec45edbaab340a90d2524b55bf",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_C%2B%2B_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/cpp.html",
    "exists": true
@@ -717,7 +717,7 @@
    "local_url": "data/JSONL/php.jsonl",
    "records": 100,
    "bytes": 566991,
-   "sha256": "183c60581fa6cea1cbc86958987e2a8a1c937082b262294e8d06e89c93d4c80a",
+   "sha256": "cdfcf6c192a8569c62972370e9daddcefd52a9fd6ec609f96cb7ec153666f266",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_PHP_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/php.html",
    "exists": true
@@ -729,8 +729,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/shell.jsonl",
    "local_url": "data/JSONL/shell.jsonl",
    "records": 100,
-   "bytes": 577078,
-   "sha256": "d8d3d59e60c66649699449548aaf95e49ac324b00c202909d70203bb994b42d5",
+   "bytes": 577084,
+   "sha256": "94a294531af793cdd34ae34079b5ab1534a93f890a961a06f2f319bc1319e7c1",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SHELL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/shell.html",
    "exists": true
@@ -743,7 +743,7 @@
    "local_url": "data/JSONL/c.jsonl",
    "records": 100,
    "bytes": 559420,
-   "sha256": "ab3df32fee07d862d3fa3420f7b5406729b39d1139b0dcc7cd9c7bd7656100f8",
+   "sha256": "6a06109c0d358ed9e56cb6ff627cfb0de5105eb6ea26e6e966468eb5032b3e1a",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_C_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/c.html",
    "exists": true
@@ -755,8 +755,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/go.jsonl",
    "local_url": "data/JSONL/go.jsonl",
    "records": 100,
-   "bytes": 562160,
-   "sha256": "f23ef13fd70645f63b5a00e15fd1cd86fc3553ba69314f7be922efe61a153f85",
+   "bytes": 562166,
+   "sha256": "5f3668b70c75e7999eb7902594cd165a6bc64e8abc38ffd57b49b939cc378818",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_GO_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/go.html",
    "exists": true
@@ -768,8 +768,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/rust.jsonl",
    "local_url": "data/JSONL/rust.jsonl",
    "records": 100,
-   "bytes": 560759,
-   "sha256": "0fe23b0185e513a0113a7e4a6971669273494eb2f52de8bf009402695f3d495c",
+   "bytes": 560491,
+   "sha256": "b443fee59def2085b2291e9303a15b0c4512869aed2db44fc3c34472ce3b73ae",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_RUST_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/rust.html",
    "exists": true
@@ -782,7 +782,7 @@
    "local_url": "data/JSONL/ruby.jsonl",
    "records": 100,
    "bytes": 560088,
-   "sha256": "f7d5fd29ff61e60d4f2e2bc035e9854ce4f0aefd2d85b17f878fca217d184512",
+   "sha256": "16c473f28d44c7876a79d60c320dab6525d5b85fe658b666c5b07c64233b43c7",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_RUBY_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/ruby.html",
    "exists": true
@@ -795,7 +795,7 @@
    "local_url": "data/JSONL/kotlin.jsonl",
    "records": 100,
    "bytes": 569360,
-   "sha256": "e1d1a33684eb3c79350367c1a4a1374258589e657bb81f008337f784cfcc73e4",
+   "sha256": "079a5aeb4a2deb4990c1e0efef14099c2e774651fa61f70dc6b0172de84ceef5",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_KOTLIN_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/kotlin.html",
    "exists": true
@@ -808,7 +808,7 @@
    "local_url": "data/JSONL/swift.jsonl",
    "records": 100,
    "bytes": 571190,
-   "sha256": "412743928901dd8dfc02761292dfe6ce610c333f25765015a37561046067b11e",
+   "sha256": "2500e5d91c5bb8d0c39c9974216cda4c5539f5dd1fc12ccc9ad80233d92f0a63",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SWIFT_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/swift.html",
    "exists": true
@@ -820,8 +820,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/dart.jsonl",
    "local_url": "data/JSONL/dart.jsonl",
    "records": 100,
-   "bytes": 581722,
-   "sha256": "199998458c0065b994885040f5b5124247ec103571d0694e28878878cc918af4",
+   "bytes": 581720,
+   "sha256": "a8a68acf559d414d3d3344a6940e1179463ec09cc2e44802822ac8c3e80ebb40",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_DART_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/dart.html",
    "exists": true
@@ -834,7 +834,7 @@
    "local_url": "data/JSONL/html.jsonl",
    "records": 100,
    "bytes": 588449,
-   "sha256": "e716e406dbda22069594826e0d1cc4f19c3471ea5ca0744e64dc2e3e64b7490e",
+   "sha256": "77e928912d3469549daeeffccae0af932797fa650bf9185bdba7fbae514e6c1c",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_HTML_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/html.html",
    "exists": true
@@ -847,7 +847,7 @@
    "local_url": "data/JSONL/css.jsonl",
    "records": 100,
    "bytes": 576183,
-   "sha256": "033cd087d043dcfd4c186df332b9c3995acb57921d372a242a0c7e831156b3bf",
+   "sha256": "0f543401b858a041ba0e659fc4eed0ca72f26c45f025aa0ff3bb16a346471c36",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_CSS_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/css.html",
    "exists": true
@@ -860,7 +860,7 @@
    "local_url": "data/JSONL/sql.jsonl",
    "records": 100,
    "bytes": 601869,
-   "sha256": "85d39f4888b4f6ed2218f8a91f8ec8f4e14852eb903bd984cb7c955ad38f287f",
+   "sha256": "47d5f1785252e67ad23c52fd0f1e220b1d67e36637747bc5b6972bda2103327e",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SQL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/sql.html",
    "exists": true
@@ -873,7 +873,7 @@
    "local_url": "data/JSONL/scala.jsonl",
    "records": 100,
    "bytes": 563143,
-   "sha256": "742fd17ed1b7417c3707f9c29398d8bfc13640e436f55003b0acbf3a8f7a08d4",
+   "sha256": "7df1a048531b63a4dfee7ba7d64484393922ad707f5aae4b23aa9a4f44f4f2a5",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SCALA_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/scala.html",
    "exists": true
@@ -885,8 +885,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/lua.jsonl",
    "local_url": "data/JSONL/lua.jsonl",
    "records": 100,
-   "bytes": 569007,
-   "sha256": "1ea68580136a4fbd8441529f9e06d9268957f44ef6d93417eb2139c00db248c7",
+   "bytes": 569680,
+   "sha256": "33c84bca8a71fa077797cc35fb2530bf03d6b2b49dcc790a04b53899bff52804",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_LUA_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/lua.html",
    "exists": true
@@ -899,7 +899,7 @@
    "local_url": "data/JSONL/groovy.jsonl",
    "records": 100,
    "bytes": 591128,
-   "sha256": "1e4333dc09ec97feaceefe3f03dc4cf5fd3c550005ff03cfb26d4f1374cca0b8",
+   "sha256": "adcf6ba73e604b41ae0f4bdfb2538395a9cae93e5eab8197ec546b77a589aef0",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_GROOVY_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/groovy.html",
    "exists": true
@@ -912,7 +912,7 @@
    "local_url": "data/JSONL/objective-c.jsonl",
    "records": 100,
    "bytes": 572804,
-   "sha256": "cd7a660d86525733cf182b66a77f70fa215613bdeb938a1e84d3103b33e66d83",
+   "sha256": "576a350c9bc9525d2eb44e6238386b3f69754c0ace61644390e62a38a7fab29b",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_OBJECTIVE-C_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/objective-c.html",
    "exists": true
@@ -924,8 +924,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/perl.jsonl",
    "local_url": "data/JSONL/perl.jsonl",
    "records": 100,
-   "bytes": 562983,
-   "sha256": "acf7ae64f55118832579fe70fb103fd1f009689cad0cef206d1a5cb6247e5ab3",
+   "bytes": 562657,
+   "sha256": "b2b74af808e456ad37c60129972934128cc38dd3d46b3b0ddcf154c050fd89de",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_PERL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/perl.html",
    "exists": true
@@ -938,7 +938,7 @@
    "local_url": "data/JSONL/haskell.jsonl",
    "records": 100,
    "bytes": 559257,
-   "sha256": "d7362990d4770797391cef007a3a5494b3862d67821b0927e894c443fb21c9e0",
+   "sha256": "93dbb8c13d200e3fd587cbc6b66b1e64262a9aebb36a4395eb1aa6130cfe5bdc",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_HASKELL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/haskell.html",
    "exists": true
@@ -951,7 +951,7 @@
    "local_url": "data/JSONL/assembly.jsonl",
    "records": 100,
    "bytes": 727128,
-   "sha256": "cddb3f6b5e137ee4464f2266ec70f86861fb88542485c57f8748e5e7602430e7",
+   "sha256": "dc48825e3cdd5677d701382985d37e3f7d03a14866711d1be6b8c75927f1780d",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_ASSEMBLY_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/assembly.html",
    "exists": true
@@ -964,7 +964,7 @@
    "local_url": "data/JSONL/r.jsonl",
    "records": 100,
    "bytes": 559092,
-   "sha256": "483791008a4f6a9aa029f1de5036c1d7129732cd1b36ac6a9a5256118963c7b9",
+   "sha256": "a4159efe350ffb8972b89d86d65254517721e61c5b881eecb11bc2dcf7274f12",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_R_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/r.html",
    "exists": true
@@ -977,7 +977,7 @@
    "local_url": "data/JSONL/julia.jsonl",
    "records": 100,
    "bytes": 581052,
-   "sha256": "6d97bd0bf61e8737594711eeaaf24f0c325c332e99bac34c9a1b7ece4454cd2a",
+   "sha256": "e3ac8452374cd5f61471c30e3357c7cd36027865be029493b9b2253b53818921",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_JULIA_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/julia.html",
    "exists": true
@@ -990,7 +990,7 @@
    "local_url": "data/JSONL/elixir.jsonl",
    "records": 100,
    "bytes": 563062,
-   "sha256": "1002e01532992864c90a9a1cf486e0ac3408ce27aa1e36224e0880716ee996e2",
+   "sha256": "967900c96782a121ac1ba06c630280a47878b31ede7d3d0f0924910a1193c083",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_ELIXIR_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/elixir.html",
    "exists": true
@@ -1002,8 +1002,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/powershell.jsonl",
    "local_url": "data/JSONL/powershell.jsonl",
    "records": 100,
-   "bytes": 590908,
-   "sha256": "0fc3fdac2b63509c476844d099574be69dfd3b61615cbae0ff842d5025685637",
+   "bytes": 590904,
+   "sha256": "6b811b2371dfa2619e31a653e276434bb72f94aab34671eda458891e06e51fc3",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_POWERSHELL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/powershell.html",
    "exists": true
@@ -1016,7 +1016,7 @@
    "local_url": "data/JSONL/nix.jsonl",
    "records": 100,
    "bytes": 566185,
-   "sha256": "f66d6785e7da64ed961bbf2be9a0567a9fdc7e1e1527f8a02a12b018a721a3d8",
+   "sha256": "2c1e80d23605b33c175c87202032d3a8edb8c364a979fb3633d7d177b1027e8d",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_NIX_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/nix.html",
    "exists": true
@@ -1028,8 +1028,8 @@
    "url": "https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/zig.jsonl",
    "local_url": "data/JSONL/zig.jsonl",
    "records": 100,
-   "bytes": 549067,
-   "sha256": "4ec064c00ae895f3a17c7cb6659ccea423fbcee78759e8668d988b345be0ac67",
+   "bytes": 549069,
+   "sha256": "40f76fdcd6d94e05c3a15a964768767255c664359c6319f87470b78cdbd96e1b",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_ZIG_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/zig.html",
    "exists": true
@@ -1042,7 +1042,7 @@
    "local_url": "data/JSONL/clojure.jsonl",
    "records": 100,
    "bytes": 555404,
-   "sha256": "51eac227c4bd5d03d6deec6b7cf09e65219ef4c7bfeb6c53253f0c5e75b1869e",
+   "sha256": "f836c8813a7a5de91daa219818f477b1635818bf677600af34549f079e8c2e3c",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_CLOJURE_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/clojure.html",
    "exists": true
@@ -1055,7 +1055,7 @@
    "local_url": "data/JSONL/erlang.jsonl",
    "records": 100,
    "bytes": 544829,
-   "sha256": "74a442ee006cf4c437b16c94f6323de517f1b1624742844c75a643ab0f6e843b",
+   "sha256": "d867926960b8751a8d94e8ff816ea5a909c596c302599a5ff49a2e23de04c6c4",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_ERLANG_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/erlang.html",
    "exists": true
@@ -1068,7 +1068,7 @@
    "local_url": "data/JSONL/ocaml.jsonl",
    "records": 100,
    "bytes": 559515,
-   "sha256": "04b58e178b07013dcb1147cd9a86a06aba0247e9f2ebc6b1f32362b23533e5b2",
+   "sha256": "d73d460dc21ea6fa27adecac8d5c60e953770f8bc66cacaab191d9fdbdc10fcc",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_OCAML_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/ocaml.html",
    "exists": true
@@ -1081,7 +1081,7 @@
    "local_url": "data/JSONL/solidity.jsonl",
    "records": 100,
    "bytes": 580998,
-   "sha256": "0846d349cf0ef4118a5f369dbafdc33290d5b1a581aca1b2b57ce0cee4bedb65",
+   "sha256": "f8e2a4089a30d9e9fd52c8b82a0976b9de4ca25db52e891ee991c9cf2d7b2ce7",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SOLIDITY_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/solidity.html",
    "exists": true
@@ -1094,7 +1094,7 @@
    "local_url": "data/JSONL/fortran.jsonl",
    "records": 100,
    "bytes": 564166,
-   "sha256": "3c14c378c23bf6d2d3adf5a9395353b142b46bae02277aa0a506db84e636ad43",
+   "sha256": "49731da5293f4a34532af2c438ab87da0d69a61ab396d6a43280f0a364c4702a",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_FORTRAN_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/fortran.html",
    "exists": true
@@ -1120,7 +1120,7 @@
    "local_url": "data/JSONL/f%23.jsonl",
    "records": 100,
    "bytes": 571574,
-   "sha256": "79c89092c3df046698515e94f872896c0e5062639138be95b6a1e6f3ef739982",
+   "sha256": "2010e0cabb81e3709a78507d2075042a04c94aaa83291ed28d4c26bf600bbf1f",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_F%23_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/fsharp.html",
    "exists": true
@@ -1133,7 +1133,7 @@
    "local_url": "data/JSONL/ada.jsonl",
    "records": 100,
    "bytes": 556000,
-   "sha256": "836c47542d89bc825f2957ae9f2daadf79b59aca8a67ddda1cac8cdfe6b8c8fc",
+   "sha256": "76c885593bb44aa9356fdd1fbed50c0ce0afe6b6c258d9ff9b2d0e7a96112bf6",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_ADA_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/ada.html",
    "exists": true
@@ -1146,7 +1146,7 @@
    "local_url": "data/JSONL/cobol.jsonl",
    "records": 100,
    "bytes": 582239,
-   "sha256": "e46f203dc6c416a991b2e534f06cb8c629dc78389295eacf1e42d8e13ed847b0",
+   "sha256": "203e3ee7e642110887aeb7b73d9144943dcccd1b796039f16ed14287164649bb",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_COBOL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/cobol.html",
    "exists": true
@@ -1159,7 +1159,7 @@
    "local_url": "data/JSONL/crystal.jsonl",
    "records": 100,
    "bytes": 560852,
-   "sha256": "3998007fd2d762a510c62fcb4fd4a18967a8955a07280a5f77d75682acc6a2d7",
+   "sha256": "705af98590c04a8fc647e1b2c710a183628252d2abc6e21a5ea9e33b4ce50ac2",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_CRYSTAL_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/crystal.html",
    "exists": true
@@ -1172,7 +1172,7 @@
    "local_url": "data/JSONL/matlab.jsonl",
    "records": 100,
    "bytes": 584576,
-   "sha256": "46346b3da7aaa91010a94c4b2052f0800de8987efdfca50ce73348ca38ce6255",
+   "sha256": "3af9914e48dd7128225608ece53db30f039e36f9d8acc82ec4ba16b0e6a32993",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_MATLAB_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/matlab.html",
    "exists": true
@@ -1185,7 +1185,7 @@
    "local_url": "data/JSONL/nim.jsonl",
    "records": 100,
    "bytes": 549592,
-   "sha256": "5a702b92eb9cc923d25e5c6a2f4c21e82176c790d4f8dbbf0411c705d9339d00",
+   "sha256": "588721f772a7627d90c1176d96c9be6e6161634e0f74f125785ef1279bef833c",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_NIM_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/nim.html",
    "exists": true
@@ -1198,7 +1198,7 @@
    "local_url": "data/JSONL/prolog.jsonl",
    "records": 100,
    "bytes": 561687,
-   "sha256": "4e3cdad99a641d367198def5e88a4e5873c63023d7b48845d393bb0b44b26444",
+   "sha256": "5df29bf5f180a47c7b514daf29ca37794af921eaad9c3150611f3f90b5781853",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_PROLOG_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/prolog.html",
    "exists": true
@@ -1211,7 +1211,7 @@
    "local_url": "data/JSONL/scheme.jsonl",
    "records": 100,
    "bytes": 562068,
-   "sha256": "da923649534490903b4d29f5fc6bf0f205e02036f5ef928f0517d6e70afe6a4f",
+   "sha256": "d98b3cc72e4b2c2562d0bb90abd78f91178534176b6974fec74e6f6a424c11da",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_SCHEME_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/scheme.html",
    "exists": true
@@ -1224,7 +1224,7 @@
    "local_url": "data/JSONL/common%20lisp.jsonl",
    "records": 100,
    "bytes": 551291,
-   "sha256": "44cd53bfed93db486d58828fc2c444a8508d7e4820adc0c55479423a067139f2",
+   "sha256": "16fa9ca54e644ad429886531cc21127da51d75e1812e64d957e9d2da99910aa3",
    "markdown_url": "https://github.com/havaianasdestruido/top100/blob/main/data/TOP_COMMON%20LISP_100.md",
    "page": "https://havaianasdestruido.github.io/top100/languages/common-lisp.html",
    "exists": true
