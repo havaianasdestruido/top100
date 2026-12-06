@@ -1,106 +1,106 @@
 # Top 100 Java repositories on GitHub
 
-Ranked by stars. GitHub reports **22,225,384** total repositories matching `language:Java`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,228,028** total repositories matching `language:Java`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 102,262 | 11,670 | 2,235 | Apache-2.0 | 2026-12-04 | Ghidra is a software reverse engineering (SRE) framework |
-| 2 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94,920 | 27,311 | 157 | NOASSERTION | 2026-10-08 | Design patterns implemented in Java |
-| 3 | [macrozheng/mall](https://github.com/macrozheng/mall) | 85,095 | 29,795 | 17 | Apache-2.0 | 2026-09-15 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮... |
-| 4 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 81,997 | 42,591 | 502 | Apache-2.0 | 2026-12-04 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. |
-| 5 | [doocs/advanced-java](https://github.com/doocs/advanced-java) | 79,204 | 19,079 | 1 | CC-BY-SA-4.0 | 2026-12-06 | 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers \| 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微... |
-| 6 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 78,964 | 26,131 | 6,779 | NOASSERTION | 2026-12-06 | Free and Open Source, Distributed, RESTful Search Engine |
-| 7 | [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76,707 | 13,829 | 23 | — | 2026-06-12 | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.... |
-| 8 | [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | 67,452 | 21,560 | 21 | MIT | 2026-12-05 | All Algorithms implemented in Java |
-| 9 | [termux/termux-app](https://github.com/termux/termux-app) | 66,411 | 8,609 | 667 | NOASSERTION | 2026-11-05 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
-| 10 | [kdn251/interviews](https://github.com/kdn251/interviews) | 65,577 | 12,903 | 131 | MIT | 2025-05-12 | Everything you need to know to get the job. |
-| 11 | [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 60,345 | 39,019 | 554 | Apache-2.0 | 2026-12-05 | Spring Framework |
-| 12 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52,632 | 4,485 | 3,348 | Apache-2.0 | 2026-12-06 | Free universal database tool and SQL client |
-| 13 | [skylot/jadx](https://github.com/skylot/jadx) | 52,198 | 6,004 | 476 | Apache-2.0 | 2026-12-05 | Dex to Java decompiler |
-| 14 | [google/guava](https://github.com/google/guava) | 51,923 | 11,257 | 780 | Apache-2.0 | 2026-12-04 | Google core libraries for Java |
-| 15 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,739 | 16,219 | 12 | Apache-2.0 | 2026-12-02 | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜... |
-| 16 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,142 | 7,575 | 11 | Apache-2.0 | 2026-12-05 | RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observ... |
+| 1 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 102,300 | 11,675 | 2,237 | Apache-2.0 | 2026-12-04 | Ghidra is a software reverse engineering (SRE) framework |
+| 2 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94,920 | 27,310 | 157 | NOASSERTION | 2026-10-08 | Design patterns implemented in Java |
+| 3 | [macrozheng/mall](https://github.com/macrozheng/mall) | 85,098 | 29,796 | 17 | Apache-2.0 | 2026-09-15 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮... |
+| 4 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 82,013 | 42,589 | 502 | Apache-2.0 | 2026-12-04 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. |
+| 5 | [doocs/advanced-java](https://github.com/doocs/advanced-java) | 79,207 | 19,079 | 1 | CC-BY-SA-4.0 | 2026-12-06 | 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers \| 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微... |
+| 6 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 78,989 | 26,131 | 6,782 | NOASSERTION | 2026-12-06 | Free and Open Source, Distributed, RESTful Search Engine |
+| 7 | [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76,705 | 13,829 | 23 | — | 2026-06-12 | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.... |
+| 8 | [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | 67,456 | 21,558 | 18 | MIT | 2026-12-06 | All Algorithms implemented in Java |
+| 9 | [termux/termux-app](https://github.com/termux/termux-app) | 66,446 | 8,615 | 668 | NOASSERTION | 2026-11-05 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
+| 10 | [kdn251/interviews](https://github.com/kdn251/interviews) | 65,578 | 12,902 | 131 | MIT | 2025-05-12 | Everything you need to know to get the job. |
+| 11 | [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 60,346 | 39,023 | 553 | Apache-2.0 | 2026-12-06 | Spring Framework |
+| 12 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52,636 | 4,485 | 3,350 | Apache-2.0 | 2026-12-06 | Free universal database tool and SQL client |
+| 13 | [skylot/jadx](https://github.com/skylot/jadx) | 52,211 | 6,006 | 477 | Apache-2.0 | 2026-12-05 | Dex to Java decompiler |
+| 14 | [google/guava](https://github.com/google/guava) | 51,923 | 11,256 | 780 | Apache-2.0 | 2026-12-04 | Google core libraries for Java |
+| 15 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,746 | 16,221 | 12 | Apache-2.0 | 2026-12-02 | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜... |
+| 16 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,142 | 7,575 | 12 | Apache-2.0 | 2026-12-06 | RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observ... |
 | 17 | [lysine-dev/retrofit](https://github.com/lysine-dev/retrofit) | 43,944 | 7,312 | 149 | Apache-2.0 | 2026-12-04 | A type-safe HTTP client for Android and the JVM |
-| 18 | [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43,765 | 9,011 | 25 | GPL-3.0 | 2026-12-05 | Learn System Design concepts and prepare for interviews using free resources. |
-| 19 | [apache/dubbo](https://github.com/apache/dubbo) | 41,564 | 26,293 | 1,098 | Apache-2.0 | 2026-12-04 | The java implementation of Apache Dubbo. An RPC and microservice framework. |
-| 20 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,169 | 4,075 | 1,449 | GPL-3.0 | 2026-12-06 | A libre lightweight streaming front-end for Android. |
-| 21 | [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) | 40,805 | 8,747 | 4 | MIT | 2026-12-04 | 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据... |
-| 22 | [halo-dev/halo](https://github.com/halo-dev/halo) | 40,495 | 10,308 | 89 | GPL-3.0 | 2026-12-06 | Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 |
-| 23 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38,246 | 9,299 | 3,703 | Apache-2.0 | 2026-12-06 | Open Source Identity and Access Management For Modern Applications and Services |
+| 18 | [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43,770 | 9,012 | 26 | GPL-3.0 | 2026-12-05 | Learn System Design concepts and prepare for interviews using free resources. |
+| 19 | [apache/dubbo](https://github.com/apache/dubbo) | 41,564 | 26,292 | 1,098 | Apache-2.0 | 2026-12-04 | The java implementation of Apache Dubbo. An RPC and microservice framework. |
+| 20 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,213 | 4,081 | 1,449 | GPL-3.0 | 2026-12-06 | A libre lightweight streaming front-end for Android. |
+| 21 | [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) | 40,808 | 8,747 | 4 | MIT | 2026-12-04 | 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据... |
+| 22 | [halo-dev/halo](https://github.com/halo-dev/halo) | 40,506 | 10,309 | 86 | GPL-3.0 | 2026-12-06 | Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 |
+| 23 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38,253 | 9,301 | 3,706 | Apache-2.0 | 2026-12-06 | Open Source Identity and Access Management For Modern Applications and Services |
 | 24 | [alibaba/arthas](https://github.com/alibaba/arthas) | 37,651 | 7,643 | 497 | Apache-2.0 | 2026-12-01 | Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas |
-| 25 | [eugenp/tutorials](https://github.com/eugenp/tutorials) | 37,301 | 52,981 | 13 | MIT | 2026-12-05 | Getting Started with Spring Boot 3: |
-| 26 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 36,967 | 2,414 | 847 | MIT | 2026-12-05 | Browse media content with your own rules on Android TV |
-| 27 | [doocs/leetcode](https://github.com/doocs/leetcode) | 36,803 | 9,486 | 1 | CC-BY-SA-4.0 | 2026-12-06 | 🔥LeetCode solutions in any programming language \| 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 |
-| 28 | [geekxh/hello-algorithm](https://github.com/geekxh/hello-algorithm) | 36,109 | 6,368 | 11 | — | 2023-06-13 | 🌍 针对小白的算法训练 \| 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站 |
+| 25 | [eugenp/tutorials](https://github.com/eugenp/tutorials) | 37,301 | 52,976 | 13 | MIT | 2026-12-05 | Getting Started with Spring Boot 3: |
+| 26 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 36,988 | 2,419 | 851 | MIT | 2026-12-05 | Browse media content with your own rules on Android TV |
+| 27 | [doocs/leetcode](https://github.com/doocs/leetcode) | 36,806 | 9,484 | 1 | CC-BY-SA-4.0 | 2026-12-06 | 🔥LeetCode solutions in any programming language \| 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 |
+| 28 | [geekxh/hello-algorithm](https://github.com/geekxh/hello-algorithm) | 36,109 | 6,367 | 11 | — | 2023-06-13 | 🌍 针对小白的算法训练 \| 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站 |
 | 29 | [airbnb/lottie-android](https://github.com/airbnb/lottie-android) | 35,795 | 5,426 | 85 | Apache-2.0 | 2026-02-15 | Render After Effects animations natively on Android and iOS, Web, and React Native |
-| 30 | [netty/netty](https://github.com/netty/netty) | 35,073 | 16,419 | 768 | Apache-2.0 | 2026-12-05 | Netty project - an event-driven asynchronous network application framework |
+| 30 | [netty/netty](https://github.com/netty/netty) | 35,073 | 16,427 | 768 | Apache-2.0 | 2026-12-05 | Netty project - an event-driven asynchronous network application framework |
 | 31 | [bumptech/glide](https://github.com/bumptech/glide) | 34,993 | 6,159 | 702 | NOASSERTION | 2026-12-06 | An image loading and caching library for Android focused on smooth scrolling |
-| 32 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | 34,622 | 8,742 | 197 | Apache-2.0 | 2026-12-06 | A browser automation framework and ecosystem. |
-| 33 | [apache/kafka](https://github.com/apache/kafka) | 34,418 | 16,795 | 740 | Apache-2.0 | 2026-12-06 | Apache Kafka - A distributed event streaming platform |
-| 34 | [zxing/zxing](https://github.com/zxing/zxing) | 34,380 | 9,445 | 1 | Apache-2.0 | 2026-12-06 | ZXing ("Zebra Crossing") barcode scanning library for Java, Android |
-| 35 | [xkcoding/spring-boot-demo](https://github.com/xkcoding/spring-boot-demo) | 34,017 | 10,803 | 144 | MIT | 2024-07-24 | 🚀一个用来深入学习并实战 Spring Boot 的项目。 |
+| 32 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | 34,623 | 8,743 | 197 | Apache-2.0 | 2026-12-06 | A browser automation framework and ecosystem. |
+| 33 | [apache/kafka](https://github.com/apache/kafka) | 34,420 | 16,798 | 740 | Apache-2.0 | 2026-12-06 | Apache Kafka - A distributed event streaming platform |
+| 34 | [zxing/zxing](https://github.com/zxing/zxing) | 34,382 | 9,446 | 1 | Apache-2.0 | 2026-12-06 | ZXing ("Zebra Crossing") barcode scanning library for Java, Android |
+| 35 | [xkcoding/spring-boot-demo](https://github.com/xkcoding/spring-boot-demo) | 34,016 | 10,802 | 144 | MIT | 2024-07-24 | 🚀一个用来深入学习并实战 Spring Boot 的项目。 |
 | 36 | [Blankj/AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode) | 33,588 | 10,547 | 327 | Apache-2.0 | 2024-08-15 | :fire: Android developers should collect the following utils(updating). |
-| 37 | [alibaba/nacos](https://github.com/alibaba/nacos) | 33,559 | 13,283 | 216 | Apache-2.0 | 2026-12-06 | an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native ... |
-| 38 | [alibaba/easyexcel](https://github.com/alibaba/easyexcel) | 33,510 | 7,507 | 568 | Apache-2.0 | 2024-10-29 | 快速、简洁、解决大文件内存溢出的java处理Excel工具 |
-| 39 | [binarywang/WxJava](https://github.com/binarywang/WxJava) | 33,227 | 9,038 | 4 | Apache-2.0 | 2026-12-03 | 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发 |
-| 40 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,535 | 1,098 | 300 | Apache-2.0 | 2026-12-06 | Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for appl... |
-| 41 | [floci-io/floci](https://github.com/floci-io/floci) | 32,359 | 3,619 | 97 | MIT | 2026-12-06 | Light, fluffy, and always free - The AWS Local Emulator alternative |
-| 42 | [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) | 30,695 | 11,488 | 90 | GPL-3.0 | 2026-10-09 | A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） |
-| 43 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | 30,548 | 10,922 | 718 | GPL-2.0 | 2026-12-04 | Telegram for Android source |
-| 44 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,467 | 3,578 | 640 | Apache-2.0 | 2026-12-05 | Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business... |
-| 45 | [ityouknow/spring-boot-examples](https://github.com/ityouknow/spring-boot-examples) | 30,403 | 12,082 | 18 | — | 2023-11-18 | about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。 |
-| 46 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,387 | 2,898 | 21 | Apache-2.0 | 2026-12-03 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. |
-| 47 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,214 | 7,532 | 39 | MulanPSL-2.0 | 2026-11-27 | 🍬A set of tools that keep Java sweet. |
-| 48 | [Anuken/Mindustry](https://github.com/Anuken/Mindustry) | 30,055 | 3,900 | 87 | GPL-3.0 | 2026-11-18 | The automation tower defense RTS |
+| 37 | [alibaba/nacos](https://github.com/alibaba/nacos) | 33,561 | 13,283 | 217 | Apache-2.0 | 2026-12-06 | an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native ... |
+| 38 | [alibaba/easyexcel](https://github.com/alibaba/easyexcel) | 33,509 | 7,507 | 568 | Apache-2.0 | 2024-10-29 | 快速、简洁、解决大文件内存溢出的java处理Excel工具 |
+| 39 | [binarywang/WxJava](https://github.com/binarywang/WxJava) | 33,228 | 9,037 | 3 | Apache-2.0 | 2026-12-06 | 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发 |
+| 40 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,538 | 1,099 | 302 | Apache-2.0 | 2026-12-06 | Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for appl... |
+| 41 | [floci-io/floci](https://github.com/floci-io/floci) | 32,365 | 3,620 | 92 | MIT | 2026-12-06 | Light, fluffy, and always free - The AWS Local Emulator alternative |
+| 42 | [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) | 30,695 | 11,488 | 94 | GPL-3.0 | 2026-10-09 | A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） |
+| 43 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | 30,558 | 10,929 | 719 | GPL-2.0 | 2026-12-04 | Telegram for Android source |
+| 44 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,470 | 3,581 | 642 | Apache-2.0 | 2026-12-06 | Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business... |
+| 45 | [ityouknow/spring-boot-examples](https://github.com/ityouknow/spring-boot-examples) | 30,403 | 12,081 | 18 | — | 2023-11-18 | about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。 |
+| 46 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,387 | 2,897 | 24 | Apache-2.0 | 2026-12-03 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. |
+| 47 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,214 | 7,531 | 40 | MulanPSL-2.0 | 2026-11-27 | 🍬A set of tools that keep Java sweet. |
+| 48 | [Anuken/Mindustry](https://github.com/Anuken/Mindustry) | 30,063 | 3,900 | 87 | GPL-3.0 | 2026-11-18 | The automation tower defense RTS |
 | 49 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 29,817 | 10,123 | 122 | Apache-2.0 | 2026-12-06 | Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. |
-| 50 | [alibaba/canal](https://github.com/alibaba/canal) | 29,749 | 7,607 | 1,232 | Apache-2.0 | 2026-12-03 | 阿里巴巴 MySQL binlog 增量订阅&消费组件 |
+| 50 | [alibaba/canal](https://github.com/alibaba/canal) | 29,749 | 7,608 | 1,233 | Apache-2.0 | 2026-12-03 | 阿里巴巴 MySQL binlog 增量订阅&消费组件 |
 | 51 | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 29,150 | 8,455 | 90 | Apache-2.0 | 2026-12-02 | Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibab... |
 | 52 | [wuyouzhuguli/SpringAll](https://github.com/wuyouzhuguli/SpringAll) | 28,895 | 8,030 | 35 | MIT | 2024-05-31 | 循序渐进，学习Spring Boot、Spring Boot & Shiro、Spring Batch、Spring Cloud、Spring Cloud Alibaba、Spring Security & Spring Securi... |
-| 53 | [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 28,406 | 6,763 | 82 | GPL-3.0 | 2026-12-05 | Learn Low Level Design (LLD) and prepare for interviews using free resources. |
+| 53 | [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 28,411 | 6,766 | 84 | GPL-3.0 | 2026-12-05 | Learn Low Level Design (LLD) and prepare for interviews using free resources. |
 | 54 | [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB) | 28,388 | 3,044 | 175 | NOASSERTION | 2026-11-11 | Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and ... |
-| 55 | [alibaba/druid](https://github.com/alibaba/druid) | 28,129 | 8,535 | 2,361 | Apache-2.0 | 2026-08-01 | 阿里云计算平台DataWorks(https://help.aliyun.com/document_detail/137663.html) 团队出品，为监控而生的数据库连接池 |
-| 56 | [lenve/vhr](https://github.com/lenve/vhr) | 27,999 | 10,087 | 217 | — | 2026-10-24 | 微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。 |
-| 57 | [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27,476 | 4,292 | 77 | Apache-2.0 | 2026-12-01 | A tool for reverse engineering Android apk files |
-| 58 | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | 26,890 | 7,794 | 5,923 | Apache-2.0 | 2026-12-06 | OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configu... |
-| 59 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | 26,851 | 9,888 | 3,630 | MIT | 2026-12-05 | Jenkins automation server |
+| 55 | [alibaba/druid](https://github.com/alibaba/druid) | 28,128 | 8,534 | 2,361 | Apache-2.0 | 2026-08-01 | 阿里云计算平台DataWorks(https://help.aliyun.com/document_detail/137663.html) 团队出品，为监控而生的数据库连接池 |
+| 56 | [lenve/vhr](https://github.com/lenve/vhr) | 27,998 | 10,087 | 217 | — | 2026-10-24 | 微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。 |
+| 57 | [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27,480 | 4,294 | 76 | Apache-2.0 | 2026-12-01 | A tool for reverse engineering Android apk files |
+| 58 | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | 26,891 | 7,791 | 5,918 | Apache-2.0 | 2026-12-06 | OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configu... |
+| 59 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | 26,851 | 9,893 | 3,632 | MIT | 2026-12-06 | Jenkins automation server |
 | 60 | [crossoverJie/JCSprout](https://github.com/crossoverJie/JCSprout) | 26,771 | 6,912 | 45 | MIT | 2024-05-21 | 👨‍🎓 Java Core Sprout : basic, concurrent, algorithm |
-| 61 | [qiurunze123/miaosha](https://github.com/qiurunze123/miaosha) | 26,545 | 6,535 | 7 | — | 2025-04-18 | ⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓 |
-| 62 | [apache/flink](https://github.com/apache/flink) | 26,511 | 14,132 | 484 | Apache-2.0 | 2026-12-05 | Apache Flink |
-| 63 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | 26,167 | 4,711 | 2,177 | Apache-2.0 | 2026-12-05 | a fast, scalable, multi-language and extensible build system |
-| 64 | [apache/incubator-seata](https://github.com/apache/incubator-seata) | 26,005 | 8,829 | 913 | Apache-2.0 | 2026-12-06 | :fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution. |
-| 65 | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | 25,814 | 3,595 | 5 | GPL-3.0 | 2026-10-14 | LSPosed Framework |
-| 66 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | 25,594 | 6,528 | 342 | Apache-2.0 | 2026-11-30 | Desktop/Android/HTML5/iOS Java game development framework |
+| 61 | [qiurunze123/miaosha](https://github.com/qiurunze123/miaosha) | 26,544 | 6,534 | 7 | — | 2025-04-18 | ⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓 |
+| 62 | [apache/flink](https://github.com/apache/flink) | 26,513 | 14,130 | 488 | Apache-2.0 | 2026-12-06 | Apache Flink |
+| 63 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | 26,166 | 4,712 | 2,182 | Apache-2.0 | 2026-12-05 | a fast, scalable, multi-language and extensible build system |
+| 64 | [apache/incubator-seata](https://github.com/apache/incubator-seata) | 26,005 | 8,828 | 919 | Apache-2.0 | 2026-12-06 | :fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution. |
+| 65 | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | 25,828 | 3,595 | 5 | GPL-3.0 | 2026-10-14 | LSPosed Framework |
+| 66 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | 25,598 | 6,528 | 342 | Apache-2.0 | 2026-11-30 | Desktop/Android/HTML5/iOS Java game development framework |
 | 67 | [alibaba/fastjson](https://github.com/alibaba/fastjson) | 25,540 | 6,372 | 2,111 | Apache-2.0 | 2026-07-29 | FASTJSON 2.0.x has been released, faster and more secure, recommend you upgrade. |
-| 68 | [JakeWharton/butterknife](https://github.com/JakeWharton/butterknife) | 25,300 | 4,522 | 118 | Apache-2.0 | 2023-09-02 | Bind Android views and callbacks to fields and methods. |
-| 69 | [hollischuang/toBeTopJavaer](https://github.com/hollischuang/toBeTopJavaer) | 25,254 | 5,328 | 61 | — | 2024-01-03 | To Be Top Javaer - Java工程师成神之路 |
-| 70 | [scwang90/SmartRefreshLayout](https://github.com/scwang90/SmartRefreshLayout) | 25,076 | 4,948 | 342 | Apache-2.0 | 2024-12-04 | 🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。 |
+| 68 | [JakeWharton/butterknife](https://github.com/JakeWharton/butterknife) | 25,299 | 4,522 | 118 | Apache-2.0 | 2023-09-02 | Bind Android views and callbacks to fields and methods. |
+| 69 | [hollischuang/toBeTopJavaer](https://github.com/hollischuang/toBeTopJavaer) | 25,253 | 5,327 | 61 | — | 2024-01-03 | To Be Top Javaer - Java工程师成神之路 |
+| 70 | [scwang90/SmartRefreshLayout](https://github.com/scwang90/SmartRefreshLayout) | 25,077 | 4,948 | 342 | Apache-2.0 | 2024-12-04 | 🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。 |
 | 71 | [apache/skywalking](https://github.com/apache/skywalking) | 25,040 | 6,628 | 38 | Apache-2.0 | 2026-12-04 | APM, Application Performance Monitoring System |
-| 72 | [dataease/dataease](https://github.com/dataease/dataease) | 24,767 | 4,257 | 19 | NOASSERTION | 2026-12-04 | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. |
+| 72 | [dataease/dataease](https://github.com/dataease/dataease) | 24,767 | 4,258 | 19 | NOASSERTION | 2026-12-06 | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. |
 | 73 | [greenrobot/EventBus](https://github.com/greenrobot/EventBus) | 24,667 | 4,621 | 149 | Apache-2.0 | 2024-02-21 | Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc. L... |
-| 74 | [proxyee-down-org/proxyee-down](https://github.com/proxyee-down-org/proxyee-down) | 24,580 | 4,313 | 214 | Apache-2.0 | 2024-07-16 | http下载工具，基于http代理，支持多连接分块下载 |
+| 74 | [proxyee-down-org/proxyee-down](https://github.com/proxyee-down-org/proxyee-down) | 24,579 | 4,313 | 214 | Apache-2.0 | 2024-07-16 | http下载工具，基于http代理，支持多连接分块下载 |
 | 75 | [Netflix/Hystrix](https://github.com/Netflix/Hystrix) | 24,472 | 4,664 | 58 | — | 2025-12-17 | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and... |
-| 76 | [redisson/redisson](https://github.com/redisson/redisson) | 24,433 | 5,492 | 241 | Apache-2.0 | 2026-12-04 | Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and ... |
-| 77 | [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | 24,249 | 13,627 | 668 | — | 2024-08-18 | This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + inte... |
-| 78 | [google/gson](https://github.com/google/gson) | 24,235 | 4,562 | 337 | Apache-2.0 | 2026-12-05 | A Java serialization/deserialization library to convert Java Objects into JSON and back |
-| 79 | [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) | 23,956 | 806 | 550 | — | 2024-07-15 | FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious busin... |
-| 80 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,607 | 6,562 | 394 | GPL-2.0 | 2026-12-06 | JDK main-line development https://openjdk.org/projects/jdk |
-| 81 | [comet-ml/opik](https://github.com/comet-ml/opik) | 23,572 | 2,009 | 212 | Apache-2.0 | 2026-12-05 | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, au... |
+| 76 | [redisson/redisson](https://github.com/redisson/redisson) | 24,434 | 5,493 | 242 | Apache-2.0 | 2026-12-04 | Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and ... |
+| 77 | [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | 24,250 | 13,630 | 668 | — | 2024-08-18 | This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + inte... |
+| 78 | [google/gson](https://github.com/google/gson) | 24,235 | 4,563 | 338 | Apache-2.0 | 2026-12-05 | A Java serialization/deserialization library to convert Java Objects into JSON and back |
+| 79 | [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) | 23,956 | 807 | 550 | — | 2024-07-15 | FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious busin... |
+| 80 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,608 | 6,562 | 393 | GPL-2.0 | 2026-12-06 | JDK main-line development https://openjdk.org/projects/jdk |
+| 81 | [comet-ml/opik](https://github.com/comet-ml/opik) | 23,574 | 2,009 | 214 | Apache-2.0 | 2026-12-05 | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, au... |
 | 82 | [alibaba/Sentinel](https://github.com/alibaba/Sentinel) | 23,141 | 8,114 | 888 | Apache-2.0 | 2026-05-27 | A powerful flow control component enabling reliability, resilience and monitoring for microservices. (面向云原生微服务的高可用流控防... |
-| 83 | [doocs/source-code-hunter](https://github.com/doocs/source-code-hunter) | 23,118 | 4,201 | 0 | CC-BY-SA-4.0 | 2026-11-14 | 😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 “提升技术深度” 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等 |
-| 84 | [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) | 22,754 | 6,581 | 388 | NOASSERTION | 2026-12-04 | All-in-one IoT Platform - Device management, data collection, processing and visualization. |
-| 85 | [apache/rocketmq](https://github.com/apache/rocketmq) | 22,666 | 12,052 | 736 | Apache-2.0 | 2026-12-03 | Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. |
+| 83 | [doocs/source-code-hunter](https://github.com/doocs/source-code-hunter) | 23,119 | 4,201 | 0 | CC-BY-SA-4.0 | 2026-11-14 | 😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 “提升技术深度” 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等 |
+| 84 | [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) | 22,756 | 6,581 | 389 | NOASSERTION | 2026-12-04 | All-in-one IoT Platform - Device management, data collection, processing and visualization. |
+| 85 | [apache/rocketmq](https://github.com/apache/rocketmq) | 22,667 | 12,051 | 736 | Apache-2.0 | 2026-12-03 | Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. |
 | 86 | [google/ExoPlayer](https://github.com/google/ExoPlayer) | 21,931 | 5,970 | 627 | Apache-2.0 | 2025-12-23 | This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media |
-| 87 | [elunez/eladmin](https://github.com/elunez/eladmin) | 21,883 | 7,311 | 1 | Apache-2.0 | 2026-12-06 | eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security、Redis、Vue的前后端分离的后台管理系统，项目采用分模块开发方式， 权限控制采用 RBAC，支持数据字典与数... |
-| 88 | [oracle/graal](https://github.com/oracle/graal) | 21,769 | 1,852 | 969 | NOASSERTION | 2026-12-05 | GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resourc... |
-| 89 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | 21,534 | 4,312 | 16 | Apache-2.0 | 2026-11-23 | Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subt... |
-| 90 | [brettwooldridge/HikariCP](https://github.com/brettwooldridge/HikariCP) | 21,262 | 3,020 | 565 | Apache-2.0 | 2026-06-14 | 光 HikariCP・A solid, high-performance, JDBC connection pool at last. |
+| 87 | [elunez/eladmin](https://github.com/elunez/eladmin) | 21,881 | 7,310 | 1 | Apache-2.0 | 2026-12-06 | eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security、Redis、Vue的前后端分离的后台管理系统，项目采用分模块开发方式， 权限控制采用 RBAC，支持数据字典与数... |
+| 88 | [oracle/graal](https://github.com/oracle/graal) | 21,769 | 1,852 | 970 | NOASSERTION | 2026-12-05 | GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resourc... |
+| 89 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | 21,534 | 4,311 | 16 | Apache-2.0 | 2026-11-23 | Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subt... |
+| 90 | [brettwooldridge/HikariCP](https://github.com/brettwooldridge/HikariCP) | 21,261 | 3,019 | 565 | Apache-2.0 | 2026-06-14 | 光 HikariCP・A solid, high-performance, JDBC connection pool at last. |
 | 91 | [apache/shardingsphere](https://github.com/apache/shardingsphere) | 20,843 | 6,913 | 262 | Apache-2.0 | 2026-12-06 | Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases. |
-| 92 | [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) | 20,786 | 6,178 | 180 | NOASSERTION | 2026-12-06 | IntelliJ IDEA & IntelliJ Platform |
-| 93 | [mybatis/mybatis-3](https://github.com/mybatis/mybatis-3) | 20,431 | 12,814 | 234 | Apache-2.0 | 2026-12-04 | MyBatis SQL mapper framework for Java |
+| 92 | [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) | 20,786 | 6,176 | 180 | NOASSERTION | 2026-12-06 | IntelliJ IDEA & IntelliJ Platform |
+| 93 | [mybatis/mybatis-3](https://github.com/mybatis/mybatis-3) | 20,431 | 12,814 | 235 | Apache-2.0 | 2026-12-04 | MyBatis SQL mapper framework for Java |
 | 94 | [linlinjava/litemall](https://github.com/linlinjava/litemall) | 20,421 | 7,307 | 62 | MIT | 2026-08-20 | 又一个小商城。litemall = Spring Boot后端 + Vue管理员前端 + 微信小程序用户前端 + Vue用户移动端 |
-| 95 | [didi/DoKit](https://github.com/didi/DoKit) | 20,411 | 3,178 | 276 | Apache-2.0 | 2026-11-16 | 一款面向泛前端产品研发全生命周期的效率平台。 |
+| 95 | [didi/DoKit](https://github.com/didi/DoKit) | 20,410 | 3,178 | 276 | Apache-2.0 | 2026-11-16 | 一款面向泛前端产品研发全生命周期的效率平台。 |
 | 96 | [yudaocode/SpringBoot-Labs](https://github.com/yudaocode/SpringBoot-Labs) | 20,105 | 6,095 | 46 | — | 2024-04-28 | 一个涵盖六个专栏：Spring Boot 2.X、Spring Cloud、Spring Cloud Alibaba、Dubbo、分布式消息队列、分布式事务的仓库。希望胖友小手一抖，右上角来个 Star，感恩 1024 |
-| 97 | [ReactiveX/RxAndroid](https://github.com/ReactiveX/RxAndroid) | 19,880 | 2,926 | 1 | Apache-2.0 | 2026-11-02 | RxJava bindings for Android |
-| 98 | [YunaiV/yudao-cloud](https://github.com/YunaiV/yudao-cloud) | 19,870 | 4,945 | 0 | MIT | 2026-12-04 | ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动... |
-| 99 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 19,130 | 2,917 | 124 | Apache-2.0 | 2026-11-18 | ✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API... |
-| 100 | [antlr/antlr4](https://github.com/antlr/antlr4) | 19,058 | 3,473 | 1,109 | BSD-3-Clause | 2026-10-30 | ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or t... |
+| 97 | [ReactiveX/RxAndroid](https://github.com/ReactiveX/RxAndroid) | 19,879 | 2,926 | 1 | Apache-2.0 | 2026-11-02 | RxJava bindings for Android |
+| 98 | [YunaiV/yudao-cloud](https://github.com/YunaiV/yudao-cloud) | 19,872 | 4,945 | 0 | MIT | 2026-12-04 | ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动... |
+| 99 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 19,130 | 2,917 | 124 | Apache-2.0 | 2026-12-06 | ✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API... |
+| 100 | [antlr/antlr4](https://github.com/antlr/antlr4) | 19,057 | 3,472 | 1,109 | BSD-3-Clause | 2026-10-30 | ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or t... |

@@ -1,37 +1,37 @@
 # Top 100 Haskell repositories on GitHub
 
-Ranked by stars. GitHub reports **166,123** total repositories matching `language:Haskell`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **166,131** total repositories matching `language:Haskell`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,236 | 4,359 | 1,052 | GPL-2.0 | 2026-12-06 | Universal markup converter |
-| 2 | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | 40,427 | 1,991 | 1,057 | GPL-3.0 | 2026-12-03 | ShellCheck, a static analysis tool for shell scripts |
+| 1 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,248 | 4,361 | 1,054 | GPL-2.0 | 2026-12-06 | Universal markup converter |
+| 2 | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | 40,429 | 1,991 | 1,058 | GPL-3.0 | 2026-12-03 | ShellCheck, a static analysis tool for shell scripts |
 | 3 | [PostgREST/postgrest](https://github.com/PostgREST/postgrest) | 27,776 | 1,241 | 403 | MIT | 2026-12-05 | REST API for any Postgres database |
-| 4 | [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19,846 | 1,339 | 1,099 | AGPL-3.0 | 2026-12-06 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, A... |
-| 5 | [hadolint/hadolint](https://github.com/hadolint/hadolint) | 12,565 | 519 | 202 | GPL-3.0 | 2026-10-19 | Dockerfile linter, validate inline bash, written in Haskell |
+| 4 | [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19,846 | 1,339 | 1,100 | AGPL-3.0 | 2026-12-06 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, A... |
+| 5 | [hadolint/hadolint](https://github.com/hadolint/hadolint) | 12,567 | 520 | 203 | GPL-3.0 | 2026-10-19 | Dockerfile linter, validate inline bash, written in Haskell |
 | 6 | [github/semantic](https://github.com/github/semantic) | 9,040 | 467 | 0 | — | 2025-04-01 | Parsing, analyzing, and comparing source code across many languages |
-| 7 | [purescript/purescript](https://github.com/purescript/purescript) | 8,938 | 575 | 307 | NOASSERTION | 2026-11-15 | A strongly-typed language that compiles to JavaScript |
-| 8 | [elm/compiler](https://github.com/elm/compiler) | 7,952 | 707 | 310 | BSD-3-Clause | 2026-12-04 | Compiler for Elm, a functional language for reliable webapps. |
-| 9 | [unisonweb/unison](https://github.com/unisonweb/unison) | 6,813 | 318 | 57 | NOASSERTION | 2026-12-04 | A friendly programming language from the future |
-| 10 | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6,122 | 190 | 148 | Apache-2.0 | 2026-11-04 | A statically typed lisp, without a GC, for real-time applications. |
+| 7 | [purescript/purescript](https://github.com/purescript/purescript) | 8,938 | 574 | 307 | NOASSERTION | 2026-11-15 | A strongly-typed language that compiles to JavaScript |
+| 8 | [elm/compiler](https://github.com/elm/compiler) | 7,951 | 707 | 310 | BSD-3-Clause | 2026-12-04 | Compiler for Elm, a functional language for reliable webapps. |
+| 9 | [unisonweb/unison](https://github.com/unisonweb/unison) | 6,812 | 317 | 57 | NOASSERTION | 2026-12-04 | A friendly programming language from the future |
+| 10 | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6,124 | 190 | 148 | Apache-2.0 | 2026-11-04 | A statically typed lisp, without a GC, for real-time applications. |
 | 11 | [digitallyinduced/ihp](https://github.com/digitallyinduced/ihp) | 5,396 | 226 | 291 | MIT | 2026-12-05 | 🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm p... |
 | 12 | [kmonad/kmonad](https://github.com/kmonad/kmonad) | 5,108 | 360 | 211 | MIT | 2026-06-15 | An advanced keyboard manager |
 | 13 | [hledgerorg/hledger](https://github.com/hledgerorg/hledger) | 4,860 | 432 | 316 | GPL-3.0 | 2026-12-06 | Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. |
 | 14 | [meta/Haxl](https://github.com/meta/Haxl) | 4,369 | 307 | 8 | BSD-3-Clause | 2026-03-15 | A Haskell library that simplifies access to remote data, such as databases or web-based services. |
-| 15 | [meta/duckling](https://github.com/meta/duckling) | 4,331 | 738 | 143 | NOASSERTION | 2026-03-15 | Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings. |
+| 15 | [meta/duckling](https://github.com/meta/duckling) | 4,330 | 738 | 143 | NOASSERTION | 2026-03-15 | Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings. |
 | 16 | [system-f/fp-course](https://github.com/system-f/fp-course) | 4,245 | 1,194 | 16 | — | 2025-10-07 | Functional Programming Course |
-| 17 | [commercialhaskell/stack](https://github.com/commercialhaskell/stack) | 4,087 | 857 | 607 | NOASSERTION | 2026-11-25 | The Haskell Tool Stack |
+| 17 | [commercialhaskell/stack](https://github.com/commercialhaskell/stack) | 4,088 | 857 | 608 | NOASSERTION | 2026-11-25 | The Haskell Tool Stack |
 | 18 | [HigherOrderCO/Kind](https://github.com/HigherOrderCO/Kind) | 3,768 | 166 | 7 | MIT | 2025-01-22 | A modern proof language |
-| 19 | [input-output-hk/cardano-sl](https://github.com/input-output-hk/cardano-sl) | 3,739 | 607 | 188 | Apache-2.0 | 2020-07-30 | Cryptographic currency implementing Ouroboros PoS protocol |
+| 19 | [input-output-hk/cardano-sl](https://github.com/input-output-hk/cardano-sl) | 3,738 | 607 | 188 | Apache-2.0 | 2020-07-30 | Cryptographic currency implementing Ouroboros PoS protocol |
 | 20 | [xmonad/xmonad](https://github.com/xmonad/xmonad) | 3,620 | 299 | 63 | BSD-3-Clause | 2026-11-29 | The core of xmonad, a small but functional ICCCM-compliant tiling window manager |
 | 21 | [idris-lang/Idris-dev](https://github.com/idris-lang/Idris-dev) | 3,476 | 631 | 708 | NOASSERTION | 2025-02-17 | A Dependently Typed Functional Programming Language |
 | 22 | [b3nj5m1n/xdg-ninja](https://github.com/b3nj5m1n/xdg-ninja) | 3,425 | 199 | 71 | MIT | 2026-10-04 | A shell script which checks your $HOME for unwanted files and directories. |
-| 23 | [ghc/ghc](https://github.com/ghc/ghc) | 3,290 | 746 | 10 | NOASSERTION | 2026-12-05 | Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.has... |
-| 24 | [SimulaVR/Simula](https://github.com/SimulaVR/Simula) | 3,214 | 121 | 73 | MIT | 2026-09-24 | Linux VR Desktop |
+| 23 | [ghc/ghc](https://github.com/ghc/ghc) | 3,290 | 746 | 10 | NOASSERTION | 2026-12-06 | Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.has... |
+| 24 | [SimulaVR/Simula](https://github.com/SimulaVR/Simula) | 3,214 | 121 | 73 | MIT | 2026-12-06 | Linux VR Desktop |
 | 25 | [crytic/echidna](https://github.com/crytic/echidna) | 3,208 | 442 | 106 | AGPL-3.0 | 2026-12-03 | Ethereum smart contract fuzzer |
 | 26 | [IntersectMBO/cardano-node](https://github.com/IntersectMBO/cardano-node) | 3,173 | 760 | 77 | Apache-2.0 | 2026-12-06 | The core component that is used to participate in a Cardano decentralised blockchain. |
 | 27 | [agda/agda](https://github.com/agda/agda) | 2,987 | 436 | 1,056 | NOASSERTION | 2026-12-06 | Agda is a dependently typed programming language / interactive theorem prover. |
-| 28 | [haskell/haskell-language-server](https://github.com/haskell/haskell-language-server) | 2,968 | 474 | 569 | Apache-2.0 | 2026-12-03 | Official Haskell IDE support via the language server protocol (LSP) |
+| 28 | [haskell/haskell-language-server](https://github.com/haskell/haskell-language-server) | 2,968 | 474 | 571 | Apache-2.0 | 2026-12-03 | Official Haskell IDE support via the language server protocol (LSP) |
 | 29 | [jaspervdj/hakyll](https://github.com/jaspervdj/hakyll) | 2,879 | 436 | 125 | NOASSERTION | 2026-11-17 | A static website compiler library in Haskell |
 | 30 | [tidalcycles/Tidal](https://github.com/tidalcycles/Tidal) | 2,844 | 269 | 113 | GPL-3.0 | 2025-06-13 | Pattern language |
 | 31 | [diku-dk/futhark](https://github.com/diku-dk/futhark) | 2,822 | 217 | 68 | ISC | 2026-12-06 | :boom::computer::boom: A data-parallel functional programming language |
@@ -41,13 +41,13 @@ Ranked by stars. GitHub reports **166,123** total repositories matching `languag
 | 35 | [caiorss/Functional-Programming](https://github.com/caiorss/Functional-Programming) | 2,690 | 155 | 9 | Unlicense | 2019-08-06 | Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python |
 | 36 | [sdiehl/wiwinwlh](https://github.com/sdiehl/wiwinwlh) | 2,666 | 241 | 6 | NOASSERTION | 2025-09-13 | What I Wish I Knew When Learning Haskell |
 | 37 | [typelead/eta](https://github.com/typelead/eta) | 2,639 | 142 | 242 | BSD-3-Clause | 2022-07-31 | The Eta Programming Language, a dialect of Haskell on the JVM |
-| 38 | [ghcjs/ghcjs](https://github.com/ghcjs/ghcjs) | 2,617 | 184 | 292 | MIT | 2023-01-21 | Haskell to JavaScript compiler, based on GHC |
-| 39 | [nammayatri/nammayatri](https://github.com/nammayatri/nammayatri) | 2,586 | 416 | 1,430 | AGPL-3.0 | 2026-12-06 | A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India. |
+| 38 | [ghcjs/ghcjs](https://github.com/ghcjs/ghcjs) | 2,616 | 184 | 292 | MIT | 2023-01-21 | Haskell to JavaScript compiler, based on GHC |
+| 39 | [nammayatri/nammayatri](https://github.com/nammayatri/nammayatri) | 2,587 | 417 | 1,428 | AGPL-3.0 | 2026-12-06 | A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India. |
 | 40 | [dmjio/miso](https://github.com/dmjio/miso) | 2,451 | 173 | 28 | BSD-3-Clause | 2026-11-30 | :ramen: A tasty Haskell web and mobile framework |
 | 41 | [haskell/haskell-ide-engine](https://github.com/haskell/haskell-ide-engine) | 2,349 | 204 | 301 | BSD-3-Clause | 2020-12-23 | The engine for haskell ide-integration. Not an IDE |
 | 42 | [jgm/gitit](https://github.com/jgm/gitit) | 2,282 | 232 | 204 | GPL-2.0 | 2026-11-14 | A wiki using HAppS, pandoc, and git |
 | 43 | [jameysharp/corrode](https://github.com/jameysharp/corrode) | 2,186 | 117 | 80 | GPL-2.0 | 2019-03-10 | C to Rust translator |
-| 44 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2,174 | 92 | 15 | AGPL-3.0 | 2026-12-06 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query i... |
+| 44 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2,175 | 92 | 14 | AGPL-3.0 | 2026-12-06 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query i... |
 | 45 | [dapphub/dapptools](https://github.com/dapphub/dapptools) | 2,120 | 333 | 171 | — | 2025-02-25 | Dapp, Seth, Hevm, and more |
 | 46 | [ekmett/lens](https://github.com/ekmett/lens) | 2,108 | 274 | 88 | NOASSERTION | 2026-11-28 | Lenses, Folds, and Traversals - Join us on web.libera.chat #haskell-lens |
 | 47 | [haskell-servant/servant](https://github.com/haskell-servant/servant) | 1,971 | 434 | 301 | — | 2026-11-30 | Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more! |
@@ -58,8 +58,8 @@ Ranked by stars. GitHub reports **166,123** total repositories matching `languag
 | 52 | [BurntSushi/erd](https://github.com/BurntSushi/erd) | 1,861 | 153 | 19 | Unlicense | 2024-09-09 | Translates a plain text description of a relational database schema to a graphical entity-relationship diagram. |
 | 53 | [olivierverdier/zsh-git-prompt](https://github.com/olivierverdier/zsh-git-prompt) | 1,778 | 391 | 58 | MIT | 2023-11-08 | Informative git prompt for zsh |
 | 54 | [smallhadroncollider/taskell](https://github.com/smallhadroncollider/taskell) | 1,778 | 74 | 54 | BSD-3-Clause | 2023-10-03 | Command-line Kanban board/task manager with support for Trello boards and GitHub projects |
-| 55 | [scotty-web/scotty](https://github.com/scotty-web/scotty) | 1,778 | 134 | 33 | BSD-3-Clause | 2026-06-26 | Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository) |
-| 56 | [haskell/cabal](https://github.com/haskell/cabal) | 1,753 | 771 | 2,069 | NOASSERTION | 2026-12-06 | Official upstream development repository for Cabal and cabal-install |
+| 55 | [scotty-web/scotty](https://github.com/scotty-web/scotty) | 1,777 | 134 | 33 | BSD-3-Clause | 2026-06-26 | Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository) |
+| 56 | [haskell/cabal](https://github.com/haskell/cabal) | 1,753 | 771 | 2,072 | NOASSERTION | 2026-12-06 | Official upstream development repository for Cabal and cabal-install |
 | 57 | [maralorn/nix-output-monitor](https://github.com/maralorn/nix-output-monitor) | 1,745 | 62 | 117 | — | 2026-11-17 | Pipe your nix-build output through the nix-output-monitor a.k.a nom to get additional information while building. |
 | 58 | [jtdaugherty/brick](https://github.com/jtdaugherty/brick) | 1,743 | 193 | 3 | BSD-3-Clause | 2026-12-02 | A declarative Unix terminal UI library written in Haskell |
 | 59 | [google-research/dex-lang](https://github.com/google-research/dex-lang) | 1,710 | 117 | 139 | BSD-3-Clause | 2026-01-05 | Research language for array processing in the Haskell/ML family |
@@ -71,11 +71,11 @@ Ranked by stars. GitHub reports **166,123** total repositories matching `languag
 | 65 | [tensorflow/haskell](https://github.com/tensorflow/haskell) | 1,600 | 195 | 39 | Apache-2.0 | 2024-08-15 | Haskell bindings for TensorFlow |
 | 66 | [huangzworks/real-world-haskell-cn](https://github.com/huangzworks/real-world-haskell-cn) | 1,569 | 225 | 27 | — | 2022-02-14 | 《Real World Haskell》中文翻译项目 |
 | 67 | [haskell-beginners-2022/course-plan](https://github.com/haskell-beginners-2022/course-plan) | 1,563 | 64 | 0 | MPL-2.0 | 2023-07-09 | 📜 Haskell course info, plan, video lectures, slides |
-| 68 | [srid/neuron](https://github.com/srid/neuron) | 1,561 | 145 | 23 | AGPL-3.0 | 2026-09-28 | Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote) |
+| 68 | [srid/neuron](https://github.com/srid/neuron) | 1,562 | 145 | 23 | AGPL-3.0 | 2026-09-28 | Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote) |
 | 69 | [yi-editor/yi](https://github.com/yi-editor/yi) | 1,553 | 196 | 222 | GPL-2.0 | 2024-11-01 | The Haskell-Scriptable Editor |
 | 70 | [erebe/greenclip](https://github.com/erebe/greenclip) | 1,538 | 38 | 9 | BSD-3-Clause | 2025-03-22 | Simple clipboard manager to be integrated with rofi - Static binary available |
 | 71 | [fossas/fossa-cli](https://github.com/fossas/fossa-cli) | 1,534 | 209 | 21 | NOASSERTION | 2026-12-05 | Fast, portable and reliable dependency analysis for any codebase.  Supports license & vulnerability scanning for larg... |
-| 72 | [reanimate/reanimate](https://github.com/reanimate/reanimate) | 1,478 | 109 | 31 | Unlicense | 2025-02-06 | Haskell library for building declarative animations based on SVG graphics |
+| 72 | [reanimate/reanimate](https://github.com/reanimate/reanimate) | 1,481 | 110 | 31 | Unlicense | 2025-02-06 | Haskell library for building declarative animations based on SVG graphics |
 | 73 | [valderman/haste-compiler](https://github.com/valderman/haste-compiler) | 1,474 | 105 | 63 | BSD-3-Clause | 2019-03-17 | A GHC-based Haskell to JavaScript compiler |
 | 74 | [lettier/gifcurry](https://github.com/lettier/gifcurry) | 1,460 | 60 | 42 | BSD-3-Clause | 2021-08-13 | 😎 The open-source, Haskell-built video editor for GIF makers. |
 | 75 | [HuwCampbell/grenade](https://github.com/HuwCampbell/grenade) | 1,450 | 81 | 24 | BSD-2-Clause | 2023-12-08 | Deep Learning in Haskell |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **166,123** total repositories matching `languag
 | 81 | [haskell/aeson](https://github.com/haskell/aeson) | 1,307 | 342 | 84 | NOASSERTION | 2026-11-23 | A fast Haskell JSON library |
 | 82 | [faylang/fay](https://github.com/faylang/fay) | 1,285 | 86 | 24 | BSD-3-Clause | 2021-06-09 | A proper subset of Haskell that compiles to JavaScript |
 | 83 | [google/codeworld](https://github.com/google/codeworld) | 1,274 | 203 | 312 | Apache-2.0 | 2026-11-13 | Educational computer programming environment using Haskell |
-| 84 | [GaloisInc/cryptol](https://github.com/GaloisInc/cryptol) | 1,231 | 144 | 257 | BSD-3-Clause | 2026-12-05 | Cryptol: The Language of Cryptography |
+| 84 | [GaloisInc/cryptol](https://github.com/GaloisInc/cryptol) | 1,231 | 144 | 258 | BSD-3-Clause | 2026-12-06 | Cryptol: The Language of Cryptography |
 | 85 | [fullstack-development/developers-roadmap](https://github.com/fullstack-development/developers-roadmap) | 1,222 | 255 | 57 | — | 2025-08-26 | How to learn front-end or back-end development |
 | 86 | [hasktorch/hasktorch](https://github.com/hasktorch/hasktorch) | 1,218 | 128 | 88 | NOASSERTION | 2026-11-29 | Tensors and neural networks in Haskell |
 | 87 | [ndmitchell/ghcid](https://github.com/ndmitchell/ghcid) | 1,205 | 118 | 120 | NOASSERTION | 2026-10-31 | Very low feature GHCi based IDE |
@@ -96,9 +96,9 @@ Ranked by stars. GitHub reports **166,123** total repositories matching `languag
 | 90 | [B-Lang-org/bsc](https://github.com/B-Lang-org/bsc) | 1,155 | 207 | 402 | NOASSERTION | 2026-11-06 | Bluespec Compiler (BSC) |
 | 91 | [cachix/cachix](https://github.com/cachix/cachix) | 1,147 | 59 | 123 | — | 2026-12-02 | Command line client for Nix binary cache hosting: |
 | 92 | [hzlmn/haskell-must-watch](https://github.com/hzlmn/haskell-must-watch) | 1,142 | 55 | 0 | MIT | 2017-10-17 | Huge list of  videos, talks, courses for Haskell programming language. |
-| 93 | [reflex-frp/reflex](https://github.com/reflex-frp/reflex) | 1,118 | 150 | 91 | BSD-3-Clause | 2026-12-01 | Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events ... |
+| 93 | [reflex-frp/reflex](https://github.com/reflex-frp/reflex) | 1,118 | 150 | 91 | BSD-3-Clause | 2026-12-06 | Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events ... |
 | 94 | [graninas/software-design-in-haskell](https://github.com/graninas/software-design-in-haskell) | 1,116 | 69 | 4 | — | 2024-12-18 | Software Design in Haskell. A structured set of materials. How to build real-world applications in Haskell. |
-| 95 | [utdemir/nix-tree](https://github.com/utdemir/nix-tree) | 1,093 | 22 | 20 | BSD-3-Clause | 2026-12-01 | Interactively browse dependency graphs of Nix derivations. |
+| 95 | [utdemir/nix-tree](https://github.com/utdemir/nix-tree) | 1,094 | 22 | 20 | BSD-3-Clause | 2026-12-01 | Interactively browse dependency graphs of Nix derivations. |
 | 96 | [grin-compiler/grin](https://github.com/grin-compiler/grin) | 1,085 | 41 | 32 | — | 2025-06-13 | GRIN is a compiler back-end for lazy and strict functional languages with whole program optimization support. |
 | 97 | [uber/queryparser](https://github.com/uber/queryparser) | 1,079 | 146 | 23 | MIT | 2022-02-16 | Parsing and analysis of Vertica, Hive, and Presto SQL. |
 | 98 | [tweag/ormolu](https://github.com/tweag/ormolu) | 1,078 | 90 | 58 | NOASSERTION | 2026-11-24 | A formatter for Haskell source code |

@@ -1,16 +1,16 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,027** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,032** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,674 | 738 | 27 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
+| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,674 | 737 | 27 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
 | 2 | [azac/cobol-on-wheelchair](https://github.com/azac/cobol-on-wheelchair) | 1,037 | 49 | 11 | MIT | 2024-08-10 | Micro web-framework for COBOL |
 | 3 | [IonicaBizau/node-cobol](https://github.com/IonicaBizau/node-cobol) | 729 | 88 | 1 | MIT | 2026-12-04 | :tv: COBOL bridge for NodeJS which allows you to run COBOL code from NodeJS. |
 | 4 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 707 | 64 | 21 | MIT | 2026-06-28 | A Minecraft server written in COBOL |
 | 5 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 401 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
 | 6 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 305 | 444 | 107 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
-| 7 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 223 | 9 | 1 | MIT | 2026-12-05 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
+| 7 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 225 | 9 | 1 | MIT | 2026-12-05 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
 | 8 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 114 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 9 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 10 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 169 | 35 | 62 | MIT | 2026-10-27 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
@@ -33,13 +33,13 @@ Ranked by stars. GitHub reports **10,027** total repositories matching `language
 | 27 | [cicsdev/cics-genapp](https://github.com/cicsdev/cics-genapp) | 42 | 74 | 4 | EPL-2.0 | 2026-07-10 | Sample General Insurance Application (GenApp) for CICS® TS |
 | 28 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 41 | 7 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
 | 29 | [infinityabundance/gnucobol-rs](https://github.com/infinityabundance/gnucobol-rs) | 40 | 2 | 3 | LGPL-3.0 | 2026-08-13 | faithful native rust forensic implementation of gnucobol |
-| 30 | [etalab/taxe-fonciere](https://github.com/etalab/taxe-fonciere) | 40 | 7 | 1 | CECILL-2.1 | 2021-04-17 | Code source des taxes foncières |
+| 30 | [etalab/taxe-fonciere](https://github.com/etalab/taxe-fonciere) | 40 | 8 | 1 | CECILL-2.1 | 2021-04-17 | Code source des taxes foncières |
 | 31 | [cloudflare/cobol-worker](https://github.com/cloudflare/cobol-worker) | 40 | 10 | 11 | MIT | 2026-04-23 |  |
 | 32 | [IBM/zOS-Client-Web-Enablement-Toolkit](https://github.com/IBM/zOS-Client-Web-Enablement-Toolkit) | 40 | 15 | 5 | Apache-2.0 | 2025-09-17 |  |
 | 33 | [skills/modernize-your-legacy-code-with-github-copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) | 39 | 26 | 1 | MIT | 2026-04-15 | Modernize a school's legacy accounting system from Cobol to Node.js with the help of GitHub Copilot. |
 | 34 | [shamrice/COBOL-Examples](https://github.com/shamrice/COBOL-Examples) | 38 | 44 | 0 | MIT | 2024-07-30 | A collection of example COBOL programs I wrote demonstrating different syntaxes and features. |
 | 35 | [qgevans/WOPO](https://github.com/qgevans/WOPO) | 38 | 5 | 3 | BSD-2-Clause | 2024-02-15 | IRC bot in COBOL-74 |
-| 36 | [sentientsergio/COBOL-Legacy-Benchmark-Suite](https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite) | 33 | 38 | 2 | — | 2024-10-30 | A production-grade implementation of an Investment Portfolio Management System created for testing LLM translation of... |
+| 36 | [sentientsergio/COBOL-Legacy-Benchmark-Suite](https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite) | 33 | 39 | 2 | — | 2024-10-30 | A production-grade implementation of an Investment Portfolio Management System created for testing LLM translation of... |
 | 37 | [ShaunLawrie/TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) | 33 | 5 | 0 | MIT | 2023-05-25 | ❎ A basic "game" in COBOL for learning |
 | 38 | [ibm-wsc/zCONNEE-Wildfire-Workshop](https://github.com/ibm-wsc/zCONNEE-Wildfire-Workshop) | 32 | 18 | 0 | — | 2026-11-17 | Collateral related to the Washington System Center z/OS Connect Wildfire Workshops |
 | 39 | [xawt/cobold-cli](https://github.com/xawt/cobold-cli) | 31 | 0 | 0 | MIT | 2026-04-07 | Summon AI from the depths of legacy systems. |
