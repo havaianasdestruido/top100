@@ -1,33 +1,33 @@
 # Top 100 OCaml repositories on GitHub
 
-Ranked by stars. GitHub reports **44,500** total repositories matching `language:OCaml`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **44,503** total repositories matching `language:OCaml`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [meta/infer](https://github.com/meta/infer) | 15,780 | 2,108 | 195 | MIT | 2026-12-04 | A static analyzer for Java, C, C++, and Objective-C |
 | 2 | [reasonml/reason](https://github.com/reasonml/reason) | 10,342 | 438 | 193 | MIT | 2026-12-03 | Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems |
-| 3 | [rescript-lang/rescript](https://github.com/rescript-lang/rescript) | 7,492 | 487 | 200 | NOASSERTION | 2026-12-05 | ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript. |
+| 3 | [rescript-lang/rescript](https://github.com/rescript-lang/rescript) | 7,492 | 487 | 202 | NOASSERTION | 2026-12-06 | ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript. |
 | 4 | [meta/pyre-check](https://github.com/meta/pyre-check) | 7,181 | 448 | 167 | MIT | 2026-06-26 | Performant type-checking for python. |
-| 5 | [ocaml/ocaml](https://github.com/ocaml/ocaml) | 6,662 | 1,399 | 779 | NOASSERTION | 2026-12-05 | The core OCaml system: compilers, runtime system, base libraries |
-| 6 | [janestreet/magic-trace](https://github.com/janestreet/magic-trace) | 6,480 | 245 | 78 | MIT | 2026-10-19 | magic-trace collects and displays high-resolution traces of what a process is doing |
+| 5 | [ocaml/ocaml](https://github.com/ocaml/ocaml) | 6,663 | 1,401 | 781 | NOASSERTION | 2026-12-05 | The core OCaml system: compilers, runtime system, base libraries |
+| 6 | [janestreet/magic-trace](https://github.com/janestreet/magic-trace) | 6,488 | 246 | 78 | MIT | 2026-10-19 | magic-trace collects and displays high-resolution traces of what a process is doing |
 | 7 | [astrada/google-drive-ocamlfuse](https://github.com/astrada/google-drive-ocamlfuse) | 5,992 | 366 | 282 | MIT | 2026-08-23 | FUSE filesystem over Google Drive |
-| 8 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5,693 | 783 | 1,999 | LGPL-2.1 | 2026-12-05 | The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathemat... |
+| 8 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5,693 | 784 | 2,000 | LGPL-2.1 | 2026-12-05 | The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathemat... |
 | 9 | [bcpierce00/unison](https://github.com/bcpierce00/unison) | 5,618 | 278 | 108 | GPL-3.0 | 2026-09-20 | Unison file synchronizer |
 | 10 | [batsh-dev-team/Batsh](https://github.com/batsh-dev-team/Batsh) | 4,348 | 166 | 50 | — | 2023-04-30 | A language that compiles to Bash and Windows Batch |
 | 11 | [opengrep/opengrep](https://github.com/opengrep/opengrep) | 3,440 | 303 | 96 | LGPL-2.1 | 2026-12-04 | 🔎 Static code analysis engine to find security issues in code. |
 | 12 | [mirage/mirage](https://github.com/mirage/mirage) | 3,039 | 281 | 55 | ISC | 2026-12-02 | MirageOS is a library operating system that constructs unikernels |
 | 13 | [comby-tools/comby](https://github.com/comby-tools/comby) | 2,697 | 76 | 84 | Apache-2.0 | 2026-11-06 | A code rewrite tool for structural search and replace that supports ~every language. |
-| 14 | [northwesternfintech/2027QuantInternships](https://github.com/northwesternfintech/2027QuantInternships) | 2,546 | 151 | 1 | — | 2026-07-30 | Public quant internship repository, maintained by NUFT but available for everyone. |
-| 15 | [CatalaLang/catala](https://github.com/CatalaLang/catala) | 2,470 | 129 | 94 | Apache-2.0 | 2026-12-04 | Programming language for literate programming law specification |
+| 14 | [northwesternfintech/2027QuantInternships](https://github.com/northwesternfintech/2027QuantInternships) | 2,545 | 151 | 1 | — | 2026-07-30 | Public quant internship repository, maintained by NUFT but available for everyone. |
+| 15 | [CatalaLang/catala](https://github.com/CatalaLang/catala) | 2,470 | 130 | 95 | Apache-2.0 | 2026-12-04 | Programming language for literate programming law specification |
 | 16 | [facebookarchive/pfff](https://github.com/facebookarchive/pfff) | 2,429 | 203 | 36 | NOASSERTION | 2019-03-27 | Tools for code analysis, visualizations, or style-preserving source transformation. |
 | 17 | [BinaryAnalysisPlatform/bap](https://github.com/BinaryAnalysisPlatform/bap) | 2,264 | 286 | 44 | MIT | 2026-05-07 | Binary Analysis Platform |
 | 18 | [fastpack/fastpack](https://github.com/fastpack/fastpack) | 2,255 | 39 | 35 | MIT | 2023-01-07 | Pack JS code fast & easy |
 | 19 | [MinaProtocol/mina](https://github.com/MinaProtocol/mina) | 2,129 | 586 | 979 | Apache-2.0 | 2026-12-05 | Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralizati... |
 | 20 | [mirage/irmin](https://github.com/mirage/irmin) | 1,970 | 170 | 187 | ISC | 2026-12-04 | Irmin is a distributed database that follows the same design principles as Git |
-| 21 | [ocaml/dune](https://github.com/ocaml/dune) | 1,944 | 515 | 1,071 | MIT | 2026-12-05 | A composable build system for OCaml. |
+| 21 | [ocaml/dune](https://github.com/ocaml/dune) | 1,945 | 515 | 1,069 | MIT | 2026-12-06 | A composable build system for OCaml. |
 | 22 | [camlworks/dream](https://github.com/camlworks/dream) | 1,901 | 163 | 95 | MIT | 2026-12-04 | Tidy, feature-complete Web framework |
 | 23 | [airbus-seclab/bincat](https://github.com/airbus-seclab/bincat) | 1,880 | 166 | 18 | — | 2025-02-25 | Binary code static analyser, with IDA integration. Performs value and taint analysis, type reconstruction, use-after-... |
-| 24 | [savonet/liquidsoap](https://github.com/savonet/liquidsoap) | 1,767 | 165 | 25 | GPL-2.0 | 2026-12-05 | Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thin... |
+| 24 | [savonet/liquidsoap](https://github.com/savonet/liquidsoap) | 1,768 | 165 | 24 | GPL-2.0 | 2026-12-05 | Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thin... |
 | 25 | [ocaml/merlin](https://github.com/ocaml/merlin) | 1,713 | 261 | 257 | MIT | 2026-12-01 | Context sensitive completion for OCaml in Vim and Emacs |
 | 26 | [austral/austral](https://github.com/austral/austral) | 1,612 | 63 | 29 | Apache-2.0 | 2025-07-28 | Systems language with linear types and capability-based security. |
 | 27 | [tomprimozic/type-systems](https://github.com/tomprimozic/type-systems) | 1,607 | 75 | 8 | Unlicense | 2015-08-31 | Implementations of various type systems in OCaml. |
@@ -37,31 +37,31 @@ Ranked by stars. GitHub reports **44,500** total repositories matching `language
 | 31 | [janestreet/core](https://github.com/janestreet/core) | 1,403 | 142 | 14 | MIT | 2026-11-03 | Jane Street Capital's standard library overlay |
 | 32 | [ocaml/opam](https://github.com/ocaml/opam) | 1,391 | 415 | 914 | NOASSERTION | 2026-12-04 | opam is a source-based package manager. It supports multiple simultaneous compiler installations, flexible package co... |
 | 33 | [owlbarn/owl](https://github.com/owlbarn/owl) | 1,363 | 132 | 39 | MIT | 2026-11-18 | Owl - OCaml Scientific Computing @ https://ocaml.xyz |
-| 34 | [AeneasVerif/aeneas](https://github.com/AeneasVerif/aeneas) | 1,347 | 181 | 389 | Apache-2.0 | 2026-12-05 | A verification toolchain for Rust programs |
-| 35 | [stategraph/stategraph](https://github.com/stategraph/stategraph) | 1,331 | 84 | 117 | MPL-2.0 | 2026-12-04 | Open source Terraform and OpenTofu pull request automation |
+| 34 | [AeneasVerif/aeneas](https://github.com/AeneasVerif/aeneas) | 1,350 | 181 | 389 | Apache-2.0 | 2026-12-06 | A verification toolchain for Rust programs |
+| 35 | [stategraph/stategraph](https://github.com/stategraph/stategraph) | 1,332 | 84 | 117 | MPL-2.0 | 2026-12-04 | Open source Terraform and OpenTofu pull request automation |
 | 36 | [realworldocaml/book](https://github.com/realworldocaml/book) | 1,268 | 178 | 367 | NOASSERTION | 2024-07-08 | V2 of Real World OCaml |
 | 37 | [MLstate/opalang](https://github.com/MLstate/opalang) | 1,263 | 127 | 37 | NOASSERTION | 2020-09-30 | The Opa Language for Web Application Development |
 | 38 | [gfngfn/SATySFi](https://github.com/gfngfn/SATySFi) | 1,248 | 87 | 115 | LGPL-3.0 | 2026-12-04 | A statically-typed, functional typesetting system |
 | 39 | [janestreet/hardcaml](https://github.com/janestreet/hardcaml) | 1,216 | 70 | 11 | MIT | 2026-11-03 | Hardcaml is an OCaml library for designing hardware. |
 | 40 | [moby/vpnkit](https://github.com/moby/vpnkit) | 1,211 | 213 | 81 | Apache-2.0 | 2026-10-21 | A toolkit for embedding VPN capabilities in your application |
 | 41 | [ocsigen/js_of_ocaml](https://github.com/ocsigen/js_of_ocaml) | 1,147 | 205 | 79 | NOASSERTION | 2026-12-05 | Compiler from OCaml to Javascript. |
-| 42 | [janestreet/base](https://github.com/janestreet/base) | 1,119 | 186 | 25 | MIT | 2026-11-03 | Standard library for OCaml |
+| 42 | [janestreet/base](https://github.com/janestreet/base) | 1,120 | 186 | 25 | MIT | 2026-11-03 | Standard library for OCaml |
 | 43 | [moby/datakit](https://github.com/moby/datakit) | 1,106 | 155 | 32 | Apache-2.0 | 2023-08-21 | Connect processes into powerful data pipelines with a simple git-like filesystem interface |
 | 44 | [leostera/caramel](https://github.com/leostera/caramel) | 1,106 | 25 | 21 | Apache-2.0 | 2023-09-25 | :candy: a functional language for building type-safe, scalable, and maintainable applications |
-| 45 | [melange-re/melange](https://github.com/melange-re/melange) | 997 | 64 | 247 | NOASSERTION | 2026-12-03 | A mixture of tooling combined to produce JavaScript from OCaml & Reason |
-| 46 | [oxcaml/oxcaml](https://github.com/oxcaml/oxcaml) | 959 | 211 | 1,287 | NOASSERTION | 2026-12-05 | OCaml - Oxidized! |
-| 47 | [cs3110/textbook](https://github.com/cs3110/textbook) | 952 | 157 | 8 | NOASSERTION | 2026-12-02 | The CS 3110 Textbook, "OCaml Programming: Correct + Efficient + Beautiful" |
+| 45 | [melange-re/melange](https://github.com/melange-re/melange) | 997 | 64 | 248 | NOASSERTION | 2026-12-05 | A mixture of tooling combined to produce JavaScript from OCaml & Reason |
+| 46 | [oxcaml/oxcaml](https://github.com/oxcaml/oxcaml) | 960 | 212 | 1,289 | NOASSERTION | 2026-12-06 | OCaml - Oxidized! |
+| 47 | [cs3110/textbook](https://github.com/cs3110/textbook) | 952 | 157 | 8 | NOASSERTION | 2026-12-05 | The CS 3110 Textbook, "OCaml Programming: Correct + Efficient + Beautiful" |
 | 48 | [ocaml-community/utop](https://github.com/ocaml-community/utop) | 933 | 122 | 120 | NOASSERTION | 2026-11-11 | Universal toplevel for OCaml |
 | 49 | [matijapretnar/eff](https://github.com/matijapretnar/eff) | 930 | 47 | 7 | BSD-2-Clause | 2026-12-01 | A functional programming language based on algebraic effect handlers |
-| 50 | [ocaml/ocaml-lsp](https://github.com/ocaml/ocaml-lsp) | 920 | 169 | 154 | NOASSERTION | 2026-11-30 | OCaml Language Server Protocol implementation |
-| 51 | [panglesd/slipshow](https://github.com/panglesd/slipshow) | 902 | 28 | 45 | NOASSERTION | 2026-12-03 | An engine for displaying slips, the next-gen version of slides |
+| 50 | [ocaml/ocaml-lsp](https://github.com/ocaml/ocaml-lsp) | 920 | 169 | 154 | NOASSERTION | 2026-12-06 | OCaml Language Server Protocol implementation |
+| 51 | [panglesd/slipshow](https://github.com/panglesd/slipshow) | 902 | 28 | 45 | NOASSERTION | 2026-12-05 | An engine for displaying slips, the next-gen version of slides |
 | 52 | [coccinelle/coccinelle](https://github.com/coccinelle/coccinelle) | 831 | 120 | 48 | GPL-2.0 | 2026-09-02 | Source code of the Coccinelle project (mirror of the main Coccinelle repository located at Inria) |
 | 53 | [ocsigen/lwt](https://github.com/ocsigen/lwt) | 795 | 185 | 89 | MIT | 2026-12-04 | OCaml promises and concurrent I/O |
 | 54 | [mirage/ocaml-cohttp](https://github.com/mirage/ocaml-cohttp) | 785 | 189 | 109 | NOASSERTION | 2026-12-03 | An OCaml library for HTTP clients and servers using Lwt or Async |
 | 55 | [rgrinberg/opium](https://github.com/rgrinberg/opium) | 782 | 78 | 33 | MIT | 2026-01-06 | Sinatra like web toolkit for OCaml |
 | 56 | [ocaml-multicore/ocaml-multicore](https://github.com/ocaml-multicore/ocaml-multicore) | 762 | 71 | 60 | NOASSERTION | 2022-12-09 | Multicore OCaml |
 | 57 | [rescript-association/genType](https://github.com/rescript-association/genType) | 749 | 44 | 0 | MIT | 2023-11-13 | Auto generation of idiomatic bindings between Reason and JavaScript: either vanilla or typed with TypeScript/FlowType. |
-| 58 | [ocaml-multicore/eio](https://github.com/ocaml-multicore/eio) | 744 | 92 | 63 | NOASSERTION | 2026-12-04 | Effects-based direct-style IO for multicore OCaml |
+| 58 | [ocaml-multicore/eio](https://github.com/ocaml-multicore/eio) | 744 | 92 | 65 | NOASSERTION | 2026-12-04 | Effects-based direct-style IO for multicore OCaml |
 | 59 | [janestreet/learn-ocaml-workshop](https://github.com/janestreet/learn-ocaml-workshop) | 735 | 181 | 13 | Apache-2.0 | 2022-04-04 | Exercises and projects for Jane Street's OCaml Workshop |
 | 60 | [ocaml-ppx/ocamlformat](https://github.com/ocaml-ppx/ocamlformat) | 734 | 229 | 139 | MIT | 2026-11-26 | Auto-formatter for OCaml code |
 | 61 | [ocaml-multicore/ocaml-effects-tutorial](https://github.com/ocaml-multicore/ocaml-effects-tutorial) | 733 | 39 | 1 | MIT | 2026-03-19 | Concurrent Programming with Effect Handlers |
@@ -75,7 +75,7 @@ Ranked by stars. GitHub reports **44,500** total repositories matching `language
 | 69 | [reasonml-old/reason-react](https://github.com/reasonml-old/reason-react) | 628 | 40 | 5 | — | 2017-06-12 |  |
 | 70 | [andreas/ocaml-graphql-server](https://github.com/andreas/ocaml-graphql-server) | 618 | 60 | 36 | MIT | 2024-03-03 | GraphQL servers in OCaml |
 | 71 | [mukul-rathi/bolt](https://github.com/mukul-rathi/bolt) | 605 | 53 | 8 | MIT | 2023-11-24 | Bolt is a language with in-built data-race freedom! |
-| 72 | [caffeinelabs/motoko](https://github.com/caffeinelabs/motoko) | 593 | 132 | 249 | Apache-2.0 | 2026-12-05 | Simple high-level language for writing Internet Computer canisters |
+| 72 | [caffeinelabs/motoko](https://github.com/caffeinelabs/motoko) | 593 | 132 | 249 | Apache-2.0 | 2026-12-06 | Simple high-level language for writing Internet Computer canisters |
 | 73 | [0install/0install](https://github.com/0install/0install) | 587 | 50 | 10 | LGPL-2.1 | 2026-10-24 | the core 0install package |
 | 74 | [jrh13/hol-light](https://github.com/jrh13/hol-light) | 579 | 103 | 46 | NOASSERTION | 2026-12-05 | The HOL Light theorem prover |
 | 75 | [briskml/brisk](https://github.com/briskml/brisk) | 554 | 8 | 41 | MIT | 2019-11-03 | ✨Cross-platform set of tools for building native UIs with Reason/OCaml |

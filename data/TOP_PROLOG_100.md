@@ -1,6 +1,6 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,964** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,971** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **40,964** total repositories matching `language
 | 48 | [carloop/hardware](https://github.com/carloop/hardware) | 110 | 25 | 1 | GPL-3.0 | 2019-07-07 | OBD-II CAN adapter for Particle Electron, Photon, and RedBear Duo |
 | 49 | [aartikis/RTEC](https://github.com/aartikis/RTEC) | 109 | 19 | 2 | LGPL-3.0 | 2026-12-03 | RTEC is an Event Calculus implementation optimised for stream reasoning |
 | 50 | [sciguy14/Eagle-Tutorial-Series](https://github.com/sciguy14/Eagle-Tutorial-Series) | 108 | 104 | 2 | GPL-3.0 | 2013-10-10 | These are the supporting materials for my series of tutorials on using the Eagle CAD software for PCB design. |
-| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 79 | 13 | — | 2026-09-28 | A benchmark library for constraints |
+| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 79 | 14 | — | 2026-09-28 | A benchmark library for constraints |
 | 52 | [aarroyoc/postgresql-prolog](https://github.com/aarroyoc/postgresql-prolog) | 107 | 6 | 2 | Apache-2.0 | 2026-10-31 | A Prolog library to connect to PostgreSQL databases |
 | 53 | [stefanrodrigues2/Prolog-Adventure-game](https://github.com/stefanrodrigues2/Prolog-Adventure-game) | 105 | 3 | 0 | — | 2023-08-14 | Text Adventure game in SWI Prolog. |
 | 54 | [brunohorta82/BH_OnOfre](https://github.com/brunohorta82/BH_OnOfre) | 103 | 23 | 2 | MIT | 2021-02-25 | O projeto BH OnOfre, é uma solução IoT baseada em ESP8266 com o objetivo de tornar a automação domiciliar muito mais ... |

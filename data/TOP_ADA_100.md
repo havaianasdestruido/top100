@@ -1,6 +1,6 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,725** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,730** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Ranked by stars. GitHub reports **10,725** total repositories matching `language
 | 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 379 | GPL-3.0 | 2026-11-16 | Command-line tool from the Alire project and supporting library |
 | 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 341 | 82 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
 | 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 334 | 49 | 10 | GPL-3.0 | 2026-12-04 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
-| 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 308 | 70 | 28 | GPL-3.0 | 2026-12-03 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
+| 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 308 | 70 | 29 | GPL-3.0 | 2026-12-03 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
 | 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 288 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
 | 9 | [AdaCore/Ada_Drivers_Library](https://github.com/AdaCore/Ada_Drivers_Library) | 286 | 166 | 23 | BSD-3-Clause | 2026-08-19 | Ada source code and complete sample GNAT projects for selected bare-board platforms supported by GNAT. |
 | 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 8 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **10,725** total repositories matching `language
 | 16 | [AdaCore/aws](https://github.com/AdaCore/aws) | 165 | 49 | 41 | NOASSERTION | 2026-11-19 | AWS is a complete framework to develop Web based applications in Ada. |
 | 17 | [rod-chapman/SPARKNaCl](https://github.com/rod-chapman/SPARKNaCl) | 141 | 15 | 5 | BSD-3-Clause | 2026-10-21 | SPARK 2014 re-implementation of the TweetNaCl crypto library |
 | 18 | [ada-game-framework/sdlada](https://github.com/ada-game-framework/sdlada) | 135 | 38 | 24 | Zlib | 2026-12-01 | Ada 2022 bindings to SDL 2 |
-| 19 | [AdaCore/RecordFlux](https://github.com/AdaCore/RecordFlux) | 131 | 10 | 186 | Apache-2.0 | 2026-10-01 | Formal specification and generation of verifiable binary parsers, message generators and protocol state machines |
+| 19 | [AdaCore/RecordFlux](https://github.com/AdaCore/RecordFlux) | 132 | 10 | 186 | Apache-2.0 | 2026-10-01 | Formal specification and generation of verifiable binary parsers, message generators and protocol state machines |
 | 20 | [joular/powerjoular](https://github.com/joular/powerjoular) | 129 | 24 | 2 | GPL-3.0 | 2026-12-03 | PowerJoular monitors power consumption of multiple platforms, processes and applications, on Windows, Linux,  macOS a... |
 | 21 | [AdaCore/learn](https://github.com/AdaCore/learn) | 116 | 50 | 22 | CC-BY-4.0 | 2026-11-28 | Sources for learn.adacore.com |
 | 22 | [Lucretia/tamp](https://github.com/Lucretia/tamp) | 116 | 16 | 0 | — | 2015-05-13 | The Ada Microkernel Project |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **10,725** total repositories matching `language
 | 33 | [godunko/adawebpack](https://github.com/godunko/adawebpack) | 86 | 9 | 5 | BSD-3-Clause | 2025-02-16 | Ada WASM Runtime and Bindings for Web API |
 | 34 | [cforler/Ada-Crypto-Library](https://github.com/cforler/Ada-Crypto-Library) | 86 | 20 | 6 | NOASSERTION | 2018-04-02 | This project is obsolete is no longer developed, maintained or serviced! |
 | 35 | [stcarrez/ada-util](https://github.com/stcarrez/ada-util) | 84 | 19 | 8 | Apache-2.0 | 2026-11-15 | Ada Utility Library - Composing streams, processes, logs, serialization, encoders and more |
-| 36 | [Prunt3D/prunt](https://github.com/Prunt3D/prunt) | 83 | 6 | 11 | MIT | 2026-11-16 | An advanced motion control system targetted at 3D printers. |
+| 36 | [Prunt3D/prunt](https://github.com/Prunt3D/prunt) | 83 | 6 | 11 | MIT | 2026-12-06 | An advanced motion control system targetted at 3D printers. |
 | 37 | [AdaCore/gprbuild](https://github.com/AdaCore/gprbuild) | 82 | 27 | 41 | NOASSERTION | 2026-11-09 | GPRbuild is an advanced build system designed to help automate the construction of multi-language systems. |
 | 38 | [simonjwright/FreeRTOS-Ada](https://github.com/simonjwright/FreeRTOS-Ada) | 81 | 18 | 7 | GPL-3.0 | 2025-03-18 | This project contains various GNAT Ada Run Time Systems (RTSs) based on FreeRTOS for MCUs: the Arduino Due, the STM32... |
 | 39 | [wookey-project/ewok-kernel](https://github.com/wookey-project/ewok-kernel) | 80 | 10 | 2 | Apache-2.0 | 2021-05-27 | A secure and high performances microkernel for building secure MCU-based IoTs |
@@ -48,8 +48,8 @@ Ranked by stars. GitHub reports **10,725** total repositories matching `language
 | 42 | [OpenAADL/ocarina](https://github.com/OpenAADL/ocarina) | 77 | 33 | 48 | NOASSERTION | 2022-03-23 | AADL model processor: mappings to code (C, Ada); Petri Nets; scheduling tools (MAST, Cheddar); WCET; REAL |
 | 43 | [GeneralZDS/FPGA-DCNN-Accelerator](https://github.com/GeneralZDS/FPGA-DCNN-Accelerator) | 74 | 15 | 5 | — | 2019-06-11 | 基于HLS的高效深度卷积神经网络FPGA实现方法 |
 | 44 | [AdaCore/bb-runtimes](https://github.com/AdaCore/bb-runtimes) | 73 | 66 | 7 | NOASSERTION | 2026-12-04 | Source repository for the GNAT Bare Metal BSPs |
-| 45 | [AdaCore/svd2ada](https://github.com/AdaCore/svd2ada) | 71 | 42 | 23 | GPL-3.0 | 2026-08-19 | An Ada binding generator from SVD descriptions for bare board ARM devices. |
-| 46 | [AntonMeep/vaniton](https://github.com/AntonMeep/vaniton) | 71 | 14 | 3 | GPL-3.0 | 2023-10-02 | Vanity address generator for The Open Network blockchain wallets |
+| 45 | [AntonMeep/vaniton](https://github.com/AntonMeep/vaniton) | 72 | 15 | 3 | GPL-3.0 | 2023-10-02 | Vanity address generator for The Open Network blockchain wallets |
+| 46 | [AdaCore/svd2ada](https://github.com/AdaCore/svd2ada) | 71 | 42 | 23 | GPL-3.0 | 2026-08-19 | An Ada binding generator from SVD descriptions for bare board ARM devices. |
 | 47 | [serock/pla-util](https://github.com/serock/pla-util) | 70 | 8 | 5 | GPL-3.0 | 2026-11-10 | A power line adapter utility for Linux and macOS |
 | 48 | [OneWingedShark/Byron](https://github.com/OneWingedShark/Byron) | 67 | 2 | 0 | NOASSERTION | 2020-05-16 | The Byron project is a community-driven Ada compiler, toolchain, and IDE-system. |
 | 49 | [UnstableDesign/AdaCAD-UI](https://github.com/UnstableDesign/AdaCAD-UI) | 65 | 18 | 61 | — | 2026-03-01 | MIGRATED - AdaCAD is an experimental workspace that applies parametric design to the domain of weave drafting. It sup... |
