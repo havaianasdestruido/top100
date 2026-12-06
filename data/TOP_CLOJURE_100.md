@@ -1,15 +1,15 @@
 # Top 100 Clojure repositories on GitHub
 
-Ranked by stars. GitHub reports **98,196** total repositories matching `language:Clojure`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **98,220** total repositories matching `language:Clojure`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [tonsky/FiraCode](https://github.com/tonsky/FiraCode) | 82,223 | 3,202 | 426 | OFL-1.1 | 2026-11-30 | Free monospaced font with programming ligatures |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot) | 63,218 | 4,538 | 850 | MPL-2.0 | 2026-12-06 | Penpot: The open-source design platform for Product teams that need scalable collaboration. |
-| 3 | [metabase/metabase](https://github.com/metabase/metabase) | 50,814 | 7,109 | 4,680 | NOASSERTION | 2026-12-06 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_... |
-| 4 | [logseq/logseq](https://github.com/logseq/logseq) | 45,807 | 2,895 | 947 | AGPL-3.0 | 2026-12-06 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/l... |
+| 1 | [tonsky/FiraCode](https://github.com/tonsky/FiraCode) | 82,222 | 3,201 | 426 | OFL-1.1 | 2026-11-30 | Free monospaced font with programming ligatures |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot) | 63,232 | 4,539 | 857 | MPL-2.0 | 2026-12-06 | Penpot: The open-source design platform for Product teams that need scalable collaboration. |
+| 3 | [metabase/metabase](https://github.com/metabase/metabase) | 50,815 | 7,111 | 4,572 | NOASSERTION | 2026-12-06 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_... |
+| 4 | [logseq/logseq](https://github.com/logseq/logseq) | 45,809 | 2,897 | 947 | AGPL-3.0 | 2026-12-06 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/l... |
 | 5 | [LightTable/LightTable](https://github.com/LightTable/LightTable) | 11,682 | 907 | 181 | MIT | 2022-06-17 | The Light Table IDE ⛺ |
-| 6 | [clojure/clojurescript](https://github.com/clojure/clojurescript) | 9,391 | 787 | 8 | EPL-1.0 | 2026-11-30 | Clojure to JS compiler |
+| 6 | [clojure/clojurescript](https://github.com/clojure/clojurescript) | 9,391 | 787 | 8 | EPL-1.0 | 2026-12-06 | Clojure to JS compiler |
 | 7 | [jepsen-io/jepsen](https://github.com/jepsen-io/jepsen) | 7,615 | 760 | 68 | — | 2026-11-29 | A framework for distributed systems verification, with fault injection |
 | 8 | [technomancy/leiningen](https://github.com/technomancy/leiningen) | 7,289 | 1,551 | 94 | NOASSERTION | 2026-12-02 | Moved to Codeberg; this is a temporary convenience mirror |
 | 9 | [omcljs/om](https://github.com/omcljs/om) | 6,612 | 351 | 81 | — | 2020-08-17 | ClojureScript interface to Facebook's React |
@@ -25,11 +25,11 @@ Ranked by stars. GitHub reports **98,196** total repositories matching `language
 | 19 | [status-im/status-legacy](https://github.com/status-im/status-legacy) | 4,022 | 984 | 453 | MPL-2.0 | 2026-07-22 | a free (libre) open source, mobile OS for Ethereum |
 | 20 | [ring-clojure/ring](https://github.com/ring-clojure/ring) | 3,890 | 526 | 40 | MIT | 2026-11-10 | Clojure HTTP server abstraction |
 | 21 | [functional-koans/clojure-koans](https://github.com/functional-koans/clojure-koans) | 3,797 | 2,122 | 9 | — | 2024-05-28 | A set of exercises for learning Clojure |
-| 22 | [jepsen-io/maelstrom](https://github.com/jepsen-io/maelstrom) | 3,780 | 216 | 18 | EPL-1.0 | 2026-07-10 | A workbench for writing toy implementations of distributed systems. |
+| 22 | [jepsen-io/maelstrom](https://github.com/jepsen-io/maelstrom) | 3,782 | 216 | 18 | EPL-1.0 | 2026-07-10 | A workbench for writing toy implementations of distributed systems. |
 | 23 | [frankiesardo/icepick](https://github.com/frankiesardo/icepick) | 3,713 | 202 | 26 | EPL-1.0 | 2021-05-26 | Android Instance State made easy |
 | 24 | [swarmpit/swarmpit](https://github.com/swarmpit/swarmpit) | 3,511 | 313 | 177 | EPL-1.0 | 2026-10-13 | Lightweight AI-friendly Docker Swarm management |
 | 25 | [swannodette/mori](https://github.com/swannodette/mori) | 3,371 | 142 | 64 | — | 2026-03-06 | ClojureScript's persistent data structures and supporting API from the comfort of vanilla JavaScript |
-| 26 | [xtdb/xtdb](https://github.com/xtdb/xtdb) | 3,109 | 201 | 713 | MPL-2.0 | 2026-12-04 | An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt |
+| 26 | [xtdb/xtdb](https://github.com/xtdb/xtdb) | 3,109 | 201 | 715 | MPL-2.0 | 2026-12-04 | An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt |
 | 27 | [quil/quil](https://github.com/quil/quil) | 3,053 | 170 | 47 | EPL-1.0 | 2026-04-24 | Main repo. Quil source code. |
 | 28 | [magomimmo/modern-cljs](https://github.com/magomimmo/modern-cljs) | 2,909 | 277 | 37 | — | 2020-10-09 | A series of tutorials on ClojureScript |
 | 29 | [bhauman/lein-figwheel](https://github.com/bhauman/lein-figwheel) | 2,869 | 203 | 97 | EPL-1.0 | 2024-03-26 | Figwheel builds your ClojureScript code and hot loads it into the browser as you are coding! |
@@ -46,18 +46,18 @@ Ranked by stars. GitHub reports **98,196** total repositories matching `language
 | 40 | [incanter/incanter](https://github.com/incanter/incanter) | 2,246 | 282 | 78 | — | 2023-11-10 | Clojure-based, R-like statistical computing and graphics environment for the JVM |
 | 41 | [stuartsierra/component](https://github.com/stuartsierra/component) | 2,169 | 95 | 3 | MIT | 2025-10-25 | Managed lifecycle of stateful objects in Clojure |
 | 42 | [hyperfiddle/electric](https://github.com/hyperfiddle/electric) | 2,153 | 55 | 10 | — | 2026-11-24 | Electric Clojure: full-stack differential dataflow for UI |
-| 43 | [nextjournal/clerk](https://github.com/nextjournal/clerk) | 2,091 | 87 | 82 | ISC | 2026-11-30 | ⚡️ Moldable Live Programming for Clojure |
+| 43 | [nextjournal/clerk](https://github.com/nextjournal/clerk) | 2,092 | 87 | 82 | ISC | 2026-11-30 | ⚡️ Moldable Live Programming for Clojure |
 | 44 | [clojure/core.async](https://github.com/clojure/core.async) | 2,056 | 215 | 2 | EPL-1.0 | 2026-06-12 | Facilities for async programming and communication in Clojure |
 | 45 | [onyx-platform/onyx](https://github.com/onyx-platform/onyx) | 2,049 | 199 | 84 | EPL-1.0 | 2026-09-12 | Distributed, masterless, high performance, fault tolerant data processing |
 | 46 | [seancorfield/honeysql](https://github.com/seancorfield/honeysql) | 1,936 | 181 | 2 | NOASSERTION | 2026-12-05 | Turn Clojure data structures into SQL |
 | 47 | [cognitect/transit-format](https://github.com/cognitect/transit-format) | 1,924 | 37 | 11 | — | 2026-02-24 | A data interchange format. |
-| 48 | [replikativ/datahike](https://github.com/replikativ/datahike) | 1,890 | 121 | 46 | EPL-1.0 | 2026-12-06 | Versioned, fast, distributed Datalog engine for everyone. |
+| 48 | [replikativ/datahike](https://github.com/replikativ/datahike) | 1,890 | 121 | 48 | EPL-1.0 | 2026-12-06 | Versioned, fast, distributed Datalog engine for everyone. |
 | 49 | [clj-kondo/clj-kondo](https://github.com/clj-kondo/clj-kondo) | 1,874 | 312 | 126 | EPL-1.0 | 2026-12-05 | Static analyzer and linter for Clojure code that sparks joy |
 | 50 | [anmonteiro/lumo](https://github.com/anmonteiro/lumo) | 1,871 | 82 | 111 | EPL-1.0 | 2022-05-16 | Fast, cross-platform, standalone ClojureScript environment |
 | 51 | [walmartlabs/lacinia](https://github.com/walmartlabs/lacinia) | 1,862 | 166 | 10 | NOASSERTION | 2026-11-23 | GraphQL implementation in pure Clojure |
 | 52 | [dakrone/clj-http](https://github.com/dakrone/clj-http) | 1,827 | 409 | 68 | MIT | 2026-07-30 | An idiomatic clojure http client wrapping the apache client. Officially supported version. |
 | 53 | [taoensso/sente](https://github.com/taoensso/sente) | 1,792 | 194 | 2 | NOASSERTION | 2026-12-03 | Realtime web comms library for Clojure/Script |
-| 54 | [metosin/malli](https://github.com/metosin/malli) | 1,781 | 247 | 141 | EPL-2.0 | 2026-12-06 | High-performance data-driven data specification library for Clojure/Script. |
+| 54 | [metosin/malli](https://github.com/metosin/malli) | 1,780 | 247 | 142 | EPL-2.0 | 2026-12-06 | High-performance data-driven data specification library for Clojure/Script. |
 | 55 | [clj-commons/kibit](https://github.com/clj-commons/kibit) | 1,754 | 128 | 54 | — | 2024-05-22 | There's a function for that! |
 | 56 | [boot-clj/boot](https://github.com/boot-clj/boot) | 1,748 | 176 | 112 | EPL-1.0 | 2021-04-22 | Build tooling for Clojure. |
 | 57 | [HumbleUI/HumbleUI](https://github.com/HumbleUI/HumbleUI) | 1,703 | 59 | 33 | Apache-2.0 | 2026-06-17 | Clojure Desktop UI framework |

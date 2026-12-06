@@ -1,17 +1,17 @@
 # Top 100 Crystal repositories on GitHub
 
-Ranked by stars. GitHub reports **10,879** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,882** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [iv-org/invidious](https://github.com/iv-org/invidious) | 26,337 | 2,948 | 477 | AGPL-3.0 | 2026-12-04 | Invidious is an alternative front-end to YouTube |
-| 2 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,534 | 1,775 | 2,132 | Apache-2.0 | 2026-12-06 | The Crystal Programming Language |
+| 1 | [iv-org/invidious](https://github.com/iv-org/invidious) | 26,334 | 2,948 | 479 | AGPL-3.0 | 2026-12-04 | Invidious is an alternative front-end to YouTube |
+| 2 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,535 | 1,776 | 2,121 | Apache-2.0 | 2026-12-06 | The Crystal Programming Language |
 | 3 | [mint-lang/mint](https://github.com/mint-lang/mint) | 4,271 | 152 | 14 | BSD-3-Clause | 2026-12-01 | 🍃 A refreshing programming language for the front-end web. |
 | 4 | [kemalcr/kemal](https://github.com/kemalcr/kemal) | 3,934 | 207 | 4 | MIT | 2026-11-18 | Fast, Effective, Simple Web Framework |
-| 5 | [vitobotta/hetzner-k3s](https://github.com/vitobotta/hetzner-k3s) | 3,739 | 230 | 1 | MIT | 2026-12-06 | The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud |
+| 5 | [vitobotta/hetzner-k3s](https://github.com/vitobotta/hetzner-k3s) | 3,738 | 230 | 1 | MIT | 2026-12-06 | The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud |
 | 6 | [veelenga/awesome-crystal](https://github.com/veelenga/awesome-crystal) | 3,575 | 332 | 2 | MIT | 2026-11-23 | :gem: A collection of awesome Crystal libraries, tools, frameworks and software |
 | 7 | [luckyframework/lucky](https://github.com/luckyframework/lucky) | 2,735 | 175 | 91 | MIT | 2026-11-24 | A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that ... |
-| 8 | [amberframework/amber](https://github.com/amberframework/amber) | 2,605 | 206 | 54 | MIT | 2026-12-06 | Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final... |
+| 8 | [amberframework/amber](https://github.com/amberframework/amber) | 2,605 | 206 | 58 | MIT | 2026-12-06 | Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final... |
 | 9 | [getmango/Mango](https://github.com/getmango/Mango) | 1,770 | 129 | 78 | MIT | 2025-03-23 | Mango is a self-hosted manga server and web reader |
 | 10 | [owasp-noir/noir](https://github.com/owasp-noir/noir) | 1,528 | 204 | 20 | MIT | 2026-12-06 | Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface. |
 | 11 | [hendisantika/List-All-Programming-Telegram-Group](https://github.com/hendisantika/List-All-Programming-Telegram-Group) | 1,496 | 362 | 1 | CC0-1.0 | 2026-11-14 | List of All Programming Telegram Group |
@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **10,879** total repositories matching `language
 | 77 | [f/kamber](https://github.com/f/kamber) | 172 | 9 | 2 | MIT | 2019-06-13 | Static site server (basically blogs) with Crystal Language |
 | 78 | [icyleaf/halite](https://github.com/icyleaf/halite) | 171 | 13 | 2 | MIT | 2022-03-22 | 💎HTTP Requests Client with a chainable REST API, built-in sessions and middlewares. |
 | 79 | [sdogruyol/fast-http-server](https://github.com/sdogruyol/fast-http-server) | 169 | 10 | 0 | MIT | 2026-08-01 | Super fast, zero configuration command line HTTP Server. |
-| 80 | [amberframework/micrate](https://github.com/amberframework/micrate) | 168 | 32 | 7 | MIT | 2026-11-10 | Database migration tool written in Crystal |
+| 80 | [amberframework/micrate](https://github.com/amberframework/micrate) | 168 | 32 | 8 | MIT | 2026-12-06 | Database migration tool written in Crystal |
 | 81 | [protoncr/tourmaline](https://github.com/protoncr/tourmaline) | 167 | 36 | 7 | MIT | 2025-11-14 | Simple Telegram bot library for Crystal |
 | 82 | [crystal-data/num.cr](https://github.com/crystal-data/num.cr) | 163 | 14 | 5 | MIT | 2026-09-03 | Scientific computing in pure Crystal |
 | 83 | [crystal-lang/crystal-sqlite3](https://github.com/crystal-lang/crystal-sqlite3) | 161 | 34 | 24 | MIT | 2026-10-08 | SQLite3 bindings for Crystal |
@@ -99,8 +99,8 @@ Ranked by stars. GitHub reports **10,879** total repositories matching `language
 | 93 | [codacy/git-version](https://github.com/codacy/git-version) | 149 | 49 | 31 | Apache-2.0 | 2026-10-06 | Git versioning used in Codacy |
 | 94 | [straight-shoota/crinja](https://github.com/straight-shoota/crinja) | 149 | 16 | 24 | NOASSERTION | 2026-07-21 | Implementation of Jinja2 template language in Crystal |
 | 95 | [soveran/toro](https://github.com/soveran/toro) | 147 | 4 | 0 | MIT | 2024-01-27 | Tree oriented routing |
-| 96 | [hugopl/tijolo](https://github.com/hugopl/tijolo) | 145 | 9 | 3 | MIT | 2024-12-11 | Simple and fast keyboard focused IDE written in Crystal and GTK. |
-| 97 | [iyilang/iyi](https://github.com/iyilang/iyi) | 144 | 7 | 13 | Apache-2.0 | 2026-12-06 | A friendly, fast programming language for people and their agents. |
+| 96 | [iyilang/iyi](https://github.com/iyilang/iyi) | 145 | 7 | 14 | Apache-2.0 | 2026-12-06 | A friendly, fast programming language for people and their agents. |
+| 97 | [hugopl/tijolo](https://github.com/hugopl/tijolo) | 145 | 9 | 3 | MIT | 2024-12-11 | Simple and fast keyboard focused IDE written in Crystal and GTK. |
 | 98 | [crystal-community/msgpack-crystal](https://github.com/crystal-community/msgpack-crystal) | 144 | 18 | 3 | — | 2025-11-24 | MessagePack implementation in Crystal msgpack.org[Crystal] |
 | 99 | [jwaldrip/admiral.cr](https://github.com/jwaldrip/admiral.cr) | 144 | 17 | 3 | MIT | 2021-07-15 | A robust DSL for writing command line interfaces written in Crystal. |
 | 100 | [crystal-lang/crystal_lib](https://github.com/crystal-lang/crystal_lib) | 142 | 31 | 24 | — | 2025-09-18 | Automatic binding generator for native libraries in Crystal |

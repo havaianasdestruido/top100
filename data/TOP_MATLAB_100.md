@@ -1,6 +1,6 @@
 # Top 100 MATLAB repositories on GitHub
 
-Ranked by stars. GitHub reports **512,693** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **512,746** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -23,12 +23,12 @@ Ranked by stars. GitHub reports **512,693** total repositories matching `languag
 | 17 | [Ayatans/Machine-Learning-homework](https://github.com/Ayatans/Machine-Learning-homework) | 2,028 | 653 | 0 | — | 2020-04-28 | Matlab Coding homework for Machine Learning |
 | 18 | [zhoubolei/CAM](https://github.com/zhoubolei/CAM) | 1,882 | 458 | 21 | MIT | 2022-09-13 | Class Activation Mapping |
 | 19 | [zhihongz/awesome-low-light-image-enhancement](https://github.com/zhihongz/awesome-low-light-image-enhancement) | 1,860 | 238 | 0 | — | 2026-11-02 | This is a resouce list for low light image enhancement |
-| 20 | [matlab2tikz/matlab2tikz](https://github.com/matlab2tikz/matlab2tikz) | 1,775 | 340 | 265 | BSD-2-Clause | 2026-05-31 | This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX. |
+| 20 | [matlab2tikz/matlab2tikz](https://github.com/matlab2tikz/matlab2tikz) | 1,774 | 340 | 265 | BSD-2-Clause | 2026-05-31 | This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX. |
 | 21 | [cszn/DnCNN](https://github.com/cszn/DnCNN) | 1,746 | 552 | 42 | — | 2021-10-09 | Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017) |
 | 22 | [petercorke/robotics-toolbox-matlab](https://github.com/petercorke/robotics-toolbox-matlab) | 1,593 | 463 | 94 | LGPL-2.1 | 2026-10-01 | Robotics Toolbox for MATLAB |
 | 23 | [ecmadao/Coding-Guide](https://github.com/ecmadao/Coding-Guide) | 1,452 | 180 | 1 | Apache-2.0 | 2022-07-12 | 自己随手记录的东西 |
 | 24 | [brendenlake/omniglot](https://github.com/brendenlake/omniglot) | 1,425 | 351 | 2 | MIT | 2023-02-01 | Omniglot data set for one-shot learning |
-| 25 | [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1,418 | 160 | 7 | NOASSERTION | 2026-12-04 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflow... |
+| 25 | [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1,419 | 160 | 7 | NOASSERTION | 2026-12-04 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflow... |
 | 26 | [SPIRIT-org/SPIRIT](https://github.com/SPIRIT-org/SPIRIT) | 1,392 | 61 | 37 | NOASSERTION | 2026-11-17 | Smartphone based on the Raspberry Pi CM 5. |
 | 27 | [altmany/export_fig](https://github.com/altmany/export_fig) | 1,356 | 365 | 26 | BSD-3-Clause | 2026-10-29 | A MATLAB toolbox for exporting publication quality figures |
 | 28 | [zuster/EconometricsResources](https://github.com/zuster/EconometricsResources) | 1,348 | 194 | 0 | Apache-2.0 | 2025-11-19 | 经济学相关专业资料集 |
@@ -53,17 +53,17 @@ Ranked by stars. GitHub reports **512,693** total repositories matching `languag
 | 47 | [trekhleb/machine-learning-octave](https://github.com/trekhleb/machine-learning-octave) | 901 | 250 | 0 | MIT | 2025-11-23 | 🤖 MatLab/Octave examples of popular machine learning algorithms with code examples and mathematics being explained |
 | 48 | [shahroudy/NTURGB-D](https://github.com/shahroudy/NTURGB-D) | 888 | 178 | 23 | — | 2022-02-18 | Info and sample codes for "NTU RGB+D Action Recognition Dataset" |
 | 49 | [andrewssobral/lrslibrary](https://github.com/andrewssobral/lrslibrary) | 887 | 377 | 3 | — | 2025-11-22 | Low-Rank and Sparse Tools for Background Modeling and Subtraction in Videos |
-| 50 | [benfulcher/hctsa](https://github.com/benfulcher/hctsa) | 872 | 368 | 3 | NOASSERTION | 2026-12-05 | Highly comparative time-series analysis |
+| 50 | [benfulcher/hctsa](https://github.com/benfulcher/hctsa) | 872 | 368 | 3 | NOASSERTION | 2026-12-06 | Highly comparative time-series analysis |
 | 51 | [jtkim-kaist/VAD](https://github.com/jtkim-kaist/VAD) | 864 | 231 | 32 | — | 2021-06-09 | Voice activity detection (VAD) toolkit including DNN, bDNN, LSTM and ACAM based VAD. We also provide our directly rec... |
 | 52 | [pdollar/toolbox](https://github.com/pdollar/toolbox) | 861 | 493 | 39 | — | 2019-05-06 | Piotr's Image & Video Matlab Toolbox |
 | 53 | [nanahou/Awesome-Speech-Enhancement](https://github.com/nanahou/Awesome-Speech-Enhancement) | 842 | 151 | 5 | MIT | 2020-12-01 | A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s ... |
 | 54 | [quguai/Smart-Algorithm](https://github.com/quguai/Smart-Algorithm) | 841 | 155 | 2 | — | 2020-05-10 | 智能算法-遗传算法、蚁群算法、粒子群算法实现。实现版本Java,Python,MatLab多版本实现 |
 | 55 | [pdollar/edges](https://github.com/pdollar/edges) | 837 | 359 | 18 | NOASSERTION | 2019-12-02 | Structured Edge Detection Toolbox |
-| 56 | [CERN/TIGRE](https://github.com/CERN/TIGRE) | 833 | 278 | 44 | BSD-3-Clause | 2026-12-06 | TIGRE: Tomographic Iterative GPU-based Reconstruction Toolbox |
+| 56 | [CERN/TIGRE](https://github.com/CERN/TIGRE) | 833 | 278 | 43 | BSD-3-Clause | 2026-12-06 | TIGRE: Tomographic Iterative GPU-based Reconstruction Toolbox |
 | 57 | [schneems/Octave](https://github.com/schneems/Octave) | 830 | 491 | 16 | NOASSERTION | 2021-07-02 | my octave exercises for 2011 stanford machine learning class, posted after the due date of course |
 | 58 | [piermorel/gramm](https://github.com/piermorel/gramm) | 828 | 223 | 9 | MIT | 2026-11-26 | Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to pro... |
-| 59 | [bcmi/Image-Harmonization-Dataset-iHarmony4](https://github.com/bcmi/Image-Harmonization-Dataset-iHarmony4) | 813 | 96 | 0 | MIT | 2026-11-10 | [CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper "DoveN... |
-| 60 | [sccn/eeglab](https://github.com/sccn/eeglab) | 813 | 281 | 70 | NOASSERTION | 2026-12-03 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and develop... |
+| 59 | [sccn/eeglab](https://github.com/sccn/eeglab) | 814 | 281 | 70 | NOASSERTION | 2026-12-03 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and develop... |
+| 60 | [bcmi/Image-Harmonization-Dataset-iHarmony4](https://github.com/bcmi/Image-Harmonization-Dataset-iHarmony4) | 813 | 96 | 0 | MIT | 2026-11-10 | [CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper "DoveN... |
 | 61 | [vkosuri/CourseraMachineLearning](https://github.com/vkosuri/CourseraMachineLearning) | 798 | 311 | 0 | MIT | 2019-08-28 | Coursera Machine Learning By Prof. Andrew Ng |
 | 62 | [shenshikexmu/IMUCalibration-Gesture](https://github.com/shenshikexmu/IMUCalibration-Gesture) | 793 | 262 | 0 | — | 2024-12-12 | calibration for Imu and show gesture |
 | 63 | [cybergalactic/MSS](https://github.com/cybergalactic/MSS) | 793 | 210 | 0 | MIT | 2026-12-04 | The Marine Systems Simulator (MSS) is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics ... |

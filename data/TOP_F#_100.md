@@ -1,24 +1,24 @@
 # Top 100 F# repositories on GitHub
 
-Ranked by stars. GitHub reports **35,831** total repositories matching `language:F#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **35,837** total repositories matching `language:F#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [dotnet/fsharp](https://github.com/dotnet/fsharp) | 4,359 | 888 | 1,376 | MIT | 2026-12-06 | The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio |
-| 2 | [artempyanykh/marksman](https://github.com/artempyanykh/marksman) | 3,415 | 81 | 140 | MIT | 2026-09-14 | Write Markdown with code assist and intelligence in the comfort of your favourite editor. |
+| 1 | [dotnet/fsharp](https://github.com/dotnet/fsharp) | 4,360 | 889 | 1,377 | MIT | 2026-12-06 | The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio |
+| 2 | [artempyanykh/marksman](https://github.com/artempyanykh/marksman) | 3,416 | 81 | 140 | MIT | 2026-09-14 | Write Markdown with code assist and intelligence in the comfort of your favourite editor. |
 | 3 | [fable-compiler/Fable](https://github.com/fable-compiler/Fable) | 3,169 | 332 | 153 | MIT | 2026-12-04 | F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler |
-| 4 | [giraffe-fsharp/Giraffe](https://github.com/giraffe-fsharp/Giraffe) | 2,258 | 269 | 49 | Apache-2.0 | 2026-11-23 | A native functional ASP.NET Core web framework for F# developers. |
-| 5 | [darklang/dark](https://github.com/darklang/dark) | 2,185 | 116 | 64 | Apache-2.0 | 2026-12-06 | Darklang main repo, including language, backend, and infra |
+| 4 | [giraffe-fsharp/Giraffe](https://github.com/giraffe-fsharp/Giraffe) | 2,258 | 269 | 48 | Apache-2.0 | 2026-12-06 | A native functional ASP.NET Core web framework for F# developers. |
+| 5 | [darklang/dark](https://github.com/darklang/dark) | 2,185 | 116 | 63 | Apache-2.0 | 2026-12-06 | Darklang main repo, including language, backend, and infra |
 | 6 | [fsharp/fsharp](https://github.com/fsharp/fsharp) | 2,154 | 309 | 1 | MIT | 2022-11-06 | Please file issues or pull requests here: https://github.com/dotnet/fsharp |
 | 7 | [fsprojects/Paket](https://github.com/fsprojects/Paket) | 2,095 | 529 | 666 | MIT | 2026-12-05 | A dependency manager for .NET with support for NuGet packages and Git repositories. |
-| 8 | [NODIX-TECH/DLSS-5-MANAGER](https://github.com/NODIX-TECH/DLSS-5-MANAGER) | 1,788 | 89 | 40 | NOASSERTION | 2026-11-26 | THE FIRST DLSS 5 MANAGER |
+| 8 | [NODIX-TECH/DLSS-5-MANAGER](https://github.com/NODIX-TECH/DLSS-5-MANAGER) | 1,789 | 89 | 40 | NOASSERTION | 2026-11-26 | THE FIRST DLSS 5 MANAGER |
 | 9 | [fsprojects/awesome-fsharp](https://github.com/fsprojects/awesome-fsharp) | 1,443 | 105 | 7 | CC0-1.0 | 2026-11-07 | A curated list of awesome F# frameworks, libraries, software and resources. |
 | 10 | [yatli/fvim](https://github.com/yatli/fvim) | 1,404 | 37 | 70 | MIT | 2024-10-17 | Cross platform Neovim front-end UI, built with F# + Avalonia |
 | 11 | [bryanedds/Nu](https://github.com/bryanedds/Nu) | 1,379 | 204 | 156 | NOASSERTION | 2026-12-06 | Repository hosting the functional Nu Game Engine and related projects. |
 | 12 | [SuaveIO/suave](https://github.com/SuaveIO/suave) | 1,351 | 201 | 8 | NOASSERTION | 2026-10-15 | Suave is a simple web development F# library providing a lightweight web server and a set of combinators to manipulat... |
 | 13 | [fsprojects/FAKE](https://github.com/fsprojects/FAKE) | 1,328 | 571 | 62 | NOASSERTION | 2026-11-07 | FAKE - F# Make |
 | 14 | [ChrisMarinos/FSharpKoans](https://github.com/ChrisMarinos/FSharpKoans) | 1,323 | 655 | 14 | NOASSERTION | 2024-02-22 | A simple, fun, and interactive way to learn the F# language through testing. |
-| 15 | [fabulous-dev/Fabulous](https://github.com/fabulous-dev/Fabulous) | 1,308 | 122 | 9 | Apache-2.0 | 2026-12-06 | Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F# |
+| 15 | [fabulous-dev/Fabulous](https://github.com/fabulous-dev/Fabulous) | 1,308 | 122 | 8 | Apache-2.0 | 2026-12-06 | Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F# |
 | 16 | [fsprojects/Avalonia.FuncUI](https://github.com/fsprojects/Avalonia.FuncUI) | 1,273 | 83 | 17 | MIT | 2026-08-23 | Develop cross-plattform GUI Applications using F# and Avalonia! |
 | 17 | [fscheck/FsCheck](https://github.com/fscheck/FsCheck) | 1,261 | 167 | 12 | BSD-3-Clause | 2026-10-21 | Random Testing for .NET |
 | 18 | [fsbolero/Bolero](https://github.com/fsbolero/Bolero) | 1,139 | 58 | 69 | Apache-2.0 | 2026-09-06 | Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloa... |
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **35,831** total repositories matching `language
 | 37 | [fsprojects/SQLProvider](https://github.com/fsprojects/SQLProvider) | 626 | 148 | 55 | NOASSERTION | 2026-12-03 | A general F# SQL database erasing type provider, supporting LINQ queries, schema exploration, individuals, CRUD opera... |
 | 38 | [DiffSharp/DiffSharp](https://github.com/DiffSharp/DiffSharp) | 617 | 72 | 35 | BSD-2-Clause | 2026-10-13 | DiffSharp: Differentiable Functional Programming |
 | 39 | [fable-hub/Feliz](https://github.com/fable-hub/Feliz) | 615 | 93 | 2 | MIT | 2026-11-23 | A fresh retake of the React API in Fable and a collection of high-quality components to build React applications in F... |
-| 40 | [ScottArbeit/Grace](https://github.com/ScottArbeit/Grace) | 590 | 19 | 68 | MIT | 2026-12-06 | Grace Version Control System |
+| 40 | [ScottArbeit/Grace](https://github.com/ScottArbeit/Grace) | 590 | 19 | 66 | MIT | 2026-12-06 | Grace Version Control System |
 | 41 | [fsharp/fslang-design](https://github.com/fsharp/fslang-design) | 564 | 149 | 49 | — | 2026-11-05 | RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit i... |
 | 42 | [stephan-tolksdorf/fparsec](https://github.com/stephan-tolksdorf/fparsec) | 563 | 46 | 31 | — | 2023-11-13 | A parser combinator library for F# |
 | 43 | [B2R2-org/B2R2](https://github.com/B2R2-org/B2R2) | 558 | 69 | 10 | MIT | 2026-12-03 | B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and... |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **35,831** total repositories matching `language
 | 59 | [fsprojects/Argu](https://github.com/fsprojects/Argu) | 488 | 76 | 36 | MIT | 2026-09-14 | A declarative CLI argument parser for F# |
 | 60 | [nessos/LinqOptimizer](https://github.com/nessos/LinqOptimizer) | 476 | 43 | 7 | NOASSERTION | 2019-09-28 | An automatic query optimizer-compiler for Sequential and Parallel LINQ. |
 | 61 | [rfvgyhn/min-ed-launcher](https://github.com/rfvgyhn/min-ed-launcher) | 475 | 23 | 20 | MIT | 2026-10-15 | Minimal Elite Dangerous Launcher |
-| 62 | [elmish/Elmish.WPF](https://github.com/elmish/Elmish.WPF) | 465 | 73 | 61 | NOASSERTION | 2024-10-01 | Static WPF views for elmish programs |
+| 62 | [elmish/Elmish.WPF](https://github.com/elmish/Elmish.WPF) | 465 | 74 | 75 | NOASSERTION | 2024-10-01 | Static WPF views for elmish programs |
 | 63 | [mandel-macaque/memento](https://github.com/mandel-macaque/memento) | 451 | 21 | 4 | MIT | 2026-03-12 | Keep track of you codex sessions per commit |
 | 64 | [StationQ/Liquid](https://github.com/StationQ/Liquid) | 449 | 95 | 3 | NOASSERTION | 2018-08-23 | The Language-Integrated Quantum Operations (LIQUi\|>) Simulator |
 | 65 | [fsprojects/FsUnit](https://github.com/fsprojects/FsUnit) | 445 | 74 | 6 | MIT | 2026-12-03 | FsUnit makes unit-testing with F# more enjoyable. It adds a special syntax to your favorite .NET testing framework. |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **35,831** total repositories matching `language
 | 67 | [Lanayx/Oxpecker](https://github.com/Lanayx/Oxpecker) | 435 | 24 | 6 | MIT | 2026-11-24 | Backend and Frontend F# frameworks |
 | 68 | [AshleyF/VimSpeak](https://github.com/AshleyF/VimSpeak) | 415 | 30 | 4 | MIT | 2020-09-09 | Speak to your editor. |
 | 69 | [Dzoukr/Dapper.FSharp](https://github.com/Dzoukr/Dapper.FSharp) | 408 | 35 | 15 | MIT | 2026-04-01 | Lightweight F# extension for StackOverflow Dapper with support for MSSQL, MySQL, PostgreSQL, and SQLite |
-| 70 | [fsprojects/FSharp.Data.GraphQL](https://github.com/fsprojects/FSharp.Data.GraphQL) | 407 | 74 | 112 | MIT | 2026-12-05 | FSharp implementation of Facebook GraphQL query language. |
+| 70 | [fsprojects/FSharp.Data.GraphQL](https://github.com/fsprojects/FSharp.Data.GraphQL) | 407 | 74 | 114 | MIT | 2026-12-05 | FSharp implementation of Facebook GraphQL query language. |
 | 71 | [MoiraeSoftware/Myriad](https://github.com/MoiraeSoftware/Myriad) | 391 | 45 | 0 | Apache-2.0 | 2026-10-12 | Myriad is a code generator for F# |
 | 72 | [nessos/Streams](https://github.com/nessos/Streams) | 383 | 46 | 12 | NOASSERTION | 2020-05-22 | A lightweight F#/C# library for efficient functional-style pipelines on streams of data. |
 | 73 | [CompositionalIT/SAFE-Dojo](https://github.com/CompositionalIT/SAFE-Dojo) | 380 | 124 | 3 | MIT | 2025-04-17 | An introductory dojo to learn how to develop full stack web applications in F# |
@@ -93,7 +93,7 @@ Ranked by stars. GitHub reports **35,831** total repositories matching `language
 | 87 | [project-everest/vale](https://github.com/project-everest/vale) | 321 | 25 | 19 | Apache-2.0 | 2024-02-22 | Verified Assembly Language for Everest |
 | 88 | [fsprojects-archive/zzarchive-VisualFSharpPowerTools](https://github.com/fsprojects-archive/zzarchive-VisualFSharpPowerTools) | 308 | 77 | 63 | Apache-2.0 | 2019-06-29 | [ARCHIVED] Power commands for F# in Visual Studio |
 | 89 | [fsprojects/FSharp.TypeProviders.SDK](https://github.com/fsprojects/FSharp.TypeProviders.SDK) | 305 | 91 | 5 | MIT | 2026-12-02 | The SDK for creating F# type providers |
-| 90 | [SwensenSoftware/unquote](https://github.com/SwensenSoftware/unquote) | 298 | 25 | 10 | Apache-2.0 | 2024-12-01 | Write F# unit test assertions as quoted expressions, get step-by-step failure messages for free |
+| 90 | [SwensenSoftware/unquote](https://github.com/SwensenSoftware/unquote) | 298 | 26 | 12 | Apache-2.0 | 2024-12-01 | Write F# unit test assertions as quoted expressions, get step-by-step failure messages for free |
 | 91 | [fsprojects/FSharp.Control.Reactive](https://github.com/fsprojects/FSharp.Control.Reactive) | 292 | 58 | 6 | NOASSERTION | 2025-03-17 | Extensions and wrappers for using Reactive Extensions (Rx) with F#. |
 | 92 | [mrLSD/riscv-fs](https://github.com/mrLSD/riscv-fs) | 290 | 15 | 0 | MIT | 2026-11-17 | F# RISC-V Instruction Set formal specification |
 | 93 | [fslaborg/XPlot](https://github.com/fslaborg/XPlot) | 289 | 69 | 27 | Apache-2.0 | 2024-12-26 | A collection of older plotting libraries for F#. Recommended to use Plotly.NET instead https://plotly.net/ |
