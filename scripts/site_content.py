@@ -187,6 +187,25 @@ LANGUAGES = [
      "web frameworks and libraries from its long-running ecosystem."),
 ]
 
+# Include newly fetched language files automatically. The curated entries above
+# retain their hand-written notes and stable slugs; additional GitHub Linguist
+# languages get a safe slug and a generic description so every refresh can be
+# published without a separate site-code edit.
+import re as _re
+from pathlib import Path as _Path
+
+_known_language_keys = {entry[0] for entry in LANGUAGES}
+_jsonl_dir = _Path(__file__).resolve().parent.parent / "data" / "JSONL"
+for _file in sorted(_jsonl_dir.glob("*.jsonl")):
+    _key = _file.stem.lower()
+    if _key in _known_language_keys:
+        continue
+    _display = _key.replace("#", "#").replace("+", "+").title()
+    _slug = _re.sub(r"[^a-z0-9]+", "-", _key.lower()).strip("-")
+    LANGUAGES.append((_key, _display, _slug,
+        f"The {_display} list covers the most-starred GitHub repositories "
+        "reported for this language by GitHub's repository search."))
+
 LANGUAGE_COUNT = len(LANGUAGES)
 LANG_NOTES = {key: (display, slug, note) for key, display, slug, note in LANGUAGES}
 
@@ -440,9 +459,8 @@ def extra_faq_entries(ctx):
             "Yes, but it takes one line of configuration. Trigger the workflow from the "
             "Actions tab with a comma-separated list of languages, or run "
             "`LANGUAGES=Rust,Zig python scripts/fetch_top_repos.py` locally — each "
-            "language costs exactly one Search API request. To publish the new language "
-            "on the site, also add it to `LANGUAGES` in `scripts/site_content.py`: the "
-            "site builder reads that list rather than scanning `data/`.",
+            "language costs exactly one Search API request. The site builder discovers "
+            "new JSONL files automatically and creates a language page and index entry.",
         ),
         (
             "Do the lists include forks and archived repositories?",
