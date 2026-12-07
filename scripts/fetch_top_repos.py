@@ -157,9 +157,27 @@ def enrich_repo(repo, token):
         return repo
 
 
+def file_stem(language):
+    """The filename stem for a language.
+
+    GitHub language names are mostly safe on disk, but a few contain a path
+    separator: "PL/I" would turn data/JSONL/pl/i.jsonl into a missing
+    subdirectory and crash the run. Separators become dashes, so PL/I is
+    stored as pl-i.jsonl. Everything else keeps its natural lowercase name
+    (c#.jsonl, c++.jsonl, "vim script".jsonl), which is what the site builder,
+    the download URLs and the committed data already use.
+    """
+    stem = language.strip().lower()
+    for ch in ("/", "\\"):
+        stem = stem.replace(ch, "-")
+    if stem in ("", ".", ".."):
+        raise ValueError(f"Unusable language name: {language!r}")
+    return stem
+
+
 def write_jsonl(language, items):
     JSONL_DIR.mkdir(parents=True, exist_ok=True)
-    path = JSONL_DIR / f"{language.lower()}.jsonl"
+    path = JSONL_DIR / f"{file_stem(language)}.jsonl"
     with path.open("w", encoding="utf-8") as f:
         for repo in items:
             f.write(json.dumps(repo, ensure_ascii=False))
@@ -175,7 +193,7 @@ def md_escape(text):
 
 def write_markdown(language, items, total_count):
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    path = DATA_DIR / f"TOP_{language.upper()}_100.md"
+    path = DATA_DIR / f"TOP_{file_stem(language).upper()}_100.md"
     lines = []
     lines.append(f"# Top {len(items)} {language} repositories on GitHub\n")
     lines.append(
@@ -248,6 +266,18 @@ def fetch_language(language, token):
             time.sleep(1)  # stay well under the core API's rate limit
         items = enriched
 
+    # GitHub Search returns nothing for a handful of Linguist languages that
+    # have no indexed repositories (OpenCL currently reports 0). There is no
+    # "top 100" to publish for those, and an empty JSONL file would fail the
+    # site build, so skip them and leave any previous data in place.
+    if not items:
+        print(
+            f"  -> 0 repos | total_count={total_count}: nothing to publish, skipping.",
+            file=sys.stderr,
+        )
+        return remaining, reset
+
+    items.sort(key=lambda repo: repo.get("stargazers_count") or 0, reverse=True)
     jsonl_path = write_jsonl(language, items)
     md_path = write_markdown(language, items, total_count)
 
@@ -301,13 +331,20 @@ def main():
         )
 
     items_by_language = {}
+    failed = []
     for idx, lang in enumerate(languages):
-        remaining, reset = fetch_language(lang, token)
-        items_by_language[lang.lower()] = read_jsonl(lang)
+        try:
+            remaining, reset = fetch_language(lang, token)
+        except Exception as exc:  # keep going: one bad language must not abort the run
+            failed.append((lang, exc))
+            print(f"  !! {lang}: {type(exc).__name__}: {exc}", file=sys.stderr)
+            remaining, reset = None, None
+        else:
+            items_by_language[file_stem(lang)] = read_jsonl(lang)
         is_last = idx == len(languages) - 1
         if is_last:
             continue
-        if remaining is not None and int(remaining) <= 1:
+        if remaining is not None and remaining.isdigit() and int(remaining) <= 1:
             wait = max(int(reset) - int(time.time()), 1) + 1 if reset else 60
             print(f"Low on search rate limit, sleeping {wait}s before next language...")
             time.sleep(wait)
@@ -319,10 +356,21 @@ def main():
     meta_path = write_meta(items_by_language)
     print(f"  -> {meta_path.relative_to(ROOT)}")
 
+    if failed:
+        names = ", ".join(lang for lang, _ in failed)
+        print(
+            f"Warning: {len(failed)} language(s) failed and were skipped: {names}",
+            file=sys.stderr,
+        )
+        # Only fail the job when nothing at all came back, so a single
+        # upstream hiccup cannot leave the site unpublished.
+        if not items_by_language:
+            raise SystemExit(1)
+
 
 def read_jsonl(language):
     """Read back the JSONL we just wrote (used for the run summary)."""
-    path = JSONL_DIR / f"{language.lower()}.jsonl"
+    path = JSONL_DIR / f"{file_stem(language)}.jsonl"
     if not path.exists():
         return []
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]

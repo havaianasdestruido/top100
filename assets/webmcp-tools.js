@@ -229,7 +229,7 @@
         page: clean((Core.data.site || {}).base_url + "/languages/" + lang.slug + ".html", 140),
         summary: clean(lang.note, 240),
         repositories_github_reports: Number(lang.total_count) || 0,
-        ranked: 100,
+        ranked: Number(lang.records) || 100,
         leader: clean(lang.leader, 80),
         leader_stars: Number(lang.max_stars) || 0,
         stars_to_enter_top_100: Number(lang.min_stars) || 0,
@@ -287,7 +287,7 @@
           display: clean(lang.display, 40),
           jsonl_url: clean(lang.jsonl, 200),
           jsonl_bytes: Number(lang.size_bytes) || 0,
-          jsonl_records: 100,
+          jsonl_records: Number(lang.records) || 100,
           jsonl_sha256: clean(lang.sha256, 64),
           markdown_url: clean(lang.markdown, 200),
           language_page: clean(base + "/languages/" + lang.slug + ".html", 160)
@@ -319,7 +319,9 @@
 
       payload.dataset = {
         files: langs.length,
-        records_per_file: 100,
+        records_per_file: Math.max.apply(null, [1].concat(langs.map(function (lang) {
+          return Number(lang.records) || 100;
+        }))),
         records_total: Number(site.records) || langs.length * 100,
         total_bytes: Number(site.jsonl_bytes) || 0,
         url_pattern: base + "/data/JSONL/<language-key>.jsonl",
@@ -970,7 +972,9 @@
       var shape = {
         format: "newline-delimited JSON: one complete, unmodified GitHub Search API repository object per line",
         records_total: Number(site.records) || langs.length * 100,
-        records_per_file: 100,
+        records_per_file: Math.max.apply(null, [1].concat(langs.map(function (lang) {
+          return Number(lang.records) || 100;
+        }))),
         encoding: "UTF-8",
         licence: "Repo metadata belongs to GitHub; each listed project keeps its own licence",
         page: clean(site.base_url + "/dataset.html", 140),
@@ -984,7 +988,7 @@
           language: clean(lang.key, 20),
           jsonl_url: clean(lang.jsonl, 200),
           markdown_url: clean(lang.markdown, 200),
-          records: 100,
+          records: Number(lang.records) || 100,
           bytes: Number(lang.size_bytes) || 0,
           sha256: clean(lang.sha256, 64)
         };

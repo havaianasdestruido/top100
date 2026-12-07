@@ -1,6 +1,6 @@
 # Top100
 
-> The 100 most-starred GitHub repositories for 46 programming languages, rebuilt every hour from the GitHub Search API and published as raw newline-delimited JSON you can download without an API key.
+> The 100 most-starred GitHub repositories for 46 programming languages, rebuilt every day from the GitHub Search API and published as raw newline-delimited JSON you can download without an API key.
 
 Top100 answers "what are the top GitHub repositories by stars right now?" for 46 languages. Every page carries the timestamp of the refresh that produced it. Each JSONL line is the complete, unmodified repository object GitHub returned: owner, licence, topics, every count and every timestamp.
 
@@ -81,6 +81,6 @@ Top100 answers "what are the top GitHub repositories by stars right now?" for 46
 
 ## Notes
 
-- Refreshed hourly by a scheduled GitHub Actions workflow; the data is GitHub API output and every repository keeps its own licence.
+- Refreshed daily by a scheduled GitHub Actions workflow; the data is GitHub API output and every repository keeps its own licence.
 - Source code and workflow: https://github.com/havaianasdestruido/top100
 - No tracking, no cookies, no external requests. Two same-origin scripts add optional WebMCP agent tools; every page is complete HTML without them.

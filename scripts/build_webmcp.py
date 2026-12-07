@@ -142,6 +142,7 @@ def language_records(ctx) -> list:
             "key": key,
             "display": info["display"],
             "slug": info["slug"],
+            "records": info["n"],
             "note": truncate(info["note"], MAX_NOTE),
             "leader": top.get("full_name", ""),
             "leader_url": top.get("html_url", ""),
@@ -354,7 +355,7 @@ def build_manifest(ctx, tools, data_files=None) -> dict:
             "url": C.BASE_URL + "/",
             "description": (
                 f"The 100 most-starred GitHub repositories for {ctx['languages']} programming languages, "
-                "rebuilt hourly from the GitHub Search API and published as raw JSONL."
+                "rebuilt daily from the GitHub Search API and published as raw JSONL."
             ),
             "repository": C.REPO_URL,
             "license": "MIT",

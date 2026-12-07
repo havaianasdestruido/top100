@@ -191,6 +191,7 @@ LANGUAGES = [
 # retain their hand-written notes and stable slugs; additional GitHub Linguist
 # languages get a safe slug and a generic description so every refresh can be
 # published without a separate site-code edit.
+import json as _json
 import re as _re
 from pathlib import Path as _Path
 
@@ -200,7 +201,16 @@ for _file in sorted(_jsonl_dir.glob("*.jsonl")):
     _key = _file.stem.lower()
     if _key in _known_language_keys:
         continue
-    _display = _key.replace("#", "#").replace("+", "+").title()
+    # Prefer the canonical spelling GitHub itself reports for the language
+    # ("PL/I", "OpenCL") over title-casing the filename, which would turn a
+    # slug-safe "pl-i" back into "Pl-I".
+    _display = next(
+        (row["language"] for row in map(
+            lambda line: _json.loads(line) if line.strip() else {},
+            _file.read_text(encoding="utf-8").splitlines())
+         if isinstance(row, dict) and row.get("language")),
+        _key.replace("#", "#").replace("+", "+").title(),
+    )
     _slug = _re.sub(r"[^a-z0-9]+", "-", _key.lower()).strip("-")
     LANGUAGES.append((_key, _display, _slug,
         f"The {_display} list covers the most-starred GitHub repositories "
@@ -356,14 +366,14 @@ def faq_entries(ctx):
             f"{top5[2]['full_name']} with {ctx['fmt'](top5[2]['stargazers_count'])}, "
             f"{top5[3]['full_name']} with {ctx['fmt'](top5[3]['stargazers_count'])} and "
             f"{top5[4]['full_name']} with {ctx['fmt'](top5[4]['stargazers_count'])}. "
-            "Top100 rebuilds this ranking every hour from the GitHub Search API, so the "
-            "table above is never more than an hour old."
+            "Top100 rebuilds this ranking daily from the GitHub Search API, so the "
+            "table above is never more than a day old."
         )
     else:
         top_answer = (
             f"As of {ctx['date_long']}, the most-starred repositories on GitHub are "
-            "listed in the table above. Top100 rebuilds this ranking every hour from "
-            "the GitHub Search API, so the table is never more than an hour old."
+            "listed in the table above. Top100 rebuilds this ranking daily from "
+            "the GitHub Search API, so the table is never more than a day old."
         )
     return [
         (
@@ -376,7 +386,7 @@ def faq_entries(ctx):
             "languages, ranked by stars. Each language has its own page — Top 100 "
             "Python repositories, Top 100 Rust repositories, Top 100 Go repositories "
             "and so on — with rank, stars, forks, open issues, licence and last push "
-            "for every entry. The lists are rebuilt hourly and the raw data is "
+            "for every entry. The lists are rebuilt daily and the raw data is "
             "downloadable as JSONL.",
         ),
         (
@@ -410,7 +420,7 @@ def faq_entries(ctx):
             "`on.schedule` cron entry, check out the repository, run your "
             "fetch script with the automatic `GITHUB_TOKEN`, then commit and "
             "push the results — the job needs `permissions: contents: write`. "
-            "Top100 does exactly this every hour; the [methodology "
+            "Top100 does exactly this once a day; the [methodology "
             "page](methodology.html) has the complete workflow and script.",
         ),
         (
@@ -448,8 +458,8 @@ def extra_faq_entries(ctx):
         ),
         (
             "How often is the Top100 data refreshed?",
-            "Every hour. A scheduled GitHub Actions workflow runs at minute zero of "
-            f"every hour, re-queries the Search API for all {LANGUAGE_COUNT} languages "
+            f"Every day. A scheduled GitHub Actions workflow runs at 00:00 UTC, "
+            f"re-queries the Search API for all {LANGUAGE_COUNT} languages "
             "and commits the results back to the repository. Every page on this site "
             "shows the timestamp of the refresh that produced it, and the "
             "[update feed](feed.xml) lists the newest leader of each language.",
@@ -499,7 +509,7 @@ def extra_faq_entries(ctx):
             "the metadata. A reasonable citation is “Top 100 GitHub repositories by "
             f"language, havaianasdestruido/top100, data refreshed {ctx['date_long']}”. "
             "The per-page refresh timestamps are the version identifier, since the data "
-            "changes hourly.",
+            "changes daily.",
         ),
     ]
 
@@ -560,8 +570,8 @@ what is in there and what is not.</p>
         (
             "Refresh cadence and automation",
             f"""
-<p>A scheduled GitHub Actions workflow runs at minute zero of every hour
-(<code>cron: "0 0/1 * * *"</code>), re-fetches all {LANGUAGE_COUNT} languages, rebuilds the
+<p>A scheduled GitHub Actions workflow runs once a day at 00:00 UTC
+(<code>cron: "0 0 * * *"</code>), re-fetches all {LANGUAGE_COUNT} languages, rebuilds the
 Markdown tables, rebuilds this website and commits everything back to the
 repository. The job needs <code>permissions: contents: write</code> so the bot can
 commit, and the resulting commit does not re-trigger the Pages deployment, so the
@@ -611,7 +621,7 @@ GitHub reports a number that can be much larger than the 1,000 results it will
 actually page through, and occasionally answers with
 <code>incomplete_results: true</code>. The site reports the number GitHub returned
 rather than pretending it is exact.</li>
-<li><strong>No history.</strong> This is a snapshot refreshed hourly, not a time
+<li><strong>No history.</strong> This is a snapshot refreshed daily, not a time
 series. For star trends over time use Star History or OSS Insight; for event-level
 history use GH Archive or BigQuery.</li>
 <li><strong>Ranking by stars only.</strong> Stars are a popularity signal, not a
@@ -630,7 +640,7 @@ GH_TOKEN=ghp_xxx LANGUAGES=Python,Rust python scripts/fetch_top_repos.py
 # and pass the languages you want as a comma-separated input.</code></pre>
 <p>The workflow is self-contained: <code>actions/checkout</code>, Python 3.12, the
 script, and a commit step. Fork the repository and it will refresh your own copy
-every hour.</p>
+every day.</p>
 """,
         ),
     ],
@@ -850,7 +860,7 @@ both".</p>
         "You want the top 100 for a specific language, not the global top 10.",
         "You need the <em>raw</em> repository object — topics, licence, timestamps, counts — not a screenshot of a table.",
         "You want a file you can <code>curl</code>, cache, mirror or load into DuckDB without an API key or a rate limit.",
-        "You are building something that must stay current, and hourly is often enough.",
+        "You are building something that must stay current, and daily is often enough.",
         "You want a worked example of scheduled GitHub Actions data collection you can fork.",
     ],
     "use_other": [

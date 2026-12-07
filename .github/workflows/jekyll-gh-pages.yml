@@ -37,7 +37,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           # For workflow_run events the default ref is the default branch;
           # use the exact commit the data workflow pushed so the site and the

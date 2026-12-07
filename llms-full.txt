@@ -4,7 +4,7 @@
 
 ## What this is
 
-Top100 publishes the 100 most-starred GitHub repositories for 46 programming languages, rebuilt hourly from the GitHub Search API. The dataset is 4,600 newline-delimited JSON records (25.1 MB) in which every line is the complete, unmodified repository object GitHub returned.
+Top100 publishes the 100 most-starred GitHub repositories for 46 programming languages, rebuilt daily from the GitHub Search API. The dataset is 4,600 newline-delimited JSON records (25.1 MB) in which every line is the complete, unmodified repository object GitHub returned.
 
 ## The ten most-starred repositories right now
 
@@ -538,11 +538,11 @@ Top100 publishes the 100 most-starred GitHub repositories for 46 programming lan
 
 ### What are the top GitHub repositories by stars right now?
 
-As of 7 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 503,392 stars, morluto/rea with 491,756, freeCodeCamp/freeCodeCamp with 460,003, EbookFoundation/free-programming-books with 403,377 and openclaw/openclaw with 395,755. Top100 rebuilds this ranking every hour from the GitHub Search API, so the table above is never more than an hour old.
+As of 7 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 503,392 stars, morluto/rea with 491,756, freeCodeCamp/freeCodeCamp with 460,003, EbookFoundation/free-programming-books with 403,377 and openclaw/openclaw with 395,755. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old.
 
 ### Where can I find a top 100 GitHub repositories list?
 
-Top100 publishes a top 100 GitHub repositories list for 46 programming languages, ranked by stars. Each language has its own page — Top 100 Python repositories, Top 100 Rust repositories, Top 100 Go repositories and so on — with rank, stars, forks, open issues, licence and last push for every entry. The lists are rebuilt hourly and the raw data is downloadable as JSONL.
+Top100 publishes a top 100 GitHub repositories list for 46 programming languages, ranked by stars. Each language has its own page — Top 100 Python repositories, Top 100 Rust repositories, Top 100 Go repositories and so on — with rank, stars, forks, open issues, licence and last push for every entry. The lists are rebuilt daily and the raw data is downloadable as JSONL.
 
 ### How can I see the top repositories for each programming language?
 
@@ -558,7 +558,7 @@ Yes. Top100 is a free, open-source tool that exports GitHub repository metadata 
 
 ### How do I set up a GitHub Actions scheduled workflow to collect data automatically?
 
-Create a workflow file under .github/workflows/ with an on.schedule cron entry, check out the repository, run your fetch script with the automatic GITHUB_TOKEN, then commit and push the results — the job needs permissions: contents: write. Top100 does exactly this every hour; the methodology page has the complete workflow and script.
+Create a workflow file under .github/workflows/ with an on.schedule cron entry, check out the repository, run your fetch script with the automatic GITHUB_TOKEN, then commit and push the results — the job needs permissions: contents: write. Top100 does exactly this once a day; the methodology page has the complete workflow and script.
 
 ### What are the best GitHub Actions workflows for automated data collection projects?
 
@@ -574,7 +574,7 @@ Yes. Every file is published in a public GitHub repository and can be downloaded
 
 ### How often is the Top100 data refreshed?
 
-Every hour. A scheduled GitHub Actions workflow runs at minute zero of every hour, re-queries the Search API for all 46 languages and commits the results back to the repository. Every page on this site shows the timestamp of the refresh that produced it, and the update feed lists the newest leader of each language.
+Every day. A scheduled GitHub Actions workflow runs at 00:00 UTC, re-queries the Search API for all 46 languages and commits the results back to the repository. Every page on this site shows the timestamp of the refresh that produced it, and the update feed lists the newest leader of each language.
 
 ### Can I add another language to the list?
 
@@ -598,11 +598,11 @@ Not a hosted one — the point of the project is that you do not need one. The J
 
 ### How should I cite or attribute the dataset?
 
-Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 7 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes hourly.
+Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 7 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily.
 
 ## Methodology in one paragraph
 
-One GitHub Search API request per language: `GET /search/repositories?q=language:<name>&sort=stars&order=desc&per_page=100`. A scheduled GitHub Actions workflow runs it for all 46 languages every hour, writes the raw JSONL and a Markdown table per language, rebuilds this site and commits everything back to the repository. No per-repository calls are made, so a full refresh costs 46 Search API requests. Fields only available from the single-repository endpoint (subscribers_count, network_count, parent/source) are absent unless ENRICH_WITH_REPO_DETAILS is enabled.
+One GitHub Search API request per language: `GET /search/repositories?q=language:<name>&sort=stars&order=desc&per_page=100`. A scheduled GitHub Actions workflow runs it for all 46 languages every day, writes the raw JSONL and a Markdown table per language, rebuilds this site and commits everything back to the repository. No per-repository calls are made, so a full refresh costs 46 Search API requests. Fields only available from the single-repository endpoint (subscribers_count, network_count, parent/source) are absent unless ENRICH_WITH_REPO_DETAILS is enabled.
 
 Full details: https://havaianasdestruido.github.io/top100/methodology.html
 
