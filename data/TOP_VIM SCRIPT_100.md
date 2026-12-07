@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **3,462** total repositories matching `language:
 | 48 | [qpkorr/vim-renamer](https://github.com/qpkorr/vim-renamer) | 91 | 13 | 3 | MIT | 2026-11-28 | Git repo for http://www.vim.org/scripts/script.php?script_id=1721 |
 | 49 | [vim-scripts/bash-support.vim](https://github.com/vim-scripts/bash-support.vim) | 91 | 27 | 0 | — | 2014-04-23 | BASH IDE -- Write and run BASH-scripts using menus and hotkeys. |
 | 50 | [itspriddle/vim-shellcheck](https://github.com/itspriddle/vim-shellcheck) | 91 | 4 | 1 | MIT | 2025-07-06 | Vim wrapper for ShellCheck, a static analysis tool for shell scripts. |
-| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 58 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
+| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 59 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
 | 52 | [WolfgangMehner/bash-support](https://github.com/WolfgangMehner/bash-support) | 90 | 14 | 2 | — | 2020-11-22 | Edit Bash scripts in Vim/gVim. Insert code snippets, run, check, and debug the code and look up help. |
 | 53 | [vim-scripts/indentpython.vim](https://github.com/vim-scripts/indentpython.vim) | 88 | 21 | 1 | — | 2020-08-07 | An alternative indentation script for python |
 | 54 | [MilesCranmer/gso](https://github.com/MilesCranmer/gso) | 83 | 4 | 1 | MIT | 2020-08-02 | 🏃  Google StackOverflow in Vim. Copy-pastes the code directly in your script. |
@@ -85,8 +85,8 @@ Ranked by stars. GitHub reports **3,462** total repositories matching `language:
 | 79 | [kh3phr3n/python-syntax](https://github.com/kh3phr3n/python-syntax) | 40 | 13 | 0 | — | 2021-06-15 | Python syntax highlighting script for Vim |
 | 80 | [iandoe/vim-osx-colorpicker](https://github.com/iandoe/vim-osx-colorpicker) | 39 | 2 | 1 | — | 2014-03-17 | Vim color picker script for OS X |
 | 81 | [mtwb47/dwmricer](https://github.com/mtwb47/dwmricer) | 37 | 9 | 0 | — | 2021-07-20 | DWM Auto Install and Ricing Script |
-| 82 | [khaveesh/vim-fish-syntax](https://github.com/khaveesh/vim-fish-syntax) | 37 | 1 | 1 | MIT | 2023-02-17 | Syntax and ftplugin files for fish shell scripts |
-| 83 | [machakann/vim-Verdin](https://github.com/machakann/vim-Verdin) | 36 | 2 | 0 | — | 2022-05-29 | An omni completion function for Vim script |
+| 82 | [machakann/vim-Verdin](https://github.com/machakann/vim-Verdin) | 37 | 2 | 0 | — | 2022-05-29 | An omni completion function for Vim script |
+| 83 | [khaveesh/vim-fish-syntax](https://github.com/khaveesh/vim-fish-syntax) | 37 | 1 | 1 | MIT | 2023-02-17 | Syntax and ftplugin files for fish shell scripts |
 | 84 | [joeytwiddle/dotfiles](https://github.com/joeytwiddle/dotfiles) | 35 | 6 | 0 | — | 2026-11-01 | Config scripts I use in my $HOME for various Linux apps |
 | 85 | [idbrii/daveconfig](https://github.com/idbrii/daveconfig) | 35 | 4 | 0 | — | 2026-11-11 | A collection of settings and tiny scripts for many things. Note: only main branch is safe! |
 | 86 | [GatoImorrivel/GAR](https://github.com/GatoImorrivel/GAR) | 35 | 2 | 0 | MIT | 2021-10-25 | Gato's Auto Ricer - GAR |
