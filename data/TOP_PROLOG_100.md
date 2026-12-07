@@ -1,17 +1,17 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **40,979** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **40,992** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 159 | 5 | Apache-2.0 | 2026-12-05 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 160 | 6 | Apache-2.0 | 2026-12-05 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,013 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,028 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
-| 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
+| 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 626 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
-| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 150 | 42 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
+| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 150 | 43 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 524 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
@@ -25,7 +25,7 @@ Ranked by stars. GitHub reports **40,979** total repositories matching `language
 | 19 | [SuperDisk/tar.pl](https://github.com/SuperDisk/tar.pl) | 262 | 7 | 0 | — | 2023-01-22 | tar creator+extractor in ~100 lines of prolog |
 | 20 | [pebri86/esplay_micro_hardware](https://github.com/pebri86/esplay_micro_hardware) | 262 | 54 | 1 | — | 2019-11-26 | Micro version of esplay hardware, ESP32 based gaming console |
 | 21 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
-| 22 | [Attempto/APE](https://github.com/Attempto/APE) | 232 | 34 | 17 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
+| 22 | [Attempto/APE](https://github.com/Attempto/APE) | 233 | 34 | 17 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
 | 23 | [triska/clpz](https://github.com/triska/clpz) | 215 | 15 | 29 | — | 2024-02-05 | Constraint Logic Programming over Integers |
 | 24 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 215 | 43 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
 | 25 | [metagol/metagol](https://github.com/metagol/metagol) | 212 | 28 | 3 | BSD-3-Clause | 2021-09-13 | Metagol - an inductive logic programming system |
@@ -42,9 +42,9 @@ Ranked by stars. GitHub reports **40,979** total repositories matching `language
 | 36 | [triska/lisprolog](https://github.com/triska/lisprolog) | 156 | 13 | 0 | — | 2023-02-22 | Interpreter for a simple Lisp. Written in Prolog. |
 | 37 | [jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual](https://github.com/jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual) | 139 | 24 | 3 | — | 2021-02-04 | Translated English Manual for Niz Plum 84EC(S) Pro-Ble Non RGB manual keyboard |
 | 38 | [stassa/louise](https://github.com/stassa/louise) | 137 | 9 | 3 | NOASSERTION | 2026-12-01 | Polynomial-time Meta-Interpretive Learning |
-| 39 | [openpst/openpst](https://github.com/openpst/openpst) | 133 | 28 | 1 | NOASSERTION | 2017-02-21 | A collection of tools for working with Qualcomm MSM devices |
-| 40 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 36 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
-| 41 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 132 | 11 | 12 | BSD-2-Clause | 2026-11-30 | Language Server Protocol server for SWI-Prolog |
+| 39 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 133 | 11 | 12 | BSD-2-Clause | 2026-11-30 | Language Server Protocol server for SWI-Prolog |
+| 40 | [openpst/openpst](https://github.com/openpst/openpst) | 133 | 28 | 1 | NOASSERTION | 2017-02-21 | A collection of tools for working with Qualcomm MSM devices |
+| 41 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 36 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
 | 42 | [kovvalsky/LangPro](https://github.com/kovvalsky/LangPro) | 123 | 13 | 1 | BSD-3-Clause | 2026-09-09 | Tableau-based Theorem Prover for Natural Logic and Language |
 | 43 | [JCumin/Brachylog](https://github.com/JCumin/Brachylog) | 118 | 5 | 11 | MIT | 2020-07-28 | A terse declarative logic programming language |
 | 44 | [Anniepoo/swiplwebtut](https://github.com/Anniepoo/swiplwebtut) | 118 | 42 | 15 | — | 2021-02-09 | A tutorial for the swipl web framework |
@@ -85,7 +85,7 @@ Ranked by stars. GitHub reports **40,979** total repositories matching `language
 | 79 | [friguzzi/aleph](https://github.com/friguzzi/aleph) | 54 | 16 | 0 | — | 2026-12-06 | Port of Aleph to SWI-Prolog |
 | 80 | [jan-Lope/Toki_Pona-Parser](https://github.com/jan-Lope/Toki_Pona-Parser) | 54 | 6 | 5 | GPL-3.0 | 2024-10-21 | Toki Pona is a constructed, minimal language. This parser based on swi-prolog and definite clause grammars (dcg) and ... |
 | 81 | [mikeroyal/Expert-Systems-Guide](https://github.com/mikeroyal/Expert-Systems-Guide) | 53 | 8 | 0 | — | 2022-01-09 | Expert Systems Guide |
-| 82 | [LogicalContractsOrg/LogicalEnglish](https://github.com/LogicalContractsOrg/LogicalEnglish) | 53 | 10 | 15 | Apache-2.0 | 2026-05-14 |  |
+| 82 | [LogicalContractsOrg/LogicalEnglish](https://github.com/LogicalContractsOrg/LogicalEnglish) | 53 | 10 | 14 | Apache-2.0 | 2026-12-07 |  |
 | 83 | [kiedtl/dotfiles](https://github.com/kiedtl/dotfiles) | 52 | 1 | 0 | NOASSERTION | 2025-07-23 | Some items in /home/kiedtl/etc |
 | 84 | [Ttreintaysiete/chaves](https://github.com/Ttreintaysiete/chaves) | 52 | 4 | 1 | — | 2019-10-31 | Cheap Hacky Audio/Video - Glitch VGA synth based on jonasbers.com/chav/ |
 | 85 | [Wilm0rien/EveOnlineMiningYield](https://github.com/Wilm0rien/EveOnlineMiningYield) | 52 | 8 | 0 | — | 2022-01-22 | formulars and numbers for mining yield in Eve Online |

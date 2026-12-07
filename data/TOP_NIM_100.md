@@ -1,20 +1,20 @@
 # Top 100 Nim repositories on GitHub
 
-Ranked by stars. GitHub reports **14,435** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **14,441** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | 18,427 | 1,582 | 2,101 | NOASSERTION | 2026-12-07 | Nim is a statically typed compiled systems programming language. It combines successful concepts from mature language... |
-| 2 | [zedeus/nitter](https://github.com/zedeus/nitter) | 14,452 | 1,386 | 153 | AGPL-3.0 | 2026-10-09 | Alternative Twitter front-end |
-| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,343 | 815 | 0 | Unlicense | 2026-12-07 | Effort free video editing! |
+| 1 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | 18,427 | 1,582 | 2,093 | NOASSERTION | 2026-12-07 | Nim is a statically typed compiled systems programming language. It combines successful concepts from mature language... |
+| 2 | [zedeus/nitter](https://github.com/zedeus/nitter) | 14,453 | 1,386 | 153 | AGPL-3.0 | 2026-10-09 | Alternative Twitter front-end |
+| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,352 | 815 | 0 | Unlicense | 2026-12-07 | Effort free video editing! |
 | 4 | [byt3bl33d3r/OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim) | 3,092 | 359 | 14 | BSD-2-Clause | 2024-05-13 | My experiments in weaponizing Nim (https://nim-lang.org/) |
 | 5 | [oakes/vim_cubed](https://github.com/oakes/vim_cubed) | 2,729 | 37 | 34 | Unlicense | 2022-04-15 | Vim rendered on a cube for no reason |
-| 6 | [chvancooten/maldev-for-dummies](https://github.com/chvancooten/maldev-for-dummies) | 1,842 | 238 | 1 | NOASSERTION | 2023-06-02 | A workshop about Malware Development |
-| 7 | [dom96/jester](https://github.com/dom96/jester) | 1,630 | 124 | 69 | MIT | 2026-07-29 | A sinatra-like web framework for Nim. |
+| 6 | [chvancooten/maldev-for-dummies](https://github.com/chvancooten/maldev-for-dummies) | 1,844 | 238 | 1 | NOASSERTION | 2023-06-02 | A workshop about Malware Development |
+| 7 | [dom96/jester](https://github.com/dom96/jester) | 1,630 | 125 | 68 | MIT | 2026-12-07 | A sinatra-like web framework for Nim. |
 | 8 | [yglukhov/nimpy](https://github.com/yglukhov/nimpy) | 1,590 | 65 | 34 | MIT | 2026-06-27 | Nim - Python bridge |
 | 9 | [ringabout/awesome-nim](https://github.com/ringabout/awesome-nim) | 1,558 | 97 | 21 | CC0-1.0 | 2026-10-13 | A curated list of awesome Nim frameworks, libraries, software and resources. |
 | 10 | [mratsim/Arraymancer](https://github.com/mratsim/Arraymancer) | 1,420 | 102 | 165 | Apache-2.0 | 2026-11-01 | A fast, ergonomic and portable tensor library in Nim with a deep learning focus for CPU, GPU and embedded devices via... |
-| 11 | [nim-lang/nimble](https://github.com/nim-lang/nimble) | 1,413 | 220 | 266 | NOASSERTION | 2026-12-05 | Package manager for the Nim programming language. |
+| 11 | [nim-lang/nimble](https://github.com/nim-lang/nimble) | 1,413 | 220 | 264 | NOASSERTION | 2026-12-07 | Package manager for the Nim programming language. |
 | 12 | [planety/prologue](https://github.com/planety/prologue) | 1,356 | 53 | 44 | Apache-2.0 | 2026-09-07 | Powerful and flexible web framework written in Nim |
 | 13 | [metacraft-labs/codetracer](https://github.com/metacraft-labs/codetracer) | 1,313 | 27 | 134 | AGPL-3.0 | 2026-12-07 | CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages. |
 | 14 | [yglukhov/nimx](https://github.com/yglukhov/nimx) | 1,196 | 78 | 35 | MIT | 2026-07-25 | GUI library |
@@ -30,16 +30,16 @@ Ranked by stars. GitHub reports **14,435** total repositories matching `language
 | 24 | [simonkrauter/NiGui](https://github.com/simonkrauter/NiGui) | 790 | 54 | 65 | MIT | 2026-12-04 | Cross-platform desktop GUI toolkit written in Nim |
 | 25 | [nim-lang/nimforum](https://github.com/nim-lang/nimforum) | 787 | 71 | 134 | MIT | 2026-07-03 | Lightweight alternative to Discourse written in Nim |
 | 26 | [arnetheduck/nlvm](https://github.com/arnetheduck/nlvm) | 786 | 46 | 14 | NOASSERTION | 2026-12-02 | LLVM-based compiler for the Nim language |
-| 27 | [fox0430/moe](https://github.com/fox0430/moe) | 734 | 39 | 75 | GPL-3.0 | 2026-12-06 | A command line based editor inspired by Vim. Written in Nim. |
+| 27 | [fox0430/moe](https://github.com/fox0430/moe) | 734 | 40 | 75 | GPL-3.0 | 2026-12-07 | A command line based editor inspired by Vim. Written in Nim. |
 | 28 | [codic12/worm](https://github.com/codic12/worm) | 727 | 23 | 23 | MIT | 2024-05-31 | A dynamic, tag-based window manager written in Nim |
 | 29 | [aeverj/NimShellCodeLoader](https://github.com/aeverj/NimShellCodeLoader) | 705 | 127 | 5 | — | 2026-02-11 | 免杀，bypassav，免杀框架，nim，shellcode，使用nim编写的shellcode加载器 |
 | 30 | [dom96/choosenim](https://github.com/dom96/choosenim) | 698 | 61 | 62 | BSD-3-Clause | 2024-04-03 | Tool for easily installing and managing multiple versions of the Nim programming language. |
 | 31 | [inim-repl/INim](https://github.com/inim-repl/INim) | 685 | 24 | 28 | MIT | 2026-02-08 | Interactive Nim shell / REPL / Playground |
-| 32 | [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2) | 670 | 361 | 258 | NOASSERTION | 2026-12-07 | Nim implementation of the Ethereum Beacon Chain |
+| 32 | [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2) | 670 | 361 | 254 | NOASSERTION | 2026-12-07 | Nim implementation of the Ethereum Beacon Chain |
 | 33 | [HapticX/happyx](https://github.com/HapticX/happyx) | 669 | 23 | 19 | MIT | 2026-06-03 | Macro-oriented asynchronous web-framework written in Nim with ♥ |
 | 34 | [ftsf/nico](https://github.com/ftsf/nico) | 668 | 41 | 23 | MIT | 2024-07-09 | a Game Framework in Nim inspired by Pico-8. |
 | 35 | [ssleert/nitch](https://github.com/ssleert/nitch) | 647 | 64 | 31 | MIT | 2024-06-22 | nitch - incredibly fast system fetch written in nim |
-| 36 | [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) | 637 | 171 | 115 | Apache-2.0 | 2026-12-07 | Nimbus: an Ethereum Execution Client for Resource-Restricted Devices |
+| 36 | [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) | 637 | 171 | 116 | Apache-2.0 | 2026-12-07 | Nimbus: an Ethereum Execution Client for Resource-Restricted Devices |
 | 37 | [dom96/nimkernel](https://github.com/dom96/nimkernel) | 621 | 32 | 1 | NOASSERTION | 2021-11-04 | A small kernel written in Nim |
 | 38 | [mratsim/weave](https://github.com/mratsim/weave) | 588 | 22 | 44 | NOASSERTION | 2024-06-29 | A state-of-the-art multithreading runtime: message-passing based, fast, scalable, ultra-low overhead |
 | 39 | [c-blake/cligen](https://github.com/c-blake/cligen) | 584 | 28 | 0 | ISC | 2026-12-01 | Nim library to infer/generate command-line-interfaces / option / argument parsing; Docs at |
@@ -52,12 +52,12 @@ Ranked by stars. GitHub reports **14,435** total repositories matching `language
 | 46 | [khchen/winim](https://github.com/khchen/winim) | 520 | 36 | 23 | MIT | 2026-08-31 | Windows API, COM, and CLR Module for Nim |
 | 47 | [PMunch/futhark](https://github.com/PMunch/futhark) | 513 | 39 | 49 | MIT | 2026-10-29 | Automatic wrapping of C headers in Nim |
 | 48 | [pragmagic/godot-nim](https://github.com/pragmagic/godot-nim) | 505 | 28 | 32 | NOASSERTION | 2022-12-17 | Nim bindings for Godot Engine |
-| 49 | [mratsim/constantine](https://github.com/mratsim/constantine) | 504 | 73 | 104 | NOASSERTION | 2026-11-13 | Constantine: modular, high-performance, zero-dependency  cryptography stack for verifiable computation, proof systems... |
+| 49 | [mratsim/constantine](https://github.com/mratsim/constantine) | 504 | 73 | 103 | NOASSERTION | 2026-12-07 | Constantine: modular, high-performance, zero-dependency  cryptography stack for verifiable computation, proof systems... |
 | 50 | [nim-lang/packages](https://github.com/nim-lang/packages) | 503 | 809 | 19 | CC-BY-4.0 | 2026-12-05 | List of packages for Nimble |
-| 51 | [nim-lang/nimony](https://github.com/nim-lang/nimony) | 497 | 64 | 58 | MIT | 2026-12-07 | Nimony is a new Nim implementation that is in heavy development. |
+| 51 | [nim-lang/nimony](https://github.com/nim-lang/nimony) | 497 | 64 | 57 | MIT | 2026-12-07 | Nimony is a new Nim implementation that is in heavy development. |
 | 52 | [chvancooten/NimPackt-v1](https://github.com/chvancooten/NimPackt-v1) | 491 | 74 | 1 | MIT | 2023-02-24 | Nim-based assembly packer and shellcode loader for opsec & profit |
 | 53 | [khaledh/fusion](https://github.com/khaledh/fusion) | 490 | 11 | 1 | MIT | 2025-06-04 | A hobby OS implemented in Nim https://0xc0ffee.netlify.app/osdev |
-| 54 | [getenu/enu](https://github.com/getenu/enu) | 486 | 13 | 28 | MIT | 2026-12-07 | A Logo-like 3D environment, implemented in Nim |
+| 54 | [getenu/enu](https://github.com/getenu/enu) | 486 | 13 | 30 | MIT | 2026-12-07 | A Logo-like 3D environment, implemented in Nim |
 | 55 | [dom96/httpbeast](https://github.com/dom96/httpbeast) | 476 | 50 | 19 | MIT | 2024-01-07 | A highly performant, multi-threaded HTTP 1.1 server written in Nim. |
 | 56 | [johnnovak/illwill](https://github.com/johnnovak/illwill) | 474 | 34 | 5 | WTFPL | 2026-05-15 | A curses inspired simple cross-platform console library for Nim |
 | 57 | [sinkingsugar/nimtorch](https://github.com/sinkingsugar/nimtorch) | 473 | 19 | 11 | MIT | 2019-06-08 | PyTorch - Python + Nim |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **14,435** total repositories matching `language
 | 59 | [itaymigdal/Nimbo-C2](https://github.com/itaymigdal/Nimbo-C2) | 451 | 60 | 1 | MIT | 2026-01-29 | Nimbo-C2 is yet another (simple and lightweight) C2 framework |
 | 60 | [qb-0/pyMeow](https://github.com/qb-0/pyMeow) | 447 | 44 | 5 | MIT | 2026-11-24 | Python Game Hacking Library |
 | 61 | [PMunch/nimlsp](https://github.com/PMunch/nimlsp) | 447 | 53 | 44 | MIT | 2026-11-17 | Language Server Protocol implementation for Nim |
-| 62 | [crashappsec/chalk](https://github.com/crashappsec/chalk) | 439 | 24 | 62 | GPL-3.0 | 2026-12-06 | Chalk allows you to follow code from development, through builds and into production. |
+| 62 | [crashappsec/chalk](https://github.com/crashappsec/chalk) | 439 | 24 | 62 | GPL-3.0 | 2026-12-07 | Chalk allows you to follow code from development, through builds and into production. |
 | 63 | [jschlatow/taskopen](https://github.com/jschlatow/taskopen) | 439 | 36 | 18 | GPL-2.0 | 2026-05-21 | Tool for taking notes and open urls with taskwarrior (mirror of https://codeberg.org/jschlatow/taskopen) |
 | 64 | [jakobfriedl/conquest](https://github.com/jakobfriedl/conquest) | 430 | 45 | 4 | BSD-3-Clause | 2026-12-01 | Conquest is a feature-rich and malleable command & control/post-exploitation framework developed in Nim. |
 | 65 | [status-im/nim-chronos](https://github.com/status-im/nim-chronos) | 417 | 66 | 72 | Apache-2.0 | 2026-12-06 | Chronos - An efficient library for asynchronous programming |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **14,435** total repositories matching `language
 | 68 | [elddy/NimScan](https://github.com/elddy/NimScan) | 410 | 43 | 8 | MIT | 2022-02-10 | 🚀 Fast Port Scanner 🚀 |
 | 69 | [nimgl/nimgl](https://github.com/nimgl/nimgl) | 410 | 24 | 24 | MIT | 2024-07-15 | NimGL is a Nim library that offers bindings for popular libraries used in computer graphics |
 | 70 | [ansiwave/ansiwave](https://github.com/ansiwave/ansiwave) | 408 | 6 | 7 | Unlicense | 2023-09-22 | A modern BBS |
-| 71 | [frkngksl/NimExec](https://github.com/frkngksl/NimExec) | 405 | 41 | 0 | MIT | 2026-04-04 | Fileless Command Execution for Lateral Movement in Nim |
+| 71 | [frkngksl/NimExec](https://github.com/frkngksl/NimExec) | 406 | 41 | 0 | MIT | 2026-04-04 | Fileless Command Execution for Lateral Movement in Nim |
 | 72 | [inv2004/ttop](https://github.com/inv2004/ttop) | 401 | 13 | 6 | MIT | 2026-08-16 | System monitoring tool with historical data service, triggers and top-like TUI |
 | 73 | [gokr/spry](https://github.com/gokr/spry) | 390 | 24 | 1 | NOASSERTION | 2023-11-27 | A Smalltalk and Rebol inspired language implemented as an AST interpreter in Nim |
 | 74 | [dom96/Aporia](https://github.com/dom96/Aporia) | 379 | 34 | 25 | NOASSERTION | 2018-03-19 | IDE/Advanced text editor mainly focusing on support for the Nim programming language. |
@@ -89,16 +89,16 @@ Ranked by stars. GitHub reports **14,435** total repositories matching `language
 | 83 | [guzba/mummy](https://github.com/guzba/mummy) | 342 | 31 | 9 | MIT | 2026-04-30 | An HTTP and WebSocket server for Nim that returns to the ancient ways of threads. |
 | 84 | [zevv/npeg](https://github.com/zevv/npeg) | 342 | 22 | 7 | MIT | 2024-08-22 | PEGs for Nim, another take |
 | 85 | [h3rald/min](https://github.com/h3rald/min) | 342 | 25 | 4 | MIT | 2026-06-16 | A small but practical concatenative programming language and shell |
-| 86 | [iftech/nim-libp2p](https://github.com/iftech/nim-libp2p) | 331 | 79 | 136 | Apache-2.0 | 2026-12-07 | libp2p implementation in Nim |
+| 86 | [iftech/nim-libp2p](https://github.com/iftech/nim-libp2p) | 331 | 79 | 137 | Apache-2.0 | 2026-12-07 | libp2p implementation in Nim |
 | 87 | [mrgaturus/npainter](https://github.com/mrgaturus/npainter) | 326 | 7 | 7 | NOASSERTION | 2025-06-20 | fast and simple digital painting software |
 | 88 | [avahe-kellenberger/nimdow](https://github.com/avahe-kellenberger/nimdow) | 324 | 18 | 27 | GPL-2.0 | 2026-02-16 | A window manager written in Nim (In Development) |
 | 89 | [nim-lang/langserver](https://github.com/nim-lang/langserver) | 320 | 56 | 53 | MIT | 2026-12-02 | The Nim language server implementation (based on nimsuggest) |
 | 90 | [andreiverse/vaf](https://github.com/andreiverse/vaf) | 319 | 44 | 5 | GPL-3.0 | 2022-05-29 | Vaf is a cross-platform very advanced and fast web fuzzer written in nim |
 | 91 | [treeform/jsony](https://github.com/treeform/jsony) | 300 | 42 | 37 | MIT | 2026-10-28 | A loose, direct to object json parser with hooks. |
-| 92 | [StefanSalewski/gintro](https://github.com/StefanSalewski/gintro) | 298 | 20 | 103 | MIT | 2023-05-19 | High level GObject-Introspection based GTK3/GTK4 bindings for Nim language |
-| 93 | [iinsertNameHere/catnap](https://github.com/iinsertNameHere/catnap) | 298 | 14 | 2 | MIT | 2026-11-03 | A small systemfetch written in nim |
+| 92 | [iinsertNameHere/catnap](https://github.com/iinsertNameHere/catnap) | 299 | 14 | 2 | MIT | 2026-11-03 | A small systemfetch written in nim |
+| 93 | [StefanSalewski/gintro](https://github.com/StefanSalewski/gintro) | 298 | 20 | 103 | MIT | 2023-05-19 | High level GObject-Introspection based GTK3/GTK4 bindings for Nim language |
 | 94 | [mratsim/laser](https://github.com/mratsim/laser) | 295 | 14 | 19 | Apache-2.0 | 2024-01-04 | The HPC toolbox: fused matrix multiplication, convolution, data-parallel strided tensor primitives, OpenMP facilities... |
-| 95 | [S3cur3Th1sSh1t/Nim-RunPE](https://github.com/S3cur3Th1sSh1t/Nim-RunPE) | 294 | 43 | 1 | BSD-3-Clause | 2024-09-05 | A Nim implementation of reflective PE-Loading from memory |
+| 95 | [S3cur3Th1sSh1t/Nim-RunPE](https://github.com/S3cur3Th1sSh1t/Nim-RunPE) | 293 | 43 | 1 | BSD-3-Clause | 2024-09-05 | A Nim implementation of reflective PE-Loading from memory |
 | 96 | [Anuken/animdustry](https://github.com/Anuken/animdustry) | 286 | 17 | 7 | GPL-3.0 | 2026-03-26 | the anime gacha rhythm game |
 | 97 | [def-/nimes](https://github.com/def-/nimes) | 286 | 28 | 0 | MIT | 2020-05-10 | NimES: NES Emulator in Nim |
 | 98 | [guzba/zippy](https://github.com/guzba/zippy) | 283 | 39 | 23 | MIT | 2026-10-13 | Pure Nim implementation of deflate, zlib, gzip and zip. |

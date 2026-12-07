@@ -1,6 +1,6 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,036** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,043** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,8 +9,8 @@ Ranked by stars. GitHub reports **10,036** total repositories matching `language
 | 3 | [IonicaBizau/node-cobol](https://github.com/IonicaBizau/node-cobol) | 729 | 88 | 1 | MIT | 2026-12-04 | :tv: COBOL bridge for NodeJS which allows you to run COBOL code from NodeJS. |
 | 4 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 707 | 64 | 21 | MIT | 2026-06-28 | A Minecraft server written in COBOL |
 | 5 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 401 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
-| 6 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 305 | 444 | 107 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
-| 7 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 226 | 9 | 1 | MIT | 2026-12-05 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
+| 6 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 305 | 445 | 107 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
+| 7 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 232 | 10 | 1 | MIT | 2026-12-05 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
 | 8 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 114 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 9 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 10 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 169 | 35 | 62 | MIT | 2026-10-27 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
@@ -24,13 +24,13 @@ Ranked by stars. GitHub reports **10,036** total repositories matching `language
 | 18 | [Martinfx/Cobol](https://github.com/Martinfx/Cobol) | 108 | 37 | 1 | GPL-3.0 | 2019-10-22 | Open library with source code for OpenCobol, GnuCobol AS 400 COBOL, CL, CLP, CLLE, CBLLE |
 | 19 | [kotlin-graphics/assimp](https://github.com/kotlin-graphics/assimp) | 105 | 28 | 12 | NOASSERTION | 2022-09-27 | JVM Open Asset Import Library (Assimp) |
 | 20 | [icitry/FPS.cob](https://github.com/icitry/FPS.cob) | 98 | 3 | 5 | Apache-2.0 | 2026-06-13 |  |
-| 21 | [IBM/dbb](https://github.com/IBM/dbb) | 82 | 158 | 40 | Apache-2.0 | 2026-12-04 | The helpful and handy location for finding and sharing example IBM Dependency Based Build (DBB) scripts and snippets. |
+| 21 | [IBM/dbb](https://github.com/IBM/dbb) | 82 | 158 | 39 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing example IBM Dependency Based Build (DBB) scripts and snippets. |
 | 22 | [victorqribeiro/perceptronCobol](https://github.com/victorqribeiro/perceptronCobol) | 77 | 7 | 0 | MIT | 2020-09-04 | A perceptron written in COBOL |
 | 23 | [krisds/koopa](https://github.com/krisds/koopa) | 59 | 17 | 2 | NOASSERTION | 2026-10-31 | Koopa (COBOL) Parser Generator |
 | 24 | [navikt/DSF](https://github.com/navikt/DSF) | 57 | 4 | 0 | MIT | 2020-10-05 | Det Sentrale Folketrygdsystemet |
-| 25 | [IBM/Bank-of-Z](https://github.com/IBM/Bank-of-Z) | 46 | 67 | 98 | Apache-2.0 | 2026-12-04 | Sample Z application showing how to work with mainframe software. |
+| 25 | [IBM/Bank-of-Z](https://github.com/IBM/Bank-of-Z) | 46 | 67 | 100 | Apache-2.0 | 2026-12-04 | Sample Z application showing how to work with mainframe software. |
 | 26 | [continuous-copilot/modernize-legacy-cobol-app](https://github.com/continuous-copilot/modernize-legacy-cobol-app) | 45 | 78 | 0 | MIT | 2025-02-22 | This is a repository to modernizing a legacy software project written in Cobol using GitHub Copilot |
-| 27 | [cicsdev/cics-genapp](https://github.com/cicsdev/cics-genapp) | 42 | 74 | 4 | EPL-2.0 | 2026-07-10 | Sample General Insurance Application (GenApp) for CICS® TS |
+| 27 | [cicsdev/cics-genapp](https://github.com/cicsdev/cics-genapp) | 42 | 75 | 4 | EPL-2.0 | 2026-07-10 | Sample General Insurance Application (GenApp) for CICS® TS |
 | 28 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 41 | 7 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
 | 29 | [infinityabundance/gnucobol-rs](https://github.com/infinityabundance/gnucobol-rs) | 40 | 2 | 3 | LGPL-3.0 | 2026-08-13 | faithful native rust forensic implementation of gnucobol |
 | 30 | [etalab/taxe-fonciere](https://github.com/etalab/taxe-fonciere) | 40 | 8 | 1 | CECILL-2.1 | 2021-04-17 | Code source des taxes foncières |
