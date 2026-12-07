@@ -52,13 +52,31 @@ PER_PAGE = 100  # GitHub's max per page -> "top 100" in a single call
 # variable is empty, so that scheduled runs refresh *every* language
 # instead of silently falling back to a short list.
 DEFAULT_LANGUAGES = [
-    "TypeScript", "Python", "JavaScript", "Java", "C#", "C++", "PHP", "Shell",
-    "C", "Go", "Rust", "Ruby", "Kotlin", "Swift", "Dart", "HTML", "CSS", "SQL",
-    "Scala", "Lua", "Groovy", "Objective-C", "Perl", "Haskell", "Assembly",
-    "R", "Julia", "Elixir", "PowerShell", "Nix", "Zig", "Clojure",
-    "Erlang", "OCaml", "Solidity", "Fortran", "Vim Script", "F#",
-    "Ada", "COBOL", "Crystal", "MATLAB", "Nim", "Prolog", "Scheme",
-    "Common Lisp",
+    # Mainstream languages
+    "TypeScript", "Python", "JavaScript", "Java", "C#", "C++", "PHP",
+    "Shell", "C", "Go", "Rust", "Ruby", "Kotlin", "Swift", "Dart",
+    "HTML", "CSS", "SQL", "Scala", "Lua", "Groovy", "Objective-C",
+    "Perl", "Haskell", "Assembly", "R", "Julia", "Elixir",
+    "PowerShell", "Nix", "Zig", "Clojure", "Erlang", "OCaml",
+    "Solidity", "Fortran", "Vim script", "F#", "Ada", "COBOL",
+    "Crystal", "MATLAB", "Nim", "Prolog", "Scheme", "Common Lisp",
+
+    # Additional programming languages
+    "BASIC", "Visual Basic .NET", "ActionScript", "Pascal", "D",
+    "Smalltalk", "Tcl", "Awk", "REXX", "PL/I", "J", "APL",
+    "Factor", "Forth", "V", "Odin", "Mojo", "Gleam", "Ballerina",
+    "Eiffel", "Modula-2", "Verilog", "VHDL", "SystemVerilog",
+    "OpenCL", "Cuda", "GLSL", "HLSL", "WGSL", "WebAssembly",
+    "Batchfile", "VBScript", "Gosu", "Xtend", "GDScript",
+    "AngelScript", "Squirrel", "AutoHotkey", "AutoIt", "Q#",
+
+    # Query, markup, and configuration languages
+    "GraphQL", "SPARQL", "Cypher", "XQuery", "Jsonnet", "HCL",
+    "PureScript",
+
+    # Additional languages supported by GitHub Linguist
+    "Apex", "AppleScript", "Astro", "Brainfuck", "CoffeeScript",
+    "Dockerfile", "Emacs Lisp",
 ]
 
 # Set to True to additionally call GET /repos/{owner}/{repo} for every
