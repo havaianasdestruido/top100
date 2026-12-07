@@ -20,20 +20,30 @@ concurrency:
   group: top-repos
   cancel-in-progress: false
 
+# The generated files change on every run, so a failed step must not take the
+# whole job down with it before the results are saved. Each data step reports
+# its own problems, and the commit step publishes whatever was produced.
 jobs:
   fetch-top-repos:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Git Pull before anything
-        run: git pull
+        uses: actions/checkout@v5
+        with:
+          # Always build on top of the newest main, so the push at the end
+          # cannot be rejected because another commit landed since checkout.
+          ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+
+      # Rebase instead of a plain "git pull": a scheduled run and a push run can
+      # start at the same time, and merging generated data during a rebase is
+      # never worth solving automatically.
+      - name: Sync with the remote before generating anything
+        run: git pull --rebase --autostash
 
       - name: Fetch top repos per language
         env:
@@ -65,7 +75,18 @@ jobs:
           git add assets/ languages/ methodology.html dataset.html compare.html faq.html webmcp.html
           if git diff --cached --quiet; then
             echo "No changes to commit."
-          else
-            git commit -m "data: update top repos data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git push
+            exit 0
           fi
+          git commit -m "data: update top repos data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          # Another run may have pushed between the checkout and this step;
+          # rebase onto it and retry rather than failing the workflow.
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebasing onto origin/main..."
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          echo "Could not push the generated data after 3 attempts."
+          exit 1

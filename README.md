@@ -23,14 +23,14 @@ API key.**
 | [`data/JSONL/<language>.jsonl`](data/JSONL) | One line per repository — the **full, untouched** object GitHub's Search API returns: owner, licence, topics, every count, every timestamp. 46 files × 100 records = 4,600 repositories. |
 | [`data/TOP_<LANGUAGE>_100.md`](data) | A readable table per language: rank, name, stars, forks, open issues, licence, last push, description. |
 | [The website](https://havaianasdestruido.github.io/top100/) | One indexable page per language (`Top 100 Rust Repositories by Stars`), a language index, statistics, a methodology page, a dataset field reference, a comparison against GitHub Trending and other ranking sites, and an FAQ. |
-| [`feed.xml`](https://havaianasdestruido.github.io/top100/feed.xml) | RSS of data updates — one item per language, refreshed hourly. |
+| [`feed.xml`](https://havaianasdestruido.github.io/top100/feed.xml) | RSS of data updates — one item per language, refreshed daily. |
 
 No scraping, no API key, no rate limit for readers: the JSONL files are static and
 cacheable, and the whole dataset is ~21 MB.
 
 ## The current leaders
 
-Refreshed hourly; these numbers are generated from the live dataset on every build.
+Refreshed daily; these numbers are generated from the live dataset on every build.
 
 <!-- LEADERS:START -->
 | # | Repository | Language | Stars |
@@ -65,7 +65,7 @@ GitHub returns at most 100 results per page, so `per_page=100` makes a "top 100"
 possible in a single call. No per-repository follow-up requests are made, so a full
 refresh of all 46 languages costs **46 Search API requests**.
 
-A scheduled GitHub Actions workflow runs that every hour, writes the JSONL and Markdown
+A scheduled GitHub Actions workflow runs that once a day, writes the JSONL and Markdown
 files, rebuilds the website and commits everything back to this repository. The
 [methodology page](https://havaianasdestruido.github.io/top100/methodology.html)
 documents the query, the rate-limit back-off, the fields the Search API omits and the

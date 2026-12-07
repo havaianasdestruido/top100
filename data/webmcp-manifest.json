@@ -4,7 +4,7 @@
  "site": {
   "name": "Top100",
   "url": "https://havaianasdestruido.github.io/top100/",
-  "description": "The 100 most-starred GitHub repositories for 46 programming languages, rebuilt hourly from the GitHub Search API and published as raw JSONL.",
+  "description": "The 100 most-starred GitHub repositories for 46 programming languages, rebuilt daily from the GitHub Search API and published as raw JSONL.",
   "repository": "https://github.com/havaianasdestruido/top100",
   "license": "MIT",
   "data_license": "GitHub API output; each listed project keeps its own licence"

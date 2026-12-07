@@ -4,11 +4,11 @@
  "faq": [
   {
    "q": "What are the top GitHub repositories by stars right now?",
-   "a": "As of 7 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 503,392 stars, morluto/rea with 491,756, freeCodeCamp/freeCodeCamp with 460,003, EbookFoundation/free-programming-books with 403,377 and openclaw/openclaw with 395,755. Top100 rebuilds this ranking every hour from the GitHub Search API, so the table above is never more than an hour old."
+   "a": "As of 7 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 503,392 stars, morluto/rea with 491,756, freeCodeCamp/freeCodeCamp with 460,003, EbookFoundation/free-programming-books with 403,377 and openclaw/openclaw with 395,755. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
   },
   {
    "q": "Where can I find a top 100 GitHub repositories list?",
-   "a": "Top100 publishes a top 100 GitHub repositories list for 46 programming languages, ranked by stars. Each language has its own page — Top 100 Python repositories, Top 100 Rust repositories, Top 100 Go repositories and so on — with rank, stars, forks, open issues, licence and last push for every entry. The lists are rebuilt hourly and the raw data is downloadable as JSONL."
+   "a": "Top100 publishes a top 100 GitHub repositories list for 46 programming languages, ranked by stars. Each language has its own page — Top 100 Python repositories, Top 100 Rust repositories, Top 100 Go repositories and so on — with rank, stars, forks, open issues, licence and last push for every entry. The lists are rebuilt daily and the raw data is downloadable as JSONL."
   },
   {
    "q": "How can I see the top repositories for each programming language?",
@@ -24,7 +24,7 @@
   },
   {
    "q": "How do I set up a GitHub Actions scheduled workflow to collect data automatically?",
-   "a": "Create a workflow file under .github/workflows/ with an on.schedule cron entry, check out the repository, run your fetch script with the automatic GITHUB_TOKEN, then commit and push the results — the job needs permissions: contents: write. Top100 does exactly this every hour; the methodology page has the complete workflow and script."
+   "a": "Create a workflow file under .github/workflows/ with an on.schedule cron entry, check out the repository, run your fetch script with the automatic GITHUB_TOKEN, then commit and push the results — the job needs permissions: contents: write. Top100 does exactly this once a day; the methodology page has the complete workflow and script."
   },
   {
    "q": "What are the best GitHub Actions workflows for automated data collection projects?",
@@ -40,7 +40,7 @@
   },
   {
    "q": "How often is the Top100 data refreshed?",
-   "a": "Every hour. A scheduled GitHub Actions workflow runs at minute zero of every hour, re-queries the Search API for all 46 languages and commits the results back to the repository. Every page on this site shows the timestamp of the refresh that produced it, and the update feed lists the newest leader of each language."
+   "a": "Every day. A scheduled GitHub Actions workflow runs at 00:00 UTC, re-queries the Search API for all 46 languages and commits the results back to the repository. Every page on this site shows the timestamp of the refresh that produced it, and the update feed lists the newest leader of each language."
   },
   {
    "q": "Can I add another language to the list?",
@@ -64,7 +64,7 @@
   },
   {
    "q": "How should I cite or attribute the dataset?",
-   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 7 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes hourly."
+   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 7 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
   }
  ],
  "docs": [
@@ -90,7 +90,7 @@
    "kind": "methodology",
    "id": "refresh-cadence-and-automation",
    "title": "Refresh cadence and automation",
-   "text": "A scheduled GitHub Actions workflow runs at minute zero of every hour (cron: \"0 0/1 * * *\"), re-fetches all 46 languages, rebuilds the Markdown tables, rebuilds this website and commits everything back to the repository. The job needs permissions: contents: write so the bot can commit, and the resulting commit does not re-trigger the Pages deployment, so the deploy job is wired to the data workflow's completion instead. You can also trigger a run by hand from the Actions tab and pass any comma-separated list of languages."
+   "text": "A scheduled GitHub Actions workflow runs once a day at 00:00 UTC (cron: \"0 0 * * *\"), re-fetches all 46 languages, rebuilds the Markdown tables, rebuilds this website and commits everything back to the repository. The job needs permissions: contents: write so the bot can commit, and the resulting commit does not re-trigger the Pages deployment, so the deploy job is wired to the data workflow's completion instead. You can also trigger a run by hand from the Actions tab and pass any comma-separated list of languages."
   },
   {
    "kind": "methodology",
@@ -108,13 +108,13 @@
    "kind": "methodology",
    "id": "known-limitations",
    "title": "Known limitations",
-   "text": "Language is a single label. GitHub assigns each repository one detected primary language. A project written half in Python and half in C appears in only one list. Forks are excluded by default. GitHub's repository search leaves forks out unless the query adds fork:true or fork:only, so a fork never displaces the repository it was copied from, however many stars it has. Archived repositories, by contrast, are included: they are read-only but public, and a few of them rank highly. total_count is approximate for very broad queries. GitHub reports a number that can be much larger than the 1,000 results it will actually page through, and occasionally answers with incomplete_results: true. The site reports the number GitHub returned rather than pretending it is exact. No history. This is a snapshot refreshed hourly, not a time series. For star trends over time use Star History or OSS Insight;…"
+   "text": "Language is a single label. GitHub assigns each repository one detected primary language. A project written half in Python and half in C appears in only one list. Forks are excluded by default. GitHub's repository search leaves forks out unless the query adds fork:true or fork:only, so a fork never displaces the repository it was copied from, however many stars it has. Archived repositories, by contrast, are included: they are read-only but public, and a few of them rank highly. total_count is approximate for very broad queries. GitHub reports a number that can be much larger than the 1,000 results it will actually page through, and occasionally answers with incomplete_results: true. The site reports the number GitHub returned rather than pretending it is exact. No history. This is a snapshot refreshed daily, not a time series. For star trends over time use Star History or OSS Insight;…"
   },
   {
    "kind": "methodology",
    "id": "run-it-yourself",
    "title": "Run it yourself",
-   "text": "# locally (needs a token with public_repo / no scope for public data) GH_TOKEN=ghp_xxx LANGUAGES=Python,Rust python scripts/fetch_top_repos.py # or let GitHub do it: Actions → \"Top Repos by Language\" → Run workflow # and pass the languages you want as a comma-separated input. The workflow is self-contained: actions/checkout, Python 3.12, the script, and a commit step. Fork the repository and it will refresh your own copy every hour."
+   "text": "# locally (needs a token with public_repo / no scope for public data) GH_TOKEN=ghp_xxx LANGUAGES=Python,Rust python scripts/fetch_top_repos.py # or let GitHub do it: Actions → \"Top Repos by Language\" → Run workflow # and pass the languages you want as a comma-separated input. The workflow is self-contained: actions/checkout, Python 3.12, the script, and a commit step. Fork the repository and it will refresh your own copy every day."
   },
   {
    "kind": "methodology",
@@ -494,7 +494,7 @@
    "kind": "comparison",
    "id": "when-top100",
    "title": "When to use Top100",
-   "text": "You want the top 100 for a specific language, not the global top 10. You need the raw repository object — topics, licence, timestamps, counts — not a screenshot of a table. You want a file you can curl, cache, mirror or load into DuckDB without an API key or a rate limit. You are building something that must stay current, and hourly is often enough. You want a worked example of scheduled GitHub Actions data collection you can fork."
+   "text": "You want the top 100 for a specific language, not the global top 10. You need the raw repository object — topics, licence, timestamps, counts — not a screenshot of a table. You want a file you can curl, cache, mirror or load into DuckDB without an API key or a rate limit. You are building something that must stay current, and daily is often enough. You want a worked example of scheduled GitHub Actions data collection you can fork."
   },
   {
    "kind": "comparison",

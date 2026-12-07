@@ -140,7 +140,7 @@ def write(rel_path: str, content: str) -> Path:
     path = ROOT / rel_path
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists() and path.read_text(encoding="utf-8") == content:
-        return path  # unchanged: keeps the hourly diff small
+        return path  # unchanged: keeps the daily diff small
     path.write_text(content, encoding="utf-8")
     return path
 
@@ -191,6 +191,8 @@ def load_data():
             "repos": repos,
             "total_count": parse_total_count(key),
             "n": len(repos),
+            # Whether GitHub reports at least a full top 100 for this language.
+            "full": len(repos) >= C.RECORDS_PER_LANGUAGE,
             "min_stars": min(stars),
             "median_stars": int(statistics.median(stars)),
             "max_stars": max(stars),
@@ -427,12 +429,13 @@ def stats_table(ctx):
             f"<td class='num'>{fmt(info['min_stars'])}</td>"
             f"<td class='num'>{fmt(info['median_stars'])}</td>"
             f"<td class='num'>{fmt(info['total_count'])}</td>"
-            f"<td>{esc(info['top_license'])} ({info['top_license_n']}/100)</td></tr>"
+            f"<td>{esc(info['top_license'])} ({info['top_license_n']}/{info['n']})</td></tr>"
         )
     return (
         "<div class='tablewrap'><table>\n"
         "<caption>How hard is it to reach each language's top 100? "
-        "“Stars to enter” is the star count of the 100th-ranked repository.</caption>\n"
+        "“Stars to enter” is the star count of the lowest-ranked repository "
+        "listed for that language.</caption>\n"
         "<thead><tr><th>Language</th><th>Most-starred repository</th>"
         "<th class='num'>&#9733; Leader</th><th class='num'>Stars to enter top 100</th>"
         "<th class='num'>Median in top 100</th><th class='num'>Repos GitHub reports</th>"
@@ -452,7 +455,7 @@ def language_grid(ctx, *, exclude=None, columns_note=False):
             f"<span class='stars'>{fmt(info['max_stars'])}</span> stars"
         )
         items.append(
-            f"<li><a href='languages/{info['slug']}.html'>Top 100 {esc(info['display'])} "
+            f"<li><a href='languages/{info['slug']}.html'>Top {info['n']} {esc(info['display'])} "
             f"repositories</a><span class='sub'>{sub}</span></li>"
         )
     return "<ul class='grid'>\n" + "\n".join(items) + "\n</ul>"
@@ -492,7 +495,7 @@ def jsonld_website(ctx):
         "inLanguage": "en",
         "description": (
             f"The 100 most-starred GitHub repositories for {ctx['languages']} programming languages, "
-            "refreshed hourly from the GitHub Search API and published as raw JSONL."
+            "refreshed daily from the GitHub Search API and published as raw JSONL."
         ),
         "publisher": {"@id": f"{C.BASE_URL}/#org"},
         "dateModified": ctx["fetched"].strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -512,7 +515,7 @@ def jsonld_software(ctx):
         "description": (
             "Open-source tool that fetches the 100 most-starred GitHub repositories "
             f"for {ctx['languages']} programming languages with one Search API request per language, "
-            "publishes them as HTML tables and raw JSONL, and refreshes them hourly "
+            "publishes them as HTML tables and raw JSONL, and refreshes them daily "
             "via a scheduled GitHub Actions workflow."
         ),
         "featureList": [
@@ -536,7 +539,7 @@ def jsonld_dataset(ctx, key=None):
             f"{ctx['records']} GitHub repository records — the 100 most-starred "
             f"repositories for each of {ctx['languages']} programming languages — as newline-delimited "
             "JSON. Each record is the complete, unmodified repository object returned "
-            "by the GitHub Search API, refreshed hourly."
+            "by the GitHub Search API, refreshed daily."
         )
         url = f"{C.BASE_URL}/"
         page = f"{C.BASE_URL}/dataset.html"
@@ -554,11 +557,11 @@ def jsonld_dataset(ctx, key=None):
         ]
     else:
         info = ctx["langs"][key]
-        name = f"Top 100 {info['display']} repositories on GitHub by stars"
+        name = f"Top {info['n']} {info['display']} repositories on GitHub by stars"
         desc = (
-            f"The 100 most-starred {info['display']} repositories on GitHub, as "
-            "newline-delimited JSON. Each record is the complete, unmodified "
-            "repository object returned by the GitHub Search API, refreshed hourly."
+            f"The {info['n']} most-starred {info['display']} repositories on GitHub, "
+            "as newline-delimited JSON. Each record is the complete, unmodified "
+            "repository object returned by the GitHub Search API, refreshed daily."
         )
         url = f"{C.BASE_URL}/languages/{info['slug']}.html"
         page = url
@@ -568,7 +571,7 @@ def jsonld_dataset(ctx, key=None):
         distribution = [
             {
                 "@type": "DataDownload",
-                "name": f"Top 100 {info['display']} repositories (JSONL)",
+                "name": f"Top {info['n']} {info['display']} repositories (JSONL)",
                 "encodingFormat": "application/x-ndjson",
                 "contentUrl": dist_url,
             }
@@ -672,7 +675,7 @@ def page_index(ctx):
     body = f"""
 <h1>Top 100 GitHub repositories by stars, for every major language</h1>
 <p class="lead">Top100 tracks the 100 most-starred GitHub repositories for
-{ctx['languages']} programming languages and republishes the result every hour as a
+{ctx['languages']} programming languages and republishes the result every day as a
 plain, queryable dataset. Every row comes straight from the GitHub Search API &mdash;
 the complete repository object, untouched &mdash; so you can rank, filter and analyse
 it without scraping anything yourself. No API key, no rate limit, no sign-up: the
@@ -689,7 +692,7 @@ JSONL files are plain text you can download or <code>curl</code>.</p>
 <h2 id="right-now">What are the top GitHub repositories by stars right now?</h2>
 <p>As of {ctx['date_long']}, the most-starred repositories on GitHub are led by
 {top_names}. The table below is the overall top 10 across every language Top100
-tracks; it is rebuilt every hour, and each language has its own top 100 list
+tracks; it is rebuilt every day, and each language has its own top 100 list
 underneath it.</p>
 {repo_table(top, caption="The 10 most-starred GitHub repositories across all tracked languages, refreshed " + ctx['datetime_long'] + ".", show_language=True)}
 <p class="small muted">Ranked by <code>stargazers_count</code> only. Star counts
@@ -700,22 +703,25 @@ tool.</p>
 <h2 id="languages">Top 100 repositories by language</h2>
 <p>Each language has its own indexable page &mdash; Top 100 Python repositories, Top
 100 Rust repositories, Top 100 Go repositories and so on &mdash; with the full
-100-row table, the star count needed to reach 100th place, and a JSONL download.
-Pick a language:</p>
+100-row table (fewer for the handful of languages GitHub reports fewer than 100
+repositories for), the star count needed to reach the last place, and a JSONL
+download. Pick a language:</p>
 {language_grid(ctx)}
 
 <h2 id="statistics">How many stars does it take to reach a top 100?</h2>
 <p>The answer varies by three orders of magnitude. Across the
 {fmt(ctx['records'])} repositories in these lists the median is
 {fmt(ctx['median_stars'])} stars and the mean is {fmt(ctx['mean_stars'])} &mdash;
-the gap between the two is the skew of the distribution. Reaching 100th place takes
-{fmt(ctx['min_bar'])} stars in {ctx['min_bar_lang']} and {fmt(ctx['max_bar'])} stars
-in {ctx['max_bar_lang']}. Every figure below is recomputed on each refresh.</p>
+the gap between the two is the skew of the distribution. Reaching the last ranked
+place takes {fmt(ctx['min_bar'])} stars in {ctx['min_bar_lang']} and
+{fmt(ctx['max_bar'])} stars in {ctx['max_bar_lang']}. Every figure below is
+recomputed on each refresh.</p>
 {stats_table(ctx)}
 
 <h2 id="dataset">Free JSONL dataset of GitHub repository metadata</h2>
-<p>The dataset is {ctx['languages']} JSONL files, one per language, with 100 records
-each &mdash; {fmt(ctx['records'])} repository objects in total. Every line is the
+<p>The dataset is {ctx['languages']} JSONL files, one per language, with up to
+{C.RECORDS_PER_LANGUAGE} records each &mdash; {fmt(ctx['records'])} repository objects
+in total. Every line is the
 complete JSON object GitHub's Search API returned: owner, licence, topics, all
 counts, all timestamps, all feature flags. Nothing is dropped, renamed or reshaped,
 so the files load directly into DuckDB, pandas, jq or BigQuery.</p>
@@ -729,7 +735,7 @@ stacks up against GitHub Trending, gitstar-ranking.com and EvanLi/Github-Ranking
 <p>One GitHub Search API request per language:
 <code>GET /search/repositories?q=language:Python&amp;sort=stars&amp;order=desc&amp;per_page=100</code>.
 A scheduled GitHub Actions workflow runs that for all {ctx['languages']} languages
-every hour, rebuilds the Markdown tables and this website, and commits the result
+every day, rebuilds the Markdown tables and this website, and commits the result
 back to the repository. The whole pipeline is
 {fmt(ctx["languages"])} requests per refresh &mdash; one per language &mdash; and the
 <a href="methodology.html">methodology page</a> documents the query, the back-off
@@ -741,7 +747,7 @@ gitstar-ranking.com and Top1000Repos publish global HTML leaderboards.
 EvanLi/Github-Ranking publishes per-language Markdown tables daily. GH Archive and
 BigQuery cover event history at petabyte scale. Top100's niche is the combination
 those sources each miss: per-language depth <em>and</em> a raw JSONL export
-<em>and</em> hourly freshness. The <a href="compare.html">full comparison</a> says
+<em>and</em> daily freshness. The <a href="compare.html">full comparison</a> says
 where it wins and where it does not.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -756,7 +762,7 @@ languages, forks &mdash; are answered on the <a href="faq.html">FAQ page</a>.</p
             jsonld_dataset(ctx),
             jsonld_faq(faq, f"{C.BASE_URL}/"),
             jsonld_webpage(ctx, name="Top 100 GitHub repositories by stars, for every major language",
-                           description=f"Top 100 GitHub repositories by stars for {ctx['languages']} programming languages, with a free JSONL dataset refreshed hourly.",
+                           description=f"Top 100 GitHub repositories by stars for {ctx['languages']} programming languages, with a free JSONL dataset refreshed daily.",
                            page_url=f"{C.BASE_URL}/"),
         ]},
     ]
@@ -764,7 +770,7 @@ languages, forks &mdash; are answered on the <a href="faq.html">FAQ page</a>.</p
         ctx=ctx, prefix="", title=f"Top 100 GitHub Repositories by Stars — {ctx['languages']} Languages, Free JSONL Dataset",
         description=(
             f"Ranked lists of the 100 most-starred GitHub repositories for {ctx['languages']} programming "
-            "languages, refreshed hourly from the GitHub Search API. Download the raw "
+            "languages, refreshed daily from the GitHub Search API. Download the raw "
             "JSONL dataset of GitHub repository metadata for free."
         ),
         canonical=f"{C.BASE_URL}/",
@@ -780,7 +786,7 @@ def page_languages_index(ctx):
     rows = []
     for key, info in ctx["langs"].items():
         rows.append(
-            f"<tr><td><a href='{info['slug']}.html'>Top 100 {esc(info['display'])} repositories</a></td>"
+            f"<tr><td><a href='{info['slug']}.html'>Top {info['n']} {esc(info['display'])} repositories</a></td>"
             f"<td><a href='{esc(info['repos'][0].get('html_url', ''))}'>{esc(info['repos'][0]['full_name'])}</a></td>"
             f"<td class='num stars'>{fmt(info['max_stars'])}</td>"
             f"<td class='num'>{fmt(info['min_stars'])}</td>"
@@ -791,8 +797,8 @@ def page_languages_index(ctx):
     body = f"""
 <h1>Top 100 GitHub repositories for all {ctx['languages']} languages</h1>
 <p class="lead">Every language Top100 tracks has its own page: a full 100-row table
-ranked by stars, the star count needed to reach 100th place, the median star count
-inside the top 100, and the raw JSONL for download.</p>
+ranked by stars, the star count needed to reach the last ranked place, the median
+star count inside the top 100, and the raw JSONL for download.</p>
 <div class='tablewrap'><table>
 <caption>All {ctx['languages']} languages, ordered as on the homepage. Star counts refreshed {ctx['datetime_long']}.</caption>
 <thead><tr><th>Language page</th><th>Most-starred repository</th>
@@ -860,8 +866,15 @@ def page_language(ctx, key):
         f"primary language is {info['display']}. The {len(repos)} most-starred of them are "
         f"listed below, ranked by <code>stargazers_count</code>. "
         f"<a href='{esc(first.get('html_url', ''))}'>{esc(first['full_name'])}</a> leads "
-        f"with {fmt(info['max_stars'])} stars, and the bar for 100th place is "
-        f"{fmt(info['min_stars'])} stars. The median repository in this top 100 has "
+        f"with {fmt(info['max_stars'])} stars"
+        + (
+            f", and the bar for 100th place is {fmt(info['min_stars'])} stars."
+            if info["full"] else
+            f". GitHub reports fewer than 100 repositories for this language, so the "
+            f"list holds every one of them and last place needs "
+            f"{fmt(info['min_stars'])} stars."
+        )
+        + f" The median repository in this top {len(repos)} has "
         f"{fmt(info['median_stars'])} stars, and the most common licence is "
         f"{esc(info['top_license'])} ({lic_share} of {len(repos)} repositories)."
     )
@@ -885,7 +898,7 @@ def page_language(ctx, key):
             f"{fmt(info['min_stars'])} stars.",
         ),
         (
-            f"How do I download the top 100 {info['display']} repositories as JSON?",
+            f"How do I download the top {len(repos)} {info['display']} repositories as JSON?",
             f"Download `data/JSONL/{key}.jsonl` \u2014 {len(repos)} lines, each the "
             "complete GitHub Search API object for one repository, including topics, "
             "licence, every count and every timestamp. A readable Markdown table of the "
@@ -903,26 +916,26 @@ def page_language(ctx, key):
         f"{key}.jsonl | head -10"
     )
     other_items = "".join(
-        f"<li><a href='{ctx['langs'][k]['slug']}.html'>Top 100 "
+        f"<li><a href='{ctx['langs'][k]['slug']}.html'>Top {ctx['langs'][k]['n']} "
         f"{esc(ctx['langs'][k]['display'])} repositories</a></li>"
         for k in others
     )
 
     body = f"""
-<h1>Top 100 {esc(info['display'])} repositories on GitHub, ranked by stars</h1>
+<h1>Top {len(repos)} {esc(info['display'])} repositories on GitHub, ranked by stars</h1>
 <p class="lead">{esc(info['note'])}</p>
 <p>{intro}</p>
 <ul class="facts">
-<li><b>100</b> repositories ranked</li>
+<li><b>{len(repos)}</b> repositories ranked</li>
 <li><b>{fmt(info['max_stars'])}</b> stars for #1</li>
-<li><b>{fmt(info['min_stars'])}</b> stars to enter the top 100</li>
-<li><b>{fmt(info['median_stars'])}</b> median stars in the top 100</li>
+<li><b>{fmt(info['min_stars'])}</b> stars to enter the top {len(repos)}</li>
+<li><b>{fmt(info['median_stars'])}</b> median stars in the top {len(repos)}</li>
 <li><b>{fmt(info['total_count'])}</b> repositories GitHub reports</li>
 <li><b>{round(info['size_bytes'] / 1024, 1)} KB</b> JSONL file</li>
 </ul>
 
-<h2>The 100 most-starred {esc(info['display'])} repositories</h2>
-{repo_table(repos, caption=f"The 100 most-starred {info['display']} repositories on GitHub, refreshed {ctx['datetime_long']}. Ranked by stars.")}
+<h2>The {len(repos)} most-starred {esc(info['display'])} repositories</h2>
+{repo_table(repos, caption=f"The {len(repos)} most-starred {info['display']} repositories on GitHub, refreshed {ctx['datetime_long']}. Ranked by stars.")}
 <p class="small muted">Fork counts include open pull requests in
 <code>open_issues_count</code>, because that is how GitHub's API reports it.
 Descriptions are truncated to 140 characters; the full text is in the JSONL
@@ -940,7 +953,7 @@ download.</p>
 <h2>How this list is built</h2>
 <p>A single GitHub Search API request per language &mdash;
 <code>?q=language:{esc(key)}&amp;sort=stars&amp;order=desc&amp;per_page=100</code>
-&mdash; refreshed hourly by a scheduled GitHub Actions workflow and committed back to
+&mdash; refreshed daily by a scheduled GitHub Actions workflow and committed back to
 the repository. The records are never reshaped: every field GitHub returned is
 preserved. The <a href="../methodology.html">methodology page</a> covers the query,
 the rate limits, the fields the Search API omits and the known limitations, and the
@@ -958,7 +971,7 @@ the rate limits, the fields the Search API omits and the known limitations, and 
     jsonld = [
         {"@context": "https://schema.org", "@graph": [
             jsonld_webpage(ctx, name=f"Top 100 {info['display']} repositories on GitHub, ranked by stars",
-                           description=f"The 100 most-starred {info['display']} repositories on GitHub, refreshed hourly, with a JSONL download.",
+                           description=f"The {info['n']} most-starred {info['display']} repositories on GitHub, refreshed daily, with a JSONL download.",
                            page_url=url),
             jsonld_breadcrumb([
                 ("Top100", f"{C.BASE_URL}/"),
@@ -974,8 +987,8 @@ the rate limits, the fields the Search API omits and the known limitations, and 
         ctx=ctx, prefix="../",
         title=f"Top 100 {info['display']} Repositories by Stars ({ctx['date_short']})",
         description=(
-            f"The 100 most-starred {info['display']} repositories on GitHub, ranked by "
-            f"stars and refreshed hourly. Includes stars, forks, open issues, licence and "
+            f"The {info['n']} most-starred {info['display']} repositories on GitHub, ranked by "
+            f"stars and refreshed daily. Includes stars, forks, open issues, licence and "
             f"last push, plus a free JSONL download of the raw GitHub API data."
         ),
         canonical=url, body=body, jsonld=jsonld,
@@ -1240,10 +1253,10 @@ the canonical list of data files is in the
 # ---------------------------------------------------------------------------
 
 def build_sitemap(ctx):
-    urls = [("", "1.0", "hourly")]
-    urls.append(("languages/index.html", "0.9", "hourly"))
+    urls = [("", "1.0", "daily")]
+    urls.append(("languages/index.html", "0.9", "daily"))
     for key, info in ctx["langs"].items():
-        urls.append((f"languages/{info['slug']}.html", "0.8", "hourly"))
+        urls.append((f"languages/{info['slug']}.html", "0.8", "daily"))
     for page, priority in [
         ("dataset.html", "0.8"), ("webmcp.html", "0.7"), ("methodology.html", "0.7"),
         ("compare.html", "0.7"), ("faq.html", "0.7"),
@@ -1316,7 +1329,7 @@ def build_llms_txt(ctx):
         "# Top100",
         "",
         f"> The 100 most-starred GitHub repositories for {ctx['languages']} programming languages, "
-        "rebuilt every hour from the GitHub Search API and published as raw "
+        "rebuilt every day from the GitHub Search API and published as raw "
         "newline-delimited JSON you can download without an API key.",
         "",
         "Top100 answers \"what are the top GitHub repositories by stars right now?\" "
@@ -1377,7 +1390,7 @@ def build_llms_txt(ctx):
         "",
         "## Notes",
         "",
-        f"- Refreshed hourly by a scheduled GitHub Actions workflow; the data is "
+        f"- Refreshed daily by a scheduled GitHub Actions workflow; the data is "
         f"GitHub API output and every repository keeps its own licence.",
         f"- Source code and workflow: {C.REPO_URL}",
         "- No tracking, no cookies, no external requests. Two same-origin scripts add "
@@ -1396,7 +1409,7 @@ def build_llms_full(ctx):
         "## What this is",
         "",
         f"Top100 publishes the 100 most-starred GitHub repositories for "
-        f"{ctx['languages']} programming languages, rebuilt hourly from the GitHub "
+        f"{ctx['languages']} programming languages, rebuilt daily from the GitHub "
         f"Search API. The dataset is {fmt(ctx['records'])} newline-delimited JSON "
         f"records ({round(ctx['jsonl_bytes'] / 1_048_576, 1)} MB) in which every line "
         f"is the complete, unmodified repository object GitHub returned.",
@@ -1457,7 +1470,7 @@ def build_llms_full(ctx):
         "",
         "One GitHub Search API request per language: "
         "`GET /search/repositories?q=language:<name>&sort=stars&order=desc&per_page=100`. "
-        f"A scheduled GitHub Actions workflow runs it for all {ctx['languages']} languages every hour, "
+        f"A scheduled GitHub Actions workflow runs it for all {ctx['languages']} languages every day, "
         "writes the raw JSONL and a Markdown table per language, rebuilds this site and "
         "commits everything back to the repository. No per-repository calls are made, so "
         f"a full refresh costs {ctx['languages']} Search API requests. Fields only available from the "
@@ -1483,14 +1496,18 @@ def build_feed(ctx):
     items = []
     for key, info in ctx["langs"].items():
         top = info["repos"][0]
+        rank_note = (
+            "to reach 100th place" if info["full"]
+            else f"for last place in this {info['n']}-repository list"
+        )
         desc = (
-            f"Top 100 {info['display']} repositories, refreshed {ctx['datetime_long']}. "
+            f"Top {info['n']} {info['display']} repositories, refreshed {ctx['datetime_long']}. "
             f"{top['full_name']} leads with {fmt(top['stargazers_count'])} stars; "
-            f"{fmt(info['min_stars'])} stars are needed to reach 100th place. "
+            f"{fmt(info['min_stars'])} stars are needed {rank_note}. "
             f"Full table: {C.BASE_URL}/languages/{info['slug']}.html"
         )
         items.append(
-            f"<item><title>Top 100 {esc(info['display'])} repositories updated: "
+            f"<item><title>Top {info['n']} {esc(info['display'])} repositories updated: "
             f"{esc(top['full_name'])} leads with {fmt(top['stargazers_count'])} stars</title>"
             f"<link>{C.BASE_URL}/languages/{info['slug']}.html</link>"
             f"<guid isPermaLink=\"true\">{C.BASE_URL}/languages/{info['slug']}.html</guid>"

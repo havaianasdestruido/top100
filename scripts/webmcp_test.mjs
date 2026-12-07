@@ -28,7 +28,15 @@ import http from "node:http";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATASET_FILES = fs.readdirSync(path.join(ROOT, "data/JSONL"))
   .filter((name) => name.endsWith(".jsonl"));
-const LANGUAGE_COUNT = DATASET_FILES.length;
+// A language only gets a page, a manifest entry and a place in the index when
+// its JSONL actually holds records: GitHub reports no repositories at all for
+// a couple of Linguist languages (OpenCL today), and there is no list to build.
+const PUBLISHED_FILES = DATASET_FILES.filter((name) =>
+  fs.statSync(path.join(ROOT, "data/JSONL", name)).size > 0);
+const LANGUAGE_COUNT = PUBLISHED_FILES.length;
+// Written out separately: the page count and the data-file count answer
+// different questions even though they agree today.
+const LANGUAGE_PAGE_COUNT = PUBLISHED_FILES.length;
 const SEARCH_INDEX = JSON.parse(
   fs.readFileSync(path.join(ROOT, "data/search-index.json"), "utf8"));
 const RECORD_COUNT = SEARCH_INDEX.repos.length;
@@ -401,7 +409,7 @@ async function testBuiltPages() {
     "methodology.html", "dataset.html", "compare.html", "faq.html",
     "404.html", "webmcp.html"].filter((rel) => fs.existsSync(path.join(ROOT, rel)));
 
-  ok(pages.length === LANGUAGE_COUNT + 8, `every generated page is on disk (${pages.length})`);
+  ok(pages.length === LANGUAGE_PAGE_COUNT + 8, `every generated page is on disk (${pages.length})`);
 
   const expectedTypes = {
     "index.html": "home", "languages/index.html": "languages",
@@ -449,7 +457,14 @@ async function testBuiltPages() {
       const slug = path.basename(rel, ".html");
       const entry = (blob.languages || []).find((l) => l.slug === slug);
       if (!entry || blob.page.language !== entry.key) blobMismatch += 1;
-      if (!Array.isArray(blob.repos) || blob.repos.length !== 100) blobMismatch += 1;
+      // Most languages fill all 100 rows, but a few (PL/I, GraphQL, SPARQL)
+      // have fewer than 100 repositories on GitHub, and one of those currently
+      // reports none at all. The page must embed exactly as many rows as its
+      // JSONL actually holds — no more, no fewer.
+      const rows = entry ? Number(entry.records) : NaN;
+      if (!Array.isArray(blob.repos) || !(rows > 0) || blob.repos.length !== rows) {
+        blobMismatch += 1;
+      }
     }
 
     // data_base must resolve the site's data files for this page depth: the
@@ -489,8 +504,9 @@ async function testBuiltPages() {
   ok(manifest.data_files.reduce((n, f) => n + f.records, 0) === home.site.records,
     "the manifest's dataset adds up to the record count the pages quote");
   ok(manifest.tools.length === 16, `the manifest lists all 16 tools (${manifest.tools.length})`);
-  ok(manifest.data_files.length === LANGUAGE_COUNT &&
-    manifest.data_files.every((f) => fs.existsSync(path.join(ROOT, f.path))),
+  ok(manifest.data_files.length === LANGUAGE_COUNT && manifest.data_files.length > 0 &&
+    manifest.data_files.every((f) => f.records > 0 &&
+      fs.existsSync(path.join(ROOT, f.path))),
     "every dataset file in the manifest exists on disk");
   const context = JSON.parse(
     fs.readFileSync(path.join(ROOT, "data/webmcp-context.json"), "utf8"));
