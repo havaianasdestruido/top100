@@ -578,7 +578,7 @@ Every hour. A scheduled GitHub Actions workflow runs at minute zero of every hou
 
 ### Can I add another language to the list?
 
-Yes, but it takes one line of configuration. Trigger the workflow from the Actions tab with a comma-separated list of languages, or run LANGUAGES=Rust,Zig python scripts/fetch_top_repos.py locally — each language costs exactly one Search API request. To publish the new language on the site, also add it to LANGUAGES in scripts/site_content.py: the site builder reads that list rather than scanning data/.
+Yes, but it takes one line of configuration. Trigger the workflow from the Actions tab with a comma-separated list of languages, or run LANGUAGES=Rust,Zig python scripts/fetch_top_repos.py locally — each language costs exactly one Search API request. The site builder discovers new JSONL files automatically and creates a language page and index entry.
 
 ### Do the lists include forks and archived repositories?
 

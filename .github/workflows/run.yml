@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       languages:
-        description: "Comma-separated list of languages to search (blank = the default 46)"
+        description: "Comma-separated list of languages to search (blank = all 100 configured languages)"
         required: false
         default: ""
   schedule:
