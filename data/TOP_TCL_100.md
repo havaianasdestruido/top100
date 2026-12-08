@@ -1,23 +1,23 @@
 # Top 100 Tcl repositories on GitHub
 
-Ranked by stars. GitHub reports **32,115** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **32,112** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rdbende/Sun-Valley-ttk-theme](https://github.com/rdbende/Sun-Valley-ttk-theme) | 2,585 | 128 | 38 | MIT | 2025-06-08 | A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨ |
 | 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,074 | 1,704 | 94 | NOASSERTION | 2026-12-07 | HDL libraries and projects |
-| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,890 | 1,641 | 154 | NOASSERTION | 2026-12-07 | The MacPorts ports tree |
+| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,890 | 1,642 | 156 | NOASSERTION | 2026-12-08 | The MacPorts ports tree |
 | 4 | [eloqdata/eloqkv](https://github.com/eloqdata/eloqkv) | 1,509 | 59 | 46 | NOASSERTION | 2026-12-01 | High Performance Redis-API Compatible Distributed Database with Persistency, Scalability, Full ACID Transactions, and... |
 | 5 | [blobject/agave](https://github.com/blobject/agave) | 1,131 | 17 | 19 | OFL-1.1 | 2026-09-15 | succulent monospace programming font |
 | 6 | [eugene-tarassov/vivado-risc-v](https://github.com/eugene-tarassov/vivado-risc-v) | 1,105 | 258 | 58 | NOASSERTION | 2026-11-09 | Xilinx Vivado block designs for FPGA RISC-V SoC running Debian Linux distro |
 | 7 | [macports/macports-base](https://github.com/macports/macports-base) | 1,098 | 290 | 38 | BSD-3-Clause | 2026-12-07 | The MacPorts command-line client |
-| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,071 | 189 | 2 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
-| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,048 | 248 | 86 | NOASSERTION | 2026-12-07 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
+| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,072 | 189 | 2 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
+| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,048 | 248 | 88 | NOASSERTION | 2026-12-08 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
 | 10 | [envmodules/modules](https://github.com/envmodules/modules) | 873 | 125 | 36 | GPL-2.0 | 2026-12-07 | Environment Modules: provides dynamic modification of a user's environment |
 | 11 | [rdbende/Azure-ttk-theme](https://github.com/rdbende/Azure-ttk-theme) | 852 | 142 | 11 | MIT | 2023-10-30 | A stunning modern theme for ttk inspired by Fluent Design 💠 |
-| 12 | [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205) | 823 | 206 | 8 | MIT | 2026-10-22 | A 5$ Xilinx ZYNQ development board. |
+| 12 | [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205) | 823 | 207 | 8 | MIT | 2026-10-22 | A 5$ Xilinx ZYNQ development board. |
 | 13 | [TPC-Council/HammerDB](https://github.com/TPC-Council/HammerDB) | 804 | 163 | 26 | GPL-3.0 | 2026-12-01 | HammerDB: The industry standard open-source database benchmark |
-| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 764 | 275 | 2 | — | 2026-12-07 | Registry index for crates.io |
+| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 764 | 275 | 2 | — | 2026-12-08 | Registry index for crates.io |
 | 15 | [Digilent/digilent-xdc](https://github.com/Digilent/digilent-xdc) | 736 | 582 | 11 | MIT | 2026-10-13 | A collection of Master XDC files for Digilent FPGA and Zynq boards. |
 | 16 | [texmacs/texmacs](https://github.com/texmacs/texmacs) | 659 | 86 | 27 | GPL-3.0 | 2026-12-06 | Mirror of the GNU TeXmacs SVN |
 | 17 | [flightaware/piaware](https://github.com/flightaware/piaware) | 584 | 83 | 56 | BSD-2-Clause | 2026-08-07 | Client-side package and programs for forwarding ADS-B data to FlightAware |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **32,115** total repositories matching `language
 | 28 | [Xilinx/XilinxTclStore](https://github.com/Xilinx/XilinxTclStore) | 379 | 200 | 16 | — | 2026-11-02 | Xilinx Tcl Store |
 | 29 | [MikeMorenoDSP/pd-mkmr](https://github.com/MikeMorenoDSP/pd-mkmr) | 328 | 31 | 2 | BSD-3-Clause | 2024-04-19 | A compilation of abstractions and instruments compatible with Pure Data vanilla. |
 | 30 | [dbohdan/sqawk](https://github.com/dbohdan/sqawk) | 317 | 14 | 3 | MIT | 2024-11-25 | Like awk, but with SQL and table joins |
-| 31 | [ianka/xfs_undelete](https://github.com/ianka/xfs_undelete) | 314 | 52 | 3 | GPL-3.0 | 2024-07-20 | An undelete tool for the XFS filesystem. |
+| 31 | [ianka/xfs_undelete](https://github.com/ianka/xfs_undelete) | 313 | 52 | 3 | GPL-3.0 | 2024-07-20 | An undelete tool for the XFS filesystem. |
 | 32 | [lgmgeo/AnnotSV](https://github.com/lgmgeo/AnnotSV) | 312 | 45 | 31 | GPL-3.0 | 2026-11-20 | Annotation and Ranking of Structural Variation |
 | 33 | [fpgadeveloper/fpga-drive-aximm-pcie](https://github.com/fpgadeveloper/fpga-drive-aximm-pcie) | 306 | 117 | 1 | MIT | 2026-10-26 | Example designs for FPGA Drive FMC |
 | 34 | [Xilinx/Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials) | 299 | 105 | 5 | MIT | 2026-10-26 |  |
@@ -49,9 +49,9 @@ Ranked by stars. GitHub reports **32,115** total repositories matching `language
 | 43 | [eq-3/occu](https://github.com/eq-3/occu) | 214 | 58 | 60 | — | 2026-09-16 |  |
 | 44 | [vivus-ignis/the-art-of-the-terminal](https://github.com/vivus-ignis/the-art-of-the-terminal) | 213 | 11 | 0 | — | 2026-12-02 | Episode materials for "The Art Of The Terminal" Youtube channel |
 | 45 | [AlperenAkkuncu/PlainDAQ](https://github.com/AlperenAkkuncu/PlainDAQ) | 208 | 10 | 3 | — | 2023-04-03 | An Open Source DAQ module for Raspberry Pi Pico |
-| 46 | [usnistgov/SFA](https://github.com/usnistgov/SFA) | 206 | 40 | 0 | — | 2026-11-02 | The STEP File Analyzer and Viewer (SFA) generates a spreadsheet and a visualization from an ISO 10303 Part 21 STEP file. |
+| 46 | [usnistgov/SFA](https://github.com/usnistgov/SFA) | 206 | 40 | 0 | — | 2026-12-08 | The STEP File Analyzer and Viewer (SFA) generates a spreadsheet and a visualization from an ISO 10303 Part 21 STEP file. |
 | 47 | [fusesoc/blinky](https://github.com/fusesoc/blinky) | 199 | 78 | 9 | MIT | 2026-02-28 | Example LED blinking project for your FPGA dev board of choice |
-| 48 | [azadnaeemi/GT2N](https://github.com/azadnaeemi/GT2N) | 198 | 40 | 18 | BSD-3-Clause | 2026-10-23 | PDK for 2nm Technology Node |
+| 48 | [azadnaeemi/GT2N](https://github.com/azadnaeemi/GT2N) | 198 | 40 | 19 | BSD-3-Clause | 2026-10-23 | PDK for 2nm Technology Node |
 | 49 | [RobertJN64/TKinterModernThemes](https://github.com/RobertJN64/TKinterModernThemes) | 183 | 10 | 0 | MIT | 2026-10-29 | A collection of modern themes with code that makes it easy to integrate into a tkinter project. |
 | 50 | [Duocervisia/e-paper-esp32-frame](https://github.com/Duocervisia/e-paper-esp32-frame) | 182 | 11 | 4 | — | 2026-07-24 |  |
 | 51 | [drichmond/RISC-V-On-PYNQ](https://github.com/drichmond/RISC-V-On-PYNQ) | 177 | 57 | 14 | NOASSERTION | 2019-07-12 | RISC-V Integration for PYNQ |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **32,115** total repositories matching `language
 | 67 | [pulp-platform/carfield](https://github.com/pulp-platform/carfield) | 132 | 39 | 25 | NOASSERTION | 2026-09-07 | A mixed-criticality platform built around Cheshire, with a number of safety/security and predictability features. Rea... |
 | 68 | [homematic-community/XML-API](https://github.com/homematic-community/XML-API) | 129 | 26 | 16 | GPL-3.0 | 2024-03-14 | HomeMatic CCU Addon implementing a xml request functionality |
 | 69 | [Hanlin-Dong/awesome-opensees](https://github.com/Hanlin-Dong/awesome-opensees) | 127 | 34 | 3 | — | 2024-09-28 | A curated list of OpenSees resources |
-| 70 | [delphes/delphes](https://github.com/delphes/delphes) | 126 | 268 | 33 | NOASSERTION | 2026-11-30 | A framework for fast simulation of a generic collider experiment |
+| 70 | [delphes/delphes](https://github.com/delphes/delphes) | 126 | 268 | 35 | NOASSERTION | 2026-11-30 | A framework for fast simulation of a generic collider experiment |
 | 71 | [Gcenx/macports-wine](https://github.com/Gcenx/macports-wine) | 126 | 25 | 1 | — | 2026-12-06 | MacPorts overlay for building wine on macOS |
 | 72 | [Xilinx/kria-vitis-platforms](https://github.com/Xilinx/kria-vitis-platforms) | 123 | 57 | 9 | Apache-2.0 | 2026-08-07 | Kria Vitis platforms and overlays |
 | 73 | [efabless/foss-asic-tools](https://github.com/efabless/foss-asic-tools) | 121 | 18 | 5 | Apache-2.0 | 2024-08-21 | FOSS-ASIC-TOOLS is all in one container for SKY130 based design both Analog and Digital. Below is a list of the curre... |

@@ -1,6 +1,6 @@
 # Top 100 Brainfuck repositories on GitHub
 
-Ranked by stars. GitHub reports **2,734** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,733** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -41,9 +41,9 @@ Ranked by stars. GitHub reports **2,734** total repositories matching `language:
 | 35 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
 | 36 | [howistart/howistart.org](https://github.com/howistart/howistart.org) | 29 | 4 | 2 | — | 2024-06-15 | HowIStart.org Hugo Site |
 | 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 28 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
-| 38 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 28 | 1 | 4 | GPL-3.0 | 2026-12-07 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 38 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 28 | 1 | 4 | GPL-3.0 | 2026-12-08 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
 | 39 | [IDouble/Brainfuck-Code-Samples](https://github.com/IDouble/Brainfuck-Code-Samples) | 28 | 3 | 2 | MIT | 2024-02-29 | 🗄 Some Brainfuck Code Samples for my Brainfuck Interpreter ⚙️ |
-| 40 | [nicuveo/advent-of-code](https://github.com/nicuveo/advent-of-code) | 26 | 0 | 0 | — | 2026-12-05 |  |
+| 40 | [nicuveo/advent-of-code](https://github.com/nicuveo/advent-of-code) | 26 | 0 | 0 | — | 2026-12-07 |  |
 | 41 | [munirapp/kodingan-asli-manusia](https://github.com/munirapp/kodingan-asli-manusia) | 26 | 11 | 0 | NOASSERTION | 2024-12-27 | Ini kodingan asli manusia suer dah |
 | 42 | [sit-itmo/DoomBF](https://github.com/sit-itmo/DoomBF) | 25 | 4 | 0 | NOASSERTION | 2026-08-28 | Running classic Doom on Brainfuck |
 | 43 | [erwijet/BrainF.Net](https://github.com/erwijet/BrainF.Net) | 25 | 2 | 0 | — | 2021-07-06 | A .NET brainfuck code parsing and execution library |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **2,734** total repositories matching `language:
 | 56 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
 | 57 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
 | 58 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
-| 59 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-07 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 59 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-08 | OpenWrt firmware compile scripts with kernel 7.3.y |
 | 60 | [WitsOCLab/DLP4710-SLM](https://github.com/WitsOCLab/DLP4710-SLM) | 17 | 6 | 0 | CC-BY-SA-4.0 | 2021-04-05 | A 3D printed modification to the DLP4710EVM DMD to turn it into a lab-usable spatial light modulator. |
 | 61 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
 | 62 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |

@@ -1,6 +1,6 @@
 # Top 100 Eiffel repositories on GitHub
 
-Ranked by stars. GitHub reports **1,173** total repositories matching `language:Eiffel`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,172** total repositories matching `language:Eiffel`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

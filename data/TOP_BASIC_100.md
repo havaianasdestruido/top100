@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,474** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,475** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

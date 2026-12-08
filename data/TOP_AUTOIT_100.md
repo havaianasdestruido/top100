@@ -1,18 +1,18 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,755** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,754** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,375 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,961 | 123 | 107 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,136 | 313 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,505 | 393 | 123 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,374 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 124 | 107 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,146 | 314 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,506 | 393 | 123 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
 | 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,247 | 804 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,465 | 93 | 12 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,466 | 93 | 12 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,347 | 108 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 912 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
-| 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 814 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
+| 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 775 | 70 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
 | 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 109 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
 | 12 | [Enyby/APK-Info](https://github.com/Enyby/APK-Info) | 513 | 82 | 25 | — | 2023-03-28 | APK-Info is a Windows tool to get detailed info about an apk file. |
@@ -64,7 +64,7 @@ Ranked by stars. GitHub reports **5,755** total repositories matching `language:
 | 58 | [Devil4ngle/Idle_Slayer_Script](https://github.com/Devil4ngle/Idle_Slayer_Script) | 68 | 28 | 1 | MIT | 2026-06-14 | This project automates gameplay in the game Idle Slayer. |
 | 59 | [maxkingmax/OnekeyUnlock163music](https://github.com/maxkingmax/OnekeyUnlock163music) | 62 | 5 | 3 | — | 2023-07-03 | Win10系统下一键部署nondanee 的“解锁网易云音乐客户端变灰歌曲” |
 | 60 | [nonymoosee/CydiaImpactorLoader](https://github.com/nonymoosee/CydiaImpactorLoader) | 61 | 14 | 3 | — | 2022-10-22 |  |
-| 61 | [caustic-kronos/BotsHub](https://github.com/caustic-kronos/BotsHub) | 61 | 35 | 20 | NOASSERTION | 2026-09-03 | Hub for GW Bots |
+| 61 | [caustic-kronos/BotsHub](https://github.com/caustic-kronos/BotsHub) | 61 | 36 | 20 | NOASSERTION | 2026-09-03 | Hub for GW Bots |
 | 62 | [whiteasphodel/universalromsorter](https://github.com/whiteasphodel/universalromsorter) | 60 | 2 | 0 | GPL-3.0 | 2026-10-31 | A simple tool to sort No-Intro and Redump sets into organized folders. |
 | 63 | [Kyromyr/D2Stats](https://github.com/Kyromyr/D2Stats) | 59 | 33 | 14 | — | 2023-07-27 |  |
 | 64 | [DcodingTheWeb/ProxAllium](https://github.com/DcodingTheWeb/ProxAllium) | 58 | 7 | 0 | MIT | 2022-05-26 | Tor Proxy Bundle |

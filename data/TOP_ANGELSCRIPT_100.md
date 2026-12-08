@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **2,521** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,473 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,472 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
 | 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
 | 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,091 | 74 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
 | 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 537 | 61 | 3 | MIT | 2026-03-12 |  |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **2,521** total repositories matching `language:
 | 18 | [lindowx/potplayer-shootercn-subtitle](https://github.com/lindowx/potplayer-shootercn-subtitle) | 91 | 12 | 0 | MIT | 2023-07-16 | PotPlayer 射手字幕扩展/插件 |
 | 19 | [chen310/NeteasePotPlayer](https://github.com/chen310/NeteasePotPlayer) | 82 | 4 | 1 | — | 2025-04-06 | PotPlayer 网易云音乐插件：可以直接在 PotPlayer 中播放网易云音乐中的歌曲和视频 |
 | 20 | [hgcat-360/PotPlayer-Extension_yt-dlp](https://github.com/hgcat-360/PotPlayer-Extension_yt-dlp) | 75 | 4 | 0 | GPL-3.0 | 2026-09-06 | PotPlayer Extension to parse streaming sites |
-| 21 | [alttpo/alttpo](https://github.com/alttpo/alttpo) | 69 | 10 | 4 | — | 2026-11-30 | Contains AngelScript code for bsnes-as integration and alttp-server |
+| 21 | [alttpo/alttpo](https://github.com/alttpo/alttpo) | 71 | 10 | 4 | — | 2026-11-30 | Contains AngelScript code for bsnes-as integration and alttp-server |
 | 22 | [cloudsmithy/potplayer_translate_plug_in](https://github.com/cloudsmithy/potplayer_translate_plug_in) | 67 | 5 | 2 | — | 2026-02-06 | PotPlayer 字幕在线翻译插件- 基于aws translate翻译的potplayer实时字幕 |
 | 23 | [rotators/fo2238](https://github.com/rotators/fo2238) | 65 | 37 | 0 | — | 2023-04-26 | FOnline: 2238 and related tools |
 | 24 | [codecat/tm-dashboard](https://github.com/codecat/tm-dashboard) | 60 | 19 | 25 | MIT | 2025-11-03 | Dashboard for Trackmania displaying a bunch of vehicle information on screen. |
@@ -47,7 +47,7 @@ Ranked by stars. GitHub reports **2,521** total repositories matching `language:
 | 41 | [GreepTheSheep/openplanet-MXRandom](https://github.com/GreepTheSheep/openplanet-MXRandom) | 27 | 29 | 5 | GPL-3.0 | 2026-11-30 | An Openplanet plugin that takes a random map from MX / TMX and play it |
 | 42 | [najoast/AngelscriptAura](https://github.com/najoast/AngelscriptAura) | 27 | 7 | 0 | — | 2026-08-23 | Rewrites the GameplayAbilitySystem_Aura project using Unreal Engine Angelscript. |
 | 43 | [duncantl/RJSONIO](https://github.com/duncantl/RJSONIO) | 25 | 63 | 25 | NOASSERTION | 2025-03-26 | Serialize to and from R and JSON, JavaScript Object Notation |
-| 44 | [Leshuguita/PotPlayer-SponsorBlock](https://github.com/Leshuguita/PotPlayer-SponsorBlock) | 24 | 3 | 0 | — | 2024-11-28 | Modified version of the default PotPlayer YouTube extension that adds SponsorBlock support. |
+| 44 | [Leshuguita/PotPlayer-SponsorBlock](https://github.com/Leshuguita/PotPlayer-SponsorBlock) | 24 | 4 | 0 | — | 2024-11-28 | Modified version of the default PotPlayer YouTube extension that adds SponsorBlock support. |
 | 45 | [zuru33/UnrealEngine-Angelscript-FpsStarter](https://github.com/zuru33/UnrealEngine-Angelscript-FpsStarter) | 24 | 3 | 0 | NOASSERTION | 2023-10-26 | Unreal Engine 5 FPS Starter C++ project ported to AngelScript |
 | 46 | [KernCore91/-SC-Counter-Strike-1.6-Weapons-Project](https://github.com/KernCore91/-SC-Counter-Strike-1.6-Weapons-Project) | 23 | 7 | 0 | — | 2025-07-30 | Custom weapons pack for Sven Co-op. |
 | 47 | [Zode/AFBase](https://github.com/Zode/AFBase) | 23 | 11 | 5 | — | 2021-02-09 |  |

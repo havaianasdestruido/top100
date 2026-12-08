@@ -1,11 +1,11 @@
 # Top 100 Smalltalk repositories on GitHub
 
-Ranked by stars. GitHub reports **15,134** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **15,135** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,606 | 71 | 321 | MIT | 2026-12-07 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
-| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,522 | 438 | 1,409 | NOASSERTION | 2026-12-07 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
+| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,607 | 71 | 319 | MIT | 2026-12-07 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
+| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,522 | 438 | 1,417 | NOASSERTION | 2026-12-08 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
 | 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 568 | 79 | 163 | MIT | 2026-08-08 | The framework for developing sophisticated web applications in Smalltalk. |
 | 4 | [Cuis-Smalltalk/Cuis-Smalltalk-Dev](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) | 541 | 82 | 19 | MIT | 2026-12-05 | Active development of Cuis Smalltalk |
 | 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 330 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **15,134** total repositories matching `language
 | 56 | [guillep/Scale](https://github.com/guillep/Scale) | 55 | 11 | 20 | MIT | 2020-09-01 | Pharo in the shell |
 | 57 | [KendrickOrg/kendrick](https://github.com/KendrickOrg/kendrick) | 54 | 14 | 76 | MIT | 2026-03-19 | Domain-Specific Modeling for Epidemiology |
 | 58 | [ba-st/Willow](https://github.com/ba-st/Willow) | 51 | 8 | 4 | MIT | 2026-02-11 | The Web Interaction Library that eases the burden of creating AJAX-based web applications |
-| 59 | [OpenPonk/openponk](https://github.com/OpenPonk/openponk) | 51 | 12 | 18 | MIT | 2026-12-07 | The core of OpenPonk modeling platform |
+| 59 | [OpenPonk/openponk](https://github.com/OpenPonk/openponk) | 51 | 12 | 18 | MIT | 2026-12-08 | The core of OpenPonk modeling platform |
 | 60 | [brunobritodev/JPProject.Core](https://github.com/brunobritodev/JPProject.Core) | 49 | 21 | 1 | MIT | 2020-07-27 | Administration classes for ASP.NET Identity and IdentityServer4 |
 | 61 | [kursjan/petitparser2](https://github.com/kursjan/petitparser2) | 49 | 24 | 24 | MIT | 2025-09-13 | A high-performance top-down parser |
 | 62 | [svenvc/NeoJSON](https://github.com/svenvc/NeoJSON) | 48 | 27 | 3 | MIT | 2025-09-11 | NeoJSON is an elegant and efficient standalone Smalltalk framework to read and write JSON converting to or from Small... |

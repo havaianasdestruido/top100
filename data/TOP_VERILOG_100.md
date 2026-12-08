@@ -1,39 +1,39 @@
 # Top 100 Verilog repositories on GitHub
 
-Ranked by stars. GitHub reports **180,050** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **180,159** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32) | 4,398 | 1,046 | 86 | ISC | 2026-09-07 | PicoRV32 - A Size-Optimized RISC-V CPU |
-| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,780 | 667 | 237 | GPL-2.0 | 2026-12-07 | Icarus Verilog |
-| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,363 | 1,112 | 287 | BSD-3-Clause | 2026-12-07 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
+| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,781 | 667 | 239 | GPL-2.0 | 2026-12-07 | Icarus Verilog |
+| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,365 | 1,112 | 299 | BSD-3-Clause | 2026-12-08 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
 | 4 | [alexforencich/verilog-ethernet](https://github.com/alexforencich/verilog-ethernet) | 3,186 | 868 | 141 | MIT | 2025-02-27 | Verilog Ethernet components for FPGA implementation |
 | 5 | [SI-RISCV/e200_opensource](https://github.com/SI-RISCV/e200_opensource) | 2,854 | 1,043 | 33 | Apache-2.0 | 2021-03-24 | Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/riscv-mcu/e203_hbirdv2 |
 | 6 | [darklife/darkriscv](https://github.com/darklife/darkriscv) | 2,651 | 333 | 5 | BSD-3-Clause | 2026-12-07 | opensouce RISC-V cpu core implemented in Verilog from scratch in one night! |
 | 7 | [corundum/corundum](https://github.com/corundum/corundum) | 2,532 | 590 | 132 | NOASSERTION | 2024-07-05 | Open source FPGA-based NIC and platform for in-network compute |
 | 8 | [nvdla/hw](https://github.com/nvdla/hw) | 2,222 | 662 | 204 | NOASSERTION | 2022-03-02 | RTL, Cmodel, and testbench for NVDLA |
-| 9 | [alexforencich/verilog-axi](https://github.com/alexforencich/verilog-axi) | 2,188 | 550 | 68 | MIT | 2025-02-27 | Verilog AXI components for FPGA implementation |
+| 9 | [alexforencich/verilog-axi](https://github.com/alexforencich/verilog-axi) | 2,189 | 550 | 68 | MIT | 2025-02-27 | Verilog AXI components for FPGA implementation |
 | 10 | [pConst/basic_verilog](https://github.com/pConst/basic_verilog) | 2,037 | 423 | 0 | — | 2026-03-12 | Must-have verilog systemverilog modules |
 | 11 | [XUANTIE-RV/wujian100_open](https://github.com/XUANTIE-RV/wujian100_open) | 2,036 | 596 | 25 | MIT | 2021-12-31 | IC design and development should be faster，simpler and more reliable |
 | 12 | [riscv-mcu/e203_hbirdv2](https://github.com/riscv-mcu/e203_hbirdv2) | 2,006 | 433 | 45 | Apache-2.0 | 2026-09-25 | The Ultra-Low Power RISC-V Core |
-| 13 | [olofk/serv](https://github.com/olofk/serv) | 1,935 | 273 | 46 | ISC | 2026-08-25 | SERV - The SErial RISC-V CPU |
+| 13 | [olofk/serv](https://github.com/olofk/serv) | 1,936 | 273 | 46 | ISC | 2026-08-25 | SERV - The SErial RISC-V CPU |
 | 14 | [ufrisk/pcileech-fpga](https://github.com/ufrisk/pcileech-fpga) | 1,877 | 404 | 4 | — | 2026-11-28 | FPGA modules used together with the PCILeech Direct Memory Access (DMA) Attack Software |
 | 15 | [ultraembedded/riscv](https://github.com/ultraembedded/riscv) | 1,832 | 297 | 17 | BSD-3-Clause | 2021-09-18 | RISC-V CPU Core (RV32IM) |
-| 16 | [alexforencich/verilog-pcie](https://github.com/alexforencich/verilog-pcie) | 1,691 | 433 | 43 | MIT | 2024-04-26 | Verilog PCI express components |
+| 16 | [alexforencich/verilog-pcie](https://github.com/alexforencich/verilog-pcie) | 1,692 | 433 | 43 | MIT | 2024-04-26 | Verilog PCI express components |
 | 17 | [ZipCPU/zipcpu](https://github.com/ZipCPU/zipcpu) | 1,603 | 181 | 5 | — | 2026-09-16 | A small, light weight, RISC CPU soft core |
-| 18 | [XUANTIE-RV/openc910](https://github.com/XUANTIE-RV/openc910) | 1,504 | 410 | 87 | Apache-2.0 | 2024-06-28 | OpenXuantie - OpenC910 Core |
-| 19 | [VerticalResearchGroup/miaow](https://github.com/VerticalResearchGroup/miaow) | 1,470 | 283 | 9 | BSD-3-Clause | 2025-08-18 | An open source GPU based off of the AMD Southern Islands ISA. |
+| 18 | [XUANTIE-RV/openc910](https://github.com/XUANTIE-RV/openc910) | 1,506 | 410 | 87 | Apache-2.0 | 2024-06-28 | OpenXuantie - OpenC910 Core |
+| 19 | [VerticalResearchGroup/miaow](https://github.com/VerticalResearchGroup/miaow) | 1,470 | 284 | 9 | BSD-3-Clause | 2025-08-18 | An open source GPU based off of the AMD Southern Islands ISA. |
 | 20 | [aolofsson/oh](https://github.com/aolofsson/oh) | 1,440 | 304 | 32 | MIT | 2024-05-08 | Verilog library for ASIC and FPGA designers |
 | 21 | [tiny-tpu-v2/tiny-tpu](https://github.com/tiny-tpu-v2/tiny-tpu) | 1,432 | 120 | 0 | — | 2026-04-03 | A minimal tensor processing unit (TPU), inspired by Google's TPU V2 and V1 |
 | 22 | [ultraembedded/biriscv](https://github.com/ultraembedded/biriscv) | 1,340 | 205 | 37 | Apache-2.0 | 2021-09-18 | 32-bit Superscalar RISC-V CPU |
-| 23 | [EttusResearch/uhd](https://github.com/EttusResearch/uhd) | 1,310 | 796 | 70 | NOASSERTION | 2026-12-04 | The USRP™ Hardware Driver Repository |
+| 23 | [EttusResearch/uhd](https://github.com/EttusResearch/uhd) | 1,311 | 796 | 71 | NOASSERTION | 2026-12-04 | The USRP™ Hardware Driver Repository |
 | 24 | [Digital-EDA/Digital-IDE](https://github.com/Digital-EDA/Digital-IDE) | 1,199 | 73 | 65 | MIT | 2026-09-23 | All in one vscode plugin for HDL development |
 | 25 | [circuitvalley/USB_C_Industrial_Camera_FPGA_USB3](https://github.com/circuitvalley/USB_C_Industrial_Camera_FPGA_USB3) | 1,177 | 223 | 0 | — | 2026-09-13 | Source and Documentation files for USB C Industrial Camera Project, This repo contains PCB boards, FPGA , Camera and ... |
-| 26 | [lnis-uofu/OpenFPGA](https://github.com/lnis-uofu/OpenFPGA) | 1,172 | 213 | 173 | MIT | 2026-12-07 | An Open-source FPGA IP Generator |
+| 26 | [lnis-uofu/OpenFPGA](https://github.com/lnis-uofu/OpenFPGA) | 1,172 | 213 | 173 | MIT | 2026-12-08 | An Open-source FPGA IP Generator |
 | 27 | [Wren6991/Hazard3](https://github.com/Wren6991/Hazard3) | 1,146 | 105 | 29 | Apache-2.0 | 2026-08-29 | 3-stage RV32IMACZb* processor with debug |
 | 28 | [splinedrive/kianRiscV](https://github.com/splinedrive/kianRiscV) | 1,129 | 81 | 2 | ISC | 2026-11-24 | RISC-V XV6/Linux SoC, marchID: 0x2b, 0x34 |
 | 29 | [odriverobotics/ODriveHardware](https://github.com/odriverobotics/ODriveHardware) | 1,118 | 504 | 9 | MIT | 2022-05-13 | High performance motor control |
-| 30 | [FeSens/openTPU](https://github.com/FeSens/openTPU) | 1,059 | 117 | 2 | Apache-2.0 | 2026-11-11 | An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, L... |
+| 30 | [FeSens/openTPU](https://github.com/FeSens/openTPU) | 1,060 | 117 | 2 | Apache-2.0 | 2026-11-11 | An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, L... |
 | 31 | [mntmn/amiga2000-gfxcard](https://github.com/mntmn/amiga2000-gfxcard) | 1,021 | 82 | 3 | — | 2022-12-15 | MNT VA2000, an Open Source Amiga 2/3/4000 Graphics Card (Zorro II/III), written in Verilog |
 | 32 | [WangXuan95/FPGA-FOC](https://github.com/WangXuan95/FPGA-FOC) | 1,008 | 277 | 5 | GPL-3.0 | 2023-09-15 | An FPGA-based Field Oriented Control (FOC) for driving BLDC/PMSM motor. 基于FPGA的FOC控制器，用于驱动BLDC/PMSM电机。 |
 | 33 | [ultraembedded/cores](https://github.com/ultraembedded/cores) | 943 | 239 | 3 | — | 2021-07-01 | Various HDL (Verilog) IP Cores |
@@ -42,18 +42,18 @@ Ranked by stars. GitHub reports **180,050** total repositories matching `languag
 | 36 | [KastnerRG/riffa](https://github.com/KastnerRG/riffa) | 886 | 346 | 42 | NOASSERTION | 2024-06-11 | The RIFFA development repository |
 | 37 | [lvyufeng/step_into_mips](https://github.com/lvyufeng/step_into_mips) | 886 | 161 | 2 | MIT | 2026-06-05 | 一步一步写MIPS CPU |
 | 38 | [Obijuan/open-fpga-verilog-tutorial](https://github.com/Obijuan/open-fpga-verilog-tutorial) | 875 | 199 | 6 | GPL-2.0 | 2020-04-15 | Learn how to design digital systems and synthesize them into an FPGA using only opensource tools |
-| 39 | [The-OpenROAD-Project/OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) | 838 | 565 | 74 | NOASSERTION | 2026-12-07 | OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/... |
+| 39 | [The-OpenROAD-Project/OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) | 840 | 565 | 70 | NOASSERTION | 2026-12-08 | OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/... |
 | 40 | [xiaop1/Verilog-Practice](https://github.com/xiaop1/Verilog-Practice) | 824 | 183 | 0 | — | 2023-12-27 | HDLBits website practices & solutions |
 | 41 | [rejunity/z80-open-silicon](https://github.com/rejunity/z80-open-silicon) | 817 | 40 | 5 | Apache-2.0 | 2025-12-15 | Z80 open-source silicon clone. Goal is to become a silicon proven, pin compatible, open-source replacement for classi... |
 | 42 | [ekknod/pcileech-wifi](https://github.com/ekknod/pcileech-wifi) | 794 | 177 | 2 | — | 2024-05-28 | pcileech-fpga with wireless card emulation |
-| 43 | [Luthiraa/TALOS-V2](https://github.com/Luthiraa/TALOS-V2) | 789 | 104 | 0 | Apache-2.0 | 2026-05-14 | hardware implementation of transformers running microgpt at 50k+ tkps |
+| 43 | [Luthiraa/TALOS-V2](https://github.com/Luthiraa/TALOS-V2) | 790 | 104 | 0 | Apache-2.0 | 2026-05-14 | hardware implementation of transformers running microgpt at 50k+ tkps |
 | 44 | [dawsonjon/fpu](https://github.com/dawsonjon/fpu) | 769 | 157 | 15 | MIT | 2023-03-13 | synthesiseable ieee 754 floating point library in verilog |
 | 45 | [alexforencich/verilog-i2c](https://github.com/alexforencich/verilog-i2c) | 732 | 196 | 13 | MIT | 2025-02-27 | Verilog I2C interface for FPGA implementation |
 | 46 | [antonblanchard/microwatt](https://github.com/antonblanchard/microwatt) | 731 | 125 | 46 | NOASSERTION | 2026-12-05 | A tiny Open POWER ISA softcore written in VHDL 2008 |
 | 47 | [OpenTimer/OpenTimer](https://github.com/OpenTimer/OpenTimer) | 726 | 181 | 66 | NOASSERTION | 2025-12-26 | A High-performance Timing Analysis Tool for VLSI Systems |
-| 48 | [ZipCPU/wb2axip](https://github.com/ZipCPU/wb2axip) | 720 | 128 | 7 | — | 2026-09-11 | Bus bridges and other odds and ends |
+| 48 | [ZipCPU/wb2axip](https://github.com/ZipCPU/wb2axip) | 721 | 128 | 7 | — | 2026-09-11 | Bus bridges and other odds and ends |
 | 49 | [jmahler/mips-cpu](https://github.com/jmahler/mips-cpu) | 662 | 190 | 1 | GPL-3.0 | 2017-10-03 | MIPS CPU implemented in Verilog |
-| 50 | [The-OpenROAD-Project/OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) | 661 | 299 | 36 | GPL-3.0 | 2026-12-07 | OpenSTA engine |
+| 50 | [The-OpenROAD-Project/OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) | 661 | 299 | 37 | GPL-3.0 | 2026-12-07 | OpenSTA engine |
 | 51 | [fguzman82/gateGPT](https://github.com/fguzman82/gateGPT) | 660 | 107 | 2 | — | 2026-06-25 | Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second. |
 | 52 | [ultraembedded/core_ddr3_controller](https://github.com/ultraembedded/core_ddr3_controller) | 652 | 110 | 3 | — | 2021-10-10 | A DDR3 memory controller in Verilog for various FPGAs |
 | 53 | [dtysky/FPGA-Imaging-Library](https://github.com/dtysky/FPGA-Imaging-Library) | 643 | 221 | 1 | LGPL-2.1 | 2015-06-16 | An open source library for image processing on FPGA. |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **180,050** total repositories matching `languag
 | 63 | [quanzaihh/Neural-Network-Accelerator](https://github.com/quanzaihh/Neural-Network-Accelerator) | 589 | 77 | 13 | Apache-2.0 | 2025-07-17 | A Convolutional Neural Network Accelerator implementation on FPGA, xilinx （xczu7ev-ffvc1156-2-i）, The inference of yo... |
 | 64 | [schlae/graphics-gremlin](https://github.com/schlae/graphics-gremlin) | 582 | 36 | 10 | CC-BY-SA-4.0 | 2024-10-24 | Open source retro ISA video card |
 | 65 | [google/CFU-Playground](https://github.com/google/CFU-Playground) | 574 | 164 | 142 | Apache-2.0 | 2026-02-26 | Want a faster ML processor? Do it yourself! -- A framework for playing with custom opcodes to accelerate TensorFlow L... |
-| 66 | [adki/AMBA_AXI_AHB_APB](https://github.com/adki/AMBA_AXI_AHB_APB) | 563 | 146 | 0 | — | 2020-01-21 | AMBA bus lecture material |
+| 66 | [adki/AMBA_AXI_AHB_APB](https://github.com/adki/AMBA_AXI_AHB_APB) | 564 | 146 | 0 | — | 2020-01-21 | AMBA bus lecture material |
 | 67 | [zephray/VerilogBoy](https://github.com/zephray/VerilogBoy) | 554 | 67 | 5 | NOASSERTION | 2022-12-10 | A Pi emulating a GameBoy sounds cheap. What about an FPGA? |
 | 68 | [vicharak-in/shrike](https://github.com/vicharak-in/shrike) | 546 | 102 | 6 | GPL-2.0 | 2026-12-05 | Low cost microcontroller + FPGA board for makers , hobbyist and student for endless possibility. |
 | 69 | [danfoisy/vdatp](https://github.com/danfoisy/vdatp) | 526 | 53 | 1 | NOASSERTION | 2024-11-26 | Volumetric Display using an Acoustically Trapped Particle |
@@ -87,15 +87,15 @@ Ranked by stars. GitHub reports **180,050** total repositories matching `languag
 | 81 | [osresearch/spispy](https://github.com/osresearch/spispy) | 420 | 48 | 27 | — | 2020-07-17 | An open source SPI flash emulator and monitor |
 | 82 | [Nitcloud/Digital-IDE](https://github.com/Nitcloud/Digital-IDE) | 403 | 26 | 44 | GPL-3.0 | 2023-01-27 | 在vscode上的数字设计开发插件 |
 | 83 | [secworks/sha256](https://github.com/secworks/sha256) | 399 | 111 | 0 | BSD-2-Clause | 2026-12-04 | Hardware implementation of the SHA-256 cryptographic hash function |
-| 84 | [NetFPGA/netfpga](https://github.com/NetFPGA/netfpga) | 398 | 139 | 14 | NOASSERTION | 2019-04-11 | NetFPGA 1G infrastructure and gateware |
+| 84 | [NetFPGA/netfpga](https://github.com/NetFPGA/netfpga) | 399 | 139 | 14 | NOASSERTION | 2019-04-11 | NetFPGA 1G infrastructure and gateware |
 | 85 | [LeiWang1999/ZYNQ-NVDLA](https://github.com/LeiWang1999/ZYNQ-NVDLA) | 397 | 78 | 5 | — | 2026-09-21 | NVDLA (An Opensource DL Accelerator Framework) implementation on FPGA. |
 | 86 | [Evensgn/RISC-V-CPU](https://github.com/Evensgn/RISC-V-CPU) | 397 | 51 | 1 | — | 2018-01-12 | RISC-V CPU with 5-stage pipeline, implemented in Verilog HDL. |
 | 87 | [pulp-platform/cheshire](https://github.com/pulp-platform/cheshire) | 396 | 134 | 61 | NOASSERTION | 2026-12-07 | A minimal Linux-capable 64-bit RISC-V SoC built around CVA6 |
 | 88 | [Arlet/verilog-6502](https://github.com/Arlet/verilog-6502) | 393 | 108 | 5 | — | 2023-04-08 | A Verilog HDL model of the MOS 6502 CPU |
 | 89 | [stffrdhrn/sdram-controller](https://github.com/stffrdhrn/sdram-controller) | 391 | 107 | 1 | — | 2017-05-13 | Verilog SDRAM memory controller |
 | 90 | [ridecore/ridecore](https://github.com/ridecore/ridecore) | 389 | 74 | 4 | NOASSERTION | 2017-07-12 | RIDECORE (RIsc-v Dynamic Execution CORE) is an Out-of-Order RISC-V processor written in Verilog HDL. |
-| 91 | [abdelazeem201/Systolic-array-implementation-in-RTL-for-TPU](https://github.com/abdelazeem201/Systolic-array-implementation-in-RTL-for-TPU) | 387 | 39 | 0 | MIT | 2024-10-21 | IC implementation of Systolic Array for TPU |
-| 92 | [openecos-projects/icsprout55-pdk](https://github.com/openecos-projects/icsprout55-pdk) | 387 | 40 | 14 | Apache-2.0 | 2026-12-04 | 55nm CMOS Open Source PDK for Digital, Analog, and Mixed-Signal Circuit Design. It supports an open-source RTL2GDS wo... |
+| 91 | [openecos-projects/icsprout55-pdk](https://github.com/openecos-projects/icsprout55-pdk) | 388 | 40 | 14 | Apache-2.0 | 2026-12-04 | 55nm CMOS Open Source PDK for Digital, Analog, and Mixed-Signal Circuit Design. It supports an open-source RTL2GDS wo... |
+| 92 | [abdelazeem201/Systolic-array-implementation-in-RTL-for-TPU](https://github.com/abdelazeem201/Systolic-array-implementation-in-RTL-for-TPU) | 387 | 39 | 0 | MIT | 2024-10-21 | IC implementation of Systolic Array for TPU |
 | 93 | [nandland/nandland](https://github.com/nandland/nandland) | 385 | 82 | 8 | — | 2022-08-21 | All code found on nandland is here.  underconstruction.gif |
 | 94 | [wuxx/Colorlight-FPGA-Projects](https://github.com/wuxx/Colorlight-FPGA-Projects) | 379 | 77 | 7 | Apache-2.0 | 2026-09-15 | current focus on Colorlight i5 and i9 & i9plus module |
 | 95 | [MiSTer-devel/ao486_MiSTer](https://github.com/MiSTer-devel/ao486_MiSTer) | 379 | 101 | 65 | NOASSERTION | 2026-11-23 | ao486 port for MiSTer |

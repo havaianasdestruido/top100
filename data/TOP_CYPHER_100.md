@@ -1,17 +1,17 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,594** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,597** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 156 | 68 | 1 | MIT | 2026-12-01 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 159 | 70 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
 | 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 145 | 46 | 38 | Apache-2.0 | 2026-12-06 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 128 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 88 | 19 | 0 | NOASSERTION | 2026-11-23 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
-| 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 61 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
-| 7 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
-| 8 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 61 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
+| 6 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
+| 7 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 61 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
+| 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
 | 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 30 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
 | 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 39 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
 | 11 | [neo4j-graph-examples/northwind](https://github.com/neo4j-graph-examples/northwind) | 38 | 25 | 28 | — | 2026-06-12 | From RDBMS to Graph, using a classic dataset |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **2,594** total repositories matching `language:
 | 17 | [liberation-data/drivine-inspiration](https://github.com/liberation-data/drivine-inspiration) | 33 | 9 | 13 | Apache-2.0 | 2023-03-07 | Starter template (sample app) for Drivine - graph database driver for Node.js and TypeScript, using NestJS. |
 | 18 | [machinelearningzuu/The-Kalathma-Exposer](https://github.com/machinelearningzuu/The-Kalathma-Exposer) | 30 | 15 | 0 | — | 2025-04-13 |  |
 | 19 | [IgorRozani/Public-Transport-SP-Graph-Database](https://github.com/IgorRozani/Public-Transport-SP-Graph-Database) | 30 | 3 | 1 | MIT | 2023-03-20 | Metropolitan Transport Network from São Paulo mapped in a NoSQL graph database. |
-| 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 50 | 18 | — | 2026-06-29 |  |
+| 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
 | 22 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
 | 23 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 24 | 9 | 0 | — | 2026-03-02 |  |

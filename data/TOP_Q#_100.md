@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **705** total repositories matching `language:Q#
 | 77 | [Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023](https://github.com/Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023) | 2 | 0 | 0 | Unlicense | 2023-06-21 | Azure Quantum & Microsoft Q# - CloudLand 2023 |
 | 78 | [Wealthometer/cuddly-system](https://github.com/Wealthometer/cuddly-system) | 2 | 0 | 0 | — | 2026-10-29 |  |
 | 79 | [emirkaanozdemr/Toffoli-CCNOT-Gate](https://github.com/emirkaanozdemr/Toffoli-CCNOT-Gate) | 2 | 0 | 0 | MIT | 2024-08-12 |  |
-| 80 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 0 | — | 2026-12-06 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
+| 80 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 0 | — | 2026-12-08 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
 | 81 | [lwoodyiii/5-Qubit-Perfect-Code](https://github.com/lwoodyiii/5-Qubit-Perfect-Code) | 2 | 0 | 0 | MIT | 2024-12-16 | An implementation of the 5-Qubit Perfect Error Correction Code in Q# |
 | 82 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025) | 2 | 0 | 0 | Unlicense | 2025-01-22 | Creating a quantum algorithm using Microsoft Q# - BitBash 2025 |
 | 83 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |

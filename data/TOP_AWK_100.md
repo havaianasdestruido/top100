@@ -1,6 +1,6 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,621** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,619** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 47 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 450 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-07 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-08 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 1 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 33 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 227 | 13 | — | 2026-12-04 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 227 | 13 | — | 2026-12-08 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-11-18 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
-| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-06 | My Personal AdRule |
+| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-08 | My Personal AdRule |
 | 71 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
 | 72 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 73 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |

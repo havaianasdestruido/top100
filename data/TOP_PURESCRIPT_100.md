@@ -1,13 +1,13 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,822** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,821** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,169 | 240 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
-| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,056 | 85 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
+| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,169 | 218 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
+| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,056 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,604 | 216 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
-| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 138 | 41 | BSD-3-Clause | 2026-12-06 | 🍝 PureScript package manager and build tool |
+| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 138 | 43 | BSD-3-Clause | 2026-12-06 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 806 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |

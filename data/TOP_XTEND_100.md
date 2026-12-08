@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **1,497** total repositories matching `language:
 | 18 | [vorburger/opendaylight-eclipse-setup](https://github.com/vorburger/opendaylight-eclipse-setup) | 50 | 7 | 1 | EPL-1.0 | 2021-09-11 | Eclipse "Oomph" setup models for OpenDaylight |
 | 19 | [xtext/xtend-gradle-plugin](https://github.com/xtext/xtend-gradle-plugin) | 46 | 8 | 0 | EPL-1.0 | 2015-12-16 | Deprecated, please see the xtext-gradle-plugin instead |
 | 20 | [COVESA/franca_ara_tools](https://github.com/COVESA/franca_ara_tools) | 46 | 17 | 31 | EPL-2.0 | 2022-04-25 | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
-| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 13 | — | 2026-12-03 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
+| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 13 | — | 2026-12-08 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
 | 23 | [LorenzoBettini/javamm](https://github.com/LorenzoBettini/javamm) | 33 | 3 | 3 | EPL-1.0 | 2026-12-03 | Java-- is a simpler version of Java aiming to teach programming. |
 | 24 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **1,497** total repositories matching `language:
 | 29 | [tobykurien/Sparkler](https://github.com/tobykurien/Sparkler) | 24 | 4 | 2 | MIT | 2023-11-29 | Sparkler is an attempt to bring developer-friendliness to Java web development by using Rails/Sinatra-style Java libr... |
 | 30 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 31 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
-| 32 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 14 | Apache-2.0 | 2026-12-03 | Write code generators for any language, based on the rosetta DSL |
+| 32 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 15 | Apache-2.0 | 2026-12-08 | Write code generators for any language, based on the rosetta DSL |
 | 33 | [oddgen/oddgen](https://github.com/oddgen/oddgen) | 24 | 7 | 8 | Apache-2.0 | 2024-12-02 | SQL Developer extension to invoke dictionary driven code generators |
 | 34 | [dragos/typesafe-config-eclipse](https://github.com/dragos/typesafe-config-eclipse) | 23 | 6 | 8 | Apache-2.0 | 2017-09-08 | An Eclipse plugin for Typesafe Config files |
 | 35 | [itemis/jbc](https://github.com/itemis/jbc) | 22 | 5 | 1 | EPL-1.0 | 2018-06-21 | Java Byte Code Editor Eclipse Plugin |

@@ -4,9 +4,9 @@ Ranked by stars. GitHub reports **11,460** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,337 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,446 | 593 | 169 | MIT | 2026-12-04 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,755 | 401 | 22 | — | 2023-12-24 | A repository full of malware samples. |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,339 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 593 | 169 | MIT | 2026-12-04 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,756 | 401 | 22 | — | 2023-12-24 | A repository full of malware samples. |
 | 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,529 | 286 | 5 | — | 2026-12-02 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,467 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
@@ -99,8 +99,8 @@ Ranked by stars. GitHub reports **11,460** total repositories matching `language
 | 93 | [AdiMarianMutu/MSHTA-VBS-download-and-execute](https://github.com/AdiMarianMutu/MSHTA-VBS-download-and-execute) | 18 | 10 | 0 | — | 2020-06-26 | Downloads, decode, decrypt and executes a VBScript using cmd and mshta |
 | 94 | [SQL-FineBuild/v3.5](https://github.com/SQL-FineBuild/v3.5) | 18 | 7 | 0 | MS-PL | 2021-12-22 | SQL FineBuild provides 1-click install and best-practice configuration on Windows of SQL Server 2019 through to SQL S... |
 | 95 | [rescenic/autossh](https://github.com/rescenic/autossh) | 18 | 1 | 0 | MIT | 2020-06-06 | Support for starting SSH services in Windows Subsystem for Linux (WSL) on Windows 10 startup. |
-| 96 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
-| 97 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
-| 98 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
-| 99 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |
-| 100 | [fconhkd/admin-scripts](https://github.com/fconhkd/admin-scripts) | 17 | 1 | 0 | MIT | 2024-07-06 | Scripts for windows administrator |
+| 96 | [happycola233/HardwareInfoModifier](https://github.com/happycola233/HardwareInfoModifier) | 18 | 0 | 0 | MIT | 2024-07-18 | 修改电脑硬件信息，可修改CPU型号和GPU型号。Modify computer hardware information, able to modify CPU model and GPU model. |
+| 97 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
+| 98 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
+| 99 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
+| 100 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |

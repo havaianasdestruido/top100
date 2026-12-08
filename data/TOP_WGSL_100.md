@@ -1,6 +1,6 @@
 # Top 100 WGSL repositories on GitHub
 
-Ranked by stars. GitHub reports **542** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **544** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **542** total repositories matching `language:WG
 | 27 | [ethereumdegen/degen_toon_water](https://github.com/ethereumdegen/degen_toon_water) | 9 | 1 | 0 | — | 2025-04-27 | Toon water shader for bevy |
 | 28 | [jeantimex/pokemon-cards-webgpu](https://github.com/jeantimex/pokemon-cards-webgpu) | 9 | 2 | 0 | GPL-3.0 | 2026-07-03 |  |
 | 29 | [C-none/Web-RTRT](https://github.com/C-none/Web-RTRT) | 9 | 0 | 0 | MIT | 2024-06-17 |  |
-| 30 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 8 | — | 2026-12-07 | Real-time WebGPU shader playground for images, video, and webcam effects. |
+| 30 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 8 | — | 2026-12-08 | Real-time WebGPU shader playground for images, video, and webcam effects. |
 | 31 | [shanecelis/bevy_terminal_shader](https://github.com/shanecelis/bevy_terminal_shader) | 9 | 1 | 1 | Apache-2.0 | 2024-07-23 | An old school terminal shader for the bevy game engine |
 | 32 | [haihala/bevy-shader-testing](https://github.com/haihala/bevy-shader-testing) | 9 | 0 | 0 | — | 2025-10-07 | A repo I use as a playground for testing various shaders. |
 | 33 | [gokayfem/ember-grove-valley](https://github.com/gokayfem/ember-grove-valley) | 8 | 1 | 0 | — | 2026-11-21 | A fully procedural 720p valley rendered in five GLSL passes |
@@ -44,12 +44,12 @@ Ranked by stars. GitHub reports **542** total repositories matching `language:WG
 | 38 | [WebGPU-Art/protea](https://github.com/WebGPU-Art/protea) | 6 | 0 | 1 | — | 2026-12-06 | compute boids combined with Triadica 3D controls |
 | 39 | [shrekshao/webgpu-3d-gaussian-splat-viewer](https://github.com/shrekshao/webgpu-3d-gaussian-splat-viewer) | 6 | 2 | 1 | MIT | 2024-11-14 |  |
 | 40 | [HectorArellanoDev/WebGPUVoxelConeTracing](https://github.com/HectorArellanoDev/WebGPUVoxelConeTracing) | 6 | 1 | 0 | — | 2024-07-16 | Voxel Cone Tracing for particles in WebGPU |
-| 41 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
-| 42 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
-| 43 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 17 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
-| 44 | [DataArche/SSWorld](https://github.com/DataArche/SSWorld) | 5 | 0 | 0 | Apache-2.0 | 2026-10-19 | Agent-authored 3D worlds on WebGPU with ray tracing, global illumination (GI), real-time reflections and the Lumen Ga... |
-| 45 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
-| 46 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 5 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
+| 41 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
+| 42 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
+| 43 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
+| 44 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 17 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
+| 45 | [DataArche/SSWorld](https://github.com/DataArche/SSWorld) | 5 | 0 | 0 | Apache-2.0 | 2026-10-19 | Agent-authored 3D worlds on WebGPU with ray tracing, global illumination (GI), real-time reflections and the Lumen Ga... |
+| 46 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
 | 47 | [almarklein/ppaa-experiments](https://github.com/almarklein/ppaa-experiments) | 4 | 0 | 1 | MIT | 2026-10-27 | Compare post-processing aa methods (and ssaa) |
 | 48 | [hollinwilkins/wb_segsort](https://github.com/hollinwilkins/wb_segsort) | 4 | 0 | 0 | NOASSERTION | 2026-09-25 | WebGPU Binning Segmented Sort |
 | 49 | [ordinals-wallet/tapvanitygen](https://github.com/ordinals-wallet/tapvanitygen) | 4 | 2 | 0 | MIT | 2026-07-20 | Taproot Vanity Address Miner |
@@ -59,7 +59,7 @@ Ranked by stars. GitHub reports **542** total repositories matching `language:WG
 | 53 | [tomasmendes01/wisdom-horizon](https://github.com/tomasmendes01/wisdom-horizon) | 4 | 0 | 1 | Apache-2.0 | 2026-11-04 | Unofficial port of bobcao3's Wisdom Shaders V3 to Hoizon's WGSL shader API (Apache-2.0) |
 | 54 | [abgnydn/webgpu-dna](https://github.com/abgnydn/webgpu-dna) | 4 | 0 | 0 | NOASSERTION | 2026-09-06 | WebGPU port of Geant4-DNA: in-browser Monte Carlo track-structure simulation with IRT chemistry and B-DNA SSB/DSB sco... |
 | 55 | [Neopallium/bevy_fake_interior](https://github.com/Neopallium/bevy_fake_interior) | 4 | 0 | 0 | — | 2025-01-12 | Fake interior material for Bevy |
-| 56 | [0x000000000000000000001/purwgsl](https://github.com/0x000000000000000000001/purwgsl) | 4 | 0 | 0 | MIT | 2026-12-06 | ⚡ A super-optimized PureScript-to-WGSL compiler, leveraging WebGPU for portable compute, graphics shaders, and massiv... |
+| 56 | [0x000000000000000000001/purwgsl](https://github.com/0x000000000000000000001/purwgsl) | 4 | 0 | 0 | MIT | 2026-12-08 | ⚡ A super-optimized PureScript-to-WGSL compiler, leveraging WebGPU for portable compute, graphics shaders, and massiv... |
 | 57 | [UnveilStudio/wgsl-shm](https://github.com/UnveilStudio/wgsl-shm) | 4 | 0 | 0 | MIT | 2026-09-25 | Real-time WGSL compute shaders on AMD iGPU → TouchDesigner Shared Memory In TOP or NDI. 4K @ 60+ fps with a live HTML... |
 | 58 | [WebGPU-Art/protea-ts-workflow](https://github.com/WebGPU-Art/protea-ts-workflow) | 3 | 0 | 0 | — | 2023-11-26 | Fireworks example based on Protea |
 | 59 | [seanpm2001/Learn-WGSL](https://github.com/seanpm2001/Learn-WGSL) | 3 | 1 | 0 | GPL-3.0 | 2024-05-22 | 📚️ A repository for showcasing my knowledge of the WGSL programming language, and continuing to learn the language. |

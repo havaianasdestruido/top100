@@ -1,6 +1,6 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,562** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,569** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,10 +10,10 @@ Ranked by stars. GitHub reports **4,562** total repositories matching `language:
 | 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,081 | 48 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,019 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
-| 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
-| 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 546 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
+| 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 599 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
+| 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 439 | 29 | 0 | MIT | 2026-12-07 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 439 | 29 | 0 | MIT | 2026-12-08 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 377 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
 | 13 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
@@ -50,8 +50,8 @@ Ranked by stars. GitHub reports **4,562** total repositories matching `language:
 | 44 | [rkanter/Open-iTerm-or-Terminal-Here...](https://github.com/rkanter/Open-iTerm-or-Terminal-Here...) | 135 | 16 | 5 | MIT | 2020-01-16 | Generates an Applescript app that you can put in your Finder toolbar which will open an iTerm or Terminal tab at the ... |
 | 45 | [abbeycode/AppleScripts](https://github.com/abbeycode/AppleScripts) | 127 | 24 | 3 | — | 2019-03-24 | My collection of scripts I've written over the years |
 | 46 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
-| 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 11 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
-| 48 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 115 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
+| 47 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 116 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
+| 48 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 11 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
 | 49 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 112 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
 | 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
 | 51 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 110 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **4,562** total repositories matching `language:
 | 97 | [aezell/mutemeet](https://github.com/aezell/mutemeet) | 59 | 13 | 0 | MIT | 2021-02-18 | Mute Google Hangout meetings using your keyboard regardless of where the damn browser tab is. |
 | 98 | [epochblue/annoy-a-tron](https://github.com/epochblue/annoy-a-tron) | 59 | 5 | 0 | Unlicense | 2017-01-31 | None of us is as annoying as all of us. |
 | 99 | [panicsteve/notes-import](https://github.com/panicsteve/notes-import) | 57 | 7 | 2 | MIT | 2016-03-25 | Import a folder of plaintext files into Apple Notes |
-| 100 | [surrealroad/alfred-notes](https://github.com/surrealroad/alfred-notes) | 56 | 10 | 4 | MIT | 2018-06-11 | Adds notes to Notes.app |
+| 100 | [surrealroad/alfred-notes](https://github.com/surrealroad/alfred-notes) | 57 | 10 | 4 | MIT | 2018-06-11 | Adds notes to Notes.app |

@@ -1,12 +1,12 @@
 # Top 100 Squirrel repositories on GitHub
 
-Ranked by stars. GitHub reports **2,776** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,778** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,797 | 132 | 54 | — | 2026-12-01 | Northstar mono repo |
 | 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 657 | 12 | 20 | GPL-3.0 | 2026-10-08 | Battle Brothers(战场兄弟)中文翻译项目 |
-| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 511 | 72 | 2 | — | 2026-12-07 | Frequently updated War Thunder Datamine repository |
+| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 513 | 72 | 2 | — | 2026-12-07 | Frequently updated War Thunder Datamine repository |
 | 4 | [p2r3/HTTPortal](https://github.com/p2r3/HTTPortal) | 433 | 10 | 0 | GPL-3.0 | 2025-05-26 | HTTP/1.1 implementation in Portal 2 |
 | 5 | [CafeFPS/r5_flowstate](https://github.com/CafeFPS/r5_flowstate) | 398 | 56 | 2 | — | 2025-05-05 | Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED) |
 | 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 383 | 36 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **2,776** total repositories matching `language:
 | 13 | [KelvinShadewing/supertux-advance](https://github.com/KelvinShadewing/supertux-advance) | 95 | 20 | 12 | AGPL-3.0 | 2026-08-09 | A SuperTux game made in Brux GDK with 16bit-style graphics. |
 | 14 | [electricimp/reference](https://github.com/electricimp/reference) | 92 | 66 | 8 | MIT | 2020-12-26 | Electric Imp Reference Code |
 | 15 | [samisalreadytaken/vs_library](https://github.com/samisalreadytaken/vs_library) | 87 | 14 | 0 | MIT | 2025-02-15 | vscript library |
-| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 82 | 39 | 4 | — | 2026-12-07 |  |
+| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 4 | — | 2026-12-08 |  |
 | 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 23 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
 | 18 | [smilz0/Left4Bots](https://github.com/smilz0/Left4Bots) | 80 | 22 | 27 | — | 2026-02-28 | Improvements for the L4D2 survivor bots |
 | 19 | [Tsuey/L4D2-Community-Update](https://github.com/Tsuey/L4D2-Community-Update) | 80 | 23 | 294 | — | 2025-05-19 | Help us shape the potential future of L4D2 vanilla. |
@@ -69,14 +69,14 @@ Ranked by stars. GitHub reports **2,776** total repositories matching `language:
 | 63 | [heihuo000/86nut](https://github.com/heihuo000/86nut) | 16 | 5 | 0 | MIT | 2025-10-10 |  |
 | 64 | [RogoShum/l4d2-Advanced-Bot-AI](https://github.com/RogoShum/l4d2-Advanced-Bot-AI) | 16 | 1 | 0 | MIT | 2026-11-22 |  |
 | 65 | [smilz0/Left4Lib](https://github.com/smilz0/Left4Lib) | 16 | 1 | 1 | — | 2026-02-25 | VScript library used by my addons |
-| 66 | [jcsato/of_flesh_and_faith_plus](https://github.com/jcsato/of_flesh_and_faith_plus) | 15 | 1 | 2 | — | 2026-12-02 | A content expansion for the Battle Brothers "Of Flesh and Faith" DLC |
-| 67 | [inlife/squirrel-require](https://github.com/inlife/squirrel-require) | 15 | 1 | 0 | MIT | 2019-02-01 | 📦  Create and manage your squirrel modules |
-| 68 | [sarvalabs/cocolang-examples](https://github.com/sarvalabs/cocolang-examples) | 15 | 4 | 1 | MIT | 2025-10-01 | A collection of example modules for the Coco Programming Language |
-| 69 | [p410n3/knifechoose.nut](https://github.com/p410n3/knifechoose.nut) | 15 | 2 | 2 | LGPL-3.0 | 2020-09-18 | VScript to use almost all knife models on a local CS:GO server |
-| 70 | [NgGH707/NgGH-Magic-Origins-Mod](https://github.com/NgGH707/NgGH-Magic-Origins-Mod) | 15 | 4 | 5 | — | 2026-02-25 | A mod of Battle Brother that brings out new unqiue origins and new mechanism |
-| 71 | [electricimp/BQ25895](https://github.com/electricimp/BQ25895) | 15 | 4 | 0 | NOASSERTION | 2019-07-11 | Driver for BQ25895 Battery Charger |
-| 72 | [potato-tf/ArchiveAssets](https://github.com/potato-tf/ArchiveAssets) | 15 | 26 | 0 | — | 2026-11-07 |  |
-| 73 | [EmoUsedHM01/Sellswords-Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) | 14 | 7 | 0 | — | 2026-12-07 | SSU repo |
+| 66 | [EmoUsedHM01/Sellswords-Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) | 15 | 7 | 0 | — | 2026-12-07 | SSU repo |
+| 67 | [jcsato/of_flesh_and_faith_plus](https://github.com/jcsato/of_flesh_and_faith_plus) | 15 | 1 | 2 | — | 2026-12-02 | A content expansion for the Battle Brothers "Of Flesh and Faith" DLC |
+| 68 | [inlife/squirrel-require](https://github.com/inlife/squirrel-require) | 15 | 1 | 0 | MIT | 2019-02-01 | 📦  Create and manage your squirrel modules |
+| 69 | [sarvalabs/cocolang-examples](https://github.com/sarvalabs/cocolang-examples) | 15 | 4 | 1 | MIT | 2025-10-01 | A collection of example modules for the Coco Programming Language |
+| 70 | [p410n3/knifechoose.nut](https://github.com/p410n3/knifechoose.nut) | 15 | 2 | 2 | LGPL-3.0 | 2020-09-18 | VScript to use almost all knife models on a local CS:GO server |
+| 71 | [NgGH707/NgGH-Magic-Origins-Mod](https://github.com/NgGH707/NgGH-Magic-Origins-Mod) | 15 | 4 | 5 | — | 2026-02-25 | A mod of Battle Brother that brings out new unqiue origins and new mechanism |
+| 72 | [electricimp/BQ25895](https://github.com/electricimp/BQ25895) | 15 | 4 | 0 | NOASSERTION | 2019-07-11 | Driver for BQ25895 Battery Charger |
+| 73 | [potato-tf/ArchiveAssets](https://github.com/potato-tf/ArchiveAssets) | 15 | 26 | 0 | — | 2026-11-07 |  |
 | 74 | [BroFox86/ss2-modpack](https://github.com/BroFox86/ss2-modpack) | 14 | 1 | 0 | — | 2026-03-21 | Установочный пакет модов для System Shock 2 |
 | 75 | [potato-tf/MGE-VScript](https://github.com/potato-tf/MGE-VScript) | 14 | 2 | 0 | — | 2026-10-11 | vanilla-compatible VScript rewrite of MGEMod |
 | 76 | [F1F7Y/Better.Serverbrowser](https://github.com/F1F7Y/Better.Serverbrowser) | 14 | 2 | 0 | — | 2021-12-30 | A UI mod for Northstar |

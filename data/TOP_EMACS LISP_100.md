@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **1,772** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,962 | 201 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
+| 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,963 | 201 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
 | 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,941 | 200 | 253 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,751 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,298 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **1,772** total repositories matching `language:
 | 24 | [alphapapa/prism.el](https://github.com/alphapapa/prism.el) | 334 | 6 | 21 | GPL-3.0 | 2024-10-24 | Disperse Lisp forms (and other languages) into a spectrum of colors by depth |
 | 25 | [noctuid/lispyville](https://github.com/noctuid/lispyville) | 327 | 23 | 27 | GPL-3.0 | 2022-07-15 | lispy + evil = lispyville |
 | 26 | [Fuco1/litable](https://github.com/Fuco1/litable) | 325 | 25 | 0 | — | 2024-03-21 | On-the-fly evaluation/substitution of emacs lisp code |
-| 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 27 | NOASSERTION | 2026-12-02 | An expressive modal way to write code (esp. Lisp) in Emacs |
+| 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 27 | NOASSERTION | 2026-12-08 | An expressive modal way to write code (esp. Lisp) in Emacs |
 | 28 | [kiwanami/emacs-deferred](https://github.com/kiwanami/emacs-deferred) | 317 | 44 | 16 | GPL-3.0 | 2022-05-26 | Simple asynchronous functions for emacs lisp |
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-09-07 | ✨ Future-proof your Emacs Lisp customizations! |
 | 30 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
@@ -48,14 +48,14 @@ Ranked by stars. GitHub reports **1,772** total repositories matching `language:
 | 42 | [rougier/nano-modeline](https://github.com/rougier/nano-modeline) | 208 | 32 | 15 | GPL-3.0 | 2025-12-23 | GNU Emacs / N Λ N O Modeline |
 | 43 | [kiwanami/emacs-epc](https://github.com/kiwanami/emacs-epc) | 207 | 30 | 13 | — | 2021-10-11 | A RPC stack for Emacs Lisp |
 | 44 | [emacs-eask/cli](https://github.com/emacs-eask/cli) | 198 | 31 | 32 | GPL-3.0 | 2026-12-07 | CLI for building, running, testing, and managing your Emacs Lisp dependencies |
-| 45 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 195 | 12 | 8 | GPL-3.0 | 2026-12-04 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
+| 45 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 195 | 12 | 9 | GPL-3.0 | 2026-12-04 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
 | 46 | [yinwang0/ydiff](https://github.com/yinwang0/ydiff) | 193 | 80 | 1 | GPL-3.0 | 2015-02-06 | A structural comparison tool for Lisp family languages, with experimental C++, JS support |
 | 47 | [s-kostyaev/elisa](https://github.com/s-kostyaev/elisa) | 191 | 9 | 8 | GPL-3.0 | 2025-02-15 | ELISA (Emacs Lisp Information System Assistant) is a system designed to provide informative answers to user queries b... |
 | 48 | [tarsius/paren-face](https://github.com/tarsius/paren-face) | 190 | 14 | 0 | GPL-3.0 | 2026-10-01 | A face dedicated to lisp parentheses |
 | 49 | [emacscollective/auto-compile](https://github.com/emacscollective/auto-compile) | 185 | 15 | 0 | GPL-3.0 | 2026-10-01 | Automatically compile Emacs Lisp libraries |
 | 50 | [xiongtx/eros](https://github.com/xiongtx/eros) | 185 | 15 | 3 | — | 2025-12-26 | Evaluation Result OverlayS for Emacs Lisp. |
-| 51 | [eschulte/emacs-web-server](https://github.com/eschulte/emacs-web-server) | 183 | 32 | 10 | GPL-3.0 | 2023-08-03 | web server running Emacs Lisp handlers. |
-| 52 | [xenodium/acp.el](https://github.com/xenodium/acp.el) | 183 | 46 | 5 | GPL-3.0 | 2026-11-21 | An ACP (Agent Client Protocol) implementation in Emacs lisp as per https://agentclientprotocol.com |
+| 51 | [xenodium/acp.el](https://github.com/xenodium/acp.el) | 184 | 46 | 5 | GPL-3.0 | 2026-11-21 | An ACP (Agent Client Protocol) implementation in Emacs lisp as per https://agentclientprotocol.com |
+| 52 | [eschulte/emacs-web-server](https://github.com/eschulte/emacs-web-server) | 183 | 32 | 10 | GPL-3.0 | 2023-08-03 | web server running Emacs Lisp handlers. |
 | 53 | [rocky/elisp-bytecode](https://github.com/rocky/elisp-bytecode) | 182 | 12 | 4 | — | 2025-04-27 | Let's document Emacs Lisp Bytecode (Lisp Assembly Program) instructions |
 | 54 | [larsbrinkhoff/emacs-cl](https://github.com/larsbrinkhoff/emacs-cl) | 172 | 17 | 9 | GPL-2.0 | 2017-12-14 | Common Lisp implemented in Emacs Lisp. |
 | 55 | [jtmoulia/elisp-koans](https://github.com/jtmoulia/elisp-koans) | 170 | 22 | 3 | Apache-2.0 | 2026-08-22 | Emacs Lisp Koans -- learn elisp through test-driven development. |
@@ -97,7 +97,7 @@ Ranked by stars. GitHub reports **1,772** total repositories matching `language:
 | 91 | [rougier/emacs-splash](https://github.com/rougier/emacs-splash) | 72 | 7 | 0 | NOASSERTION | 2020-09-22 | An alternative splash screen for GNU Emacs |
 | 92 | [Wilfred/elisp-def](https://github.com/Wilfred/elisp-def) | 71 | 7 | 5 | — | 2025-08-21 | Find Emacs Lisp definitions |
 | 93 | [gonewest818/elisp-lint](https://github.com/gonewest818/elisp-lint) | 71 | 8 | 8 | — | 2022-04-19 | Basic linting for Emacs Lisp |
-| 94 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 70 | 3 | 1 | MIT | 2026-11-05 | Integrate difftastic into magit |
+| 94 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 71 | 3 | 1 | MIT | 2026-11-05 | Integrate difftastic into magit |
 | 95 | [tumashu/el2org](https://github.com/tumashu/el2org) | 69 | 3 | 1 | — | 2020-04-08 | Convert an emacs-lisp file to org file |
 | 96 | [Fanael/highlight-defined](https://github.com/Fanael/highlight-defined) | 68 | 4 | 1 | — | 2021-04-11 | Highlight known Emacs Lisp symbols |
 | 97 | [positron-solutions/elisp-repo-kit](https://github.com/positron-solutions/elisp-repo-kit) | 64 | 5 | 18 | MIT | 2024-01-03 | Emacs Lisp package for creating an Emacs Lisp Github repo with CI |

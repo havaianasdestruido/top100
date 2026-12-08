@@ -1,6 +1,6 @@
 # Top 100 Gleam repositories on GitHub
 
-Ranked by stars. GitHub reports **5,554** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,559** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -12,13 +12,13 @@ Ranked by stars. GitHub reports **5,554** total repositories matching `language:
 | 6 | [giacomocavalieri/squirrel](https://github.com/giacomocavalieri/squirrel) | 699 | 38 | 13 | Apache-2.0 | 2026-09-10 | 🐿️ Type safe SQL in Gleam |
 | 7 | [rawhat/mist](https://github.com/rawhat/mist) | 532 | 46 | 19 | Apache-2.0 | 2026-04-18 | gleam HTTP server. because it glistens on a web |
 | 8 | [bcpeinhardt/learn_otp_with_gleam](https://github.com/bcpeinhardt/learn_otp_with_gleam) | 426 | 10 | 1 | — | 2025-03-14 | A resource for learning the OTP framework with the Gleam programming language |
-| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 386 | 15 | 2 | Apache-2.0 | 2026-12-07 | Building better languages and tools; for some measure of better. |
+| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 386 | 15 | 2 | Apache-2.0 | 2026-12-08 | Building better languages and tools; for some measure of better. |
 | 10 | [gleam-lang/http](https://github.com/gleam-lang/http) | 286 | 38 | 2 | Apache-2.0 | 2026-10-09 | 🕸️ Types and functions for HTTP clients and servers! |
 | 11 | [lpil/pog](https://github.com/lpil/pog) | 268 | 36 | 19 | Apache-2.0 | 2026-03-09 | 🐘 A PostgreSQL database client for Gleam, based on PGO |
 | 12 | [gleam-lang/cookbook](https://github.com/gleam-lang/cookbook) | 239 | 7 | 0 | — | 2024-12-08 | 👩🏾‍🍳 How to do many things in Gleam |
 | 13 | [alii/arc](https://github.com/alii/arc) | 236 | 8 | 0 | MPL-2.0 | 2026-11-15 | ⌒ JavaScript on the BEAM |
 | 14 | [glimr-org/glimr](https://github.com/glimr-org/glimr) | 229 | 3 | 6 | — | 2026-10-27 | ✨ A batteries-included web framework for Gleam. |
-| 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 217 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
+| 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 218 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
 | 16 | [daniellionel01/parrot](https://github.com/daniellionel01/parrot) | 217 | 11 | 10 | Apache-2.0 | 2026-11-13 | 🦜 type-safe SQL in gleam |
 | 17 | [giacomocavalieri/birdie](https://github.com/giacomocavalieri/birdie) | 210 | 15 | 1 | Apache-2.0 | 2026-12-02 | 🐦‍⬛ Snapshot testing in Gleam |
 | 18 | [lustre-labs/ui](https://github.com/lustre-labs/ui) | 177 | 18 | 7 | MIT | 2026-11-25 | A collection of components and design tokens for building Lustre apps. |
