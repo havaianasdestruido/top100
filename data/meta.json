@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T08:53:47Z",
-  "data_as_of": "2026-12-08T08:53:01Z",
+  "fetched_at": "2026-12-09T08:14:35Z",
+  "data_as_of": "2026-12-09T08:12:48Z",
   "languages": [
     "actionscript",
     "ada",
@@ -103,5 +103,5 @@
     "xtend",
     "zig"
   ],
-  "records": 9612
+  "records": 9613
 }

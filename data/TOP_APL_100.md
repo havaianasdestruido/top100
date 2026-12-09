@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **645** total repositories matching `language:AP
 | 96 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
 | 97 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
 | 98 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
-| 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-07 | Markdown editor that uses MarkAPL |
+| 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
 | 100 | [laynor/learn-apl](https://github.com/laynor/learn-apl) | 4 | 0 | 0 | — | 2016-04-21 | Exercises from http://aplwiki.com/LearnApl/LearningApl |

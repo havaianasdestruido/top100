@@ -1,19 +1,19 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,004** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,025** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 160 | 5 | Apache-2.0 | 2026-12-08 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 160 | 5 | Apache-2.0 | 2026-12-09 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,013 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,012 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,028 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 626 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
-| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 150 | 42 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
+| 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 149 | 42 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
-| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 524 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
+| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 525 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 388 | 51 | 62 | LGPL-2.1 | 2026-11-30 | Embeddable Lambda Prolog Interpreter |
 | 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 51 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **41,004** total repositories matching `language
 | 24 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 215 | 43 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
 | 25 | [metagol/metagol](https://github.com/metagol/metagol) | 212 | 28 | 3 | BSD-3-Clause | 2021-09-13 | Metagol - an inductive logic programming system |
 | 26 | [dtonhofer/prolog_notes](https://github.com/dtonhofer/prolog_notes) | 210 | 26 | 3 | NOASSERTION | 2026-01-29 | Some notes taken while working on Prolog |
-| 27 | [Emeryth/iPad3_lcd](https://github.com/Emeryth/iPad3_lcd) | 201 | 50 | 1 | NOASSERTION | 2013-06-01 | A PCB for attaching an iPad retina LCD to a DisplayPort source |
+| 27 | [Emeryth/iPad3_lcd](https://github.com/Emeryth/iPad3_lcd) | 200 | 50 | 1 | NOASSERTION | 2013-06-01 | A PCB for attaching an iPad retina LCD to a DisplayPort source |
 | 28 | [triska/clpfd](https://github.com/triska/clpfd) | 196 | 13 | 2 | — | 2020-01-07 | Constraint Logic Programming over Finite Domains |
 | 29 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 30 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
@@ -39,13 +39,13 @@ Ranked by stars. GitHub reports **41,004** total repositories matching `language
 | 33 | [needleful/c_plus_prolog](https://github.com/needleful/c_plus_prolog) | 170 | 3 | 0 | — | 2026-04-11 | C plus Prolog |
 | 34 | [gooofy/zamia-ai](https://github.com/gooofy/zamia-ai) | 169 | 26 | 0 | Apache-2.0 | 2021-05-13 | Free and open source A.I. system based on Python, TensorFlow and Prolog. |
 | 35 | [fnogatz/xsd2json](https://github.com/fnogatz/xsd2json) | 159 | 28 | 23 | MIT | 2026-01-21 | Translate XML Schema into equivalent JSON Schema |
-| 36 | [triska/lisprolog](https://github.com/triska/lisprolog) | 156 | 13 | 0 | — | 2023-02-22 | Interpreter for a simple Lisp. Written in Prolog. |
+| 36 | [triska/lisprolog](https://github.com/triska/lisprolog) | 157 | 13 | 0 | — | 2023-02-22 | Interpreter for a simple Lisp. Written in Prolog. |
 | 37 | [jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual](https://github.com/jgilfillan/Niz-Plum-84EC-S-Pro-Ble-Non-RGB-manual) | 139 | 24 | 3 | — | 2021-02-04 | Translated English Manual for Niz Plum 84EC(S) Pro-Ble Non RGB manual keyboard |
 | 38 | [stassa/louise](https://github.com/stassa/louise) | 137 | 9 | 3 | NOASSERTION | 2026-12-01 | Polynomial-time Meta-Interpretive Learning |
 | 39 | [jamesnvc/lsp_server](https://github.com/jamesnvc/lsp_server) | 133 | 11 | 12 | BSD-2-Clause | 2026-11-30 | Language Server Protocol server for SWI-Prolog |
 | 40 | [openpst/openpst](https://github.com/openpst/openpst) | 133 | 28 | 1 | NOASSERTION | 2017-02-21 | A collection of tools for working with Qualcomm MSM devices |
 | 41 | [motools/musicontology](https://github.com/motools/musicontology) | 133 | 36 | 12 | — | 2013-10-14 | The Music Ontology Specification provides main concepts and properties fo describing music (i.e. artists, albums, tra... |
-| 42 | [kovvalsky/LangPro](https://github.com/kovvalsky/LangPro) | 123 | 13 | 1 | BSD-3-Clause | 2026-09-09 | Tableau-based Theorem Prover for Natural Logic and Language |
+| 42 | [kovvalsky/LangPro](https://github.com/kovvalsky/LangPro) | 124 | 13 | 1 | BSD-3-Clause | 2026-09-09 | Tableau-based Theorem Prover for Natural Logic and Language |
 | 43 | [JCumin/Brachylog](https://github.com/JCumin/Brachylog) | 118 | 5 | 11 | MIT | 2020-07-28 | A terse declarative logic programming language |
 | 44 | [Anniepoo/swiplwebtut](https://github.com/Anniepoo/swiplwebtut) | 118 | 42 | 15 | — | 2021-02-09 | A tutorial for the swipl web framework |
 | 45 | [vangelisv/thea](https://github.com/vangelisv/thea) | 114 | 19 | 19 | — | 2019-08-23 | OWL2 library for Prolog |
@@ -89,9 +89,9 @@ Ranked by stars. GitHub reports **41,004** total repositories matching `language
 | 83 | [kiedtl/dotfiles](https://github.com/kiedtl/dotfiles) | 52 | 1 | 0 | NOASSERTION | 2025-07-23 | Some items in /home/kiedtl/etc |
 | 84 | [Ttreintaysiete/chaves](https://github.com/Ttreintaysiete/chaves) | 52 | 4 | 1 | — | 2019-10-31 | Cheap Hacky Audio/Video - Glitch VGA synth based on jonasbers.com/chav/ |
 | 85 | [Wilm0rien/EveOnlineMiningYield](https://github.com/Wilm0rien/EveOnlineMiningYield) | 52 | 8 | 0 | — | 2022-01-22 | formulars and numbers for mining yield in Eve Online |
-| 86 | [triska/clpb](https://github.com/triska/clpb) | 50 | 6 | 1 | — | 2024-12-08 | Boolean Constraint Solving in Prolog |
-| 87 | [SWI-Prolog/sCASP](https://github.com/SWI-Prolog/sCASP) | 50 | 8 | 10 | Apache-2.0 | 2026-12-02 | Top-down interpreter for ASP programs with Constraints |
-| 88 | [ChrisChrisLoLo/pusheenz40](https://github.com/ChrisChrisLoLo/pusheenz40) | 50 | 4 | 0 | GPL-3.0 | 2024-02-05 | A pocket keyboard that uses SMD mouse switches. Low profile and easy to assemble |
+| 86 | [ChrisChrisLoLo/pusheenz40](https://github.com/ChrisChrisLoLo/pusheenz40) | 51 | 4 | 0 | GPL-3.0 | 2024-02-05 | A pocket keyboard that uses SMD mouse switches. Low profile and easy to assemble |
+| 87 | [triska/clpb](https://github.com/triska/clpb) | 50 | 6 | 1 | — | 2024-12-08 | Boolean Constraint Solving in Prolog |
+| 88 | [SWI-Prolog/sCASP](https://github.com/SWI-Prolog/sCASP) | 50 | 8 | 10 | Apache-2.0 | 2026-12-02 | Top-down interpreter for ASP programs with Constraints |
 | 89 | [sdbtools/void-pi](https://github.com/sdbtools/void-pi) | 50 | 5 | 4 | GPL-2.0 | 2024-07-17 | Void Linux installer implemented in GNU Prolog. |
 | 90 | [hairykiwi/OTM-02](https://github.com/hairykiwi/OTM-02) | 49 | 7 | 1 | — | 2013-09-27 | Open source Time Machine #2 |
 | 91 | [ridgeworks/clpBNR](https://github.com/ridgeworks/clpBNR) | 49 | 8 | 4 | MIT | 2026-08-25 | CLP(BNR) module for SWI-Prolog |

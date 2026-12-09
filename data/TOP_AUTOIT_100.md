@@ -5,12 +5,12 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,374 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 124 | 107 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,146 | 314 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,506 | 393 | 123 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,247 | 804 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,466 | 93 | 12 | — | 2026-07-28 | GenP 非官方汉化版 |
-| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,347 | 108 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,959 | 125 | 108 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,161 | 316 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,507 | 393 | 123 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,251 | 804 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,470 | 93 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,349 | 108 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 912 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 775 | 70 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | 16 | [V1V1/OffensiveAutoIt](https://github.com/V1V1/OffensiveAutoIt) | 449 | 59 | 3 | BSD-2-Clause | 2022-02-24 | Offensive tooling notes and experiments in AutoIt v3 (https://www.autoitscript.com/site/autoit/) |
 | 17 | [KurtisLiggett/Simple-IP-Config](https://github.com/KurtisLiggett/Simple-IP-Config) | 406 | 54 | 25 | GPL-3.0 | 2023-12-07 | View and change your local IP addresses. |
 | 18 | [RattletraPM/Snickerstream](https://github.com/RattletraPM/Snickerstream) | 383 | 24 | 88 | GPL-3.0 | 2022-08-14 | Unified NTR and HzMod streaming client for the 3DS |
-| 19 | [sandwichdoge/MinimizeToTray](https://github.com/sandwichdoge/MinimizeToTray) | 343 | 28 | 11 | MIT | 2026-04-28 | Hide any Windows to tray icon to be restored later. |
+| 19 | [sandwichdoge/MinimizeToTray](https://github.com/sandwichdoge/MinimizeToTray) | 344 | 28 | 11 | MIT | 2026-04-28 | Hide any Windows to tray icon to be restored later. |
 | 20 | [KovaaK/InterAccel](https://github.com/KovaaK/InterAccel) | 338 | 44 | 47 | GPL-3.0 | 2021-02-21 | QuakeLive style mouse acceleration across your entire OS and any game |
 | 21 | [jschicht/RawCopy](https://github.com/jschicht/RawCopy) | 326 | 43 | 10 | NOASSERTION | 2019-07-30 | Commandline low level file extractor for NTFS |
 | 22 | [igromanru/Dark-Souls-III-Cheat-Engine-Guide](https://github.com/igromanru/Dark-Souls-III-Cheat-Engine-Guide) | 314 | 92 | 1 | — | 2024-03-20 | CE table and guide for Dark Souls 3 |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | 25 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 274 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
 | 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 219 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
 | 27 | [Universal-Rom-Tools/Universal-XML-Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) | 198 | 43 | 86 | — | 2019-02-27 | Scraper de Rom |
-| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 187 | 62 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
+| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 188 | 63 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
 | 29 | [broodplank/APKtoJava](https://github.com/broodplank/APKtoJava) | 186 | 53 | 9 | — | 2014-06-01 | Decompile your APKs easily (to java/smali or/and resource) |
 | 30 | [EsportToys/TPMouse](https://github.com/EsportToys/TPMouse) | 157 | 4 | 0 | GPL-3.0 | 2025-05-13 | A virtual trackball for Windows, via vim-like homerow controls. |
 | 31 | [sucresware/voicemeeter-activator-autoit](https://github.com/sucresware/voicemeeter-activator-autoit) | 156 | 14 | 8 | — | 2020-08-01 | VoiceMeeter Potato activator, written in AutoIt3 |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | 33 | [AJMartel/IRTriage](https://github.com/AJMartel/IRTriage) | 139 | 24 | 0 | — | 2016-04-21 | Incident Response Triage - Windows Evidence Collection for Forensic Analysis |
 | 34 | [Sunblood/D2RML](https://github.com/Sunblood/D2RML) | 137 | 20 | 8 | GPL-3.0 | 2022-09-27 | Diablo 2 Resurrected Multilauncher |
 | 35 | [WildByDesign/ACLViewer](https://github.com/WildByDesign/ACLViewer) | 135 | 15 | 0 | GPL-3.0 | 2025-05-04 | ACL Viewer for Windows |
-| 36 | [fiorescarlatto/four-tris](https://github.com/fiorescarlatto/four-tris) | 129 | 12 | 2 | GPL-3.0 | 2025-08-26 | four-tris is a training tool for block-stacking games, built to allow you to quickly explore different situations and... |
+| 36 | [fiorescarlatto/four-tris](https://github.com/fiorescarlatto/four-tris) | 129 | 14 | 2 | GPL-3.0 | 2025-08-26 | four-tris is a training tool for block-stacking games, built to allow you to quickly explore different situations and... |
 | 37 | [jschicht/UsnJrnl2Csv](https://github.com/jschicht/UsnJrnl2Csv) | 126 | 15 | 1 | MIT | 2022-11-27 | Parser for $UsnJrnl on NTFS |
 | 38 | [fediaFedia/Omnimo](https://github.com/fediaFedia/Omnimo) | 122 | 27 | 20 | — | 2024-05-16 | Omnimo UI Official Repository |
 | 39 | [chainski/ForceAdmin](https://github.com/chainski/ForceAdmin) | 121 | 19 | 0 | GPL-3.0 | 2026-02-12 | Collection of script templates to create infinite UAC prompts forcing a user to run as admin ⚠ |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | 46 | [chriv/dynephant](https://github.com/chriv/dynephant) | 81 | 22 | 6 | MIT | 2025-03-01 | Dynamic DNS client for Windows (currently for dynv6) |
 | 47 | [TheAlienDoctor/minecraft-resource-pack-converter](https://github.com/TheAlienDoctor/minecraft-resource-pack-converter) | 79 | 4 | 14 | NOASSERTION | 2024-10-14 | Converts Minecraft resource packs between versions (Bedrock and Java) |
 | 48 | [xbebenk/MBR_xbebenkMod](https://github.com/xbebenk/MBR_xbebenkMod) | 79 | 35 | 0 | GPL-3.0 | 2026-11-18 |  |
-| 49 | [igromanru/HD2-Farming-Guide](https://github.com/igromanru/HD2-Farming-Guide) | 78 | 3 | 0 | — | 2026-05-27 | Helldivers 2 Super Credits, Samples, Medals and Experience Farming Guide |
+| 49 | [igromanru/HD2-Farming-Guide](https://github.com/igromanru/HD2-Farming-Guide) | 77 | 3 | 0 | — | 2026-05-27 | Helldivers 2 Super Credits, Samples, Medals and Experience Farming Guide |
 | 50 | [emendelson/pdftoprinter](https://github.com/emendelson/pdftoprinter) | 77 | 20 | 1 | — | 2026-06-25 | AutoIt project for a PDF-to-printer application for Windows |
 | 51 | [naver/guitar](https://github.com/naver/guitar) | 76 | 18 | 446 | — | 2020-05-07 |  |
 | 52 | [nurupo/chrome-mouse-wheel-tab-scroller](https://github.com/nurupo/chrome-mouse-wheel-tab-scroller) | 76 | 6 | 0 | GPL-3.0 | 2024-04-14 | Scroll Google Chrome tabs using mouse wheel |
@@ -83,15 +83,15 @@ Ranked by stars. GitHub reports **5,754** total repositories matching `language:
 | 77 | [Mojszli/GenP](https://github.com/Mojszli/GenP) | 44 | 6 | 2 | — | 2026-10-12 | GenP for Adobe Apps |
 | 78 | [kost/rdpcmd](https://github.com/kost/rdpcmd) | 44 | 13 | 0 | MIT | 2018-11-18 | script/execute commands over RDP connection (elevated cmd.exe) |
 | 79 | [J2TEAM/AutoIt-UDF-Collection](https://github.com/J2TEAM/AutoIt-UDF-Collection) | 43 | 31 | 0 | — | 2015-07-21 | A collection of useful AutoIt User-Defined Functions (UDF) and Example Scripts |
-| 80 | [crnlc/PlayHide](https://github.com/crnlc/PlayHide) | 43 | 7 | 0 | MIT | 2021-03-27 | A private & anonymous VPN Client |
-| 81 | [ellysh/l2bot](https://github.com/ellysh/l2bot) | 43 | 25 | 3 | GPL-3.0 | 2015-11-20 | Simple and easy configurable Lineage 2 bot on AutoIt scripting language |
-| 82 | [gquito/msl-bot](https://github.com/gquito/msl-bot) | 43 | 22 | 5 | GPL-3.0 | 2022-09-01 | An open-sourced bot for Monster Super League |
-| 83 | [WildByDesign/WDACTrayTool](https://github.com/WildByDesign/WDACTrayTool) | 42 | 1 | 0 | GPL-3.0 | 2026-03-28 | System Tray Tool for WDAC |
+| 80 | [WildByDesign/WDACTrayTool](https://github.com/WildByDesign/WDACTrayTool) | 43 | 1 | 0 | GPL-3.0 | 2026-03-28 | System Tray Tool for WDAC |
+| 81 | [crnlc/PlayHide](https://github.com/crnlc/PlayHide) | 43 | 7 | 0 | MIT | 2021-03-27 | A private & anonymous VPN Client |
+| 82 | [ellysh/l2bot](https://github.com/ellysh/l2bot) | 43 | 25 | 3 | GPL-3.0 | 2015-11-20 | Simple and easy configurable Lineage 2 bot on AutoIt scripting language |
+| 83 | [gquito/msl-bot](https://github.com/gquito/msl-bot) | 43 | 22 | 5 | GPL-3.0 | 2022-09-01 | An open-sourced bot for Monster Super League |
 | 84 | [mosse-security/tactical-lab](https://github.com/mosse-security/tactical-lab) | 42 | 6 | 0 | — | 2016-04-10 | A curated list of tools, papers and techniques for Windows exploitation and incident response. |
 | 85 | [WildByDesign/win32-appcontainer-tools](https://github.com/WildByDesign/win32-appcontainer-tools) | 41 | 5 | 0 | GPL-3.0 | 2026-05-24 | AppContainer tools for launching sandboxed win32 apps, changing ACL permissions and learning from ETW traces. |
 | 86 | [whatk233/tis](https://github.com/whatk233/tis) | 40 | 1 | 0 | GPL-3.0 | 2024-03-30 | Tweak windows In Sysprep |
-| 87 | [yaseralnajjar/IDA-MSDN-helper](https://github.com/yaseralnajjar/IDA-MSDN-helper) | 39 | 5 | 0 | — | 2016-09-05 | IDA Pro MSDN Helper |
-| 88 | [KurtisLiggett/GuiBuilderPlus](https://github.com/KurtisLiggett/GuiBuilderPlus) | 39 | 6 | 2 | GPL-3.0 | 2024-04-02 | A small, easy to use GUI designer for AutoIt |
+| 87 | [KurtisLiggett/GuiBuilderPlus](https://github.com/KurtisLiggett/GuiBuilderPlus) | 40 | 6 | 2 | GPL-3.0 | 2024-04-02 | A small, easy to use GUI designer for AutoIt |
+| 88 | [yaseralnajjar/IDA-MSDN-helper](https://github.com/yaseralnajjar/IDA-MSDN-helper) | 39 | 5 | 0 | — | 2016-09-05 | IDA Pro MSDN Helper |
 | 89 | [jschicht/EaTools](https://github.com/jschicht/EaTools) | 38 | 13 | 3 | NOASSERTION | 2015-07-27 | Analysis and manipulation of extended attribute ($EA) on NTFS |
 | 90 | [WildByDesign/ImmersiveUX](https://github.com/WildByDesign/ImmersiveUX) | 38 | 2 | 2 | — | 2026-03-31 | Immersive UX is for Windows 11 and allows enabling DWM features on Win32 apps and much more. |
 | 91 | [cnjackchen/my-firefox](https://github.com/cnjackchen/my-firefox) | 38 | 26 | 1 | — | 2018-04-11 |  |

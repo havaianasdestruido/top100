@@ -1,6 +1,6 @@
 # Top 100 Q# repositories on GitHub
 
-Ranked by stars. GitHub reports **705** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **703** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

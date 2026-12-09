@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 |---|---|---|---|---|---|---|---|
 | 1 | [kaienfr/Font](https://github.com/kaienfr/Font) | 406 | 265 | 0 | — | 2014-03-14 |  |
 | 2 | [makenowjust/quine](https://github.com/makenowjust/quine) | 348 | 11 | 0 | NOASSERTION | 2026-12-03 | Quine Museum |
-| 3 | [uobdv/Design-Verification](https://github.com/uobdv/Design-Verification) | 68 | 22 | 0 | — | 2026-10-01 | Course content for the University of Bristol Design Verification course. |
+| 3 | [uobdv/Design-Verification](https://github.com/uobdv/Design-Verification) | 70 | 22 | 0 | — | 2026-10-01 | Course content for the University of Bristol Design Verification course. |
 | 4 | [gobo-eiffel/gobo](https://github.com/gobo-eiffel/gobo) | 66 | 26 | 11 | MIT | 2026-12-04 | Gobo Eiffel is an open-source collection of compilers, tools and libraries for the Eiffel programming language. |
 | 5 | [MagerValp/ArcadeGameSelector](https://github.com/MagerValp/ArcadeGameSelector) | 62 | 8 | 5 | — | 2022-05-04 | Amiga game menu |
 | 6 | [EiffelSoftware/EiffelStudio](https://github.com/EiffelSoftware/EiffelStudio) | 55 | 27 | 4 | NOASSERTION | 2025-06-25 | Public mirror of https://svn.eiffel.com/eiffelstudio-public/trunk with 12 months delay, see https://github.com/Eiffel... |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | 12 | [anilharish/RobotExpert_Tecnomatix](https://github.com/anilharish/RobotExpert_Tecnomatix) | 21 | 3 | 0 | GPL-3.0 | 2019-02-15 | Arc Welding Simulation, Collision Detection, Path Planning, and New Cell from CAD files - 6 Axis Robots (ABB, KUKA, Y... |
 | 13 | [arnobl/structural-typing-examples](https://github.com/arnobl/structural-typing-examples) | 20 | 8 | 0 | GPL-3.0 | 2018-11-16 | Examples in various programming languages about how structural typing is supported |
 | 14 | [eiffelhub/json](https://github.com/eiffelhub/json) | 18 | 13 | 4 | NOASSERTION | 2020-08-26 | Eiffel JSON library |
-| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-07 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
+| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-08 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
 | 16 | [eiffelhub/Traffic3](https://github.com/eiffelhub/Traffic3) | 14 | 7 | 0 | — | 2020-07-20 | City modeling library and applications |
 | 17 | [peberlein/WEE](https://github.com/peberlein/WEE) | 13 | 5 | 2 | MIT | 2018-11-16 | A small editor for Euphoria programming |
 | 18 | [EiffelSoftware/libraries](https://github.com/EiffelSoftware/libraries) | 12 | 5 | 0 | — | 2025-09-19 | Please use the new mirrror https://github.com/EiffelSoftware/es-libraries |

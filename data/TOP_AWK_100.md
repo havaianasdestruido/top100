@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,619** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,621** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,540 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,777 | 174 | 125 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,778 | 174 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,982 | 291 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -13,13 +13,13 @@ Ranked by stars. GitHub reports **3,619** total repositories matching `language:
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 47 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 450 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-08 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-09 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 1 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
 | 14 | [archan937/jsonv.sh](https://github.com/archan937/jsonv.sh) | 220 | 44 | 9 | MIT | 2016-11-19 | A Bash command line tool for converting JSON to CSV |
 | 15 | [crossbowerbt/awk-webserver](https://github.com/crossbowerbt/awk-webserver) | 215 | 15 | 1 | — | 2018-03-15 | A simple webserver, written in GNU awk, that supports directory listing and download of file from the directory where... |
-| 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 194 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
+| 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
 | 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 179 | 51 | 4 | — | 2026-12-04 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
@@ -42,7 +42,7 @@ Ranked by stars. GitHub reports **3,619** total repositories matching `language:
 | 36 | [it3xl/git-repo-sync](https://github.com/it3xl/git-repo-sync) | 85 | 26 | 2 | BSD-3-Clause | 2024-05-28 | Auto synchronization of remote Git repositories. Auto conflict solving. Network fail resilience. Linux & Windows supp... |
 | 37 | [cheusov/runawk](https://github.com/cheusov/runawk) | 82 | 3 | 3 | — | 2026-11-08 | Powerful wrapper for AWK interpreter |
 | 38 | [huijunchen9260/bib.awk](https://github.com/huijunchen9260/bib.awk) | 75 | 0 | 0 | — | 2025-09-01 | Bibliography manager written in awk |
-| 39 | [patsie75/awk-fps](https://github.com/patsie75/awk-fps) | 64 | 0 | 0 | — | 2021-03-02 | First Person Shooter in gawk |
+| 39 | [patsie75/awk-fps](https://github.com/patsie75/awk-fps) | 63 | 0 | 0 | — | 2021-03-02 | First Person Shooter in gawk |
 | 40 | [msherry/ical2org](https://github.com/msherry/ical2org) | 61 | 31 | 8 | — | 2024-03-28 | A fork of http://orgmode.org/worg/code/awk/ical2org.awk with some improvements. |
 | 41 | [mikkun/AWKTC](https://github.com/mikkun/AWKTC) | 56 | 4 | 0 | MIT | 2023-10-10 | AWKTC is Workable Klutzy Time-wasting Command |
 | 42 | [cosimo/vlogdump](https://github.com/cosimo/vlogdump) | 55 | 6 | 0 | — | 2018-09-05 | Small tool to filter/convert/match raw varnishlog output |
@@ -59,8 +59,8 @@ Ranked by stars. GitHub reports **3,619** total repositories matching `language:
 | 53 | [katef/logo.awk](https://github.com/katef/logo.awk) | 39 | 1 | 0 | — | 2024-12-28 | An implementation of logo in awk |
 | 54 | [ga-group/bsym](https://github.com/ga-group/bsym) | 39 | 14 | 3 | — | 2022-11-27 | Bloomberg open symbology datasets |
 | 55 | [PaulReiber/Log-Dissector](https://github.com/PaulReiber/Log-Dissector) | 39 | 4 | 0 | — | 2021-02-19 | awk-based tool for extracting knowledge from logfiles |
-| 56 | [pawel-wiejacha/tmux-picker](https://github.com/pawel-wiejacha/tmux-picker) | 36 | 18 | 6 | MIT | 2023-08-12 | Selecting and copy-pasting in terminal using Vimium-like hint mode. |
-| 57 | [aplsms/atop-graph](https://github.com/aplsms/atop-graph) | 35 | 12 | 3 | — | 2018-07-18 | graphing atop metrics using grafana/influxdb |
+| 56 | [aplsms/atop-graph](https://github.com/aplsms/atop-graph) | 35 | 12 | 3 | — | 2018-07-18 | graphing atop metrics using grafana/influxdb |
+| 57 | [pawel-wiejacha/tmux-picker](https://github.com/pawel-wiejacha/tmux-picker) | 35 | 18 | 6 | MIT | 2023-08-12 | Selecting and copy-pasting in terminal using Vimium-like hint mode. |
 | 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-07 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
 | 59 | [novikovalab/piawka](https://github.com/novikovalab/piawka) | 33 | 1 | 0 | MIT | 2026-11-09 | The `awk` script to calculate population stats in VCF files: convenient, simple, flexible |
 | 60 | [kroger/humdrum](https://github.com/kroger/humdrum) | 32 | 4 | 0 | — | 2020-02-18 | The Humdrum Toolkit provides a set of free software tools intended to assist in music research |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **3,619** total repositories matching `language:
 | 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-11-18 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
-| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-08 | My Personal AdRule |
+| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-09 | My Personal AdRule |
 | 71 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
 | 72 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 73 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |

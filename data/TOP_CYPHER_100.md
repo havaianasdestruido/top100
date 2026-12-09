@@ -1,19 +1,19 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,597** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,600** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 159 | 70 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 145 | 46 | 38 | Apache-2.0 | 2026-12-06 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
-| 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 128 | 79 | 2 | — | 2023-09-03 |  |
-| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 88 | 19 | 0 | NOASSERTION | 2026-11-23 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 160 | 70 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 33 | Apache-2.0 | 2026-12-08 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
+| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-11-23 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
 | 6 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
 | 7 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 61 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
 | 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
 | 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 30 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
-| 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 39 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
+| 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 40 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
 | 11 | [neo4j-graph-examples/northwind](https://github.com/neo4j-graph-examples/northwind) | 38 | 25 | 28 | — | 2026-06-12 | From RDBMS to Graph, using a classic dataset |
 | 12 | [Agh42/oscal4neo4j](https://github.com/Agh42/oscal4neo4j) | 37 | 9 | 0 | NOASSERTION | 2023-01-28 | Scripts to import OSCAL example content into the Neo4J graph database |
 | 13 | [praetorian-inc/konstellation](https://github.com/praetorian-inc/konstellation) | 37 | 4 | 4 | Apache-2.0 | 2026-05-05 | Konstellation is a configuration-driven CLI tool to enumerate cloud resources and store the data into Neo4j. |
@@ -26,7 +26,7 @@ Ranked by stars. GitHub reports **2,597** total repositories matching `language:
 | 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
 | 22 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
-| 23 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 24 | 9 | 0 | — | 2026-03-02 |  |
+| 23 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 25 | 9 | 0 | — | 2026-03-02 |  |
 | 24 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
 | 25 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
 | 26 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 21 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
@@ -69,10 +69,10 @@ Ranked by stars. GitHub reports **2,597** total repositories matching `language:
 | 63 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 64 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 65 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
-| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 2 | 2 | — | 2026-12-07 |  |
+| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 1 | — | 2026-12-08 |  |
 | 67 | [kvegter/gsummit2025](https://github.com/kvegter/gsummit2025) | 5 | 1 | 0 | — | 2025-03-14 |  |
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
-| 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 4 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |
+| 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |
 | 70 | [LtAo857/hospital](https://github.com/LtAo857/hospital) | 5 | 3 | 0 | — | 2026-06-20 | 医疗小程序、医疗挂号小程序移动端小程序为患者提供了挂号缴费、问诊等服务，并且为管理者提供了 MIS 管理平台，可以管理医疗系统各个模块的业务数据。由于采用了先 进的人脸识别和静态活体检测技术，可以识别挂号者是不是患者本人，杜绝黄牛倒卖... |
 | 71 | [ContainerSolutions/oscal-neo4j](https://github.com/ContainerSolutions/oscal-neo4j) | 5 | 1 | 0 | — | 2026-11-10 |  |
 | 72 | [Zenika/ziem-graphanalysis](https://github.com/Zenika/ziem-graphanalysis) | 4 | 0 | 8 | Apache-2.0 | 2026-09-07 |  |

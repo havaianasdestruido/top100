@@ -4,9 +4,9 @@ Ranked by stars. GitHub reports **546** total repositories matching `language:RE
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 764 | 65 | 2 | NOASSERTION | 2026-12-08 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 765 | 65 | 2 | NOASSERTION | 2026-12-09 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 556 | 186 | 17 | — | 2026-07-16 | RosettaCode Data Project |
-| 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 469 | 220 | 16 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
+| 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 470 | 220 | 16 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 116 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
 | 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 96 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
 | 6 | [zigi/zigi](https://github.com/zigi/zigi) | 76 | 23 | 35 | GPL-3.0 | 2026-06-13 | zigi: The git interface for the rest of us! |

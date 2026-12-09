@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **474** total repositories matching `language:Mo
 | 13 | [Oric4ever/Turbo-Modula-2-Reloaded](https://github.com/Oric4ever/Turbo-Modula-2-Reloaded) | 44 | 4 | 1 | — | 2022-01-18 | This is a Modula-2 system (operating system + compiler + editor) for tiny microcomputers with 64 KB ram : it has a 16... |
 | 14 | [pdewacht/project-norebo](https://github.com/pdewacht/project-norebo) | 41 | 27 | 1 | NOASSERTION | 2020-09-02 | Project Norebo |
 | 15 | [excelsior-oss/xds-2.60](https://github.com/excelsior-oss/xds-2.60) | 41 | 15 | 4 | Apache-2.0 | 2024-05-22 | XDS Modula-2/Oberon-2 programing system v2.60 |
-| 16 | [aixp/O7](https://github.com/aixp/O7) | 36 | 5 | 1 | NOASSERTION | 2026-11-15 | Oberon → ARMv{6,7E}-M compiler |
+| 16 | [aixp/O7](https://github.com/aixp/O7) | 36 | 5 | 1 | NOASSERTION | 2026-12-08 | Oberon → ARMv{6,7E}-M compiler |
 | 17 | [Spirit-of-Oberon/oo2c](https://github.com/Spirit-of-Oberon/oo2c) | 36 | 9 | 1 | GPL-2.0 | 2016-04-05 | Optimizing Oberon-2 Compiler |
 | 18 | [GunterMueller/N.Wirth_Compiler_Construction_Archived](https://github.com/GunterMueller/N.Wirth_Compiler_Construction_Archived) | 36 | 15 | 1 | — | 2023-05-18 | Source in Pascal, Modula-2 and Oberon for PL/0 and Oberon-0 from N. Wirth's books about Compiler Contruction. |
 | 19 | [andreaspirklbauer/Oberon-building-tools](https://github.com/andreaspirklbauer/Oberon-building-tools) | 29 | 2 | 0 | — | 2026-11-10 | System building tools for the Project Oberon 2013 and Extended Oberon operating systems |
@@ -28,7 +28,7 @@ Ranked by stars. GitHub reports **474** total repositories matching `language:Mo
 | 22 | [lboasso/oberon0](https://github.com/lboasso/oberon0) | 22 | 1 | 0 | MIT | 2023-05-11 | Adapted source code of Niklaus Wirth's "Compiler Construction" book |
 | 23 | [GunterMueller/Modula-2_Libraries](https://github.com/GunterMueller/Modula-2_Libraries) | 21 | 1 | 0 | — | 2018-09-11 | Collection of Modula-2 Libraries |
 | 24 | [pkclsoft/ORCA-Modula-2](https://github.com/pkclsoft/ORCA-Modula-2) | 19 | 2 | 0 | NOASSERTION | 2022-01-04 | Source code for ORCA/Modula-2 |
-| 25 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 19 | 1 | 1 | BSD-2-Clause | 2026-12-05 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
+| 25 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 19 | 1 | 1 | BSD-2-Clause | 2026-12-08 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
 | 26 | [k-john-gough/gpmclr](https://github.com/k-john-gough/gpmclr) | 18 | 4 | 0 | NOASSERTION | 2017-05-11 | GPM/CLR is an implementation of the historical Gardens-Point Modula-2 compiler for the .NET runtime. It provides an e... |
 | 27 | [hansklav/Oberon-07](https://github.com/hansklav/Oberon-07) | 18 | 1 | 0 | — | 2024-10-02 | My favourite programming language. |
 | 28 | [m2sf/m2bsk](https://github.com/m2sf/m2bsk) | 17 | 2 | 2 | — | 2026-08-24 | Modula-2 R10 Compiler supporting the M2 R10 Bootstrap Kernel subset (BSK). |
@@ -72,17 +72,17 @@ Ranked by stars. GitHub reports **474** total repositories matching `language:Mo
 | 66 | [wgottwalt/gnu_modula2_playground](https://github.com/wgottwalt/gnu_modula2_playground) | 6 | 0 | 0 | GPL-3.0 | 2026-05-13 | Just a playground for the GCC GNU Modula-2 frontend |
 | 67 | [charlesap/projectsilicon](https://github.com/charlesap/projectsilicon) | 6 | 2 | 0 | MIT | 2024-03-21 | Project Oberon ported to 64-bit Arm |
 | 68 | [trijezdci/M2Collections](https://github.com/trijezdci/M2Collections) | 6 | 1 | 0 | — | 2020-06-18 | Modula-2 collections library. The library provides an API for collection ADTs, in particular: stacks, queues, double ... |
-| 69 | [andreaspirklbauer/Oberon-no-access-to-intermediate-objects](https://github.com/andreaspirklbauer/Oberon-no-access-to-intermediate-objects) | 6 | 0 | 0 | — | 2025-01-05 | Modified Oberon-07 compiler for the Project Oberon 2013 operating system that disallows access to intermediate variab... |
-| 70 | [Oleg-N-Cher/Arkanoid](https://github.com/Oleg-N-Cher/Arkanoid) | 6 | 0 | 0 | — | 2018-01-07 | Port of Arkanoid game from Monkey-X to Oberon-2 |
-| 71 | [andreaspirklbauer/Oberon-enhanced-Oberon07-compiler](https://github.com/andreaspirklbauer/Oberon-enhanced-Oberon07-compiler) | 6 | 0 | 0 | — | 2025-01-05 | Enhanced Oberon-07-compiler for the Project Oberon 2013 operating system |
-| 72 | [norayr/diaspora2hugo](https://github.com/norayr/diaspora2hugo) | 6 | 2 | 0 | — | 2023-02-07 | diaspora to hugo migration tool. |
-| 73 | [norayr/armdicto-hack](https://github.com/norayr/armdicto-hack) | 6 | 0 | 0 | — | 2022-09-08 |  |
-| 74 | [valexey/bigbench](https://github.com/valexey/bigbench) | 6 | 6 | 0 | — | 2016-12-28 | Big file sorting benchmark. Size of file is greater then size of available RAM. |
-| 75 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-05 | Improved import/export for the Project Oberon system |
-| 76 | [tmartiro/voc-snake](https://github.com/tmartiro/voc-snake) | 6 | 0 | 0 | MIT | 2024-10-23 | Snake written in VOC using Raylib. |
-| 77 | [trijezdci/m2ccpim](https://github.com/trijezdci/m2ccpim) | 5 | 0 | 0 | — | 2017-06-08 | Modula-2 Core Compiler (PIM compliant sources) |
-| 78 | [andreaspirklbauer/Oberon-numeric-case-statement](https://github.com/andreaspirklbauer/Oberon-numeric-case-statement) | 5 | 1 | 0 | — | 2025-01-05 | Numeric case statement for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operatin... |
-| 79 | [tkurtbond/trampolines](https://github.com/tkurtbond/trampolines) | 5 | 0 | 0 | — | 2022-06-15 | Examples of using Lisp-style trampolines in Common Lisp, c, Ada, Oberon-2, and Revised Oberon. |
+| 69 | [tkurtbond/trampolines](https://github.com/tkurtbond/trampolines) | 6 | 0 | 0 | — | 2022-06-15 | Examples of using Lisp-style trampolines in Common Lisp, c, Ada, Oberon-2, and Revised Oberon. |
+| 70 | [andreaspirklbauer/Oberon-no-access-to-intermediate-objects](https://github.com/andreaspirklbauer/Oberon-no-access-to-intermediate-objects) | 6 | 0 | 0 | — | 2025-01-05 | Modified Oberon-07 compiler for the Project Oberon 2013 operating system that disallows access to intermediate variab... |
+| 71 | [Oleg-N-Cher/Arkanoid](https://github.com/Oleg-N-Cher/Arkanoid) | 6 | 0 | 0 | — | 2018-01-07 | Port of Arkanoid game from Monkey-X to Oberon-2 |
+| 72 | [andreaspirklbauer/Oberon-enhanced-Oberon07-compiler](https://github.com/andreaspirklbauer/Oberon-enhanced-Oberon07-compiler) | 6 | 0 | 0 | — | 2025-01-05 | Enhanced Oberon-07-compiler for the Project Oberon 2013 operating system |
+| 73 | [norayr/diaspora2hugo](https://github.com/norayr/diaspora2hugo) | 6 | 2 | 0 | — | 2023-02-07 | diaspora to hugo migration tool. |
+| 74 | [norayr/armdicto-hack](https://github.com/norayr/armdicto-hack) | 6 | 0 | 0 | — | 2022-09-08 |  |
+| 75 | [valexey/bigbench](https://github.com/valexey/bigbench) | 6 | 6 | 0 | — | 2016-12-28 | Big file sorting benchmark. Size of file is greater then size of available RAM. |
+| 76 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-05 | Improved import/export for the Project Oberon system |
+| 77 | [tmartiro/voc-snake](https://github.com/tmartiro/voc-snake) | 6 | 0 | 0 | MIT | 2024-10-23 | Snake written in VOC using Raylib. |
+| 78 | [trijezdci/m2ccpim](https://github.com/trijezdci/m2ccpim) | 5 | 0 | 0 | — | 2017-06-08 | Modula-2 Core Compiler (PIM compliant sources) |
+| 79 | [andreaspirklbauer/Oberon-numeric-case-statement](https://github.com/andreaspirklbauer/Oberon-numeric-case-statement) | 5 | 1 | 0 | — | 2025-01-05 | Numeric case statement for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operatin... |
 | 80 | [io-core/Mod](https://github.com/io-core/Mod) | 5 | 0 | 0 | MIT | 2021-08-17 | Oberon Package Manager |
 | 81 | [fitzee/FaeryTale-mx](https://github.com/fitzee/FaeryTale-mx) | 5 | 1 | 0 | — | 2026-04-21 | Faery Tale Adventure clone in Modula-2 (mx compiler + SDL2) |
 | 82 | [andreaspirklbauer/Oberon-module-Fonts-without-SYSTEM](https://github.com/andreaspirklbauer/Oberon-module-Fonts-without-SYSTEM) | 5 | 0 | 0 | — | 2026-10-05 | Module Fonts of the Project Oberon 2013 system which does not use the pseudo module SYSTEM |

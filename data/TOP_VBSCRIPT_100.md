@@ -1,16 +1,16 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,460** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,459** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,339 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 593 | 169 | MIT | 2026-12-04 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,756 | 401 | 22 | — | 2023-12-24 | A repository full of malware samples. |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,340 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,451 | 593 | 169 | MIT | 2026-12-04 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,757 | 401 | 22 | — | 2023-12-24 | A repository full of malware samples. |
 | 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,529 | 286 | 5 | — | 2026-12-02 | Collection of batch scripts utilities for Windows |
-| 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,467 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
+| 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
-| 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 555 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
+| 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
 | 8 | [bugfan/i996](https://github.com/bugfan/i996) | 335 | 31 | 2 | MIT | 2026-06-03 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
 | 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 303 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
 | 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 180 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **11,460** total repositories matching `language
 | 17 | [NYAN-x-CAT/Bypass-Windows-Defender-VBS](https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS) | 118 | 38 | 1 | — | 2022-10-03 | Disable WD using VBS |
 | 18 | [abbodi1406/dotNetFx4xW7](https://github.com/abbodi1406/dotNetFx4xW7) | 116 | 11 | 1 | GPL-3.0 | 2026-10-14 | .NET 4.8/4.7.2 Repack Installer for Windows 7 SP1 x86/x64 |
 | 19 | [Concept211/Google-Maps-Markers](https://github.com/Concept211/Google-Maps-Markers) | 114 | 41 | 0 | GPL-2.0 | 2026-10-20 | Updated "Visual Refresh" version of the Google Maps Marker Icons |
-| 20 | [djhohnstein/ScatterBrain](https://github.com/djhohnstein/ScatterBrain) | 112 | 18 | 0 | — | 2020-01-30 | Suite of Shellcode Running Utilities |
+| 20 | [djhohnstein/ScatterBrain](https://github.com/djhohnstein/ScatterBrain) | 111 | 18 | 0 | — | 2020-01-30 | Suite of Shellcode Running Utilities |
 | 21 | [nak1114/rbenv-win](https://github.com/nak1114/rbenv-win) | 105 | 33 | 15 | MIT | 2022-09-18 | rbenv for Windows |
 | 22 | [hackthebox/uni-ctf-2023](https://github.com/hackthebox/uni-ctf-2023) | 104 | 16 | 0 | — | 2024-12-04 | Official writeups for University CTF 2023: Brains & Bytes |
 | 23 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,460** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 24 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 59 | 130 | 43 | Apache-2.0 | 2026-12-07 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 59 | 130 | 44 | Apache-2.0 | 2026-12-07 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
