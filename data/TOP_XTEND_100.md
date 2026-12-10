@@ -20,11 +20,11 @@ Ranked by stars. GitHub reports **1,497** total repositories matching `language:
 | 14 | [uqbar-project/wollok](https://github.com/uqbar-project/wollok) | 58 | 16 | 159 | GPL-3.0 | 2022-02-18 | Wollok Programming Language |
 | 15 | [TypeFox/yang-lsp](https://github.com/TypeFox/yang-lsp) | 58 | 14 | 20 | Apache-2.0 | 2026-05-26 | A Language Server for YANG |
 | 16 | [svenefftinge/xtendfx](https://github.com/svenefftinge/xtendfx) | 54 | 15 | 6 | — | 2023-07-15 | JavaFX on steroids with Eclipse Xtend |
-| 17 | [xtext/xtext-gradle-plugin](https://github.com/xtext/xtext-gradle-plugin) | 50 | 19 | 0 | EPL-1.0 | 2026-12-03 | Gradle plugins for using Xtext and Xtend |
+| 17 | [xtext/xtext-gradle-plugin](https://github.com/xtext/xtext-gradle-plugin) | 50 | 19 | 0 | EPL-1.0 | 2026-12-09 | Gradle plugins for using Xtext and Xtend |
 | 18 | [vorburger/opendaylight-eclipse-setup](https://github.com/vorburger/opendaylight-eclipse-setup) | 50 | 7 | 1 | EPL-1.0 | 2021-09-11 | Eclipse "Oomph" setup models for OpenDaylight |
 | 19 | [xtext/xtend-gradle-plugin](https://github.com/xtext/xtend-gradle-plugin) | 46 | 8 | 0 | EPL-1.0 | 2015-12-16 | Deprecated, please see the xtext-gradle-plugin instead |
 | 20 | [COVESA/franca_ara_tools](https://github.com/COVESA/franca_ara_tools) | 46 | 17 | 31 | EPL-2.0 | 2022-04-25 | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
-| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 13 | — | 2026-12-09 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
+| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 13 | — | 2026-12-10 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
 | 23 | [LorenzoBettini/javamm](https://github.com/LorenzoBettini/javamm) | 33 | 3 | 3 | EPL-1.0 | 2026-12-03 | Java-- is a simpler version of Java aiming to teach programming. |
 | 24 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **1,497** total repositories matching `language:
 | 29 | [tobykurien/Sparkler](https://github.com/tobykurien/Sparkler) | 24 | 4 | 2 | MIT | 2023-11-29 | Sparkler is an attempt to bring developer-friendliness to Java web development by using Rails/Sinatra-style Java libr... |
 | 30 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 31 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
-| 32 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 15 | Apache-2.0 | 2026-12-08 | Write code generators for any language, based on the rosetta DSL |
+| 32 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 14 | Apache-2.0 | 2026-12-09 | Write code generators for any language, based on the rosetta DSL |
 | 33 | [oddgen/oddgen](https://github.com/oddgen/oddgen) | 24 | 7 | 8 | Apache-2.0 | 2024-12-02 | SQL Developer extension to invoke dictionary driven code generators |
 | 34 | [dragos/typesafe-config-eclipse](https://github.com/dragos/typesafe-config-eclipse) | 23 | 6 | 8 | Apache-2.0 | 2017-09-08 | An Eclipse plugin for Typesafe Config files |
 | 35 | [itemis/jbc](https://github.com/itemis/jbc) | 22 | 5 | 1 | EPL-1.0 | 2018-06-21 | Java Byte Code Editor Eclipse Plugin |
@@ -71,18 +71,18 @@ Ranked by stars. GitHub reports **1,497** total repositories matching `language:
 | 65 | [basilfx/xtext-standalone-maven-build](https://github.com/basilfx/xtext-standalone-maven-build) | 8 | 7 | 0 | — | 2017-07-10 | Xtext standalone maven build, without Eclipse. |
 | 66 | [vorburger/xtendbeans](https://github.com/vorburger/xtendbeans) | 8 | 3 | 1 | EPL-1.0 | 2020-06-06 | Xtend bean "With" expression generator test utility |
 | 67 | [scottopell/vim-xtext](https://github.com/scottopell/vim-xtext) | 7 | 0 | 0 | — | 2015-12-14 | Generate a vim plugin alongside your xtext language! |
-| 68 | [UBC-Stat-ML/nowellpack](https://github.com/UBC-Stat-ML/nowellpack) | 7 | 3 | 25 | — | 2025-04-17 | Blang library for cancer genomics |
-| 69 | [Hellmy/plantuml-eclipse-xtext](https://github.com/Hellmy/plantuml-eclipse-xtext) | 7 | 2 | 0 | Apache-2.0 | 2016-01-20 |  |
-| 70 | [TypeFox/languageserver-example](https://github.com/TypeFox/languageserver-example) | 7 | 4 | 3 | EPL-1.0 | 2017-02-02 | A VS Code language server extension using an Xtext example language |
-| 71 | [sargunv/cursed-languages](https://github.com/sargunv/cursed-languages) | 7 | 0 | 0 | Unlicense | 2020-05-18 | Experimental and unofficial Fabric language adapters |
-| 72 | [theia-ide/yang-eclipse](https://github.com/theia-ide/yang-eclipse) | 6 | 3 | 14 | Apache-2.0 | 2022-09-08 | An Eclipse Plug-in for YANG |
-| 73 | [gzsombor/logging-annotation](https://github.com/gzsombor/logging-annotation) | 6 | 1 | 0 | — | 2013-03-25 | Simple active annotation for Xtend, which automaticly generate helper methods for logging |
-| 74 | [davidB/jme3_ext_deferred](https://github.com/davidB/jme3_ext_deferred) | 6 | 0 | 4 | CC0-1.0 | 2016-04-14 | [experimental] a deferred rendering for jME3 |
-| 75 | [itemisCREATE/custom-generator-example](https://github.com/itemisCREATE/custom-generator-example) | 6 | 1 | 1 | EPL-2.0 | 2023-12-15 | This is an example how to develop a custom code generator for itemis CREATE |
-| 76 | [hypery2k/galen_ide](https://github.com/hypery2k/galen_ide) | 6 | 2 | 31 | MIT | 2025-02-04 | IDE plugins for Intellij and Eclipse with syntax highlighting which helps to create Layout Specifications |
-| 77 | [markus1978/xraw](https://github.com/markus1978/xraw) | 6 | 0 | 2 | MIT | 2016-10-27 | Easy development of RESTful API wrapper for Java with Xtend. |
-| 78 | [2over12/sleigh-lsp-extension](https://github.com/2over12/sleigh-lsp-extension) | 6 | 1 | 0 | Apache-2.0 | 2022-07-04 |  |
-| 79 | [czarly/scilla-language-server](https://github.com/czarly/scilla-language-server) | 6 | 0 | 0 | — | 2019-01-11 | A analysis server for the smart contract language Scilla following the language server protocol. |
+| 68 | [czarly/scilla-language-server](https://github.com/czarly/scilla-language-server) | 7 | 0 | 0 | — | 2019-01-11 | A analysis server for the smart contract language Scilla following the language server protocol. |
+| 69 | [UBC-Stat-ML/nowellpack](https://github.com/UBC-Stat-ML/nowellpack) | 7 | 3 | 25 | — | 2025-04-17 | Blang library for cancer genomics |
+| 70 | [Hellmy/plantuml-eclipse-xtext](https://github.com/Hellmy/plantuml-eclipse-xtext) | 7 | 2 | 0 | Apache-2.0 | 2016-01-20 |  |
+| 71 | [TypeFox/languageserver-example](https://github.com/TypeFox/languageserver-example) | 7 | 4 | 3 | EPL-1.0 | 2017-02-02 | A VS Code language server extension using an Xtext example language |
+| 72 | [sargunv/cursed-languages](https://github.com/sargunv/cursed-languages) | 7 | 0 | 0 | Unlicense | 2020-05-18 | Experimental and unofficial Fabric language adapters |
+| 73 | [theia-ide/yang-eclipse](https://github.com/theia-ide/yang-eclipse) | 6 | 3 | 14 | Apache-2.0 | 2022-09-08 | An Eclipse Plug-in for YANG |
+| 74 | [gzsombor/logging-annotation](https://github.com/gzsombor/logging-annotation) | 6 | 1 | 0 | — | 2013-03-25 | Simple active annotation for Xtend, which automaticly generate helper methods for logging |
+| 75 | [davidB/jme3_ext_deferred](https://github.com/davidB/jme3_ext_deferred) | 6 | 0 | 4 | CC0-1.0 | 2016-04-14 | [experimental] a deferred rendering for jME3 |
+| 76 | [itemisCREATE/custom-generator-example](https://github.com/itemisCREATE/custom-generator-example) | 6 | 1 | 1 | EPL-2.0 | 2023-12-15 | This is an example how to develop a custom code generator for itemis CREATE |
+| 77 | [hypery2k/galen_ide](https://github.com/hypery2k/galen_ide) | 6 | 2 | 31 | MIT | 2025-02-04 | IDE plugins for Intellij and Eclipse with syntax highlighting which helps to create Layout Specifications |
+| 78 | [markus1978/xraw](https://github.com/markus1978/xraw) | 6 | 0 | 2 | MIT | 2016-10-27 | Easy development of RESTful API wrapper for Java with Xtend. |
+| 79 | [2over12/sleigh-lsp-extension](https://github.com/2over12/sleigh-lsp-extension) | 6 | 1 | 0 | Apache-2.0 | 2022-07-04 |  |
 | 80 | [kuniss/xtext-ide-extensions](https://github.com/kuniss/xtext-ide-extensions) | 6 | 2 | 1 | EPL-2.0 | 2026-10-03 | IDE extensions for the Xtext grammar language, mainly for VSCode and Theia/Gitpod |
 | 81 | [markus1978/emf-compress](https://github.com/markus1978/emf-compress) | 6 | 0 | 0 | — | 2016-03-16 | A framework for delta compressing similar models |
 | 82 | [oddgen/bitemp](https://github.com/oddgen/bitemp) | 6 | 1 | 1 | Apache-2.0 | 2022-11-12 | Code generator to switch between non-temporal, uni-temporal and bi-temporal models while preserving data. |

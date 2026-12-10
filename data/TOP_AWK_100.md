@@ -4,10 +4,10 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,540 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,778 | 174 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,542 | 389 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,779 | 173 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
-| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,982 | 291 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
+| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,983 | 291 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
 | 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 784 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 47 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 179 | 51 | 4 | — | 2026-12-04 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 51 | 4 | — | 2026-12-04 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 172 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-11-18 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
-| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-09 | My Personal AdRule |
+| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-10 | My Personal AdRule |
 | 71 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
 | 72 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 73 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |

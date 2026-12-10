@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-11-18 | The main TEI Publisher app |
 | 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 77 | 76 | 109 | CC-BY-SA-4.0 | 2026-12-09 | XML Canonical resources for Latin Literature |
-| 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 16 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
+| 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 17 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
 | 8 | [CliffordAnderson/XQuery4Humanists](https://github.com/CliffordAnderson/XQuery4Humanists) | 52 | 12 | 2 | — | 2018-05-11 | Exercises for the XQuery Workshops at XQuery at DH2017 |
@@ -38,7 +38,7 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 32 | [evanlenz/Carrot](https://github.com/evanlenz/Carrot) | 20 | 1 | 1 | — | 2013-04-18 | An appetizing hybrid of XQuery and XSLT |
 | 33 | [marklogic-community/marklogicworkflow](https://github.com/marklogic-community/marklogicworkflow) | 19 | 12 | 65 | NOASSERTION | 2019-09-18 | Content and Human Centric Workflow for MarkLogic NoSQL systems |
 | 34 | [jpcs/functional.xq](https://github.com/jpcs/functional.xq) | 18 | 1 | 0 | Apache-2.0 | 2012-03-02 | XQuery 3.0 higher order functions helper library |
-| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 7 | 11 | — | 2026-12-08 | Manuscripts descriptions |
+| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 7 | 12 | — | 2026-12-10 | Manuscripts descriptions |
 | 36 | [garyvidal/xquerrail](https://github.com/garyvidal/xquerrail) | 18 | 6 | 8 | — | 2012-08-28 | Pronounced "Squirrel" - An XQuery based rails framework for rapid application development |
 | 37 | [xquery/xquery_functional_catalog](https://github.com/xquery/xquery_functional_catalog) | 17 | 2 | 0 | — | 2016-08-04 | Catalog of functional programming idioms (in XQuery 3.0) |
 | 38 | [srophe/srophe](https://github.com/srophe/srophe) | 17 | 17 | 20 | NOASSERTION | 2026-07-21 | Srophé Application. A TEI publishing application. |
@@ -61,9 +61,9 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 55 | [jpcs/xqueryparser.xq](https://github.com/jpcs/xqueryparser.xq) | 13 | 3 | 4 | Apache-2.0 | 2016-03-08 | An parser for XQuery 3.0 and MarkLogic extensions. |
 | 56 | [inspire-eu-validation/ets-repository](https://github.com/inspire-eu-validation/ets-repository) | 13 | 28 | 74 | EUPL-1.2 | 2026-03-17 | Repository for Executable Test Suites of the INSPIRE validator (under development) |
 | 57 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 12 | NOASSERTION | 2026-10-08 | Automated testing for MarkLogic |
-| 58 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 95 | MIT | 2026-12-09 | eXistdb application for dracor.org |
+| 58 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 97 | MIT | 2026-12-09 | eXistdb application for dracor.org |
 | 59 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
-| 60 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-08 | A new application generator for TEI Publisher |
+| 60 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-10 | A new application generator for TEI Publisher |
 | 61 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |
 | 62 | [xproc/1.0-specification](https://github.com/xproc/1.0-specification) | 12 | 4 | 54 | — | 2016-12-17 | The 1.0 XProc specification and now abandoned drafts of a 2.0 XML specification |
 | 63 | [PersDigUMD/PDL](https://github.com/PersDigUMD/PDL) | 12 | 11 | 2 | — | 2016-08-29 |  |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 68 | [hrennau/TopicTools](https://github.com/hrennau/TopicTools) | 12 | 0 | 0 | — | 2024-02-06 | A lightweight framework for developing powerful command-line tools with XQuery. |
 | 69 | [marklogic-community/smart-mastering-core](https://github.com/marklogic-community/smart-mastering-core) | 12 | 13 | 45 | NOASSERTION | 2019-09-27 | Smart Mastering services and libraries for MarkLogic. Documentation: https://marklogic-community.github.io/smart-mast... |
 | 70 | [ryangrimm/mljson](https://github.com/ryangrimm/mljson) | 12 | 6 | 3 | NOASSERTION | 2011-06-30 | A JSON facade on top of MarkLogic |
-| 71 | [dots-suite/dots](https://github.com/dots-suite/dots) | 12 | 4 | 13 | MIT | 2026-12-04 | DoTS – BaseX DTS Tools |
+| 71 | [dots-suite/dots](https://github.com/dots-suite/dots) | 12 | 5 | 14 | MIT | 2026-12-04 | DoTS – BaseX DTS Tools |
 | 72 | [coding4humanists/xquery4humanists](https://github.com/coding4humanists/xquery4humanists) | 12 | 3 | 10 | — | 2026-12-02 | Companion website for XQuery for Humanists (previously hosted at xquery.forhumanists.org) |
 | 73 | [jpcs/transform.xq](https://github.com/jpcs/transform.xq) | 12 | 3 | 1 | Apache-2.0 | 2012-03-02 | An extensible transformation library for XQuery 3.0 |
 | 74 | [DrRataplan/prettier-plugin-xquery](https://github.com/DrRataplan/prettier-plugin-xquery) | 11 | 1 | 4 | MIT | 2026-11-17 | Prettier plugin for XQuery formatting |

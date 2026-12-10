@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,479** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,481** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **2,479** total repositories matching `language:
 | 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 57 | 9 | 0 | — | 2026-11-12 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
-| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-06 | Games and other software for the TRS-80 MC-10 |
+| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-10 | Games and other software for the TRS-80 MC-10 |
 | 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 14 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **2,479** total repositories matching `language:
 | 24 | [DoNOF/DoNOFsw](https://github.com/DoNOF/DoNOFsw) | 31 | 7 | 3 | GPL-3.0 | 2026-05-18 | Donostia Natural Orbital Functional Software |
 | 25 | [philspil66/Hamurabi](https://github.com/philspil66/Hamurabi) | 30 | 2 | 0 | — | 2021-11-02 | Hamurabi is a text-based strategy video game of land and resource management. This is the BASIC source code as printe... |
 | 26 | [chaosotter/basic-games](https://github.com/chaosotter/basic-games) | 30 | 3 | 0 | CC0-1.0 | 2023-02-04 | Vintage BASIC Games for 70s and 80s-era microcomputers. |
-| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 26 | 5 | 0 | — | 2026-12-05 | Code related to the Zilog Z80 microprocessor. |
+| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 26 | 5 | 0 | — | 2026-12-09 | Code related to the Zilog Z80 microprocessor. |
 | 28 | [FellippeHeitor/QB64interpreter](https://github.com/FellippeHeitor/QB64interpreter) | 25 | 11 | 1 | MIT | 2026-11-11 | Run QB64 commands on the fly or load a file and run it, no compilation required. |
 | 29 | [retro-software/B5500-software](https://github.com/retro-software/B5500-software) | 25 | 4 | 0 | MIT | 2023-01-11 | Common source code repository for emulators of the Burroughs B5500 computer system. |
 | 30 | [nzduck/hartnell-exploring-ai-book](https://github.com/nzduck/hartnell-exploring-ai-book) | 25 | 2 | 0 | — | 2025-10-10 | Archive of BASIC listings from Tim Hartnell's book 'Exploring Artificial Intelligence on Your IBM PC'. |

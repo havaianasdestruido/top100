@@ -1,6 +1,6 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,600** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,612** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -25,8 +25,8 @@ Ranked by stars. GitHub reports **2,600** total repositories matching `language:
 | 19 | [IgorRozani/Public-Transport-SP-Graph-Database](https://github.com/IgorRozani/Public-Transport-SP-Graph-Database) | 30 | 3 | 1 | MIT | 2023-03-20 | Metropolitan Transport Network from São Paulo mapped in a NoSQL graph database. |
 | 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
-| 22 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
-| 23 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 25 | 9 | 0 | — | 2026-03-02 |  |
+| 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 26 | 9 | 0 | — | 2026-03-02 |  |
+| 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
 | 24 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
 | 25 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
 | 26 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 21 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
@@ -41,16 +41,16 @@ Ranked by stars. GitHub reports **2,600** total repositories matching `language:
 | 35 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
 | 36 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 12 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
 | 37 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
-| 38 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
-| 39 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 11 | 2 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 38 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 12 | 2 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 39 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
 | 40 | [halftermeyer/semantic-lpg-neo4j](https://github.com/halftermeyer/semantic-lpg-neo4j) | 11 | 0 | 0 | — | 2025-11-06 | labeled property graph native ontologies and reasoning |
 | 41 | [kuczera/Graphentechnologien](https://github.com/kuczera/Graphentechnologien) | 10 | 1 | 0 | — | 2026-02-12 | Digitale Geisteswissenschaften rund um Graphentechnologien |
 | 42 | [neo4j-partners/neo4j-microsoft-fabric](https://github.com/neo4j-partners/neo4j-microsoft-fabric) | 10 | 3 | 2 | Apache-2.0 | 2026-03-12 |  |
 | 43 | [neo4j-field/gsummit2023](https://github.com/neo4j-field/gsummit2023) | 9 | 9 | 2 | — | 2023-10-06 |  |
-| 44 | [petras5/skygraph_graph_database](https://github.com/petras5/skygraph_graph_database) | 9 | 0 | 0 | — | 2025-06-07 | Implementation of a Google Flights-like application using Memgraph graph database and Cypher queries. Explore optimal... |
-| 45 | [CBIIT/bento-meta](https://github.com/CBIIT/bento-meta) | 9 | 2 | 6 | — | 2026-11-23 | Bento Metamodel |
-| 46 | [neo4j-examples/movies-php-client](https://github.com/neo4j-examples/movies-php-client) | 9 | 6 | 1 | Apache-2.0 | 2026-12-03 |  |
-| 47 | [dleerdefi/epstein-network-data](https://github.com/dleerdefi/epstein-network-data) | 8 | 2 | 0 | MIT | 2025-11-17 | Making Epstein network documents searchable through data science. Extracts and structures data from the 50th Birthday... |
+| 44 | [dleerdefi/epstein-network-data](https://github.com/dleerdefi/epstein-network-data) | 9 | 2 | 0 | MIT | 2025-11-17 | Making Epstein network documents searchable through data science. Extracts and structures data from the 50th Birthday... |
+| 45 | [petras5/skygraph_graph_database](https://github.com/petras5/skygraph_graph_database) | 9 | 0 | 0 | — | 2025-06-07 | Implementation of a Google Flights-like application using Memgraph graph database and Cypher queries. Explore optimal... |
+| 46 | [CBIIT/bento-meta](https://github.com/CBIIT/bento-meta) | 9 | 2 | 6 | — | 2026-11-23 | Bento Metamodel |
+| 47 | [neo4j-examples/movies-php-client](https://github.com/neo4j-examples/movies-php-client) | 9 | 6 | 1 | Apache-2.0 | 2026-12-03 |  |
 | 48 | [JMHReif/graph-demo-datasets](https://github.com/JMHReif/graph-demo-datasets) | 8 | 4 | 0 | — | 2026-02-19 | Various data set imports for demos and other projects |
 | 49 | [neo4j-graph-examples/fincen](https://github.com/neo4j-graph-examples/fincen) | 8 | 2 | 37 | — | 2024-10-08 | Exploring the FinCEN Files Investigation in Neo4j |
 | 50 | [microsoft/security-graph-schemas](https://github.com/microsoft/security-graph-schemas) | 8 | 3 | 0 | MIT | 2025-04-25 | Example schemas and ontologies for use in security graphs |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **2,600** total repositories matching `language:
 | 63 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 64 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 65 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
-| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 1 | — | 2026-12-08 |  |
+| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 7 | — | 2026-12-10 |  |
 | 67 | [kvegter/gsummit2025](https://github.com/kvegter/gsummit2025) | 5 | 1 | 0 | — | 2025-03-14 |  |
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
 | 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |
@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **2,600** total repositories matching `language:
 | 77 | [zhengxiaochen/ontology_aircraft_system](https://github.com/zhengxiaochen/ontology_aircraft_system) | 4 | 1 | 0 | — | 2024-04-17 |  |
 | 78 | [dogofbrian/ukrailway](https://github.com/dogofbrian/ukrailway) | 4 | 2 | 0 | Apache-2.0 | 2024-07-04 | UK railway data plus some Cypher to import into a Neo4j instance |
 | 79 | [synyx/neo4j5-on-kubernetes](https://github.com/synyx/neo4j5-on-kubernetes) | 4 | 2 | 0 | MIT | 2023-10-19 | Minikube example setup for deploying neo4j5 on kubernetes and backup |
-| 80 | [joyjitchatterjee/PowerLine-KG-Corpus](https://github.com/joyjitchatterjee/PowerLine-KG-Corpus) | 4 | 0 | 0 | NOASSERTION | 2026-11-02 | Power-line maintenance KG and description datasets covering 255 InsPLAD images, with separate human and template prov... |
+| 80 | [joyjitchatterjee/PowerLine-KG-Corpus](https://github.com/joyjitchatterjee/PowerLine-KG-Corpus) | 4 | 0 | 0 | NOASSERTION | 2026-12-09 | Power-line maintenance KG and description datasets covering 255 InsPLAD images, with separate human and template prov... |
 | 81 | [bryanlzc/gsummit2024sg](https://github.com/bryanlzc/gsummit2024sg) | 3 | 1 | 0 | — | 2024-06-04 |  |
 | 82 | [cliviali/Independent-KBs](https://github.com/cliviali/Independent-KBs) | 3 | 0 | 0 | — | 2026-05-02 | 中药质量标准知识库 - 药典2025版 + 配方颗粒国家标准结构化数据 |
 | 83 | [cloud-club/kafka-chill-gi-study](https://github.com/cloud-club/kafka-chill-gi-study) | 3 | 4 | 26 | — | 2025-04-29 | 7기 kafka 스터디 시즌 1 |

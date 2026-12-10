@@ -1,20 +1,20 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,523** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,525** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,472 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,474 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
 | 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,472 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
 | 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,091 | 74 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
-| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 537 | 61 | 3 | MIT | 2026-03-12 |  |
+| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 538 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
 | 6 | [BlackGlory/subtitle-translate-tmt](https://github.com/BlackGlory/subtitle-translate-tmt) | 277 | 21 | 0 | MIT | 2026-09-03 | 🍂 使用腾讯机器翻译 API 为 PotPlayer 翻译字幕. |
 | 7 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 276 | 127 | 775 | — | 2026-11-22 | King Arthur's Gold base folder. |
 | 8 | [TwitchPotPlayer/TwitchPotPlayer](https://github.com/TwitchPotPlayer/TwitchPotPlayer) | 270 | 21 | 18 | GPL-3.0 | 2024-09-30 | Extensions for PotPlayer to watch Twitch streams without streamlinks or any crap. |
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
 | 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
-| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 165 | 6 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
+| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 166 | 6 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
 | 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 164 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
 | 13 | [mattbatwings/BatPU-2](https://github.com/mattbatwings/BatPU-2) | 150 | 33 | 1 | — | 2026-11-04 |  |
 | 14 | [veritas501/Potplayer-Subtitle-Translate-GoogleFix](https://github.com/veritas501/Potplayer-Subtitle-Translate-GoogleFix) | 126 | 24 | 2 | — | 2022-10-06 | Fix bug(restriction) in potplayer subtitle google translate |

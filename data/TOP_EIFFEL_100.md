@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | 12 | [anilharish/RobotExpert_Tecnomatix](https://github.com/anilharish/RobotExpert_Tecnomatix) | 21 | 3 | 0 | GPL-3.0 | 2019-02-15 | Arc Welding Simulation, Collision Detection, Path Planning, and New Cell from CAD files - 6 Axis Robots (ABB, KUKA, Y... |
 | 13 | [arnobl/structural-typing-examples](https://github.com/arnobl/structural-typing-examples) | 20 | 8 | 0 | GPL-3.0 | 2018-11-16 | Examples in various programming languages about how structural typing is supported |
 | 14 | [eiffelhub/json](https://github.com/eiffelhub/json) | 18 | 13 | 4 | NOASSERTION | 2020-08-26 | Eiffel JSON library |
-| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-08 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
+| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-09 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
 | 16 | [eiffelhub/Traffic3](https://github.com/eiffelhub/Traffic3) | 14 | 7 | 0 | — | 2020-07-20 | City modeling library and applications |
 | 17 | [peberlein/WEE](https://github.com/peberlein/WEE) | 13 | 5 | 2 | MIT | 2018-11-16 | A small editor for Euphoria programming |
 | 18 | [EiffelSoftware/libraries](https://github.com/EiffelSoftware/libraries) | 12 | 5 | 0 | — | 2025-09-19 | Please use the new mirrror https://github.com/EiffelSoftware/es-libraries |
@@ -91,7 +91,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | 85 | [safe-eiffel/kernel](https://github.com/safe-eiffel/kernel) | 3 | 1 | 2 | — | 2013-06-24 | Some Kernel support classes |
 | 86 | [Space-at-VT/CubeSatRPO](https://github.com/Space-at-VT/CubeSatRPO) | 3 | 2 | 0 | — | 2017-04-09 | Repository for CubeSat Optimal Maneuvers and Proximity Operations |
 | 87 | [gsingh93/Tetris](https://github.com/gsingh93/Tetris) | 3 | 2 | 0 | — | 2012-04-13 |  |
-| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 4 | MIT | 2026-11-27 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
+| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 4 | MIT | 2026-12-10 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
 | 89 | [kediamanav/Mantra](https://github.com/kediamanav/Mantra) | 3 | 2 | 0 | — | 2015-03-03 | Eiffel as a web service |
 | 90 | [ImageGuidedTherapyLab/KalmanLocalization](https://github.com/ImageGuidedTherapyLab/KalmanLocalization) | 3 | 1 | 0 | — | 2012-04-09 |  |
 | 91 | [jvelilla/ewss](https://github.com/jvelilla/ewss) | 3 | 0 | 0 | — | 2013-11-04 | Eiffel WebSocket Server |

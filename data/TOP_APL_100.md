@@ -1,10 +1,10 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **645** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **644** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-11-22 | High-performance, Reliable, and Parallel APL |
+| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-09 | High-performance, Reliable, and Parallel APL |
 | 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 158 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
 | 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 110 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
 | 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 94 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **645** total repositories matching `language:AP
 | 26 | [the-carlisle-group/Dado](https://github.com/the-carlisle-group/Dado) | 18 | 2 | 34 | MIT | 2024-12-27 | DevOps for Dyalog APL |
 | 27 | [iczelia/lc-apl](https://github.com/iczelia/lc-apl) | 15 | 0 | 0 | CC0-1.0 | 2023-08-31 | Journey to the Center of the Lambda Calculus |
 | 28 | [Co-dfns/apixlib](https://github.com/Co-dfns/apixlib) | 14 | 2 | 0 | AGPL-3.0 | 2017-06-16 | An Image Dictionary for Co-dfns |
-| 29 | [the-carlisle-group/Abacus](https://github.com/the-carlisle-group/Abacus) | 14 | 2 | 40 | MIT | 2026-12-02 | HTML, CSS, and Markdown for Dyalog APL |
+| 29 | [the-carlisle-group/Abacus](https://github.com/the-carlisle-group/Abacus) | 14 | 2 | 40 | MIT | 2026-12-09 | HTML, CSS, and Markdown for Dyalog APL |
 | 30 | [the-carlisle-group/Acre-Desktop](https://github.com/the-carlisle-group/Acre-Desktop) | 13 | 1 | 5 | MIT | 2022-03-15 | A simple Dyalog APL IDE plugin that introduces "projects" and allows you to keep your source code in Unicode text files. |
 | 31 | [exercism/gnu-apl](https://github.com/exercism/gnu-apl) | 13 | 12 | 0 | MIT | 2022-11-26 | Exercism exercises in GNU APL. |
 | 32 | [Dyalog/HttpCommand](https://github.com/Dyalog/HttpCommand) | 13 | 4 | 0 | MIT | 2026-12-07 | A utility to manage HTTP requests from APL |

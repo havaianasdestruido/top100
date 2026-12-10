@@ -1,6 +1,6 @@
 # Top 100 Factor repositories on GitHub
 
-Ranked by stars. GitHub reports **323** total repositories matching `language:Factor`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **325** total repositories matching `language:Factor`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
