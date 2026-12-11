@@ -1,16 +1,16 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,525** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,530** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,474 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
-| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,472 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
-| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,091 | 74 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
-| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 538 | 61 | 3 | MIT | 2026-03-12 |  |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,476 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
+| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,093 | 75 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
+| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 537 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
-| 6 | [BlackGlory/subtitle-translate-tmt](https://github.com/BlackGlory/subtitle-translate-tmt) | 277 | 21 | 0 | MIT | 2026-09-03 | 🍂 使用腾讯机器翻译 API 为 PotPlayer 翻译字幕. |
-| 7 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 276 | 127 | 775 | — | 2026-11-22 | King Arthur's Gold base folder. |
+| 6 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 277 | 126 | 775 | — | 2026-11-22 | King Arthur's Gold base folder. |
+| 7 | [BlackGlory/subtitle-translate-tmt](https://github.com/BlackGlory/subtitle-translate-tmt) | 277 | 21 | 0 | MIT | 2026-09-03 | 🍂 使用腾讯机器翻译 API 为 PotPlayer 翻译字幕. |
 | 8 | [TwitchPotPlayer/TwitchPotPlayer](https://github.com/TwitchPotPlayer/TwitchPotPlayer) | 270 | 21 | 18 | GPL-3.0 | 2024-09-30 | Extensions for PotPlayer to watch Twitch streams without streamlinks or any crap. |
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
 | 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **2,525** total repositories matching `language:
 | 26 | [gnh1201/potplayer-lingva](https://github.com/gnh1201/potplayer-lingva) | 55 | 3 | 0 | MIT | 2025-07-28 | Lingva Translate integration for PotPlayer subtitles realtime translation |
 | 27 | [PhantomAppDevelopment/firebase-as3](https://github.com/PhantomAppDevelopment/firebase-as3) | 54 | 10 | 13 | MIT | 2019-05-25 | Integrate Firebase Auth, Realtime Database and Storage in your Adobe AIR projects. |
 | 28 | [cenfun/cmp](https://github.com/cenfun/cmp) | 53 | 88 | 0 | — | 2018-10-06 | cenfun music player |
-| 29 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 53 | 4 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
+| 29 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 53 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
 | 30 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 52 | 21 | 0 | MIT | 2026-12-07 | FOnline: The Life After |
 | 31 | [donaldturinglee/potplayer-subtitle-translate-deepl](https://github.com/donaldturinglee/potplayer-subtitle-translate-deepl) | 51 | 6 | 1 | MIT | 2026-01-26 | Integrate DeepL for real-time translation of PotPlayer subtitles |
 | 32 | [isco2/SubtitleTranslate_DeepL](https://github.com/isco2/SubtitleTranslate_DeepL) | 47 | 12 | 3 | — | 2021-09-22 | subtitle translate extension for potplayer with DeepL api |
@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **2,525** total repositories matching `language:
 | 77 | [DaveOff/SubscenePotplayer](https://github.com/DaveOff/SubscenePotplayer) | 13 | 6 | 2 | — | 2021-07-28 | DAUM PotPlayer Extension For Subscene.com |
 | 78 | [openplanet-nl/plugin-manager](https://github.com/openplanet-nl/plugin-manager) | 12 | 9 | 30 | MIT | 2026-10-12 | In-game plugin manager, installer, and updater. |
 | 79 | [Ne4to-podobnoe/cbmrserver](https://github.com/Ne4to-podobnoe/cbmrserver) | 12 | 3 | 0 | — | 2026-11-02 | Official SCP Containment Breach 2 Dedicated Server and a toolkit for scripts and addons. |
-| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-10-26 | Settings and components pack for PotPlayer |
+| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-12-10 | Settings and components pack for PotPlayer |
 | 81 | [GHmods/scze](https://github.com/GHmods/scze) | 12 | 0 | 1 | GPL-3.0 | 2023-07-17 | Half-Life: Zombie Edition Port for Sven Co-op |
 | 82 | [GFL-Castling-Staff/GFL-Castling](https://github.com/GFL-Castling-Staff/GFL-Castling) | 11 | 4 | 27 | — | 2026-11-27 | 少女前线Mod |
 | 83 | [iotzo/pot_addic7ed](https://github.com/iotzo/pot_addic7ed) | 11 | 5 | 0 | — | 2019-04-12 | DAUM PotPlayer extension for addic7ed.com subtitle search |

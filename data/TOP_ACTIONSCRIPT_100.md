@@ -1,12 +1,12 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,627** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,628** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,071 | 608 | 44 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,313 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,136 | 814 | 96 | NOASSERTION | 2026-10-10 | The Cross Platform Game Engine |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,136 | 813 | 96 | NOASSERTION | 2026-10-10 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,507 | 1,091 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
@@ -16,7 +16,7 @@ Ranked by stars. GitHub reports **25,627** total repositories matching `language
 | 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,037 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 961 | 252 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
 | 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 946 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
-| 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 913 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
+| 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 914 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
 | 14 | [mangui/flashls](https://github.com/mangui/flashls) | 743 | 257 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
 | 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 716 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |
 | 16 | [grapefrukt/juicy-breakout](https://github.com/grapefrukt/juicy-breakout) | 696 | 133 | 0 | Zlib | 2017-03-24 |  |
@@ -64,8 +64,8 @@ Ranked by stars. GitHub reports **25,627** total repositories matching `language
 | 58 | [ccallcn/ovmeet](https://github.com/ccallcn/ovmeet) | 227 | 111 | 2 | — | 2026-12-01 | SIP视频对讲、MCU融屏、指挥调度 、网页视频会议、视频会议、H5视频直播、SIP广播会议、融合通信、WebRtc、RTMP、SIP、RTSP、白板、视频录制、视频通话、旁路直播、AR眼镜、执法记录仪、AR专家系统、AR远程协助、A... |
 | 59 | [adobe/avmplus](https://github.com/adobe/avmplus) | 226 | 82 | 7 | MPL-2.0 | 2019-10-02 | Source code for the Actionscript virtual machine |
 | 60 | [swiz/swiz-framework](https://github.com/swiz/swiz-framework) | 225 | 41 | 18 | NOASSERTION | 2013-06-19 | Swiz framework for AS3 and Flex |
-| 61 | [noio/kingdom](https://github.com/noio/kingdom) | 214 | 53 | 2 | NOASSERTION | 2021-01-20 | A minimal game. |
-| 62 | [adobe-flash/avmplus](https://github.com/adobe-flash/avmplus) | 214 | 92 | 1 | MPL-2.0 | 2013-12-03 | Source code for the Actionscript virtual machine |
+| 61 | [adobe-flash/avmplus](https://github.com/adobe-flash/avmplus) | 215 | 92 | 1 | MPL-2.0 | 2013-12-03 | Source code for the Actionscript virtual machine |
+| 62 | [noio/kingdom](https://github.com/noio/kingdom) | 214 | 53 | 2 | NOASSERTION | 2021-01-20 | A minimal game. |
 | 63 | [tinyspeck/glitch-avatars](https://github.com/tinyspeck/glitch-avatars) | 213 | 98 | 1 | — | 2013-12-03 | Art and source for Glitch's customizable avatars |
 | 64 | [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO) | 208 | 70 | 13 | — | 2016-09-22 | Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers. |
 | 65 | [devon-o/Starling-Filters](https://github.com/devon-o/Starling-Filters) | 207 | 48 | 0 | — | 2017-12-12 | A collection of filters for use with the Starling AS3 framework. |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **25,627** total repositories matching `language
 | 88 | [st33d/red-rogue](https://github.com/st33d/red-rogue) | 151 | 16 | 2 | GPL-3.0 | 2019-01-15 | flex roguelike |
 | 89 | [wardi/django-filebrowser-no-grappelli](https://github.com/wardi/django-filebrowser-no-grappelli) | 149 | 109 | 26 | NOASSERTION | 2021-05-04 | django-filebrowser for default Django admin site.  Based on https://github.com/sehmaschine/django-filebrowser v3.1 (b... |
 | 90 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 149 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
-| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 35 | NOASSERTION | 2026-12-06 | The Backyard Monsters preservation project 🎮 |
+| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 36 | NOASSERTION | 2026-12-06 | The Backyard Monsters preservation project 🎮 |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 141 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
 | 94 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 139 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |

@@ -91,7 +91,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | 85 | [safe-eiffel/kernel](https://github.com/safe-eiffel/kernel) | 3 | 1 | 2 | — | 2013-06-24 | Some Kernel support classes |
 | 86 | [Space-at-VT/CubeSatRPO](https://github.com/Space-at-VT/CubeSatRPO) | 3 | 2 | 0 | — | 2017-04-09 | Repository for CubeSat Optimal Maneuvers and Proximity Operations |
 | 87 | [gsingh93/Tetris](https://github.com/gsingh93/Tetris) | 3 | 2 | 0 | — | 2012-04-13 |  |
-| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 4 | MIT | 2026-12-10 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
+| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 5 | MIT | 2026-12-11 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
 | 89 | [kediamanav/Mantra](https://github.com/kediamanav/Mantra) | 3 | 2 | 0 | — | 2015-03-03 | Eiffel as a web service |
 | 90 | [ImageGuidedTherapyLab/KalmanLocalization](https://github.com/ImageGuidedTherapyLab/KalmanLocalization) | 3 | 1 | 0 | — | 2012-04-09 |  |
 | 91 | [jvelilla/ewss](https://github.com/jvelilla/ewss) | 3 | 0 | 0 | — | 2013-11-04 | Eiffel WebSocket Server |

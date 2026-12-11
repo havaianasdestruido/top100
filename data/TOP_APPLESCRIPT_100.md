@@ -1,19 +1,19 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,567** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,568** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,795 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 320 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,082 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,084 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,019 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-10 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-11 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **4,567** total repositories matching `language:
 | 17 | [brandonpittman/OmniFocus](https://github.com/brandonpittman/OmniFocus) | 324 | 28 | 0 | — | 2020-05-25 | Scripts for OmniFocus |
 | 18 | [joebuhlig/OFScripts](https://github.com/joebuhlig/OFScripts) | 289 | 57 | 5 | GPL-2.0 | 2024-06-01 | A collection of the AppleScripts I use to extend OmniFocus. |
 | 19 | [lemonmade/templates](https://github.com/lemonmade/templates) | 279 | 49 | 9 | MIT | 2018-04-02 | Templates Applescript for OmniFocus. |
-| 20 | [aaronfreimark/Apple-ID-AppleScript](https://github.com/aaronfreimark/Apple-ID-AppleScript) | 279 | 148 | 20 | — | 2026-06-08 | AppleScript to programatically create Apple IDs |
+| 20 | [aaronfreimark/Apple-ID-AppleScript](https://github.com/aaronfreimark/Apple-ID-AppleScript) | 279 | 147 | 20 | — | 2026-06-08 | AppleScript to programatically create Apple IDs |
 | 21 | [jgallen23/layouts](https://github.com/jgallen23/layouts) | 271 | 30 | 11 | — | 2016-12-23 | an applescript and alfred extension to manage window layouts |
 | 22 | [RobTrew/tree-tools](https://github.com/RobTrew/tree-tools) | 262 | 84 | 6 | — | 2017-07-07 | Various scripts for working with nested text outlines |
 | 23 | [toursprung/iOS-Screenshot-Automator](https://github.com/toursprung/iOS-Screenshot-Automator) | 255 | 28 | 0 | BSD-2-Clause | 2018-02-17 | Batch-creates screenshots for all iOS devices in every language you define, ready for immediate upload in iTunes Conn... |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **4,567** total repositories matching `language:
 | 27 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 226 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
-| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 220 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
+| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 221 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
 | 31 | [pawelgrzybek/div](https://github.com/pawelgrzybek/div) | 215 | 17 | 11 | — | 2022-05-19 | Div — a simple Alfred window manager |
 | 32 | [jeongwhanchoi/convert-ppt-to-pdf](https://github.com/jeongwhanchoi/convert-ppt-to-pdf) | 194 | 15 | 4 | — | 2026-03-17 | Batch convert ppt files to pdf files by Automator on MacOS |
 | 33 | [dbyler/omnifocus-scripts](https://github.com/dbyler/omnifocus-scripts) | 188 | 44 | 2 | MIT | 2020-02-16 | Scripts for use with OmniFocus |

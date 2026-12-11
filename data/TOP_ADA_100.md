@@ -1,23 +1,23 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,758** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,759** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [AdaCore/gnatstudio](https://github.com/AdaCore/gnatstudio) | 536 | 67 | 57 | — | 2026-12-10 | GNAT Studio is a powerful and lightweight IDE for Ada and SPARK. |
 | 2 | [tsoding/eepers](https://github.com/tsoding/eepers) | 485 | 31 | 5 | MIT | 2024-05-26 | Simple Turn-based Game |
 | 3 | [pyjarrett/septum](https://github.com/pyjarrett/septum) | 466 | 14 | 9 | Apache-2.0 | 2026-09-26 | Context-based code search tool |
-| 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 378 | GPL-3.0 | 2026-12-08 | Command-line tool from the Alire project and supporting library |
+| 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 376 | GPL-3.0 | 2026-12-10 | Command-line tool from the Alire project and supporting library |
 | 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 341 | 82 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
-| 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 335 | 50 | 12 | GPL-3.0 | 2026-12-10 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
-| 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 309 | 70 | 29 | GPL-3.0 | 2026-12-08 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
+| 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 336 | 50 | 12 | GPL-3.0 | 2026-12-11 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
+| 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 309 | 70 | 29 | GPL-3.0 | 2026-12-10 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
 | 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 289 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
 | 9 | [AdaCore/Ada_Drivers_Library](https://github.com/AdaCore/Ada_Drivers_Library) | 286 | 166 | 23 | BSD-3-Clause | 2026-08-19 | Ada source code and complete sample GNAT projects for selected bare-board platforms supported by GNAT. |
 | 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 8 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
-| 11 | [AdaCore/gnat-llvm](https://github.com/AdaCore/gnat-llvm) | 239 | 33 | 5 | — | 2026-12-09 | LLVM based GNAT compiler |
+| 11 | [AdaCore/gnat-llvm](https://github.com/AdaCore/gnat-llvm) | 239 | 33 | 5 | — | 2026-12-11 | LLVM based GNAT compiler |
 | 12 | [pesa1234/MT6000_cust_build](https://github.com/pesa1234/MT6000_cust_build) | 205 | 17 | 0 | — | 2026-11-07 | Repo for GL.iNet MT6000 custom build |
 | 13 | [zertovitch/hac](https://github.com/zertovitch/hac) | 180 | 22 | 7 | MIT | 2026-12-10 | HAC Ada Compiler - a small, quick Ada compiler fully in Ada |
-| 14 | [AdaCore/libadalang](https://github.com/AdaCore/libadalang) | 174 | 48 | 21 | NOASSERTION | 2026-12-09 | Ada semantic analysis library. |
+| 14 | [AdaCore/libadalang](https://github.com/AdaCore/libadalang) | 174 | 49 | 21 | NOASSERTION | 2026-12-09 | Ada semantic analysis library. |
 | 15 | [tofgarion/spark-by-example](https://github.com/tofgarion/spark-by-example) | 169 | 19 | 2 | — | 2022-08-16 | SPARK by Example is an adaptation of ACSL by Example for SPARK 2014, a programming language which is a formally verif... |
 | 16 | [AdaCore/aws](https://github.com/AdaCore/aws) | 165 | 49 | 41 | NOASSERTION | 2026-12-07 | AWS is a complete framework to develop Web based applications in Ada. |
 | 17 | [rod-chapman/SPARKNaCl](https://github.com/rod-chapman/SPARKNaCl) | 141 | 15 | 5 | BSD-3-Clause | 2026-10-21 | SPARK 2014 re-implementation of the TweetNaCl crypto library |
@@ -28,11 +28,11 @@ Ranked by stars. GitHub reports **10,758** total repositories matching `language
 | 22 | [Lucretia/tamp](https://github.com/Lucretia/tamp) | 116 | 16 | 0 | — | 2015-05-13 | The Ada Microkernel Project |
 | 23 | [stcarrez/ada-awa](https://github.com/stcarrez/ada-awa) | 115 | 13 | 13 | Apache-2.0 | 2026-11-15 | Ada Web Application - Framework to build high performance secure web applications |
 | 24 | [AdaCore/gtkada](https://github.com/AdaCore/gtkada) | 112 | 21 | 34 | NOASSERTION | 2026-12-09 | Ada bindings for the GTK+ graphical library. |
-| 25 | [codelabs-ch/muen](https://github.com/codelabs-ch/muen) | 110 | 16 | 0 | NOASSERTION | 2026-12-08 | Official mirror of the Muen Separation Kernel repository |
+| 25 | [codelabs-ch/muen](https://github.com/codelabs-ch/muen) | 111 | 16 | 0 | NOASSERTION | 2026-12-08 | Official mirror of the Muen Separation Kernel repository |
 | 26 | [PatrikFehrenbach/amass-tools](https://github.com/PatrikFehrenbach/amass-tools) | 107 | 26 | 0 | — | 2020-10-18 | OWASP Amass data source scripts (assetfinder, findomain, github, subfinder) |
 | 27 | [flyx/OpenGLAda](https://github.com/flyx/OpenGLAda) | 107 | 18 | 4 | MIT | 2026-10-28 | Thick Ada binding for OpenGL and GLFW |
 | 28 | [AdaDoom3/TurboAda](https://github.com/AdaDoom3/TurboAda) | 102 | 13 | 0 | — | 2026-12-05 | An Ada ~2022 LLVM compiler |
-| 29 | [AdaCore/langkit](https://github.com/AdaCore/langkit) | 95 | 34 | 10 | NOASSERTION | 2026-12-09 | Language creation framework. |
+| 29 | [AdaCore/langkit](https://github.com/AdaCore/langkit) | 95 | 34 | 10 | NOASSERTION | 2026-12-11 | Language creation framework. |
 | 30 | [docandrew/CuBit](https://github.com/docandrew/CuBit) | 91 | 4 | 2 | GPL-3.0 | 2026-12-10 | General-purpose, formally-verified, 64-bit operating system in SPARK/Ada for x86-64 |
 | 31 | [MayaPosch/Sarge](https://github.com/MayaPosch/Sarge) | 91 | 15 | 0 | BSD-3-Clause | 2025-08-26 | Simple command line argument parser for C++ and Ada. |
 | 32 | [Lucretia/bare_bones](https://github.com/Lucretia/bare_bones) | 88 | 12 | 0 | NOASSERTION | 2016-11-20 | Ada Bare Bones OS development tutorial source code |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **10,758** total repositories matching `language
 | 34 | [cforler/Ada-Crypto-Library](https://github.com/cforler/Ada-Crypto-Library) | 86 | 20 | 6 | NOASSERTION | 2018-04-02 | This project is obsolete is no longer developed, maintained or serviced! |
 | 35 | [Prunt3D/prunt](https://github.com/Prunt3D/prunt) | 84 | 6 | 11 | MIT | 2026-12-06 | An advanced motion control system targetted at 3D printers. |
 | 36 | [stcarrez/ada-util](https://github.com/stcarrez/ada-util) | 84 | 19 | 8 | Apache-2.0 | 2026-11-15 | Ada Utility Library - Composing streams, processes, logs, serialization, encoders and more |
-| 37 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 82 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
+| 37 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 83 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
 | 38 | [simonjwright/FreeRTOS-Ada](https://github.com/simonjwright/FreeRTOS-Ada) | 81 | 18 | 7 | GPL-3.0 | 2025-03-18 | This project contains various GNAT Ada Run Time Systems (RTSs) based on FreeRTOS for MCUs: the Arduino Due, the STM32... |
 | 39 | [AdaCore/gprbuild](https://github.com/AdaCore/gprbuild) | 81 | 27 | 41 | NOASSERTION | 2026-11-09 | GPRbuild is an advanced build system designed to help automate the construction of multi-language systems. |
 | 40 | [wookey-project/ewok-kernel](https://github.com/wookey-project/ewok-kernel) | 81 | 10 | 2 | Apache-2.0 | 2021-05-27 | A secure and high performances microkernel for building secure MCU-based IoTs |
@@ -62,18 +62,18 @@ Ranked by stars. GitHub reports **10,758** total repositories matching `language
 | 56 | [AdaCoreU/Courses](https://github.com/AdaCoreU/Courses) | 57 | 19 | 0 | — | 2020-03-16 | This repository contains course material published to the AdaCore University website |
 | 57 | [AdaCore/gnatcoll-core](https://github.com/AdaCore/gnatcoll-core) | 56 | 36 | 14 | NOASSERTION | 2026-12-07 | GNAT Components Collection – Core packages |
 | 58 | [parasail-lang/parasail](https://github.com/parasail-lang/parasail) | 54 | 5 | 2 | Apache-2.0 | 2026-11-27 | Parallel Specification and Implementation Language |
-| 59 | [lasp/adamant](https://github.com/lasp/adamant) | 53 | 13 | 9 | Apache-2.0 | 2026-12-10 | A model-based flight software framework for Ada |
-| 60 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 53 | 6 | 0 | NOASSERTION | 2026-12-09 | Ada language framework |
+| 59 | [lasp/adamant](https://github.com/lasp/adamant) | 53 | 13 | 9 | Apache-2.0 | 2026-12-11 | A model-based flight software framework for Ada |
+| 60 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 53 | 6 | 0 | NOASSERTION | 2026-12-10 | Ada language framework |
 | 61 | [yaml/AdaYaml](https://github.com/yaml/AdaYaml) | 49 | 10 | 5 | MIT | 2026-03-05 | experimental YAML implementation in Ada |
-| 62 | [AdaCore/gnatcoverage](https://github.com/AdaCore/gnatcoverage) | 48 | 12 | 5 | — | 2026-12-10 | GNATcoverage: Coverage Analysis Tool |
+| 62 | [AdaCore/gnatcoverage](https://github.com/AdaCore/gnatcoverage) | 48 | 12 | 5 | — | 2026-12-11 | GNATcoverage: Coverage Analysis Tool |
 | 63 | [onox/json-ada](https://github.com/onox/json-ada) | 48 | 8 | 5 | Apache-2.0 | 2024-07-28 | An Ada 2012 library for parsing JSON |
 | 64 | [jrcarter/Ada_GUI](https://github.com/jrcarter/Ada_GUI) | 47 | 4 | 2 | BSD-3-Clause | 2026-08-31 | An Ada-oriented GUI |
 | 65 | [Nikokrock/ada-lua](https://github.com/Nikokrock/ada-lua) | 46 | 8 | 0 | MIT | 2023-12-11 | An Ada binding for Lua. |
 | 66 | [alire-project/ada_spark_workflow](https://github.com/alire-project/ada_spark_workflow) | 46 | 6 | 7 | MIT | 2024-10-26 | A demo of best practices for open-source Ada/SPARK development |
-| 67 | [reznikmm/protobuf](https://github.com/reznikmm/protobuf) | 45 | 7 | 16 | MIT | 2026-09-21 | The Google Protocol Buffers implementation in Ada |
-| 68 | [dsanson/Words](https://github.com/dsanson/Words) | 45 | 15 | 0 | — | 2011-08-06 | A Latin-English Dictionary Program |
-| 69 | [JeremyGrosser/rp2040_hal](https://github.com/JeremyGrosser/rp2040_hal) | 45 | 16 | 11 | BSD-3-Clause | 2026-11-16 | Ada drivers for the Raspberry Pi RP2040 SoC |
-| 70 | [AdaCore/training_material](https://github.com/AdaCore/training_material) | 45 | 10 | 0 | CC-BY-4.0 | 2026-12-09 |  |
+| 67 | [AdaCore/training_material](https://github.com/AdaCore/training_material) | 46 | 11 | 0 | CC-BY-4.0 | 2026-12-11 |  |
+| 68 | [reznikmm/protobuf](https://github.com/reznikmm/protobuf) | 45 | 7 | 16 | MIT | 2026-09-21 | The Google Protocol Buffers implementation in Ada |
+| 69 | [dsanson/Words](https://github.com/dsanson/Words) | 45 | 15 | 0 | — | 2011-08-06 | A Latin-English Dictionary Program |
+| 70 | [JeremyGrosser/rp2040_hal](https://github.com/JeremyGrosser/rp2040_hal) | 45 | 16 | 11 | BSD-3-Clause | 2026-11-16 | Ada drivers for the Raspberry Pi RP2040 SoC |
 | 71 | [zslwyuan/PAAS_V1.0](https://github.com/zslwyuan/PAAS_V1.0) | 44 | 15 | 2 | GPL-3.0 | 2021-09-03 | PAAS: A System Level Simulator for Heterogeneous (CPU-FPGA) Computing Systems |
 | 72 | [JeremyGrosser/pico_examples](https://github.com/JeremyGrosser/pico_examples) | 44 | 11 | 3 | — | 2026-11-16 | Ada examples for the Raspberry Pi Pico |
 | 73 | [ytomino/drake](https://github.com/ytomino/drake) | 44 | 10 | 3 | MIT | 2020-05-02 | Drake: A Runtime Library for gcc-Ada |
@@ -81,8 +81,8 @@ Ranked by stars. GitHub reports **10,758** total repositories matching `language
 | 75 | [Apress/beginning-ada-programming](https://github.com/Apress/beginning-ada-programming) | 43 | 13 | 5 | NOASSERTION | 2021-04-08 | Source Code for 'Beginning Ada Programming' by Andrew T. Shvets |
 | 76 | [persan/zeromq-Ada](https://github.com/persan/zeromq-Ada) | 42 | 15 | 2 | MIT | 2026-11-11 | Ada-bindings for 0mq |
 | 77 | [Haggion/kernel](https://github.com/Haggion/kernel) | 42 | 1 | 0 | GPL-3.0 | 2025-10-29 | A kernel for RISCV64 computers written in Ada |
-| 78 | [bol-edu/2022-fall-ntu](https://github.com/bol-edu/2022-fall-ntu) | 41 | 8 | 1 | — | 2024-09-17 |  |
-| 79 | [damaki/libkeccak](https://github.com/damaki/libkeccak) | 40 | 4 | 1 | BSD-3-Clause | 2026-06-14 | SHA-3 and other Keccak related algorithms in SPARK/Ada. |
+| 78 | [damaki/libkeccak](https://github.com/damaki/libkeccak) | 41 | 4 | 1 | BSD-3-Clause | 2026-06-14 | SHA-3 and other Keccak related algorithms in SPARK/Ada. |
+| 79 | [bol-edu/2022-fall-ntu](https://github.com/bol-edu/2022-fall-ntu) | 41 | 8 | 1 | — | 2024-09-17 |  |
 | 80 | [pchapin/tutorialada](https://github.com/pchapin/tutorialada) | 40 | 7 | 1 | — | 2025-03-26 | An Ada tutorial |
 | 81 | [edgarsmdn/Aspen_Plus_Python](https://github.com/edgarsmdn/Aspen_Plus_Python) | 40 | 14 | 0 | MIT | 2023-04-14 | An example connection between Aspen Plus and Python |
 | 82 | [pmderodat/ada-toml](https://github.com/pmderodat/ada-toml) | 39 | 8 | 2 | NOASSERTION | 2026-08-14 | TOML parser for Ada |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **10,758** total repositories matching `language
 | 97 | [Blunk-electronic/M-1](https://github.com/Blunk-electronic/M-1) | 35 | 4 | 2 | GPL-2.0 | 2025-05-05 | An OpenSource Boundary Scan Test System (JTAG / IEEE1149.x) |
 | 98 | [pmunts/muntsos](https://github.com/pmunts/muntsos) | 34 | 3 | 0 | NOASSERTION | 2026-12-04 | MuntsOS Embedded Linux |
 | 99 | [BrentSeidel/Ada-Lisp](https://github.com/BrentSeidel/Ada-Lisp) | 34 | 2 | 1 | GPL-3.0 | 2025-12-14 | Tiny Lisp Interpreter Written in Ada |
-| 100 | [zertovitch/lea](https://github.com/zertovitch/lea) | 33 | 7 | 2 | MIT | 2026-12-06 | LEA is a Lightweight Editor for Ada |
+| 100 | [zertovitch/lea](https://github.com/zertovitch/lea) | 33 | 7 | 2 | MIT | 2026-12-10 | LEA is a Lightweight Editor for Ada |

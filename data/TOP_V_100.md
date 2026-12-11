@@ -1,20 +1,20 @@
 # Top 100 V repositories on GitHub
 
-Ranked by stars. GitHub reports **3,482** total repositories matching `language:V`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,494** total repositories matching `language:V`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vlang/v](https://github.com/vlang/v) | 38,239 | 2,330 | 939 | MIT | 2026-12-10 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
+| 1 | [vlang/v](https://github.com/vlang/v) | 38,239 | 2,330 | 864 | MIT | 2026-12-11 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
 | 2 | [vinixorg/vinix](https://github.com/vinixorg/vinix) | 2,736 | 165 | 52 | GPL-2.0 | 2026-12-10 | Vinix is an effort to write a modern, fast, and useful operating system in the V programming language |
-| 3 | [vlang/ui](https://github.com/vlang/ui) | 2,551 | 155 | 0 | MIT | 2026-12-10 | A cross-platform UI library written in V |
+| 3 | [vlang/ui](https://github.com/vlang/ui) | 2,551 | 156 | 2 | MIT | 2026-12-10 | A cross-platform UI library written in V |
 | 4 | [gitlylabs/gitly](https://github.com/gitlylabs/gitly) | 1,547 | 85 | 56 | GPL-3.0 | 2026-12-05 | Light and fast GitHub/GitLab alternative written in V |
 | 5 | [vededitor/ved-mini](https://github.com/vededitor/ved-mini) | 1,500 | 90 | 44 | GPL-3.0 | 2026-12-03 | 1 MB text editor written in V with hardware accelerated text rendering. Compiles in <1s. |
 | 6 | [cotowali/cotowali](https://github.com/cotowali/cotowali) | 616 | 10 | 0 | MPL-2.0 | 2025-01-28 | A statically typed scripting language that transpile into POSIX sh |
 | 7 | [tauraamui/lilly](https://github.com/tauraamui/lilly) | 472 | 14 | 10 | — | 2026-10-19 | TUI editor and VIM/Neovim alternative |
-| 8 | [vlang-science/vsl](https://github.com/vlang-science/vsl) | 410 | 52 | 25 | MIT | 2026-12-10 | V Scientific Library — high-performance linear algebra, numerical methods, classical ML, and CUDA/Vulkan/OpenCL compu... |
-| 9 | [vlang/vls](https://github.com/vlang/vls) | 377 | 66 | 12 | GPL-2.0 | 2026-12-09 | V language server |
-| 10 | [vox-browser/vox](https://github.com/vox-browser/vox) | 374 | 13 | 22 | NOASSERTION | 2026-12-10 | A new browser engine written 100% in V + UI2 |
-| 11 | [elliotchance/vsql](https://github.com/elliotchance/vsql) | 364 | 21 | 293 | MIT | 2026-12-10 | ✌️ Single-file or PostgreSQL-server compatible transactional SQL database written in pure V. |
+| 8 | [vlang-science/vsl](https://github.com/vlang-science/vsl) | 410 | 52 | 23 | MIT | 2026-12-11 | V Scientific Library — high-performance linear algebra, numerical methods, classical ML, and CUDA/Vulkan/OpenCL compu... |
+| 9 | [vlang/vls](https://github.com/vlang/vls) | 377 | 66 | 13 | GPL-2.0 | 2026-12-10 | V language server |
+| 10 | [vox-browser/vox](https://github.com/vox-browser/vox) | 375 | 13 | 21 | NOASSERTION | 2026-12-10 | A new browser engine written 100% in V + UI2 |
+| 11 | [elliotchance/vsql](https://github.com/elliotchance/vsql) | 366 | 21 | 275 | MIT | 2026-12-11 | ✌️ Single-file or PostgreSQL-server compatible transactional SQL database written in pure V. |
 | 12 | [vlang/vab](https://github.com/vlang/vab) | 349 | 33 | 29 | MIT | 2026-12-08 | V Android Bootstrapper |
 | 13 | [nedpals/vex](https://github.com/nedpals/vex) | 340 | 29 | 8 | MIT | 2024-02-03 | Easy-to-use, modular web framework built for V |
 | 14 | [ZetloStudio/ZeQLplus](https://github.com/ZetloStudio/ZeQLplus) | 335 | 4 | 1 | MIT | 2025-07-01 | Open Source Terminal SQLite Database Browser |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **3,482** total repositories matching `language:
 | 21 | [v-analyzer/v-analyzer](https://github.com/v-analyzer/v-analyzer) | 184 | 19 | 46 | MIT | 2024-06-22 | Bring IDE features for V programming languages in VS Code, Vim and other editors |
 | 22 | [embedeep/FREE-TPU-V3plus-for-FPGA](https://github.com/embedeep/FREE-TPU-V3plus-for-FPGA) | 182 | 23 | 1 | MIT | 2023-06-09 | FREE TPU V3plus for FPGA is the free version of a commercial AI processor (EEP-TPU) for Deep Learning EDGE Inference |
 | 23 | [v-community/v_by_example](https://github.com/v-community/v_by_example) | 179 | 31 | 34 | MIT | 2022-11-28 | Learn V by Example |
-| 24 | [vlang-science/vtl](https://github.com/vlang-science/vtl) | 176 | 24 | 26 | MIT | 2026-12-10 | V Tensor Library — pure-V N-dimensional tensors, reverse-mode autograd, neural networks, and VSL-backed CPU/GPU ML |
+| 24 | [vlang-science/vtl](https://github.com/vlang-science/vtl) | 176 | 24 | 28 | MIT | 2026-12-11 | V Tensor Library — pure-V N-dimensional tensors, reverse-mode autograd, neural networks, and VSL-backed CPU/GPU ML |
 | 25 | [lydiandy/vlang_note](https://github.com/lydiandy/vlang_note) | 176 | 26 | 0 | MIT | 2024-09-29 | V语言学习笔记 |
 | 26 | [valvalio/valval](https://github.com/valvalio/valval) | 157 | 13 | 3 | MIT | 2020-12-15 | The fastest web framework in V language (vlang) |
 | 27 | [dariotarantini/vgram](https://github.com/dariotarantini/vgram) | 152 | 20 | 2 | MIT | 2026-06-17 | Telegram Bot library written in V. |
@@ -51,8 +51,8 @@ Ranked by stars. GitHub reports **3,482** total repositories matching `language:
 | 45 | [vlang/ui2](https://github.com/vlang/ui2) | 79 | 13 | 93 | MIT | 2026-12-10 | Moved to https://github.com/vlang/ui |
 | 46 | [mike-ward/lsv](https://github.com/mike-ward/lsv) | 76 | 4 | 2 | MIT | 2026-11-15 | lsv - Vlang implementation of ls |
 | 47 | [bedrock-v/Vedrock](https://github.com/bedrock-v/Vedrock) | 76 | 6 | 32 | MIT | 2026-11-07 | Lightweight Minecraft: Bedrock Edition server software written in V |
-| 48 | [termworks/lule](https://github.com/termworks/lule) | 75 | 6 | 4 | MIT | 2026-12-02 | ANSI color generator for your terminal |
-| 49 | [vlang/py2v](https://github.com/vlang/py2v) | 74 | 19 | 0 | — | 2026-12-10 | A Python to V transpiler. |
+| 48 | [termworks/lule](https://github.com/termworks/lule) | 75 | 6 | 4 | MIT | 2026-12-10 | ANSI color generator for your terminal |
+| 49 | [vlang/py2v](https://github.com/vlang/py2v) | 74 | 19 | 0 | — | 2026-12-11 | A Python to V transpiler. |
 | 50 | [Casper64/vaunt](https://github.com/Casper64/vaunt) | 71 | 2 | 1 | GPL-3.0 | 2024-06-08 | A cms with visual editor written in V that you can use to generate static sites. |
 | 51 | [BigPig-Bro/udp_gmii_ov5640](https://github.com/BigPig-Bro/udp_gmii_ov5640) | 70 | 1 | 0 | — | 2023-12-11 | 本项目为2023年全国大学生嵌入式芯片与系统设计竞赛——FPGA创新设计竞赛（高云赛道）项目，题目基于高云FPGA的多路网络视频监控编码系统。 |
 | 52 | [Ekopalypse/NppLspClient](https://github.com/Ekopalypse/NppLspClient) | 70 | 6 | 3 | MIT | 2026-05-08 | LSP client for Notepad++ |
@@ -65,16 +65,16 @@ Ranked by stars. GitHub reports **3,482** total repositories matching `language:
 | 59 | [thecodrr/crayon](https://github.com/thecodrr/crayon) | 61 | 5 | 2 | MIT | 2024-02-02 | 🖍️ Paint your terminal output like Picasso 🎨 |
 | 60 | [v-community/learn_v_in_y_minutes](https://github.com/v-community/learn_v_in_y_minutes) | 60 | 12 | 0 | MIT | 2021-08-03 | Learn V in Y minutes |
 | 61 | [larpon/vee](https://github.com/larpon/vee) | 58 | 3 | 1 | MIT | 2025-05-24 | Small, experimental text editor engine written in V |
-| 62 | [russo-2025/papyrus-compiler](https://github.com/russo-2025/papyrus-compiler) | 57 | 11 | 7 | MIT | 2026-09-06 | An open-source compiler for Bethesda's Papyrus scripting language (Skyrim SE/AE), implemented in V. Focused on faster... |
+| 62 | [russo-2025/papyrus-compiler](https://github.com/russo-2025/papyrus-compiler) | 57 | 11 | 9 | MIT | 2026-09-06 | An open-source compiler for Bethesda's Papyrus scripting language (Skyrim SE/AE), implemented in V. Focused on faster... |
 | 63 | [emily33901/vproto](https://github.com/emily33901/vproto) | 56 | 9 | 1 | — | 2022-09-24 | Protobuf compiler and runtime in V |
 | 64 | [PacktPublishing/Getting-Started-with-V-Programming](https://github.com/PacktPublishing/Getting-Started-with-V-Programming) | 56 | 14 | 1 | MIT | 2023-01-30 | Getting Started with V Programming, published by Packt |
 | 65 | [tpanj/cht.exe](https://github.com/tpanj/cht.exe) | 56 | 8 | 4 | GPL-3.0 | 2024-04-03 | cht.sh vlang client for windows 7+, MacOS with changed colorization |
 | 66 | [justjosie/event-info-and-assets](https://github.com/justjosie/event-info-and-assets) | 55 | 33 | 0 | — | 2021-11-19 |  |
 | 67 | [ttytm/bartender](https://github.com/ttytm/bartender) | 53 | 1 | 1 | MIT | 2024-11-26 | Customizable progress indicators for V terminal applications. |
-| 68 | [eioo/vrobot](https://github.com/eioo/vrobot) | 53 | 6 | 2 | — | 2022-05-13 | (Windows) Desktop automation for V lang |
-| 69 | [StunxFS/weld](https://github.com/StunxFS/weld) | 53 | 3 | 1 | MIT | 2026-06-22 | A general-purpose programming language, focused on simplicity, safety and stability. |
-| 70 | [nsauzede/vnk](https://github.com/nsauzede/vnk) | 52 | 7 | 2 | MIT | 2024-09-17 | ☢️ V Nuklear module -- nuklear wrapper |
-| 71 | [JinChen-tw/pynqz2_dpu140](https://github.com/JinChen-tw/pynqz2_dpu140) | 52 | 21 | 4 | — | 2020-07-01 | This TRD is implement DPU v1.4.0 on PYNQ-Z2 board |
+| 68 | [eioo/vrobot](https://github.com/eioo/vrobot) | 53 | 6 | 0 | MIT | 2026-12-11 | Desktop automation for V lang |
+| 69 | [nsauzede/vnk](https://github.com/nsauzede/vnk) | 52 | 7 | 2 | MIT | 2024-09-17 | ☢️ V Nuklear module -- nuklear wrapper |
+| 70 | [JinChen-tw/pynqz2_dpu140](https://github.com/JinChen-tw/pynqz2_dpu140) | 52 | 21 | 4 | — | 2020-07-01 | This TRD is implement DPU v1.4.0 on PYNQ-Z2 board |
+| 71 | [StunxFS/weld](https://github.com/StunxFS/weld) | 52 | 3 | 1 | MIT | 2026-06-22 | A general-purpose programming language, focused on simplicity, safety and stability. |
 | 72 | [ali-raheem/vraytracer](https://github.com/ali-raheem/vraytracer) | 51 | 4 | 1 | MIT | 2020-06-28 | Raytracer in a weekend course with vlang |
 | 73 | [vlang/mongo](https://github.com/vlang/mongo) | 51 | 9 | 5 | MIT | 2026-12-03 | Official MongoDB driver |
 | 74 | [serkonda7/termtable](https://github.com/serkonda7/termtable) | 51 | 5 | 4 | MIT | 2023-06-20 | Simple and highly customizable library to display tables in the terminal. |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **3,482** total repositories matching `language:
 | 95 | [hex2f/vib](https://github.com/hex2f/vib) | 42 | 0 | 0 | MIT | 2021-04-12 | V iOS Bundler: Generic utility to bundle and sign iOS binaries. |
 | 96 | [ttytm/vibe](https://github.com/ttytm/vibe) | 41 | 1 | 1 | MIT | 2024-11-15 | Vibe is a request library for V. It utilizes a libcurl binding to enable fast and reliable requests while providing a... |
 | 97 | [vlang/v-llvm](https://github.com/vlang/v-llvm) | 41 | 2 | 0 | MIT | 2020-05-29 | Experimental LLVM backend for V developed by the community |
-| 98 | [Ekopalypse/EnhanceAnyLexer](https://github.com/Ekopalypse/EnhanceAnyLexer) | 40 | 4 | 7 | MIT | 2026-08-03 | Notepad++ plugin that adds an additional foreground colouring option to existing lexers |
+| 98 | [Ekopalypse/EnhanceAnyLexer](https://github.com/Ekopalypse/EnhanceAnyLexer) | 40 | 5 | 7 | MIT | 2026-08-03 | Notepad++ plugin that adds an additional foreground colouring option to existing lexers |
 | 99 | [thecodrr/vave](https://github.com/thecodrr/vave) | 40 | 4 | 1 | MIT | 2024-06-15 | 🌊 A crazy simple library for reading/writing WAV files in V. Zero dependencies, 100% cross-platform. |
 | 100 | [hungrybluedev/whisker](https://github.com/hungrybluedev/whisker) | 39 | 2 | 0 | MIT | 2024-06-16 | V project for supporting whisker, a descendent of the Mustache template language. |

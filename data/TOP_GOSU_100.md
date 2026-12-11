@@ -1,6 +1,6 @@
 # Top 100 Gosu repositories on GitHub
 
-Ranked by stars. GitHub reports **775** total repositories matching `language:Gosu`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **774** total repositories matching `language:Gosu`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

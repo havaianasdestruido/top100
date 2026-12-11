@@ -1,13 +1,13 @@
 # Top 100 CoffeeScript repositories on GitHub
 
-Ranked by stars. GitHub reports **63,378** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **63,375** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,599 | 3,658 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
-| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,980 | 914 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
+| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,597 | 3,659 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
+| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,982 | 915 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
 | 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,597 | 1,974 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,104 | 1,005 | 145 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,105 | 1,005 | 145 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
 | 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,530 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
 | 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,186 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,231 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **63,378** total repositories matching `language
 | 18 | [turbolinks/turbolinks-classic](https://github.com/turbolinks/turbolinks-classic) | 3,513 | 416 | 45 | MIT | 2017-12-06 | Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5. |
 | 19 | [stripe-archive/jquery.payment](https://github.com/stripe-archive/jquery.payment) | 3,502 | 654 | 0 | MIT | 2017-08-02 | [DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers. |
 | 20 | [alexkirsz/dispatch-proxy](https://github.com/alexkirsz/dispatch-proxy) | 3,483 | 241 | 31 | MIT | 2022-05-01 | Combine internet connections, increase your download speed |
-| 21 | [jnordberg/wintersmith](https://github.com/jnordberg/wintersmith) | 3,473 | 320 | 18 | MIT | 2021-07-15 | A flexible static site generator |
+| 21 | [jnordberg/wintersmith](https://github.com/jnordberg/wintersmith) | 3,472 | 320 | 18 | MIT | 2021-07-15 | A flexible static site generator |
 | 22 | [basecamp/pow](https://github.com/basecamp/pow) | 3,395 | 246 | 122 | MIT | 2020-05-14 | Zero-configuration Rack server for Mac OS X |
 | 23 | [dmauro/Keypress](https://github.com/dmauro/Keypress) | 3,146 | 307 | 35 | Apache-2.0 | 2020-09-06 | A keyboard input capturing utility in which any key can be a modifier key. |
 | 24 | [docpad/docpad](https://github.com/docpad/docpad) | 3,045 | 235 | 37 | NOASSERTION | 2024-02-11 | Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials... |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **63,378** total repositories matching `language
 | 26 | [leafo/sticky-kit](https://github.com/leafo/sticky-kit) | 2,867 | 493 | 155 | — | 2021-02-23 | A jQuery plugin for creating smart sticky elements |
 | 27 | [gss/engine](https://github.com/gss/engine) | 2,848 | 99 | 114 | MIT | 2019-12-17 | GSS engine |
 | 28 | [chaplinjs/chaplin](https://github.com/chaplinjs/chaplin) | 2,819 | 220 | 45 | NOASSERTION | 2022-12-30 | HTML5 application architecture using Backbone.js |
-| 29 | [jianliaoim/talk-os](https://github.com/jianliaoim/talk-os) | 2,690 | 771 | 9 | MIT | 2017-09-05 | Open source version of jianliao.com |
+| 29 | [jianliaoim/talk-os](https://github.com/jianliaoim/talk-os) | 2,689 | 771 | 9 | MIT | 2017-09-05 | Open source version of jianliao.com |
 | 30 | [jkbrzt/cloudtunes](https://github.com/jkbrzt/cloudtunes) | 2,505 | 228 | 20 | NOASSERTION | 2023-08-26 | Web-based music player for the cloud :cloud: :notes: Play music from YouTube, Dropbox, etc. |
 | 31 | [angular-ui/angular-google-maps](https://github.com/angular-ui/angular-google-maps) | 2,501 | 1,050 | 337 | — | 2018-11-14 | AngularJS directives for the Google Maps Javascript API |
 | 32 | [bergie/hallo](https://github.com/bergie/hallo) | 2,433 | 303 | 97 | MIT | 2020-09-03 | Simple rich text editor (contentEditable) for jQuery UI |
@@ -41,14 +41,14 @@ Ranked by stars. GitHub reports **63,378** total repositories matching `language
 | 35 | [slackapi/hubot-slack](https://github.com/slackapi/hubot-slack) | 2,315 | 631 | 23 | MIT | 2024-08-12 | Slack Developer Kit for Hubot |
 | 36 | [js2coffee/js2coffee](https://github.com/js2coffee/js2coffee) | 2,078 | 195 | 99 | MIT | 2023-11-13 | Compile JavaScript to CoffeeScript |
 | 37 | [soyjavi/QuoJS](https://github.com/soyjavi/QuoJS) | 2,044 | 230 | 23 | MIT | 2018-09-03 | Micro #JavaScript Library for Mobile Devices |
-| 38 | [shadowsocks/shadowsocks-gui](https://github.com/shadowsocks/shadowsocks-gui) | 1,992 | 1,119 | 2 | NOASSERTION | 2018-09-24 | Shadowsocks GUI client |
+| 38 | [shadowsocks/shadowsocks-gui](https://github.com/shadowsocks/shadowsocks-gui) | 1,991 | 1,119 | 2 | NOASSERTION | 2018-09-24 | Shadowsocks GUI client |
 | 39 | [atmos/camo](https://github.com/atmos/camo) | 1,880 | 413 | 25 | MIT | 2021-04-04 | :lock: an http proxy to route images through SSL |
-| 40 | [michaelficarra/CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) | 1,821 | 110 | 98 | BSD-3-Clause | 2022-07-19 | :sweat: rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and ext... |
+| 40 | [michaelficarra/CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) | 1,820 | 110 | 98 | BSD-3-Clause | 2022-07-19 | :sweat: rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and ext... |
 | 41 | [lynndylanhurley/ng-token-auth](https://github.com/lynndylanhurley/ng-token-auth) | 1,774 | 224 | 116 | WTFPL | 2022-12-06 | Token based authentication module for angular.js. |
 | 42 | [okTurtles/dnschain](https://github.com/okTurtles/dnschain) | 1,728 | 169 | 44 | NOASSERTION | 2017-04-22 | A blockchain-based DNS + HTTP server that fixes HTTPS security, and more! |
 | 43 | [HubSpot/BuckyClient](https://github.com/HubSpot/BuckyClient) | 1,715 | 93 | 18 | MIT | 2016-08-05 | Collect performance data from the client |
 | 44 | [atom/vim-mode](https://github.com/atom/vim-mode) | 1,704 | 248 | 0 | MIT | 2017-06-15 | Next generation vim support for atom |
-| 45 | [sstephenson/eco](https://github.com/sstephenson/eco) | 1,692 | 68 | 33 | MIT | 2019-07-02 | Embedded CoffeeScript templates |
+| 45 | [sstephenson/eco](https://github.com/sstephenson/eco) | 1,691 | 68 | 33 | MIT | 2019-07-02 | Embedded CoffeeScript templates |
 | 46 | [nathansearles/slidesjs](https://github.com/nathansearles/slidesjs) | 1,677 | 341 | 340 | — | 2020-12-07 | SlidesJS is obsolete and no longer maintained. |
 | 47 | [AshesOfOwls/jquery.shapeshift](https://github.com/AshesOfOwls/jquery.shapeshift) | 1,648 | 295 | 86 | MIT | 2016-12-25 | A dynamic grid system with drag and drop functionality. |
 | 48 | [sgentle/caniuse-cmd](https://github.com/sgentle/caniuse-cmd) | 1,642 | 50 | 16 | MIT | 2018-09-19 | Caniuse command line tool |
@@ -95,7 +95,7 @@ Ranked by stars. GitHub reports **63,378** total repositories matching `language
 | 89 | [lucasmotta/dploy](https://github.com/lucasmotta/dploy) | 966 | 85 | 54 | MIT | 2019-02-05 | ⛔️ currently unmaintained ⛔️ |
 | 90 | [mauricemach/zappa](https://github.com/mauricemach/zappa) | 942 | 77 | 33 | MIT | 2020-04-16 | Node development for the lazy. |
 | 91 | [BaiduMusic/muplayer](https://github.com/BaiduMusic/muplayer) | 930 | 222 | 14 | NOASSERTION | 2019-10-31 | An open source web audio player from Baidu Music, support HTML5 and Flash engine on different platforms(百度音乐播放内核) |
-| 92 | [oozcitak/xmlbuilder-js](https://github.com/oozcitak/xmlbuilder-js) | 929 | 106 | 8 | MIT | 2025-12-01 | An XML builder for node.js |
+| 92 | [oozcitak/xmlbuilder-js](https://github.com/oozcitak/xmlbuilder-js) | 928 | 106 | 8 | MIT | 2025-12-01 | An XML builder for node.js |
 | 93 | [thingdom/node-neo4j](https://github.com/thingdom/node-neo4j) | 919 | 133 | 42 | Apache-2.0 | 2018-11-20 | [RETIRED] Neo4j graph database driver (REST API client) for Node.js |
 | 94 | [pyalot/webgl-heatmap](https://github.com/pyalot/webgl-heatmap) | 917 | 143 | 10 | — | 2015-06-05 | A high performance WebGL/JS heatmap display library |
 | 95 | [williamngan/pt](https://github.com/williamngan/pt) | 908 | 63 | 10 | Apache-2.0 | 2018-02-13 | An experimental library on point, form, and space. |

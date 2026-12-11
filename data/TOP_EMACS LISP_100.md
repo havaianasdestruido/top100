@@ -1,10 +1,10 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,776** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,779** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,964 | 201 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
+| 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,964 | 200 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
 | 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,941 | 201 | 254 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,751 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
@@ -17,7 +17,7 @@ Ranked by stars. GitHub reports **1,776** total repositories matching `language:
 | 11 | [magit/emacsql](https://github.com/magit/emacsql) | 618 | 44 | 0 | Unlicense | 2026-10-01 | A high-level Emacs Lisp front-end for SQLite |
 | 12 | [rememberYou/.emacs.d](https://github.com/rememberYou/.emacs.d) | 483 | 39 | 0 | Unlicense | 2023-07-20 | 🎉 Personal GNU Emacs configuration |
 | 13 | [ledger/ledger-mode](https://github.com/ledger/ledger-mode) | 462 | 79 | 74 | GPL-2.0 | 2026-11-25 | Emacs Lisp files for interacting with the C++Ledger accounting system |
-| 14 | [rougier/nano-theme](https://github.com/rougier/nano-theme) | 453 | 35 | 24 | GPL-3.0 | 2026-01-01 | GNU Emacs / N Λ N O Theme |
+| 14 | [rougier/nano-theme](https://github.com/rougier/nano-theme) | 454 | 35 | 24 | GPL-3.0 | 2026-01-01 | GNU Emacs / N Λ N O Theme |
 | 15 | [alphapapa/unpackaged.el](https://github.com/alphapapa/unpackaged.el) | 420 | 12 | 13 | GPL-3.0 | 2024-10-10 | A collection of useful Emacs Lisp code that isn't substantial enough to be packaged |
 | 16 | [DogLooksGood/parinfer-mode](https://github.com/DogLooksGood/parinfer-mode) | 404 | 33 | 14 | GPL-3.0 | 2021-02-04 | Parinfer for Emacs :) |
 | 17 | [jorgenschaefer/emacs-buttercup](https://github.com/jorgenschaefer/emacs-buttercup) | 397 | 49 | 40 | GPL-3.0 | 2026-10-07 | Behavior-Driven Emacs Lisp Testing |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **1,776** total repositories matching `language:
 | 24 | [alphapapa/prism.el](https://github.com/alphapapa/prism.el) | 334 | 6 | 21 | GPL-3.0 | 2024-10-24 | Disperse Lisp forms (and other languages) into a spectrum of colors by depth |
 | 25 | [noctuid/lispyville](https://github.com/noctuid/lispyville) | 327 | 23 | 27 | GPL-3.0 | 2022-07-15 | lispy + evil = lispyville |
 | 26 | [Fuco1/litable](https://github.com/Fuco1/litable) | 325 | 25 | 0 | — | 2024-03-21 | On-the-fly evaluation/substitution of emacs lisp code |
-| 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 28 | NOASSERTION | 2026-12-08 | An expressive modal way to write code (esp. Lisp) in Emacs |
+| 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 28 | NOASSERTION | 2026-12-11 | An expressive modal way to write code (esp. Lisp) in Emacs |
 | 28 | [kiwanami/emacs-deferred](https://github.com/kiwanami/emacs-deferred) | 317 | 44 | 16 | GPL-3.0 | 2022-05-26 | Simple asynchronous functions for emacs lisp |
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-12-09 | ✨ Future-proof your Emacs Lisp customizations! |
 | 30 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
@@ -55,12 +55,12 @@ Ranked by stars. GitHub reports **1,776** total repositories matching `language:
 | 49 | [emacscollective/auto-compile](https://github.com/emacscollective/auto-compile) | 185 | 15 | 0 | GPL-3.0 | 2026-10-01 | Automatically compile Emacs Lisp libraries |
 | 50 | [xiongtx/eros](https://github.com/xiongtx/eros) | 185 | 15 | 3 | — | 2025-12-26 | Evaluation Result OverlayS for Emacs Lisp. |
 | 51 | [eschulte/emacs-web-server](https://github.com/eschulte/emacs-web-server) | 184 | 32 | 10 | GPL-3.0 | 2023-08-03 | web server running Emacs Lisp handlers. |
-| 52 | [xenodium/acp.el](https://github.com/xenodium/acp.el) | 184 | 46 | 5 | GPL-3.0 | 2026-11-21 | An ACP (Agent Client Protocol) implementation in Emacs lisp as per https://agentclientprotocol.com |
+| 52 | [xenodium/acp.el](https://github.com/xenodium/acp.el) | 184 | 46 | 5 | GPL-3.0 | 2026-12-11 | An ACP (Agent Client Protocol) implementation in Emacs lisp as per https://agentclientprotocol.com |
 | 53 | [rocky/elisp-bytecode](https://github.com/rocky/elisp-bytecode) | 182 | 12 | 4 | — | 2025-04-27 | Let's document Emacs Lisp Bytecode (Lisp Assembly Program) instructions |
 | 54 | [larsbrinkhoff/emacs-cl](https://github.com/larsbrinkhoff/emacs-cl) | 172 | 17 | 9 | GPL-2.0 | 2017-12-14 | Common Lisp implemented in Emacs Lisp. |
 | 55 | [jtmoulia/elisp-koans](https://github.com/jtmoulia/elisp-koans) | 170 | 22 | 3 | Apache-2.0 | 2026-08-22 | Emacs Lisp Koans -- learn elisp through test-driven development. |
 | 56 | [waymondo/frog-jump-buffer](https://github.com/waymondo/frog-jump-buffer) | 166 | 7 | 3 | — | 2025-12-28 | The fastest buffer-jumping Emacs lisp package around |
-| 57 | [enzuru/.emacs.d](https://github.com/enzuru/.emacs.d) | 162 | 4 | 0 | GPL-3.0 | 2026-10-09 | A maximalist Emacs config tracking the latest trends |
+| 57 | [enzuru/.emacs.d](https://github.com/enzuru/.emacs.d) | 161 | 4 | 0 | GPL-3.0 | 2026-10-09 | A maximalist Emacs config tracking the latest trends |
 | 58 | [Silex/elmacro](https://github.com/Silex/elmacro) | 160 | 16 | 5 | — | 2026-12-09 | Package to display keyboard macros or latest interactive commands as emacs lisp. |
 | 59 | [purcell/elisp-slime-nav](https://github.com/purcell/elisp-slime-nav) | 159 | 12 | 0 | — | 2026-04-22 | Slime-style navigation of Emacs Lisp source with M-. & M-, |
 | 60 | [rougier/org-bib-mode](https://github.com/rougier/org-bib-mode) | 144 | 6 | 7 | GPL-3.0 | 2022-08-22 | An Emacs minor mode for literate & annotated bibliography |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **1,776** total repositories matching `language:
 | 96 | [Fanael/highlight-defined](https://github.com/Fanael/highlight-defined) | 68 | 4 | 1 | — | 2021-04-11 | Highlight known Emacs Lisp symbols |
 | 97 | [positron-solutions/elisp-repo-kit](https://github.com/positron-solutions/elisp-repo-kit) | 64 | 5 | 18 | MIT | 2024-01-03 | Emacs Lisp package for creating an Emacs Lisp Github repo with CI |
 | 98 | [rolandwalker/anaphora](https://github.com/rolandwalker/anaphora) | 64 | 13 | 5 | — | 2026-07-20 | Anaphoric expressions for Emacs Lisp, providing implicit temporary variables. |
-| 99 | [emacs-love/templatel](https://github.com/emacs-love/templatel) | 64 | 6 | 6 | GPL-3.0 | 2024-07-06 | Jinja inspired template language for Emacs Lisp |
-| 100 | [clojure-emacs/parseclj](https://github.com/clojure-emacs/parseclj) | 63 | 11 | 5 | GPL-3.0 | 2026-10-02 | Clojure Parser for Emacs Lisp |
+| 99 | [clojure-emacs/parseclj](https://github.com/clojure-emacs/parseclj) | 63 | 11 | 5 | GPL-3.0 | 2026-10-02 | Clojure Parser for Emacs Lisp |
+| 100 | [volrath/treepy.el](https://github.com/volrath/treepy.el) | 63 | 15 | 7 | GPL-3.0 | 2026-06-21 | Generic tree traversing tools for Emacs Lisp |

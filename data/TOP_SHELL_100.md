@@ -1,106 +1,106 @@
 # Top 100 Shell repositories on GitHub
 
-Ranked by stars. GitHub reports **3,466,383** total repositories matching `language:Shell`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,468,889** total repositories matching `language:Shell`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 344,033 | 29,221 | 235 | MIT | 2026-12-10 | Skills for Real Engineers. Straight from my .agents directory. |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 335,768 | 29,975 | 230 | MIT | 2026-12-10 | An agentic skills framework & software development methodology that works. |
-| 3 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,205 | 27,027 | 86 | MIT | 2026-12-09 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hu... |
-| 4 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 173,977 | 28,493 | 306 | MIT | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to ... |
-| 5 | [d3/d3](https://github.com/d3/d3) | 114,115 | 22,647 | 27 | ISC | 2026-11-23 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
-| 6 | [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 112,256 | 6,483 | 4 | — | 2026-12-06 | Papers from the computer science community to read and discuss. |
-| 7 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | 96,315 | 10,699 | 347 | MIT | 2026-12-10 | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. |
-| 8 | [tw93/Mole](https://github.com/tw93/Mole) | 77,755 | 2,829 | 0 | GPL-3.0 | 2026-12-09 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and... |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 344,768 | 29,303 | 232 | MIT | 2026-12-11 | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 336,234 | 30,030 | 233 | MIT | 2026-12-11 | An agentic skills framework & software development methodology that works. |
+| 3 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,231 | 27,025 | 89 | MIT | 2026-12-10 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hu... |
+| 4 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 174,167 | 28,528 | 306 | MIT | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to ... |
+| 5 | [d3/d3](https://github.com/d3/d3) | 114,117 | 22,647 | 28 | ISC | 2026-11-23 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
+| 6 | [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 112,287 | 6,485 | 4 | — | 2026-12-06 | Papers from the computer science community to read and discuss. |
+| 7 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | 96,312 | 10,700 | 349 | MIT | 2026-12-11 | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. |
+| 8 | [tw93/Mole](https://github.com/tw93/Mole) | 77,841 | 2,834 | 1 | GPL-3.0 | 2026-12-11 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and... |
 | 9 | [base/node](https://github.com/base/node) | 68,225 | 3,263 | 0 | MIT | 2026-09-08 | Everything required to run your own Base node |
-| 10 | [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62,875 | 12,249 | 273 | — | 2026-10-24 | 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，... |
-| 11 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | 62,663 | 3,423 | 44 | NOASSERTION | 2026-12-03 | A black hole for Internet advertisements |
-| 12 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 57,789 | 4,042 | 10 | MIT | 2026-11-26 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
-| 13 | [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) | 55,447 | 2,446 | 154 | MIT | 2026-12-09 | A Zsh theme |
-| 14 | [dockur/windows](https://github.com/dockur/windows) | 54,539 | 5,276 | 24 | MIT | 2026-11-13 | Windows inside a Docker container. |
-| 15 | [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | 53,048 | 2,875 | 420 | GPL-3.0 | 2025-11-11 | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker... |
-| 16 | [omacom/omarchy](https://github.com/omacom/omarchy) | 48,402 | 6,588 | 8,117 | MIT | 2026-12-10 | Beautiful, Modern & Opinionated Linux |
-| 17 | [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) | 48,043 | 5,720 | 103 | GPL-3.0 | 2026-12-10 | A pure Unix shell script ACME client for SSL / TLS certificate automation |
-| 18 | [pyenv/pyenv](https://github.com/pyenv/pyenv) | 45,196 | 3,283 | 62 | MIT | 2026-12-09 | Simple Python version management |
-| 19 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42,808 | 5,637 | 100 | MIT | 2026-11-09 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system m... |
-| 20 | [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 41,707 | 3,650 | 62 | MIT | 2023-11-28 | 📖 A collection of pure bash alternatives to external processes. |
-| 21 | [open-guides/og-aws](https://github.com/open-guides/og-aws) | 36,455 | 3,860 | 178 | CC-BY-4.0 | 2024-08-16 | 📙 Amazon Web Services — a practical guide |
+| 10 | [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62,882 | 12,249 | 273 | — | 2026-10-24 | 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，... |
+| 11 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | 62,675 | 3,424 | 44 | NOASSERTION | 2026-12-03 | A black hole for Internet advertisements |
+| 12 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 58,048 | 4,053 | 11 | MIT | 2026-11-26 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| 13 | [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) | 55,452 | 2,445 | 154 | MIT | 2026-12-09 | A Zsh theme |
+| 14 | [dockur/windows](https://github.com/dockur/windows) | 54,549 | 5,281 | 24 | MIT | 2026-11-13 | Windows inside a Docker container. |
+| 15 | [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | 53,046 | 2,874 | 420 | GPL-3.0 | 2025-11-11 | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker... |
+| 16 | [omacom/omarchy](https://github.com/omacom/omarchy) | 48,455 | 6,616 | 8,181 | MIT | 2026-12-11 | Beautiful, Modern & Opinionated Linux |
+| 17 | [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) | 48,043 | 5,721 | 106 | GPL-3.0 | 2026-12-10 | A pure Unix shell script ACME client for SSL / TLS certificate automation |
+| 18 | [pyenv/pyenv](https://github.com/pyenv/pyenv) | 45,197 | 3,284 | 64 | MIT | 2026-12-10 | Simple Python version management |
+| 19 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42,906 | 5,648 | 100 | MIT | 2026-11-09 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system m... |
+| 20 | [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 41,705 | 3,650 | 62 | MIT | 2023-11-28 | 📖 A collection of pure bash alternatives to external processes. |
+| 21 | [open-guides/og-aws](https://github.com/open-guides/og-aws) | 36,453 | 3,859 | 178 | CC-BY-4.0 | 2024-08-16 | 📙 Amazon Web Services — a practical guide |
 | 22 | [inkonchain/node](https://github.com/inkonchain/node) | 36,330 | 648 | 39 | MIT | 2026-10-15 | How to run an Ink Node |
-| 23 | [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | 36,259 | 1,943 | 213 | MIT | 2025-06-24 | Fish-like autosuggestions for zsh |
-| 24 | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) | 34,447 | 1,956 | 146 | MIT | 2026-12-05 | binary releases of VS Code without MS branding/telemetry/licensing |
-| 25 | [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) | 31,528 | 8,331 | 185 | MIT | 2024-08-05 | :wrench: .files, including ~/.macos — sensible hacker defaults for macOS |
-| 26 | [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) | 31,008 | 6,814 | 12 | NOASSERTION | 2026-06-24 | This repository started out as a learning in public project for myself and has now become a structured learning map f... |
-| 27 | [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30,285 | 2,968 | 13 | MIT | 2026-12-10 | Proxmox VE Helper-Scripts (Community Edition) |
-| 28 | [233boy/v2ray](https://github.com/233boy/v2ray) | 29,968 | 16,466 | 283 | GPL-3.0 | 2026-01-15 | 最好用的 V2Ray 一键安装脚本 & 管理脚本 |
-| 29 | [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) | 29,237 | 6,512 | 3 | NOASSERTION | 2026-12-09 | Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco IPsec and IKEv2. Supports Ubuntu, Debi... |
-| 30 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,464 | 2,352 | 11 | MIT | 2026-12-09 | Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recov... |
+| 23 | [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | 36,263 | 1,943 | 214 | MIT | 2025-06-24 | Fish-like autosuggestions for zsh |
+| 24 | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) | 34,459 | 1,958 | 147 | MIT | 2026-12-05 | binary releases of VS Code without MS branding/telemetry/licensing |
+| 25 | [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) | 31,529 | 8,331 | 185 | MIT | 2024-08-05 | :wrench: .files, including ~/.macos — sensible hacker defaults for macOS |
+| 26 | [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) | 31,011 | 6,816 | 12 | NOASSERTION | 2026-06-24 | This repository started out as a learning in public project for myself and has now become a structured learning map f... |
+| 27 | [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30,289 | 2,975 | 12 | MIT | 2026-12-11 | Proxmox VE Helper-Scripts (Community Edition) |
+| 28 | [233boy/v2ray](https://github.com/233boy/v2ray) | 29,973 | 16,465 | 283 | GPL-3.0 | 2026-01-15 | 最好用的 V2Ray 一键安装脚本 & 管理脚本 |
+| 29 | [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) | 29,244 | 6,510 | 3 | NOASSERTION | 2026-12-09 | Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco IPsec and IKEv2. Supports Ubuntu, Debi... |
+| 30 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,495 | 2,355 | 13 | MIT | 2026-12-09 | Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recov... |
 | 31 | [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist) | 28,371 | 1,764 | 171 | MIT | 2026-02-27 | :see_no_evil:程序员找工作黑名单，换工作和当技术合伙人需谨慎啊 更新有赞 |
-| 32 | [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | 27,353 | 6,515 | 2 | NOASSERTION | 2026-12-09 | Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1250 terminal... |
-| 33 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,085 | 3,084 | 16 | MIT | 2026-11-02 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
-| 34 | [a2aproject/A2A](https://github.com/a2aproject/A2A) | 26,910 | 2,749 | 363 | Apache-2.0 | 2026-12-09 | Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications. |
-| 35 | [nvie/gitflow](https://github.com/nvie/gitflow) | 26,750 | 2,600 | 0 | NOASSERTION | 2025-10-14 | Git extensions to provide high-level repository operations for Vincent Driessen's branching model. |
-| 36 | [powerline/fonts](https://github.com/powerline/fonts) | 26,315 | 3,096 | 184 | — | 2024-03-22 | Patched fonts for Powerline users. |
-| 37 | [yuaotian/go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 25,901 | 3,093 | 1 | MIT | 2026-09-23 | 解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You've reac... |
-| 38 | [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25,493 | 3,578 | 24 | MIT | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
-| 39 | [eip-work/kuboard-press](https://github.com/eip-work/kuboard-press) | 25,284 | 1,598 | 10 | — | 2026-12-06 | Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 |
-| 40 | [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) | 23,879 | 2,056 | 26 | — | 2026-01-26 | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is ava... |
-| 41 | [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) | 23,605 | 1,775 | 467 | MIT | 2024-07-19 | 🖼️  A command-line system information tool written in bash 3.2+ |
-| 42 | [StreisandEffect/streisand](https://github.com/StreisandEffect/streisand) | 23,424 | 1,928 | 237 | NOASSERTION | 2021-05-04 | Streisand sets up a new server running your choice of WireGuard, OpenConnect, OpenSSH, OpenVPN, Shadowsocks, sslh, St... |
-| 43 | [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | 23,116 | 1,379 | 226 | BSD-3-Clause | 2026-12-10 | Fish shell like syntax highlighting for Zsh. |
-| 44 | [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) | 22,629 | 1,472 | 6 | MIT | 2026-12-03 | Community guide to securing and improving privacy on macOS. |
-| 45 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,622 | 3,611 | 5 | MIT | 2026-12-02 | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Q... |
-| 46 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 22,588 | 5,550 | 23 | AGPL-3.0 | 2026-12-07 | Xray、Tuic、hysteria2、sing-box 八合一一键脚本 |
-| 47 | [dockur/macos](https://github.com/dockur/macos) | 22,026 | 1,161 | 15 | MIT | 2026-11-12 | macOS inside a Docker container. |
-| 48 | [lewagon/dotfiles](https://github.com/lewagon/dotfiles) | 21,891 | 29,100 | 5 | MIT | 2026-10-23 | Default configuration for Le Wagon's students |
-| 49 | [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | 21,657 | 1,110 | 12 | CC0-1.0 | 2026-12-10 | Collections of awesome neovim plugins. |
-| 50 | [Nyr/openvpn-install](https://github.com/Nyr/openvpn-install) | 20,688 | 5,038 | 0 | MIT | 2026-09-22 | OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora |
-| 51 | [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) | 20,686 | 1,576 | 5 | — | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
-| 52 | [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 20,614 | 971 | 132 | MIT | 2026-11-25 | 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt |
-| 53 | [githubnext/monaspace](https://github.com/githubnext/monaspace) | 19,953 | 327 | 69 | OFL-1.1 | 2026-03-27 | An innovative superfamily of fonts for code |
-| 54 | [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | 19,801 | 2,137 | 81 | MIT | 2026-12-07 | Production-ready fullstack but simple mail server running inside a container. |
-| 55 | [tj/n](https://github.com/tj/n) | 19,520 | 760 | 1 | MIT | 2026-11-18 | Node version management |
-| 56 | [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 18,384 | 6,809 | 5 | MIT | 2026-12-02 | The Elastic stack (ELK) powered by Docker and Compose. |
-| 57 | [unixorn/awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) | 18,179 | 635 | 9 | BSD-3-Clause | 2026-12-07 | A collection of ZSH frameworks, plugins, themes and tutorials. |
-| 58 | [tj/git-extras](https://github.com/tj/git-extras) | 18,133 | 1,256 | 91 | MIT | 2026-12-09 | GIT utilities -- repo summary, repl, changelog population, author commit percentages and more |
-| 59 | [termux/termux-packages](https://github.com/termux/termux-packages) | 17,547 | 4,620 | 1,114 | NOASSERTION | 2026-12-10 | A package build system for Termux. |
-| 60 | [taizilongxu/interview_python](https://github.com/taizilongxu/interview_python) | 17,431 | 5,445 | 34 | — | 2025-03-05 | 关于Python的面试题 |
-| 61 | [source-foundry/Hack](https://github.com/source-foundry/Hack) | 17,413 | 656 | 153 | NOASSERTION | 2022-11-21 | A typeface designed for source code |
-| 62 | [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17,226 | 1,167 | 24 | NOASSERTION | 2026-12-07 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
-| 63 | [rupa/z](https://github.com/rupa/z) | 17,078 | 1,172 | 106 | WTFPL | 2024-06-19 | z - jump around |
-| 64 | [CISOfy/lynis](https://github.com/CISOfy/lynis) | 16,900 | 1,663 | 259 | GPL-3.0 | 2026-11-20 | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27... |
-| 65 | [quickemu-project/quickemu](https://github.com/quickemu-project/quickemu) | 16,863 | 776 | 80 | MIT | 2026-12-10 | Quickly create and run optimised Windows, macOS and Linux virtual machines |
-| 66 | [rbenv/rbenv](https://github.com/rbenv/rbenv) | 16,758 | 1,422 | 25 | MIT | 2026-12-08 | Manage your app's Ruby environment |
-| 67 | [winapps-org/winapps](https://github.com/winapps-org/winapps) | 16,235 | 536 | 92 | NOASSERTION | 2026-12-07 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the ... |
-| 68 | [angristan/openvpn-install](https://github.com/angristan/openvpn-install) | 16,212 | 3,327 | 3 | MIT | 2026-12-08 | Set up your own OpenVPN server on Debian, Ubuntu, Fedora, CentOS, Arch Linux and more |
-| 69 | [ramitsurana/awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) | 16,155 | 2,531 | 111 | NOASSERTION | 2026-11-30 | A curated list for awesome kubernetes sources :ship::tada: |
-| 70 | [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | 15,516 | 5,333 | 262 | NOASSERTION | 2025-09-22 | kaldi-asr/kaldi is the official location of the Kaldi project. |
-| 71 | [DaoCloud/public-image-mirror](https://github.com/DaoCloud/public-image-mirror) | 15,474 | 1,591 | 8 | Apache-2.0 | 2026-12-10 | 很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。 |
-| 72 | [Bash-it/bash-it](https://github.com/Bash-it/bash-it) | 15,316 | 2,302 | 2 | MIT | 2026-12-09 | A community Bash framework. |
-| 73 | [nelvko/clashctl](https://github.com/nelvko/clashctl) | 15,266 | 1,663 | 13 | MIT | 2026-12-04 | 😼 优雅地使用基于 clash/mihomo 的代理环境 |
-| 74 | [tmux-plugins/tpm](https://github.com/tmux-plugins/tpm) | 15,224 | 505 | 144 | MIT | 2026-05-17 | Tmux Plugin Manager |
+| 32 | [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | 27,355 | 6,515 | 1 | NOASSERTION | 2026-12-10 | Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1250 terminal... |
+| 33 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,143 | 3,094 | 16 | MIT | 2026-11-02 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
+| 34 | [a2aproject/A2A](https://github.com/a2aproject/A2A) | 26,924 | 2,749 | 362 | Apache-2.0 | 2026-12-11 | Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications. |
+| 35 | [nvie/gitflow](https://github.com/nvie/gitflow) | 26,749 | 2,600 | 0 | NOASSERTION | 2025-10-14 | Git extensions to provide high-level repository operations for Vincent Driessen's branching model. |
+| 36 | [powerline/fonts](https://github.com/powerline/fonts) | 26,312 | 3,097 | 184 | — | 2024-03-22 | Patched fonts for Powerline users. |
+| 37 | [yuaotian/go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 25,896 | 3,093 | 1 | MIT | 2026-09-23 | 解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You've reac... |
+| 38 | [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25,494 | 3,578 | 24 | MIT | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
+| 39 | [eip-work/kuboard-press](https://github.com/eip-work/kuboard-press) | 25,284 | 1,598 | 10 | — | 2026-12-11 | Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 |
+| 40 | [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) | 23,883 | 2,056 | 26 | — | 2026-01-26 | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is ava... |
+| 41 | [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) | 23,602 | 1,775 | 467 | MIT | 2024-07-19 | 🖼️  A command-line system information tool written in bash 3.2+ |
+| 42 | [StreisandEffect/streisand](https://github.com/StreisandEffect/streisand) | 23,426 | 1,928 | 237 | NOASSERTION | 2021-05-04 | Streisand sets up a new server running your choice of WireGuard, OpenConnect, OpenSSH, OpenVPN, Shadowsocks, sslh, St... |
+| 43 | [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | 23,118 | 1,379 | 226 | BSD-3-Clause | 2026-12-10 | Fish shell like syntax highlighting for Zsh. |
+| 44 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,643 | 3,611 | 5 | MIT | 2026-12-02 | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Q... |
+| 45 | [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) | 22,629 | 1,472 | 6 | MIT | 2026-12-03 | Community guide to securing and improving privacy on macOS. |
+| 46 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 22,613 | 5,554 | 23 | AGPL-3.0 | 2026-12-07 | Xray、Tuic、hysteria2、sing-box 八合一一键脚本 |
+| 47 | [dockur/macos](https://github.com/dockur/macos) | 22,075 | 1,168 | 16 | MIT | 2026-11-12 | macOS inside a Docker container. |
+| 48 | [lewagon/dotfiles](https://github.com/lewagon/dotfiles) | 21,892 | 29,098 | 5 | MIT | 2026-10-23 | Default configuration for Le Wagon's students |
+| 49 | [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | 21,660 | 1,110 | 15 | CC0-1.0 | 2026-12-10 | Collections of awesome neovim plugins. |
+| 50 | [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) | 20,693 | 1,577 | 5 | — | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
+| 51 | [Nyr/openvpn-install](https://github.com/Nyr/openvpn-install) | 20,685 | 5,038 | 0 | MIT | 2026-09-22 | OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora |
+| 52 | [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 20,613 | 971 | 132 | MIT | 2026-11-25 | 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt |
+| 53 | [githubnext/monaspace](https://github.com/githubnext/monaspace) | 19,963 | 328 | 69 | OFL-1.1 | 2026-03-27 | An innovative superfamily of fonts for code |
+| 54 | [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | 19,804 | 2,138 | 80 | MIT | 2026-12-07 | Production-ready fullstack but simple mail server running inside a container. |
+| 55 | [tj/n](https://github.com/tj/n) | 19,522 | 760 | 1 | MIT | 2026-11-18 | Node version management |
+| 56 | [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 18,383 | 6,807 | 5 | MIT | 2026-12-02 | The Elastic stack (ELK) powered by Docker and Compose. |
+| 57 | [unixorn/awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) | 18,181 | 636 | 10 | BSD-3-Clause | 2026-12-07 | A collection of ZSH frameworks, plugins, themes and tutorials. |
+| 58 | [tj/git-extras](https://github.com/tj/git-extras) | 18,134 | 1,257 | 92 | MIT | 2026-12-09 | GIT utilities -- repo summary, repl, changelog population, author commit percentages and more |
+| 59 | [termux/termux-packages](https://github.com/termux/termux-packages) | 17,551 | 4,624 | 1,116 | NOASSERTION | 2026-12-11 | A package build system for Termux. |
+| 60 | [taizilongxu/interview_python](https://github.com/taizilongxu/interview_python) | 17,429 | 5,444 | 34 | — | 2025-03-05 | 关于Python的面试题 |
+| 61 | [source-foundry/Hack](https://github.com/source-foundry/Hack) | 17,413 | 655 | 153 | NOASSERTION | 2022-11-21 | A typeface designed for source code |
+| 62 | [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17,230 | 1,167 | 24 | NOASSERTION | 2026-12-07 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
+| 63 | [rupa/z](https://github.com/rupa/z) | 17,079 | 1,173 | 106 | WTFPL | 2024-06-19 | z - jump around |
+| 64 | [CISOfy/lynis](https://github.com/CISOfy/lynis) | 16,904 | 1,664 | 260 | GPL-3.0 | 2026-11-20 | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27... |
+| 65 | [quickemu-project/quickemu](https://github.com/quickemu-project/quickemu) | 16,865 | 775 | 80 | MIT | 2026-12-11 | Quickly create and run optimised Windows, macOS and Linux virtual machines |
+| 66 | [rbenv/rbenv](https://github.com/rbenv/rbenv) | 16,757 | 1,422 | 25 | MIT | 2026-12-08 | Manage your app's Ruby environment |
+| 67 | [winapps-org/winapps](https://github.com/winapps-org/winapps) | 16,237 | 536 | 92 | NOASSERTION | 2026-12-07 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the ... |
+| 68 | [angristan/openvpn-install](https://github.com/angristan/openvpn-install) | 16,213 | 3,327 | 3 | MIT | 2026-12-08 | Set up your own OpenVPN server on Debian, Ubuntu, Fedora, CentOS, Arch Linux and more |
+| 69 | [ramitsurana/awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) | 16,155 | 2,534 | 113 | NOASSERTION | 2026-11-30 | A curated list for awesome kubernetes sources :ship::tada: |
+| 70 | [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | 15,517 | 5,333 | 262 | NOASSERTION | 2025-09-22 | kaldi-asr/kaldi is the official location of the Kaldi project. |
+| 71 | [DaoCloud/public-image-mirror](https://github.com/DaoCloud/public-image-mirror) | 15,478 | 1,592 | 7 | Apache-2.0 | 2026-12-11 | 很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。 |
+| 72 | [Bash-it/bash-it](https://github.com/Bash-it/bash-it) | 15,317 | 2,302 | 2 | MIT | 2026-12-09 | A community Bash framework. |
+| 73 | [nelvko/clashctl](https://github.com/nelvko/clashctl) | 15,274 | 1,663 | 13 | MIT | 2026-12-04 | 😼 优雅地使用基于 clash/mihomo 的代理环境 |
+| 74 | [tmux-plugins/tpm](https://github.com/tmux-plugins/tpm) | 15,229 | 505 | 144 | MIT | 2026-05-17 | Tmux Plugin Manager |
 | 75 | [tteck/Proxmox](https://github.com/tteck/Proxmox) | 15,128 | 2,460 | 0 | MIT | 2024-11-02 | Proxmox VE Helper-Scripts |
-| 76 | [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) | 14,619 | 1,930 | 128 | Apache-2.0 | 2026-12-10 | Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modload... |
+| 76 | [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) | 14,625 | 1,929 | 126 | Apache-2.0 | 2026-12-11 | Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modload... |
 | 77 | [sorin-ionescu/prezto](https://github.com/sorin-ionescu/prezto) | 14,590 | 4,398 | 199 | MIT | 2026-11-19 | The configuration framework for Zsh |
 | 78 | [sindresorhus/pure](https://github.com/sindresorhus/pure) | 14,491 | 1,005 | 0 | MIT | 2026-12-09 | Pretty, minimal and fast ZSH prompt |
-| 79 | [bin456789/reinstall](https://github.com/bin456789/reinstall) | 14,429 | 2,288 | 46 | GPL-3.0 | 2026-12-09 | 一键DD/重装脚本 (One-click reinstall OS on VPS) |
+| 79 | [bin456789/reinstall](https://github.com/bin456789/reinstall) | 14,442 | 2,291 | 47 | GPL-3.0 | 2026-12-10 | 一键DD/重装脚本 (One-click reinstall OS on VPS) |
 | 80 | [trimstray/nginx-admins-handbook](https://github.com/trimstray/nginx-admins-handbook) | 14,351 | 1,141 | 6 | MIT | 2024-11-19 | How to improve NGINX performance, security, and other important things. |
-| 81 | [pystardust/ani-cli](https://github.com/pystardust/ani-cli) | 14,219 | 906 | 8 | GPL-3.0 | 2026-12-08 | A cli tool to browse and play anime |
-| 82 | [foxlet/macOS-Simple-KVM](https://github.com/foxlet/macOS-Simple-KVM) | 13,936 | 1,134 | 360 | — | 2024-04-04 | Tools to set up a quick macOS VM in QEMU, accelerated by KVM. |
-| 83 | [nodesource/distributions](https://github.com/nodesource/distributions) | 13,863 | 3,088 | 29 | MIT | 2026-10-30 | NodeSource Node.js Binary Distributions |
-| 84 | [hq450/fancyss](https://github.com/hq450/fancyss) | 13,861 | 3,235 | 254 | GPL-3.0 | 2026-12-10 | fancyss is a project providing tools to across the GFW on asuswrt/merlin based router. |
-| 85 | [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 13,740 | 1,892 | 54 | GPL-3.0 | 2026-12-09 | Run sing-box/mihomo as client in shell |
+| 81 | [pystardust/ani-cli](https://github.com/pystardust/ani-cli) | 14,223 | 906 | 9 | GPL-3.0 | 2026-12-11 | A cli tool to browse and play anime |
+| 82 | [foxlet/macOS-Simple-KVM](https://github.com/foxlet/macOS-Simple-KVM) | 13,935 | 1,134 | 360 | — | 2024-04-04 | Tools to set up a quick macOS VM in QEMU, accelerated by KVM. |
+| 83 | [hq450/fancyss](https://github.com/hq450/fancyss) | 13,868 | 3,235 | 255 | GPL-3.0 | 2026-12-11 | fancyss is a project providing tools to across the GFW on asuswrt/merlin based router. |
+| 84 | [nodesource/distributions](https://github.com/nodesource/distributions) | 13,864 | 3,087 | 30 | MIT | 2026-10-30 | NodeSource Node.js Binary Distributions |
+| 85 | [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 13,744 | 1,891 | 54 | GPL-3.0 | 2026-12-10 | Run sing-box/mihomo as client in shell |
 | 86 | [myspaghetti/macos-virtualbox](https://github.com/myspaghetti/macos-virtualbox) | 13,482 | 1,110 | 1 | GPL-2.0 | 2023-08-06 | Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtualbox on x86 CPUs for Windows, Linux,... |
-| 87 | [awslabs/git-secrets](https://github.com/awslabs/git-secrets) | 13,457 | 1,253 | 132 | Apache-2.0 | 2025-09-17 | Prevents you from committing secrets and credentials into git repositories |
-| 88 | [Powerlevel9k/powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) | 13,392 | 905 | 166 | MIT | 2020-04-23 | Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k had a substantial... |
-| 89 | [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | 13,253 | 385 | 211 | OFL-1.1 | 2025-01-31 | JetBrains Mono – the free and open-source typeface for developers |
-| 90 | [tmux-plugins/tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) | 13,173 | 589 | 312 | MIT | 2024-08-13 | Persists tmux environment across system restarts. |
-| 91 | [k4m4/terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) | 13,163 | 661 | 161 | CC0-1.0 | 2024-07-26 | 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers. |
+| 87 | [awslabs/git-secrets](https://github.com/awslabs/git-secrets) | 13,456 | 1,253 | 132 | Apache-2.0 | 2025-09-17 | Prevents you from committing secrets and credentials into git repositories |
+| 88 | [Powerlevel9k/powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) | 13,391 | 905 | 166 | MIT | 2020-04-23 | Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k had a substantial... |
+| 89 | [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | 13,256 | 385 | 211 | OFL-1.1 | 2025-01-31 | JetBrains Mono – the free and open-source typeface for developers |
+| 90 | [tmux-plugins/tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) | 13,175 | 589 | 312 | MIT | 2024-08-13 | Persists tmux environment across system restarts. |
+| 91 | [k4m4/terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) | 13,164 | 662 | 161 | CC0-1.0 | 2024-07-26 | 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers. |
 | 92 | [haoel/haoel.github.io](https://github.com/haoel/haoel.github.io) | 13,086 | 2,024 | 179 | — | 2023-05-11 |  |
-| 93 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | 13,012 | 3,041 | 952 | Apache-2.0 | 2026-12-09 | OSS-Fuzz - continuous fuzzing for open source software. |
+| 93 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | 13,013 | 3,041 | 954 | Apache-2.0 | 2026-12-10 | OSS-Fuzz - continuous fuzzing for open source software. |
 | 94 | [p8952/bocker](https://github.com/p8952/bocker) | 12,722 | 747 | 15 | GPL-3.0 | 2017-12-09 | Docker implemented in around 100 lines of bash |
 | 95 | [alex000kim/nsfw_data_scraper](https://github.com/alex000kim/nsfw_data_scraper) | 12,662 | 2,827 | 15 | MIT | 2024-01-21 | Collection of scripts to aggregate image data for the purposes of training an NSFW Image Classifier |
-| 96 | [skywind3000/awesome-cheatsheets](https://github.com/skywind3000/awesome-cheatsheets) | 12,630 | 2,081 | 24 | MIT | 2026-09-02 | 超级速查表 - 编程语言、框架和开发工具的速查表，单个文件包含一切你需要知道的东西 :zap: |
-| 97 | [FFmpeg-Builds/FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds) | 12,134 | 1,599 | 34 | MIT | 2026-12-09 |  |
+| 96 | [skywind3000/awesome-cheatsheets](https://github.com/skywind3000/awesome-cheatsheets) | 12,630 | 2,080 | 24 | MIT | 2026-09-02 | 超级速查表 - 编程语言、框架和开发工具的速查表，单个文件包含一切你需要知道的东西 :zap: |
+| 97 | [FFmpeg-Builds/FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds) | 12,136 | 1,601 | 33 | MIT | 2026-12-10 |  |
 | 98 | [ansible/ansible-examples](https://github.com/ansible/ansible-examples) | 12,061 | 8,011 | 88 | — | 2024-05-16 | A few starter examples of ansible playbooks, to show features and how they work together.  See http://galaxy.ansible.... |
-| 99 | [k4m4/movies-for-hackers](https://github.com/k4m4/movies-for-hackers) | 12,036 | 928 | 122 | CC0-1.0 | 2024-08-01 | 🎬 A curated list of movies every hacker & cyberpunk must watch. |
-| 100 | [fuzhengwei/CodeGuide](https://github.com/fuzhengwei/CodeGuide) | 11,934 | 4,226 | 47 | Apache-2.0 | 2026-12-05 | :books: 本代码库是作者小傅哥多年从事一线互联网 Java 开发的学习历程技术汇总，旨在为大家提供一个清晰详细的学习教程，侧重点更倾向编写Java核心内容。如果本仓库能为您提供帮助，请给予支持(关注、点赞、分享)！ |
+| 99 | [k4m4/movies-for-hackers](https://github.com/k4m4/movies-for-hackers) | 12,038 | 928 | 122 | CC0-1.0 | 2024-08-01 | 🎬 A curated list of movies every hacker & cyberpunk must watch. |
+| 100 | [fuzhengwei/CodeGuide](https://github.com/fuzhengwei/CodeGuide) | 11,933 | 4,228 | 47 | Apache-2.0 | 2026-12-05 | :books: 本代码库是作者小傅哥多年从事一线互联网 Java 开发的学习历程技术汇总，旨在为大家提供一个清晰详细的学习教程，侧重点更倾向编写Java核心内容。如果本仓库能为您提供帮助，请给予支持(关注、点赞、分享)！ |

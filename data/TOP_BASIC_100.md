@@ -15,10 +15,10 @@ Ranked by stars. GitHub reports **2,481** total repositories matching `language:
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
 | 11 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
-| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 57 | 9 | 0 | — | 2026-11-12 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 57 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
-| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-10 | Games and other software for the TRS-80 MC-10 |
+| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-11 | Games and other software for the TRS-80 MC-10 |
 | 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 14 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **2,481** total repositories matching `language:
 | 45 | [fortran-gaming/lunar-lander-1969](https://github.com/fortran-gaming/lunar-lander-1969) | 18 | 2 | 0 | MIT | 2024-05-08 | Dr. Jim Storer's 1969 Lunar Lander program in ANSI BASIC and modern Fortran 2008 |
 | 46 | [syxanash/retrocomputing](https://github.com/syxanash/retrocomputing) | 18 | 1 | 0 | — | 2025-05-08 | experiments and tests made for old computers |
 | 47 | [ryanwellsr/wellsrPRO](https://github.com/ryanwellsr/wellsrPRO) | 17 | 4 | 2 | — | 2021-04-27 | An Excel add-in that lets you natively import macros from wellsr.com into your project. |
-| 48 | [QuantaBricks/Direwolf](https://github.com/QuantaBricks/Direwolf) | 17 | 1 | 0 | AGPL-3.0 | 2026-12-03 |  |
+| 48 | [QuantaBricks/Direwolf](https://github.com/QuantaBricks/Direwolf) | 17 | 1 | 0 | AGPL-3.0 | 2026-12-10 |  |
 | 49 | [Vulacode/TAPCOD](https://github.com/Vulacode/TAPCOD) | 17 | 2 | 0 | — | 2024-06-22 |  |
 | 50 | [msx-sample-code-space/for_msx0](https://github.com/msx-sample-code-space/for_msx0) | 17 | 0 | 0 | — | 2024-09-29 | MSX0のサンプルコード集 |
 | 51 | [Fabrizio-Caruso/CBM-BASIC-10-liners](https://github.com/Fabrizio-Caruso/CBM-BASIC-10-liners) | 17 | 1 | 0 | NOASSERTION | 2021-08-27 | Personal Collection of 10-liners |

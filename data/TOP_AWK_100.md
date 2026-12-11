@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,542 | 389 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,779 | 173 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,779 | 174 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,983 | 291 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 47 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 450 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-09 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-11 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 1 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 51 | 4 | — | 2026-12-04 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 51 | 4 | — | 2026-12-11 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 172 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 45 | [alecmuffett/ready-made-twitter-searches](https://github.com/alecmuffett/ready-made-twitter-searches) | 52 | 3 | 0 | GPL-3.0 | 2025-08-19 | prefabricated twitter searches for civil society purposes |
 | 46 | [kevin-albert/awkserver](https://github.com/kevin-albert/awkserver) | 48 | 2 | 0 | — | 2015-02-28 | A minimal HTTP server that runs in GAWK |
 | 47 | [ketancmaheshwari/SMC18](https://github.com/ketancmaheshwari/SMC18) | 46 | 3 | 0 | — | 2021-09-30 | Running Awk in Parallel to process 256M records. |
-| 48 | [greencardamom/Wikiget](https://github.com/greencardamom/Wikiget) | 42 | 5 | 1 | MIT | 2026-12-06 | Awk based command-line tool to access some Wikimedia API functions |
+| 48 | [greencardamom/Wikiget](https://github.com/greencardamom/Wikiget) | 42 | 5 | 1 | MIT | 2026-12-11 | Awk based command-line tool to access some Wikimedia API functions |
 | 49 | [PacktPublishing/Learning-AWK-Programming](https://github.com/PacktPublishing/Learning-AWK-Programming) | 42 | 26 | 1 | MIT | 2023-01-30 | Learning AWK Programming, published by Packt |
 | 50 | [d3sre/Understanding_the_NDIS_6_stack](https://github.com/d3sre/Understanding_the_NDIS_6_stack) | 41 | 11 | 0 | — | 2016-06-26 | Public documents about bachelor thesis "Reverse Engineering Analysis of the NDIS 6.* stack" |
 | 51 | [cljoly/readme-in-static-site](https://github.com/cljoly/readme-in-static-site) | 41 | 5 | 3 | Apache-2.0 | 2025-03-09 | 💎 Transform and insert your GitHub readme in your static site. |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-11-18 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
-| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-10 | My Personal AdRule |
+| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-11 | My Personal AdRule |
 | 71 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
 | 72 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 73 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |

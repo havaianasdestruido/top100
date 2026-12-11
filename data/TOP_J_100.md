@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **590** total repositories matching `language:J`
 | 23 | [interregna/JArrow](https://github.com/interregna/JArrow) | 11 | 2 | 3 | MIT | 2026-05-17 | J add-on for Apache Arrow, Parquet, CSV, & JSON |
 | 24 | [Pascal-J/Jfire](https://github.com/Pascal-J/Jfire) | 10 | 5 | 0 | GPL-3.0 | 2017-09-18 | Arrayfire bindings for J language |
 | 25 | [DevonMcC/JUtilities](https://github.com/DevonMcC/JUtilities) | 10 | 1 | 0 | — | 2022-06-07 | Generally useful J verbs |
-| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 7 | MIT | 2026-12-09 | Exercism exercises in J. |
+| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 9 | MIT | 2026-12-10 | Exercism exercises in J. |
 | 27 | [vmchale/perceptual-hash](https://github.com/vmchale/perceptual-hash) | 10 | 1 | 1 | BSD-3-Clause | 2020-10-05 | Perceptual Hash in J |
 | 28 | [PlanetAPL/j-language](https://github.com/PlanetAPL/j-language) | 9 | 3 | 0 | GPL-3.0 | 2017-01-28 | The J programming language from J Software |
 | 29 | [jonghough/PermuJ](https://github.com/jonghough/PermuJ) | 9 | 0 | 0 | BSD-2-Clause | 2016-03-09 | J scripts for calculating permutation groups |

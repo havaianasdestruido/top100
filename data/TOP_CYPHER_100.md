@@ -1,16 +1,16 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,612** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,617** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 160 | 70 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 33 | Apache-2.0 | 2026-12-08 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 162 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 34 | Apache-2.0 | 2026-12-10 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-11-23 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
-| 6 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
-| 7 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 61 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
+| 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 62 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
+| 7 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
 | 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
 | 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 30 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
 | 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 40 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **2,612** total repositories matching `language:
 | 27 | [armijnhemel/compliance-scripts](https://github.com/armijnhemel/compliance-scripts) | 21 | 12 | 2 | GPL-3.0 | 2025-06-16 | A collection of scripts for license compliance scanning, mostly experimental |
 | 28 | [a-s-g93/rag-graph-data-models](https://github.com/a-s-g93/rag-graph-data-models) | 17 | 2 | 0 | — | 2024-03-28 | Graph data models for RAG applications |
 | 29 | [NeowayLabs/jobs](https://github.com/NeowayLabs/jobs) | 16 | 17 | 1 | — | 2025-03-20 | A list of jobs available at Neoway |
-| 30 | [Flyer-Boy/NewApproach](https://github.com/Flyer-Boy/NewApproach) | 16 | 4 | 0 | — | 2026-12-03 | A new approach to application development using Graphs |
+| 30 | [Flyer-Boy/NewApproach](https://github.com/Flyer-Boy/NewApproach) | 16 | 4 | 0 | — | 2026-12-10 | A new approach to application development using Graphs |
 | 31 | [memgraph/best-practices](https://github.com/memgraph/best-practices) | 15 | 0 | 12 | MIT | 2026-07-08 | The shortest path to a successful project with Memgraph. |
 | 32 | [ikwattro/neo4j-sso-keycloak](https://github.com/ikwattro/neo4j-sso-keycloak) | 15 | 6 | 4 | — | 2025-12-16 | Neo4j SSO with Keycloak setup on Docker |
 | 33 | [sfrechette/adventureworks-neo4j](https://github.com/sfrechette/adventureworks-neo4j) | 15 | 41 | 1 | — | 2025-06-17 | Importing AdventureWorks (SQL Server Sample Database) to Neo4j |
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **2,612** total repositories matching `language:
 | 35 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
 | 36 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 12 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
 | 37 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
-| 38 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 12 | 2 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 38 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 12 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
 | 39 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
 | 40 | [halftermeyer/semantic-lpg-neo4j](https://github.com/halftermeyer/semantic-lpg-neo4j) | 11 | 0 | 0 | — | 2025-11-06 | labeled property graph native ontologies and reasoning |
 | 41 | [kuczera/Graphentechnologien](https://github.com/kuczera/Graphentechnologien) | 10 | 1 | 0 | — | 2026-02-12 | Digitale Geisteswissenschaften rund um Graphentechnologien |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **2,612** total repositories matching `language:
 | 63 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 64 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 65 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
-| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 7 | — | 2026-12-10 |  |
+| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 12 | — | 2026-12-11 |  |
 | 67 | [kvegter/gsummit2025](https://github.com/kvegter/gsummit2025) | 5 | 1 | 0 | — | 2025-03-14 |  |
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
 | 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |

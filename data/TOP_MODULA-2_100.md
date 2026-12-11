@@ -1,6 +1,6 @@
 # Top 100 Modula-2 repositories on GitHub
 
-Ranked by stars. GitHub reports **476** total repositories matching `language:Modula-2`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **477** total repositories matching `language:Modula-2`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
