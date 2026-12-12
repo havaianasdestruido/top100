@@ -1,21 +1,21 @@
 # Top 100 Forth repositories on GitHub
 
-Ranked by stars. GitHub reports **2,528** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,527** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [alecjacobson/common-3d-test-models](https://github.com/alecjacobson/common-3d-test-models) | 1,661 | 156 | 4 | — | 2023-04-11 | Repository containing common 3D test models in original format with original source if known and obj mesh |
-| 2 | [fuzzballcat/milliForth](https://github.com/fuzzballcat/milliForth) | 650 | 30 | 8 | MIT | 2024-08-18 | A FORTH in 340 bytes — the smallest real programming language ever as of yet. |
+| 1 | [alecjacobson/common-3d-test-models](https://github.com/alecjacobson/common-3d-test-models) | 1,660 | 156 | 4 | — | 2023-04-11 | Repository containing common 3D test models in original format with original source if known and obj mesh |
+| 2 | [fuzzballcat/milliForth](https://github.com/fuzzballcat/milliForth) | 651 | 30 | 8 | MIT | 2024-08-18 | A FORTH in 340 bytes — the smallest real programming language ever as of yet. |
 | 3 | [JohnEarnest/Mako](https://github.com/JohnEarnest/Mako) | 597 | 41 | 2 | NOASSERTION | 2020-12-29 | A simple virtual game console |
-| 4 | [larsbrinkhoff/lbForth](https://github.com/larsbrinkhoff/lbForth) | 486 | 111 | 41 | GPL-3.0 | 2023-02-13 | Self-hosting metacompiled Forth, bootstrapping from a few lines of C; targets Linux, Windows, ARM, RISC-V, 68000, PDP... |
+| 4 | [larsbrinkhoff/lbForth](https://github.com/larsbrinkhoff/lbForth) | 486 | 112 | 41 | GPL-3.0 | 2023-02-13 | Self-hosting metacompiled Forth, bootstrapping from a few lines of C; targets Linux, Windows, ARM, RISC-V, 68000, PDP... |
 | 5 | [kragen/stoneknifeforth](https://github.com/kragen/stoneknifeforth) | 446 | 24 | 4 | CC0-1.0 | 2020-05-08 | a tiny self-hosted Forth implementation |
 | 6 | [zeroflag/punyforth](https://github.com/zeroflag/punyforth) | 423 | 42 | 18 | NOASSERTION | 2026-09-28 | Forth inspired programming language for the ESP8266 |
 | 7 | [urlysses/1991](https://github.com/urlysses/1991) | 404 | 16 | 4 | Unlicense | 2024-01-26 | A server-side web framework written in Forth. |
 | 8 | [nineties/planckforth](https://github.com/nineties/planckforth) | 380 | 14 | 0 | MIT | 2022-08-18 | Bootstrapping a Forth interpreter from hand-written tiny ELF binary. Just for fun. |
-| 9 | [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) | 366 | 48 | 39 | MIT | 2026-12-11 | A not-so-small Forth for Cortex-M |
+| 9 | [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) | 367 | 48 | 39 | MIT | 2026-12-12 | A not-so-small Forth for Cortex-M |
 | 10 | [jamesbowman/swapforth](https://github.com/jamesbowman/swapforth) | 307 | 62 | 35 | BSD-3-Clause | 2023-12-26 | Swapforth is a cross-platform ANS Forth |
 | 11 | [jkotlinski/durexforth](https://github.com/jkotlinski/durexforth) | 277 | 36 | 27 | NOASSERTION | 2026-06-25 | Modern C64 Forth |
-| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 238 | 11 | 0 | MIT | 2026-12-11 | r3 programing language - ColorForth inspired |
+| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 238 | 11 | 0 | MIT | 2026-12-12 | r3 programing language - ColorForth inspired |
 | 13 | [asrp/flpc](https://github.com/asrp/flpc) | 225 | 6 | 2 | — | 2022-02-20 | Forth Lisp Python Continuum: A small highly dynamic self-bootstrapping language |
 | 14 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | 206 | 16 | 32 | GPL-3.0 | 2026-01-20 | Compiler for the M language, used to compute the income tax of French taxpayers |
 | 15 | [forthy42/gforth](https://github.com/forthy42/gforth) | 191 | 38 | 24 | GPL-3.0 | 2026-11-20 | Gforth mirror on GitHub (original is on Savannah) |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **2,528** total repositories matching `language:
 | 18 | [chipwits/chipwits-forth](https://github.com/chipwits/chipwits-forth) | 175 | 11 | 9 | NOASSERTION | 2026-10-26 | Macintosh and Commodore 64 raw disk images from the archives of the original author of ChipWits, Doug Sharp. |
 | 19 | [meithecatte/miniforth](https://github.com/meithecatte/miniforth) | 163 | 9 | 4 | MIT | 2025-03-19 | A bootsector FORTH |
 | 20 | [nimblemachines/muforth](https://github.com/nimblemachines/muforth) | 162 | 33 | 18 | NOASSERTION | 2026-10-03 | A simple, indirect-threaded Forth, written in C; for target compiling; runs on Linux, BSD, OSX, and Cygwin |
-| 21 | [schani/forthlisp](https://github.com/schani/forthlisp) | 161 | 13 | 5 | — | 2021-04-21 | A Small Lisp in Forth |
+| 21 | [schani/forthlisp](https://github.com/schani/forthlisp) | 161 | 13 | 5 | MIT | 2026-12-11 | A Small Lisp in Forth |
 | 22 | [ams-hackers/gbforth](https://github.com/ams-hackers/gbforth) | 152 | 24 | 75 | MIT | 2025-10-09 | 👾 A Forth-based Game Boy development kit |
 | 23 | [phreda4/r4](https://github.com/phreda4/r4) | 142 | 9 | 0 | MIT | 2025-07-17 | :r4 concatenative programming language with ideas from ColorForth. |
 | 24 | [davazp/eulex](https://github.com/davazp/eulex) | 134 | 14 | 3 | GPL-3.0 | 2024-05-24 | A straightforward standalone Forth implementation for x86. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **2,528** total repositories matching `language:
 | 34 | [chmykh/apl-life](https://github.com/chmykh/apl-life) | 99 | 6 | 0 | GPL-2.0 | 2020-07-04 | Conway's Game of Life in APL in FORTH: how to implement a weird programming language using another weird programming ... |
 | 35 | [TheByteAttic/CERBERUS2100](https://github.com/TheByteAttic/CERBERUS2100) | 97 | 13 | 1 | MIT | 2024-03-25 | The amazing multi-processor 8-bit microcomputer, featuring Z80, 6502 and AVR processors. Built with CPLDs, CERBERUS 2... |
 | 36 | [wejgaard/TclForth](https://github.com/wejgaard/TclForth) | 97 | 10 | 4 | NOASSERTION | 2021-07-11 | Multi-platform desktop Forth based on Tcl/Tk |
-| 37 | [nnCron/nnCron](https://github.com/nnCron/nnCron) | 94 | 14 | 4 | NOASSERTION | 2024-10-31 | Advanced and very powerful scheduler, scripting tool and automation manager |
+| 37 | [nnCron/nnCron](https://github.com/nnCron/nnCron) | 94 | 13 | 4 | NOASSERTION | 2024-10-31 | Advanced and very powerful scheduler, scripting tool and automation manager |
 | 38 | [M2IHP13-admin/JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm) | 89 | 53 | 0 | LGPL-3.0 | 2015-12-03 |  |
 | 39 | [uho/preForth](https://github.com/uho/preForth) | 88 | 11 | 17 | GPL-3.0 | 2022-05-01 | a minimalistic Forth kernel that can bootstrap |
 | 40 | [Forth-Standard/forth-standard-test-suite](https://github.com/Forth-Standard/forth-standard-test-suite) | 85 | 25 | 23 | — | 2026-09-05 | Test programs for Forth 2012 and ANS Forth |
@@ -95,11 +95,11 @@ Ranked by stars. GitHub reports **2,528** total repositories matching `language:
 | 89 | [bfox9900/CAMEL99-ITC](https://github.com/bfox9900/CAMEL99-ITC) | 31 | 3 | 2 | NOASSERTION | 2026-12-01 | Indirect threaded code version of CAMEL99 Forth for TI-99 computer |
 | 90 | [zuloloxi/mecrisp-ice](https://github.com/zuloloxi/mecrisp-ice) | 31 | 4 | 4 | BSD-3-Clause | 2016-09-03 | http://mecrisp.sourceforge.net/ Mecrisp-Ice is an enhanced version of Swapforth and the J1a stack processor by James ... |
 | 91 | [meithecatte/2klinux](https://github.com/meithecatte/2klinux) | 31 | 3 | 1 | — | 2021-06-07 | Experiments in bootstrapping from bare-metal |
-| 92 | [yarus23/SPF.JS](https://github.com/yarus23/SPF.JS) | 30 | 10 | 3 | — | 2024-07-30 | The advanced FORTH environment in web, written in javascript. Works in browser and in Node.JS. 100% ANS 94 compatible... |
-| 93 | [hcchengithub/eforth-x86-64bits](https://github.com/hcchengithub/eforth-x86-64bits) | 30 | 9 | 0 | — | 2022-08-19 | Forth programming language eforth for x86 PC 64 bits long mode STC |
-| 94 | [cognaclee/Point2Quad](https://github.com/cognaclee/Point2Quad) | 30 | 3 | 2 | — | 2025-05-14 |  |
-| 95 | [dicpeynado/prolog-in-forth](https://github.com/dicpeynado/prolog-in-forth) | 30 | 2 | 0 | — | 2021-08-20 | L. L. Odette's Prolog Virtual Machine (PVM) implemented in Forth. Upgraded to 32 Bit ANSI Forth. Tested on ForthWin. |
-| 96 | [ngrilli/Oxford_Crystal_Plasticity](https://github.com/ngrilli/Oxford_Crystal_Plasticity) | 30 | 11 | 1 | MIT | 2023-07-26 | Legacy crystal plasticity UMAT for Abaqus |
+| 92 | [ngrilli/Oxford_Crystal_Plasticity](https://github.com/ngrilli/Oxford_Crystal_Plasticity) | 31 | 11 | 1 | MIT | 2023-07-26 | Legacy crystal plasticity UMAT for Abaqus |
+| 93 | [yarus23/SPF.JS](https://github.com/yarus23/SPF.JS) | 30 | 10 | 3 | — | 2024-07-30 | The advanced FORTH environment in web, written in javascript. Works in browser and in Node.JS. 100% ANS 94 compatible... |
+| 94 | [hcchengithub/eforth-x86-64bits](https://github.com/hcchengithub/eforth-x86-64bits) | 30 | 9 | 0 | — | 2022-08-19 | Forth programming language eforth for x86 PC 64 bits long mode STC |
+| 95 | [cognaclee/Point2Quad](https://github.com/cognaclee/Point2Quad) | 30 | 3 | 2 | — | 2025-05-14 |  |
+| 96 | [dicpeynado/prolog-in-forth](https://github.com/dicpeynado/prolog-in-forth) | 30 | 2 | 0 | — | 2021-08-20 | L. L. Odette's Prolog Virtual Machine (PVM) implemented in Forth. Upgraded to 32 Bit ANSI Forth. Tested on ForthWin. |
 | 97 | [andrewtholt/minforth](https://github.com/andrewtholt/minforth) | 29 | 5 | 1 | GPL-2.0 | 2015-03-09 | A Minimal Forth |
 | 98 | [mynenik/kForth-64](https://github.com/mynenik/kForth-64) | 29 | 5 | 2 | AGPL-3.0 | 2026-12-06 | 64-bit Forth System for x86_64-GNU/Linux |
 | 99 | [ArnautDaniel/gforth-raylib](https://github.com/ArnautDaniel/gforth-raylib) | 29 | 5 | 2 | — | 2023-03-23 | Raylib 3.5 bindings for Gforth.  The name is backwards for obvious reasons. |

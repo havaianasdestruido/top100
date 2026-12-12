@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-11 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-12 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -82,15 +82,15 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 76 | [emorydunn/CaptureOneScripts](https://github.com/emorydunn/CaptureOneScripts) | 77 | 8 | 5 | MIT | 2025-04-02 | A collection of AppleScripts for use with Capture One |
 | 77 | [chris1111/Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) | 75 | 9 | 0 | MIT | 2021-02-17 | This tool is design for create OpenCore Themes Visit BLOG : https://com-chris1111.github.io |
 | 78 | [ChristoferK/AppleScriptive](https://github.com/ChristoferK/AppleScriptive) | 75 | 5 | 1 | MIT | 2019-11-17 | Functional AppleScripts operating out of Keyboard Maestro, Alfred and Automator to optimise productivity. |
-| 79 | [erfnzdeh/too-lazy-to-refresh](https://github.com/erfnzdeh/too-lazy-to-refresh) | 73 | 0 | 0 | — | 2026-08-08 | A tiny AppleScript that refreshes my Sharif University course-registration page and blasts an alarm the moment it opens. |
-| 80 | [markokaestner/of-task-actions](https://github.com/markokaestner/of-task-actions) | 73 | 9 | 8 | NOASSERTION | 2013-12-27 | Alfred 2 OmniFocus Task Actions Workflow |
-| 81 | [rayman813/coda2-mode-jquery](https://github.com/rayman813/coda2-mode-jquery) | 72 | 10 | 0 | — | 2014-06-05 | jQuery Syntax Mode/Highlight/Autocomplete for Coda 2 |
-| 82 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 72 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |
+| 79 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 73 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |
+| 80 | [erfnzdeh/too-lazy-to-refresh](https://github.com/erfnzdeh/too-lazy-to-refresh) | 73 | 0 | 0 | — | 2026-08-08 | A tiny AppleScript that refreshes my Sharif University course-registration page and blasts an alarm the moment it opens. |
+| 81 | [markokaestner/of-task-actions](https://github.com/markokaestner/of-task-actions) | 73 | 9 | 8 | NOASSERTION | 2013-12-27 | Alfred 2 OmniFocus Task Actions Workflow |
+| 82 | [rayman813/coda2-mode-jquery](https://github.com/rayman813/coda2-mode-jquery) | 72 | 10 | 0 | — | 2014-06-05 | jQuery Syntax Mode/Highlight/Autocomplete for Coda 2 |
 | 83 | [xeoron/foobar2000-mac](https://github.com/xeoron/foobar2000-mac) | 71 | 6 | 1 | NOASSERTION | 2019-06-29 | Run Foobar2000 on your Mac with this guide and launcher program |
 | 84 | [geekcomputers/Applescript](https://github.com/geekcomputers/Applescript) | 70 | 26 | 0 | — | 2013-10-05 | All my Applescript code I have used/developed |
 | 85 | [mgax/applescript-json](https://github.com/mgax/applescript-json) | 70 | 11 | 1 | MIT | 2017-09-08 | AppleScript JSON encoder |
-| 86 | [mobvoi/CBbot](https://github.com/mobvoi/CBbot) | 70 | 3 | 1 | MIT | 2026-05-15 | CBbot is a new product form within the CodeBanana ecosystem, positioned as a local-first intelligent agent with full-... |
-| 87 | [ttscoff/hook_goodies](https://github.com/ttscoff/hook_goodies) | 69 | 5 | 1 | — | 2022-03-16 |  |
+| 86 | [ttscoff/hook_goodies](https://github.com/ttscoff/hook_goodies) | 69 | 5 | 1 | — | 2022-03-16 |  |
+| 87 | [mobvoi/CBbot](https://github.com/mobvoi/CBbot) | 69 | 3 | 1 | MIT | 2026-05-15 | CBbot is a new product form within the CodeBanana ecosystem, positioned as a local-first intelligent agent with full-... |
 | 88 | [samschloegel/qlab-scripts](https://github.com/samschloegel/qlab-scripts) | 65 | 6 | 0 | NOASSERTION | 2026-07-29 | Useful QLab-related applescripts |
 | 89 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 64 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |
 | 90 | [irmowan/Convert-ppt-to-pdf](https://github.com/irmowan/Convert-ppt-to-pdf) | 63 | 15 | 3 | — | 2018-11-16 | AppleScript to convert doc/ppt to pdf |

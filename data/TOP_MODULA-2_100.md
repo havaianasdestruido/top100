@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **477** total repositories matching `language:Mo
 |---|---|---|---|---|---|---|---|
 | 1 | [rochus-keller/OberonSystem3Native](https://github.com/rochus-keller/OberonSystem3Native) | 167 | 8 | 0 | NOASSERTION | 2026-10-16 | This is a version based on v2.3.7 running on emulated PC i386, native Raspi Model 3b and Zero 2, and eventually Olime... |
 | 2 | [lboasso/oberonc](https://github.com/lboasso/oberonc) | 165 | 20 | 0 | MIT | 2026-04-16 | An Oberon-07 compiler for the JVM |
-| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-05 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
+| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-12 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
 | 4 | [rochus-keller/OberonSystem3](https://github.com/rochus-keller/OberonSystem3) | 121 | 7 | 0 | — | 2026-03-01 | A cross-platform version of the ETH Oberon System 3 compatible with the Oberon+ compiler and IDE |
 | 5 | [Spirit-of-Oberon/ProjectOberon2013](https://github.com/Spirit-of-Oberon/ProjectOberon2013) | 120 | 18 | 1 | NOASSERTION | 2016-04-09 | Project Oberon (New Edition 2013) Unofficial Mirror |
 | 6 | [btreut/a2](https://github.com/btreut/a2) | 96 | 12 | 0 | — | 2024-04-03 | Active Oberon System (AOS), aka A2, and Bluebottle OS |
@@ -23,12 +23,12 @@ Ranked by stars. GitHub reports **477** total repositories matching `language:Mo
 | 17 | [Spirit-of-Oberon/oo2c](https://github.com/Spirit-of-Oberon/oo2c) | 36 | 9 | 1 | GPL-2.0 | 2016-04-05 | Optimizing Oberon-2 Compiler |
 | 18 | [GunterMueller/N.Wirth_Compiler_Construction_Archived](https://github.com/GunterMueller/N.Wirth_Compiler_Construction_Archived) | 36 | 15 | 1 | — | 2023-05-18 | Source in Pascal, Modula-2 and Oberon for PL/0 and Oberon-0 from N. Wirth's books about Compiler Contruction. |
 | 19 | [andreaspirklbauer/Oberon-building-tools](https://github.com/andreaspirklbauer/Oberon-building-tools) | 29 | 2 | 0 | — | 2026-11-10 | System building tools for the Project Oberon 2013 and Extended Oberon operating systems |
-| 20 | [trijezdci/MOCKA](https://github.com/trijezdci/MOCKA) | 25 | 2 | 1 | — | 2026-12-09 | MOCKA Modula-2 Compiler System, originally by GMD |
+| 20 | [trijezdci/MOCKA](https://github.com/trijezdci/MOCKA) | 25 | 2 | 1 | — | 2026-12-12 | MOCKA Modula-2 Compiler System, originally by GMD |
 | 21 | [kekcleader/oberon](https://github.com/kekcleader/oberon) | 22 | 1 | 0 | GPL-3.0 | 2020-04-27 | An Oberon compiler written from scratch and a book to aid its understanding. |
 | 22 | [lboasso/oberon0](https://github.com/lboasso/oberon0) | 22 | 1 | 0 | MIT | 2023-05-11 | Adapted source code of Niklaus Wirth's "Compiler Construction" book |
 | 23 | [GunterMueller/Modula-2_Libraries](https://github.com/GunterMueller/Modula-2_Libraries) | 21 | 1 | 0 | — | 2018-09-11 | Collection of Modula-2 Libraries |
-| 24 | [pkclsoft/ORCA-Modula-2](https://github.com/pkclsoft/ORCA-Modula-2) | 19 | 2 | 0 | NOASSERTION | 2022-01-04 | Source code for ORCA/Modula-2 |
-| 25 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 19 | 1 | 1 | BSD-2-Clause | 2026-12-08 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
+| 24 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 20 | 1 | 1 | BSD-2-Clause | 2026-12-08 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
+| 25 | [pkclsoft/ORCA-Modula-2](https://github.com/pkclsoft/ORCA-Modula-2) | 19 | 2 | 0 | NOASSERTION | 2022-01-04 | Source code for ORCA/Modula-2 |
 | 26 | [k-john-gough/gpmclr](https://github.com/k-john-gough/gpmclr) | 18 | 4 | 0 | NOASSERTION | 2017-05-11 | GPM/CLR is an implementation of the historical Gardens-Point Modula-2 compiler for the .NET runtime. It provides an e... |
 | 27 | [hansklav/Oberon-07](https://github.com/hansklav/Oberon-07) | 18 | 1 | 0 | — | 2024-10-02 | My favourite programming language. |
 | 28 | [m2sf/m2bsk](https://github.com/m2sf/m2bsk) | 17 | 2 | 2 | — | 2026-08-24 | Modula-2 R10 Compiler supporting the M2 R10 Bootstrap Kernel subset (BSK). |

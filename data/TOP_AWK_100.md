@@ -1,16 +1,16 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,621** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,622** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,542 | 389 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,779 | 174 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
-| 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,543 | 389 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,779 | 173 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
+| 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,476 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,983 | 291 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
-| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 784 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
-| 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 47 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
+| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 783 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
+| 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 450 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
 | 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-11 | Collection of open data related to (at least) travel, transport, tourism |
@@ -63,17 +63,17 @@ Ranked by stars. GitHub reports **3,621** total repositories matching `language:
 | 57 | [pawel-wiejacha/tmux-picker](https://github.com/pawel-wiejacha/tmux-picker) | 35 | 18 | 6 | MIT | 2023-08-12 | Selecting and copy-pasting in terminal using Vimium-like hint mode. |
 | 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-07 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
 | 59 | [novikovalab/piawka](https://github.com/novikovalab/piawka) | 33 | 1 | 0 | MIT | 2026-11-09 | The `awk` script to calculate population stats in VCF files: convenient, simple, flexible |
-| 60 | [kroger/humdrum](https://github.com/kroger/humdrum) | 32 | 4 | 0 | — | 2020-02-18 | The Humdrum Toolkit provides a set of free software tools intended to assist in music research |
-| 61 | [prassr/gnu-linux-commands](https://github.com/prassr/gnu-linux-commands) | 31 | 14 | 6 | — | 2024-09-08 |  |
-| 62 | [lapsedtheorist/awk-for-apache-nginx-logs](https://github.com/lapsedtheorist/awk-for-apache-nginx-logs) | 31 | 10 | 0 | — | 2015-09-07 | Awk for Apache / Nginx logs |
-| 63 | [mfherbst/awk-course](https://github.com/mfherbst/awk-course) | 31 | 10 | 0 | NOASSERTION | 2023-05-05 | Material for the "Introduction to awk programming" course at Heidelberg University |
-| 64 | [deuill/fawkss](https://github.com/deuill/fawkss) | 31 | 2 | 1 | MIT | 2016-07-03 | Fawkss is a CSS preprocessor for people who dislike CSS preprocessors |
+| 60 | [prassr/gnu-linux-commands](https://github.com/prassr/gnu-linux-commands) | 31 | 14 | 6 | — | 2024-09-08 |  |
+| 61 | [lapsedtheorist/awk-for-apache-nginx-logs](https://github.com/lapsedtheorist/awk-for-apache-nginx-logs) | 31 | 10 | 0 | — | 2015-09-07 | Awk for Apache / Nginx logs |
+| 62 | [mfherbst/awk-course](https://github.com/mfherbst/awk-course) | 31 | 10 | 0 | NOASSERTION | 2023-05-05 | Material for the "Introduction to awk programming" course at Heidelberg University |
+| 63 | [deuill/fawkss](https://github.com/deuill/fawkss) | 31 | 2 | 1 | MIT | 2016-07-03 | Fawkss is a CSS preprocessor for people who dislike CSS preprocessors |
+| 64 | [kroger/humdrum](https://github.com/kroger/humdrum) | 31 | 4 | 0 | — | 2020-02-18 | The Humdrum Toolkit provides a set of free software tools intended to assist in music research |
 | 65 | [jtsiomb/gbs-cgaega](https://github.com/jtsiomb/gbs-cgaega) | 30 | 10 | 0 | GPL-3.0 | 2021-07-28 | CGA/EGA input board for the GBS-8200 VGA converter |
 | 66 | [Pab0/album_splitter](https://github.com/Pab0/album_splitter) | 30 | 4 | 0 | GPL-3.0 | 2025-11-29 | Awk/bash script to split an album from YouTube into separate tracks. Depends on youtube-dl |
 | 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-11-18 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
-| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-11 | My Personal AdRule |
+| 70 | [Luphraim/AdRules](https://github.com/Luphraim/AdRules) | 28 | 6 | 3 | MIT | 2026-12-12 | My Personal AdRule |
 | 71 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
 | 72 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 73 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |

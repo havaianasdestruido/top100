@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,461** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,463** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,348 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,451 | 593 | 169 | MIT | 2026-12-04 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,759 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,530 | 287 | 5 | — | 2026-12-02 | Collection of batch scripts utilities for Windows |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,353 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,450 | 593 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,757 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,530 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,461** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 24 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 130 | 23 | Apache-2.0 | 2026-12-10 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 130 | 24 | Apache-2.0 | 2026-12-12 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **11,461** total repositories matching `language
 | 44 | [unknown-user-account/Windows-11-Taskbar-Blackener](https://github.com/unknown-user-account/Windows-11-Taskbar-Blackener) | 47 | 5 | 2 | MIT | 2024-03-17 | How to make the Windows 11 taskbar black (#000000) |
 | 45 | [NDevTK/UACSpoof](https://github.com/NDevTK/UACSpoof) | 44 | 5 | 0 | MIT | 2025-05-16 | Spoofing the Windows UAC "verified" publisher :) |
 | 46 | [swissdigitalnet/AREDNstack](https://github.com/swissdigitalnet/AREDNstack) | 44 | 9 | 0 | — | 2026-04-20 |  |
-| 47 | [sverrewl/vpxtable_scripts](https://github.com/sverrewl/vpxtable_scripts) | 42 | 38 | 0 | — | 2026-09-03 | Mostly pre VPX 10.4 table scripts with misc updates. |
+| 47 | [sverrewl/vpxtable_scripts](https://github.com/sverrewl/vpxtable_scripts) | 43 | 38 | 0 | — | 2026-09-03 | Mostly pre VPX 10.4 table scripts with misc updates. |
 | 48 | [merajmehrabi/Outlook_Calendar_MCP](https://github.com/merajmehrabi/Outlook_Calendar_MCP) | 42 | 10 | 8 | MIT | 2025-09-20 | A Model Context Protocol (MCP) server that allows Claude to access and manage your local Microsfot Outlook calendar (... |
 | 49 | [Haroun-Haeder/MalwareDatabase](https://github.com/Haroun-Haeder/MalwareDatabase) | 41 | 14 | 1 | — | 2023-12-30 | Welcome to my Database of Malware! |
 | 50 | [gajos112/Digital-Forensics](https://github.com/gajos112/Digital-Forensics) | 40 | 12 | 0 | — | 2021-08-27 |  |
@@ -64,11 +64,11 @@ Ranked by stars. GitHub reports **11,461** total repositories matching `language
 | 58 | [keydet89/LNK](https://github.com/keydet89/LNK) | 31 | 6 | 0 | — | 2022-08-31 | Repository for LNK stuff |
 | 59 | [RandomRhythm/Vendor-Threat-Triage-Lookup](https://github.com/RandomRhythm/Vendor-Threat-Triage-Lookup) | 30 | 3 | 1 | GPL-3.0 | 2026-11-15 | Lookup file hashes, domain names and IP addresses using various vendors to assist with triaging potential threats. |
 | 60 | [CertainLach/SongAPI](https://github.com/CertainLach/SongAPI) | 30 | 11 | 1 | — | 2021-08-25 | Downloading from various guitar tab sites using VBS |
-| 61 | [Tim-Don/JetBrain_Activation](https://github.com/Tim-Don/JetBrain_Activation) | 29 | 13 | 0 | Apache-2.0 | 2024-11-22 | JetBrain_Activation(JetBrain软件激活)提供Clion WebStorm IDEA PyCharm DataGrip DataSpell GoLand PhpStorm Rider |
-| 62 | [Crealify/scrcpy-win64-v3.2](https://github.com/Crealify/scrcpy-win64-v3.2) | 29 | 4 | 0 | — | 2025-07-03 | Mirror and control your Android device on Windows with this portable scrcpy v3.2 build. No installation needed. |
+| 61 | [Crealify/scrcpy-win64-v3.2](https://github.com/Crealify/scrcpy-win64-v3.2) | 30 | 4 | 0 | — | 2025-07-03 | Mirror and control your Android device on Windows with this portable scrcpy v3.2 build. No installation needed. |
+| 62 | [Tim-Don/JetBrain_Activation](https://github.com/Tim-Don/JetBrain_Activation) | 29 | 13 | 0 | Apache-2.0 | 2024-11-22 | JetBrain_Activation(JetBrain软件激活)提供Clion WebStorm IDEA PyCharm DataGrip DataSpell GoLand PhpStorm Rider |
 | 63 | [abbodi1406/dotNetFx452W7](https://github.com/abbodi1406/dotNetFx452W7) | 28 | 5 | 0 | GPL-3.0 | 2025-12-19 | .NET 4.5.2 Repack Installer for Windows 7 SP1 x86/x64 |
 | 64 | [cavo789/vba_excel_export_code](https://github.com/cavo789/vba_excel_export_code) | 28 | 8 | 0 | MIT | 2021-11-01 | Just like me, you write Excel macros and you want a simple way to export your code as text files to your hard disk so... |
-| 65 | [aaronparker/m365apps](https://github.com/aaronparker/m365apps) | 28 | 9 | 1 | GPL-3.0 | 2026-12-07 | PowerShell script and workflow for creating and importing a Win32 package into Intune for the Microsoft 365 Apps |
+| 65 | [aaronparker/m365apps](https://github.com/aaronparker/m365apps) | 28 | 9 | 0 | GPL-3.0 | 2026-12-11 | PowerShell script and workflow for creating and importing a Win32 package into Intune for the Microsoft 365 Apps |
 | 66 | [xcanwin/XBurpCrack](https://github.com/xcanwin/XBurpCrack) | 26 | 7 | 0 | — | 2022-05-27 | 绕过burp破解版的截止日期限制. This is a tool to bypass the cracked version of the burpsuite_pro(Larry_Lau) certification deadline... |
 | 67 | [owerdogan/winmark-disabler](https://github.com/owerdogan/winmark-disabler) | 26 | 3 | 0 | GPL-3.0 | 2022-04-19 | Winmark is a basic Windows watermark removal script |
 | 68 | [joaopauloaramuni/desenvolvimento-de-scripts-i](https://github.com/joaopauloaramuni/desenvolvimento-de-scripts-i) | 25 | 0 | 0 | MIT | 2026-11-21 | Repo VBS |

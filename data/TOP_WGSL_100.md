@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **554** total repositories matching `language:WG
 |---|---|---|---|---|---|---|---|
 | 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 733 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
 | 2 | [PistonDevelopers/piston-examples](https://github.com/PistonDevelopers/piston-examples) | 355 | 84 | 26 | MIT | 2026-10-11 | A collection of examples using the Piston game engine |
-| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 253 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
+| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 255 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
 | 4 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 139 | 10 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
 | 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 12 | NOASSERTION | 2026-10-07 | Real-Time GPU Texture Codecs for the Web |
 | 6 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
@@ -46,12 +46,12 @@ Ranked by stars. GitHub reports **554** total repositories matching `language:WG
 | 40 | [shrekshao/webgpu-3d-gaussian-splat-viewer](https://github.com/shrekshao/webgpu-3d-gaussian-splat-viewer) | 6 | 2 | 1 | MIT | 2024-11-14 |  |
 | 41 | [HectorArellanoDev/WebGPUVoxelConeTracing](https://github.com/HectorArellanoDev/WebGPUVoxelConeTracing) | 6 | 1 | 0 | — | 2024-07-16 | Voxel Cone Tracing for particles in WebGPU |
 | 42 | [0x000000000000000000001/purwgsl](https://github.com/0x000000000000000000001/purwgsl) | 6 | 0 | 0 | MIT | 2026-12-11 | ⚡ A super-optimized PureScript-to-WGSL compiler, leveraging WebGPU for portable compute, graphics shaders, and massiv... |
-| 43 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
-| 44 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
-| 45 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
-| 46 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 17 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
-| 47 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
-| 48 | [schani/winword-shader](https://github.com/schani/winword-shader) | 5 | 0 | 0 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 43 | [schani/winword-shader](https://github.com/schani/winword-shader) | 6 | 0 | 0 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 44 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
+| 45 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
+| 46 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
+| 47 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 17 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
+| 48 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
 | 49 | [almarklein/ppaa-experiments](https://github.com/almarklein/ppaa-experiments) | 4 | 0 | 1 | MIT | 2026-10-27 | Compare post-processing aa methods (and ssaa) |
 | 50 | [hollinwilkins/wb_segsort](https://github.com/hollinwilkins/wb_segsort) | 4 | 0 | 0 | NOASSERTION | 2026-09-25 | WebGPU Binning Segmented Sort |
 | 51 | [ordinals-wallet/tapvanitygen](https://github.com/ordinals-wallet/tapvanitygen) | 4 | 2 | 0 | MIT | 2026-07-20 | Taproot Vanity Address Miner |
@@ -99,7 +99,7 @@ Ranked by stars. GitHub reports **554** total repositories matching `language:WG
 | 93 | [Aero-Apex/complementary-reimagined-horizon](https://github.com/Aero-Apex/complementary-reimagined-horizon) | 2 | 0 | 0 | — | 2026-11-17 |  |
 | 94 | [Cyborg-Luca/Bloxd-Shaders-Skyboxes](https://github.com/Cyborg-Luca/Bloxd-Shaders-Skyboxes) | 2 | 0 | 0 | Apache-2.0 | 2026-11-14 |  |
 | 95 | [siennathesane/fp64wgsl](https://github.com/siennathesane/fp64wgsl) | 2 | 0 | 0 | CC0-1.0 | 2026-08-19 | High-precision 64-bit floating point math library for WebGPU |
-| 96 | [mokugen/dnam](https://github.com/mokugen/dnam) | 2 | 0 | 12 | NOASSERTION | 2026-12-11 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
+| 96 | [mokugen/dnam](https://github.com/mokugen/dnam) | 2 | 0 | 14 | NOASSERTION | 2026-12-12 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
 | 97 | [voidproc/meteorite](https://github.com/voidproc/meteorite) | 2 | 0 | 0 | MIT | 2023-10-01 | Meteorite Protection System - OpenSiv3D Discord #game-idea のお題「入る」より |
 | 98 | [wkaisertexas/mandelbulb](https://github.com/wkaisertexas/mandelbulb) | 2 | 0 | 0 | — | 2025-11-11 | Mandlebulb rendered using WebGPU |
 | 99 | [Almale02/krajc-runtime](https://github.com/Almale02/krajc-runtime) | 1 | 0 | 0 | — | 2024-08-26 |  |

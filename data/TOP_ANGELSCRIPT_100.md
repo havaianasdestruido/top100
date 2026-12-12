@@ -1,13 +1,13 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,530** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,533** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,476 | 92 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,475 | 93 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
 | 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
 | 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,093 | 75 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
-| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 537 | 61 | 3 | MIT | 2026-03-12 |  |
+| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 538 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
 | 6 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 277 | 126 | 775 | — | 2026-11-22 | King Arthur's Gold base folder. |
 | 7 | [BlackGlory/subtitle-translate-tmt](https://github.com/BlackGlory/subtitle-translate-tmt) | 277 | 21 | 0 | MIT | 2026-09-03 | 🍂 使用腾讯机器翻译 API 为 PotPlayer 翻译字幕. |
@@ -59,17 +59,17 @@ Ranked by stars. GitHub reports **2,530** total repositories matching `language:
 | 53 | [ForwardCom/code-examples](https://github.com/ForwardCom/code-examples) | 20 | 3 | 1 | — | 2024-08-11 | Code examples for ForwardCom |
 | 54 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 20 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
 | 55 | [openplanet-nl/example-scripts](https://github.com/openplanet-nl/example-scripts) | 19 | 3 | 2 | — | 2024-04-28 | Example plugins for Openplanet. |
-| 56 | [hmatt1/angelscript-intellij](https://github.com/hmatt1/angelscript-intellij) | 18 | 4 | 3 | Apache-2.0 | 2024-05-31 | AngelScript Intellij Plugin Language Support |
-| 57 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 17 | 0 | 5 | MIT | 2026-11-23 | Amnesia: The Bunker Unofficial VR Port. |
+| 56 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 18 | 0 | 5 | MIT | 2026-11-23 | Amnesia: The Bunker Unofficial VR Port. |
+| 57 | [hmatt1/angelscript-intellij](https://github.com/hmatt1/angelscript-intellij) | 18 | 4 | 3 | Apache-2.0 | 2024-05-31 | AngelScript Intellij Plugin Language Support |
 | 58 | [TheUltDev/TibiaFlashClient](https://github.com/TheUltDev/TibiaFlashClient) | 17 | 10 | 0 | — | 2018-10-16 | Decompiled sources of Cipsoft's Tibia Flash Client |
 | 59 | [Phlarx/tm-ultimate-medals](https://github.com/Phlarx/tm-ultimate-medals) | 16 | 15 | 12 | GPL-3.0 | 2026-02-08 | An OpenPlanet plugin to show medal times in Trackmania games |
 | 60 | [JulianR0/CLevels](https://github.com/JulianR0/CLevels) | 16 | 3 | 0 | GPL-3.0 | 2026-05-29 | AngelScript port of SCXPM. |
 | 61 | [ShererInc/SubtitleTranslate-cloudTranslation](https://github.com/ShererInc/SubtitleTranslate-cloudTranslation) | 16 | 3 | 1 | — | 2022-06-21 | 使用云译在线多语言机器翻译 API 为 PotPlayer 翻译实时字幕。支持英文、中文和维吾尔文等多种语言。 |
 | 62 | [TheComet/iceweasel](https://github.com/TheComet/iceweasel) | 16 | 5 | 0 | — | 2018-10-30 | 3D FPS using UE4 |
-| 63 | [Temaran/Feather](https://github.com/Temaran/Feather) | 15 | 2 | 6 | MIT | 2022-01-09 | A library for creating window stacks in UMG using AngelScript. Contains a Debug Interface as an example. |
-| 64 | [CurlyWurly-1/BK300-Pic16f877A-development-Board-Examples](https://github.com/CurlyWurly-1/BK300-Pic16f877A-development-Board-Examples) | 15 | 7 | 0 | — | 2019-01-26 | These programs have been tweaked so that they can be easily used with the latest version of MPLAB X IDE and the XC8 c... |
-| 65 | [chuwanfeng/SubtitleSearch---Thunder](https://github.com/chuwanfeng/SubtitleSearch---Thunder) | 15 | 0 | 0 | — | 2025-05-15 | Potplayer迅雷字幕插件 |
-| 66 | [YGGYDW/SubtitleTranslate---ollama](https://github.com/YGGYDW/SubtitleTranslate---ollama) | 15 | 1 | 0 | — | 2025-10-20 | PotPlaye翻译插件（基于Ollama） |
+| 63 | [YGGYDW/SubtitleTranslate---ollama](https://github.com/YGGYDW/SubtitleTranslate---ollama) | 16 | 1 | 0 | — | 2025-10-20 | PotPlaye翻译插件（基于Ollama） |
+| 64 | [Temaran/Feather](https://github.com/Temaran/Feather) | 15 | 2 | 6 | MIT | 2022-01-09 | A library for creating window stacks in UMG using AngelScript. Contains a Debug Interface as an example. |
+| 65 | [CurlyWurly-1/BK300-Pic16f877A-development-Board-Examples](https://github.com/CurlyWurly-1/BK300-Pic16f877A-development-Board-Examples) | 15 | 7 | 0 | — | 2019-01-26 | These programs have been tweaked so that they can be easily used with the latest version of MPLAB X IDE and the XC8 c... |
+| 66 | [chuwanfeng/SubtitleSearch---Thunder](https://github.com/chuwanfeng/SubtitleSearch---Thunder) | 15 | 0 | 0 | — | 2025-05-15 | Potplayer迅雷字幕插件 |
 | 67 | [Neyami/CSO-Weapons](https://github.com/Neyami/CSO-Weapons) | 14 | 2 | 5 | — | 2025-10-23 | Weapons from Counter-Strike Online ported to Sven Co-op in Angelscript. |
 | 68 | [kanahiron/KanColleListMakerKaini](https://github.com/kanahiron/KanColleListMakerKaini) | 14 | 9 | 2 | MIT | 2020-02-01 | 艦これ一覧めいかー改二 |
 | 69 | [codershiyar/kawasaki_robot_udp_tcp](https://github.com/codershiyar/kawasaki_robot_udp_tcp) | 14 | 0 | 0 | — | 2024-05-28 | A comprehensive guide and example code to establish UDP communication between a PC and a Kawasaki robot. |

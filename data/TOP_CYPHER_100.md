@@ -1,18 +1,18 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,617** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,628** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 162 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 34 | Apache-2.0 | 2026-12-10 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 164 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 35 | Apache-2.0 | 2026-12-10 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
-| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-11-23 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
+| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
 | 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 62 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
 | 7 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
 | 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
-| 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 30 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
+| 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 31 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
 | 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 40 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
 | 11 | [neo4j-graph-examples/northwind](https://github.com/neo4j-graph-examples/northwind) | 38 | 25 | 28 | — | 2026-06-12 | From RDBMS to Graph, using a classic dataset |
 | 12 | [Agh42/oscal4neo4j](https://github.com/Agh42/oscal4neo4j) | 37 | 9 | 0 | NOASSERTION | 2023-01-28 | Scripts to import OSCAL example content into the Neo4J graph database |
@@ -25,15 +25,15 @@ Ranked by stars. GitHub reports **2,617** total repositories matching `language:
 | 19 | [IgorRozani/Public-Transport-SP-Graph-Database](https://github.com/IgorRozani/Public-Transport-SP-Graph-Database) | 30 | 3 | 1 | MIT | 2023-03-20 | Metropolitan Transport Network from São Paulo mapped in a NoSQL graph database. |
 | 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
-| 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 26 | 9 | 0 | — | 2026-03-02 |  |
+| 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 28 | 9 | 0 | — | 2026-03-02 |  |
 | 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
 | 24 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
 | 25 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
 | 26 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 21 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
 | 27 | [armijnhemel/compliance-scripts](https://github.com/armijnhemel/compliance-scripts) | 21 | 12 | 2 | GPL-3.0 | 2025-06-16 | A collection of scripts for license compliance scanning, mostly experimental |
 | 28 | [a-s-g93/rag-graph-data-models](https://github.com/a-s-g93/rag-graph-data-models) | 17 | 2 | 0 | — | 2024-03-28 | Graph data models for RAG applications |
-| 29 | [NeowayLabs/jobs](https://github.com/NeowayLabs/jobs) | 16 | 17 | 1 | — | 2025-03-20 | A list of jobs available at Neoway |
-| 30 | [Flyer-Boy/NewApproach](https://github.com/Flyer-Boy/NewApproach) | 16 | 4 | 0 | — | 2026-12-10 | A new approach to application development using Graphs |
+| 29 | [Flyer-Boy/NewApproach](https://github.com/Flyer-Boy/NewApproach) | 17 | 4 | 0 | — | 2026-12-10 | A new approach to application development using Graphs |
+| 30 | [NeowayLabs/jobs](https://github.com/NeowayLabs/jobs) | 16 | 17 | 1 | — | 2025-03-20 | A list of jobs available at Neoway |
 | 31 | [memgraph/best-practices](https://github.com/memgraph/best-practices) | 15 | 0 | 12 | MIT | 2026-07-08 | The shortest path to a successful project with Memgraph. |
 | 32 | [ikwattro/neo4j-sso-keycloak](https://github.com/ikwattro/neo4j-sso-keycloak) | 15 | 6 | 4 | — | 2025-12-16 | Neo4j SSO with Keycloak setup on Docker |
 | 33 | [sfrechette/adventureworks-neo4j](https://github.com/sfrechette/adventureworks-neo4j) | 15 | 41 | 1 | — | 2025-06-17 | Importing AdventureWorks (SQL Server Sample Database) to Neo4j |
@@ -66,10 +66,10 @@ Ranked by stars. GitHub reports **2,617** total repositories matching `language:
 | 60 | [martinohanlon/qdrant-neo4j-graphrag](https://github.com/martinohanlon/qdrant-neo4j-graphrag) | 7 | 0 | 0 | — | 2025-09-26 | Qdrant Vector Space Data 2025 - Hands-on GraphRAG |
 | 61 | [GinHikat/Document-Graph-Representation](https://github.com/GinHikat/Document-Graph-Representation) | 6 | 5 | 0 | — | 2026-05-15 | A full-stack knowledge graph-based Retrieval Augmented Generation (RAG) system for Vietnamese tax law documents. Comp... |
 | 62 | [sdaschner/movies-java-quarkus](https://github.com/sdaschner/movies-java-quarkus) | 6 | 2 | 0 | — | 2022-12-28 | Neo4j Movies Example with Quarkus |
-| 63 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
-| 64 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
-| 65 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
-| 66 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 5 | 3 | 12 | — | 2026-12-11 |  |
+| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 16 | — | 2026-12-11 |  |
+| 64 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
+| 65 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
+| 66 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
 | 67 | [kvegter/gsummit2025](https://github.com/kvegter/gsummit2025) | 5 | 1 | 0 | — | 2025-03-14 |  |
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
 | 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |

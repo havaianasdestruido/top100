@@ -1,6 +1,6 @@
 # Top100 — full content
 
-> Generated 11 December 2026, 12:34 UTC from the live dataset.
+> Generated 12 December 2026, 12:42 UTC from the live dataset.
 
 ## What this is
 
@@ -10,297 +10,297 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 | # | Repository | Language | Stars |
 | --- | --- | --- | --- |
-| 1 | public-apis/public-apis | Python | 504,273 |
-| 2 | morluto/rea | TypeScript | 496,263 |
-| 3 | freeCodeCamp/freeCodeCamp | TypeScript | 460,178 |
-| 4 | EbookFoundation/free-programming-books | Python | 403,622 |
-| 5 | openclaw/openclaw | TypeScript | 396,002 |
-| 6 | donnemartin/system-design-primer | Python | 380,018 |
-| 7 | nilbuild/developer-roadmap | TypeScript | 373,670 |
-| 8 | mattpocock/skills | Shell | 344,768 |
-| 9 | vinta/awesome-python | Python | 339,350 |
-| 10 | obra/superpowers | Shell | 336,234 |
+| 1 | public-apis/public-apis | Python | 504,438 |
+| 2 | morluto/rea | TypeScript | 497,053 |
+| 3 | freeCodeCamp/freeCodeCamp | TypeScript | 460,185 |
+| 4 | EbookFoundation/free-programming-books | Python | 403,677 |
+| 5 | openclaw/openclaw | TypeScript | 396,034 |
+| 6 | donnemartin/system-design-primer | Python | 380,137 |
+| 7 | nilbuild/developer-roadmap | TypeScript | 373,729 |
+| 8 | mattpocock/skills | Shell | 345,346 |
+| 9 | vinta/awesome-python | Python | 339,584 |
+| 10 | obra/superpowers | Shell | 336,663 |
 
 ## Statistics by language
 
 | Language | Leader | Stars | Stars to enter top 100 | Median in top 100 | Repos GitHub reports |
 | --- | --- | --- | --- | --- | --- |
-| TypeScript | morluto/rea | 496,263 | 47,845 | 80,056 | 20,626,924 |
-| Python | public-apis/public-apis | 504,273 | 62,602 | 85,039 | 37,567,821 |
-| JavaScript | affaan-m/ECC | 321,106 | 36,585 | 55,802 | 49,840,518 |
-| Java | NationalSecurityAgency/ghidra | 102,750 | 18,926 | 29,447 | 22,258,488 |
-| C# | 2dust/v2rayN | 122,599 | 11,068 | 16,356 | 7,979,505 |
-| C++ | tensorflow/tensorflow | 201,393 | 20,229 | 32,459 | 7,456,371 |
-| PHP | danielmiessler/SecLists | 75,256 | 9,585 | 12,934 | 6,584,101 |
-| Shell | mattpocock/skills | 344,768 | 11,933 | 20,689 | 3,468,889 |
-| C | torvalds/linux | 257,764 | 14,223 | 22,898 | 4,551,213 |
-| Go | avelino/awesome-go | 198,929 | 30,663 | 42,291 | 2,664,449 |
-| Rust | ultraworkers/claw-code | 194,630 | 28,282 | 41,188 | 1,586,344 |
-| Ruby | rails/rails | 59,145 | 6,163 | 9,947 | 2,976,354 |
-| Kotlin | 2dust/v2rayNG | 67,535 | 8,386 | 14,092 | 2,591,888 |
-| Swift | jaywcjlove/awesome-mac | 120,650 | 9,126 | 15,177 | 1,804,736 |
-| Dart | flutter/flutter | 181,643 | 3,706 | 7,098 | 2,260,243 |
-| HTML | ossu/computer-science | 212,480 | 10,435 | 16,647 | 52,249,643 |
-| CSS | animate-css/animate.css | 83,128 | 5,158 | 8,404 | 11,680,163 |
-| SQL | ben-nour/SQL-tips-and-tricks | 2,313 | 7 | 14 | 5,052 |
-| Scala | twitter/the-algorithm | 74,136 | 1,667 | 2,900 | 262,080 |
-| Lua | Kong/kong | 44,476 | 3,802 | 6,148 | 803,310 |
-| Groovy | gradle/gradle | 18,979 | 385 | 701 | 112,152 |
-| Objective-C | AFNetworking/AFNetworking | 33,308 | 5,921 | 8,233 | 544,873 |
-| Perl | AlDanial/cloc | 23,716 | 985 | 1,701 | 189,752 |
-| Haskell | jgm/pandoc | 47,346 | 1,078 | 1,884 | 166,234 |
-| Assembly | chrislgarry/Apollo-11 | 77,384 | 700 | 1,380 | 223,350 |
-| R | cxli233/FriendsDontLetFriends | 7,228 | 956 | 1,455 | 1,170,827 |
-| Julia | JuliaLang/julia | 49,331 | 576 | 872 | 97,339 |
-| Elixir | anoma/anoma | 33,493 | 1,272 | 1,943 | 134,749 |
-| PowerShell | ChrisTitusTech/winutil | 67,533 | 1,896 | 3,177 | 413,169 |
-| Nix | NixOS/nixpkgs | 27,135 | 653 | 1,051 | 90,012 |
-| Zig | ghostty-org/ghostty | 65,146 | 532 | 1,149 | 42,722 |
-| Clojure | tonsky/FiraCode | 82,237 | 1,156 | 1,866 | 98,264 |
-| Erlang | emqx/emqx | 17,004 | 444 | 893 | 34,556 |
-| OCaml | meta/infer | 15,785 | 423 | 911 | 44,595 |
-| Solidity | OpenZeppelin/openzeppelin-contracts | 27,388 | 528 | 825 | 303,260 |
-| Fortran | Reference-LAPACK/lapack | 1,929 | 188 | 306 | 47,256 |
+| TypeScript | morluto/rea | 497,053 | 47,826 | 80,083 | 20,652,116 |
+| Python | public-apis/public-apis | 504,438 | 62,675 | 85,055 | 37,615,355 |
+| JavaScript | affaan-m/ECC | 321,569 | 36,684 | 55,801 | 49,869,754 |
+| Java | NationalSecurityAgency/ghidra | 102,816 | 18,926 | 29,449 | 22,264,310 |
+| C# | 2dust/v2rayN | 122,658 | 11,068 | 16,365 | 7,983,030 |
+| C++ | tensorflow/tensorflow | 201,293 | 20,235 | 32,467 | 7,459,417 |
+| PHP | danielmiessler/SecLists | 75,273 | 9,589 | 12,934 | 6,586,037 |
+| Shell | mattpocock/skills | 345,346 | 11,934 | 20,690 | 3,467,211 |
+| C | torvalds/linux | 257,754 | 14,224 | 22,903 | 4,553,791 |
+| Go | avelino/awesome-go | 199,129 | 30,657 | 42,301 | 2,665,941 |
+| Rust | ultraworkers/claw-code | 194,599 | 28,285 | 41,153 | 1,590,096 |
+| Ruby | rails/rails | 59,064 | 6,164 | 9,949 | 2,976,197 |
+| Kotlin | 2dust/v2rayNG | 67,595 | 8,394 | 14,095 | 2,595,792 |
+| Swift | jaywcjlove/awesome-mac | 120,801 | 9,130 | 15,181 | 1,805,933 |
+| Dart | flutter/flutter | 181,596 | 3,706 | 7,103 | 2,261,875 |
+| HTML | ossu/computer-science | 212,921 | 10,435 | 16,651 | 52,304,374 |
+| CSS | animate-css/animate.css | 83,128 | 5,158 | 8,405 | 11,683,958 |
+| SQL | ben-nour/SQL-tips-and-tricks | 2,313 | 7 | 14 | 5,056 |
+| Scala | twitter/the-algorithm | 74,137 | 1,667 | 2,900 | 261,982 |
+| Lua | Kong/kong | 44,477 | 3,802 | 6,148 | 803,987 |
+| Groovy | gradle/gradle | 18,976 | 385 | 701 | 112,161 |
+| Objective-C | AFNetworking/AFNetworking | 33,306 | 5,921 | 8,232 | 544,917 |
+| Perl | AlDanial/cloc | 23,718 | 985 | 1,701 | 189,663 |
+| Haskell | jgm/pandoc | 47,338 | 1,078 | 1,884 | 166,263 |
+| Assembly | chrislgarry/Apollo-11 | 77,410 | 700 | 1,381 | 223,442 |
+| R | cxli233/FriendsDontLetFriends | 7,229 | 956 | 1,455 | 1,171,155 |
+| Julia | JuliaLang/julia | 49,335 | 576 | 872 | 97,247 |
+| Elixir | anoma/anoma | 33,491 | 1,272 | 1,944 | 134,636 |
+| PowerShell | ChrisTitusTech/winutil | 67,597 | 1,896 | 3,178 | 413,718 |
+| Nix | NixOS/nixpkgs | 27,142 | 653 | 1,052 | 90,019 |
+| Zig | ghostty-org/ghostty | 65,153 | 532 | 1,150 | 42,648 |
+| Clojure | tonsky/FiraCode | 82,235 | 1,156 | 1,866 | 98,256 |
+| Erlang | emqx/emqx | 17,007 | 444 | 893 | 34,562 |
+| OCaml | meta/infer | 15,785 | 423 | 911 | 44,606 |
+| Solidity | OpenZeppelin/openzeppelin-contracts | 27,391 | 528 | 825 | 303,288 |
+| Fortran | Reference-LAPACK/lapack | 1,929 | 188 | 306 | 47,270 |
 | Vim Script | mileszs/ack.vim | 3,072 | 28 | 90 | 3,459 |
-| F# | dotnet/fsharp | 4,360 | 281 | 528 | 35,877 |
-| Ada | AdaCore/gnatstudio | 536 | 33 | 65 | 10,759 |
-| COBOL | openmainframeproject/cobol-programming-course | 3,676 | 11 | 24 | 10,075 |
-| Crystal | iv-org/invidious | 26,364 | 142 | 217 | 10,911 |
-| MATLAB | MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning | 18,728 | 567 | 868 | 513,726 |
-| Nim | nim-lang/Nim | 18,434 | 282 | 503 | 14,464 |
-| Prolog | terminusdb/terminusdb | 3,503 | 43 | 108 | 41,082 |
-| Scheme | cisco/ChezScheme | 7,396 | 121 | 279 | 22,271 |
-| Common Lisp | atlas-engineer/nyxt | 11,098 | 610 | 1,202 | 34,352 |
-| ActionScript | TerryCavanagh/VVVVVV | 8,071 | 132 | 252 | 25,628 |
-| AngelScript | chen310/BilibiliPotPlayer | 2,476 | 8 | 20 | 2,530 |
-| Apex | trailheadapps/apex-recipes | 1,117 | 58 | 113 | 45,889 |
-| APL | Co-dfns/Co-dfns | 803 | 4 | 8 | 645 |
+| F# | dotnet/fsharp | 4,360 | 281 | 528 | 35,884 |
+| Ada | AdaCore/gnatstudio | 536 | 33 | 65 | 10,766 |
+| COBOL | openmainframeproject/cobol-programming-course | 3,676 | 11 | 24 | 10,080 |
+| Crystal | iv-org/invidious | 26,371 | 142 | 217 | 10,919 |
+| MATLAB | MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning | 18,731 | 567 | 868 | 513,862 |
+| Nim | nim-lang/Nim | 18,357 | 274 | 501 | 14,465 |
+| Prolog | terminusdb/terminusdb | 3,503 | 43 | 108 | 41,105 |
+| Scheme | cisco/ChezScheme | 7,393 | 121 | 279 | 22,275 |
+| Common Lisp | atlas-engineer/nyxt | 11,100 | 610 | 1,202 | 34,348 |
+| ActionScript | TerryCavanagh/VVVVVV | 8,071 | 132 | 252 | 25,631 |
+| AngelScript | chen310/BilibiliPotPlayer | 2,475 | 8 | 20 | 2,533 |
+| Apex | trailheadapps/apex-recipes | 1,117 | 58 | 113 | 45,900 |
+| APL | Co-dfns/Co-dfns | 803 | 4 | 8 | 646 |
 | AppleScript | vitorgalvao/custom-alfred-iterm-scripts | 3,795 | 55 | 108 | 4,568 |
-| Astro | ColorlibHQ/AdminLTE | 45,723 | 366 | 959 | 350,253 |
-| AutoHotkey | fuhsjr00/bug.n | 3,431 | 170 | 382 | 27,188 |
-| AutoIt | rcmaehl/WhyNotWin11 | 6,372 | 31 | 76 | 5,763 |
-| Awk | soimort/translate-shell | 7,542 | 18 | 41 | 3,621 |
-| Ballerina | ballerina-platform/ballerina-lang | 3,881 | 18 | 108 | 5,614 |
-| BASIC | maurymarkowitz/101-BASIC-Computer-Games | 371 | 9 | 17 | 2,481 |
-| Batchfile | massgravel/Microsoft-Activation-Scripts | 202,883 | 519 | 1,004 | 177,323 |
-| Brainfuck | HexHive/printbf | 701 | 10 | 20 | 2,734 |
-| CoffeeScript | FelisCatus/SwitchyOmega | 22,597 | 837 | 1,531 | 63,375 |
-| Cuda | karpathy/llm.c | 31,680 | 455 | 899 | 44,921 |
-| Cypher | HimanshuMohanty-Git24/gitaviswa | 162 | 3 | 8 | 2,617 |
-| D | abraunegg/onedrive | 13,069 | 117 | 276 | 16,695 |
-| Dockerfile | goldbergyoni/nodebestpractices | 105,809 | 993 | 1,711 | 713,082 |
-| Eiffel | kaienfr/Font | 406 | 3 | 5 | 1,172 |
-| Emacs Lisp | rougier/nano-emacs | 2,964 | 63 | 184 | 1,779 |
+| Astro | ColorlibHQ/AdminLTE | 45,722 | 366 | 960 | 350,717 |
+| AutoHotkey | fuhsjr00/bug.n | 3,432 | 170 | 382 | 27,199 |
+| AutoIt | rcmaehl/WhyNotWin11 | 6,371 | 31 | 76 | 5,762 |
+| Awk | soimort/translate-shell | 7,543 | 18 | 41 | 3,622 |
+| Ballerina | ballerina-platform/ballerina-lang | 3,882 | 18 | 108 | 5,614 |
+| BASIC | maurymarkowitz/101-BASIC-Computer-Games | 371 | 9 | 17 | 2,482 |
+| Batchfile | massgravel/Microsoft-Activation-Scripts | 202,969 | 520 | 1,004 | 177,372 |
+| Brainfuck | HexHive/printbf | 701 | 10 | 20 | 2,732 |
+| CoffeeScript | FelisCatus/SwitchyOmega | 22,595 | 837 | 1,531 | 63,370 |
+| Cuda | karpathy/llm.c | 31,687 | 445 | 869 | 44,965 |
+| Cypher | HimanshuMohanty-Git24/gitaviswa | 164 | 3 | 8 | 2,628 |
+| D | abraunegg/onedrive | 13,073 | 117 | 276 | 16,700 |
+| Dockerfile | goldbergyoni/nodebestpractices | 105,810 | 993 | 1,711 | 713,114 |
+| Eiffel | kaienfr/Font | 406 | 3 | 5 | 1,173 |
+| Emacs Lisp | rougier/nano-emacs | 2,964 | 63 | 184 | 1,778 |
 | Factor | factor/factor | 1,874 | 1 | 3 | 325 |
-| Forth | alecjacobson/common-3d-test-models | 1,661 | 28 | 73 | 2,528 |
-| GDScript | Orama-Interactive/Pixelorama | 11,363 | 782 | 1,266 | 267,952 |
-| Gleam | lustre-labs/lustre | 2,523 | 49 | 88 | 5,575 |
-| GLSL | SaschaWillems/Vulkan | 12,245 | 241 | 409 | 26,823 |
+| Forth | alecjacobson/common-3d-test-models | 1,660 | 28 | 73 | 2,527 |
+| GDScript | Orama-Interactive/Pixelorama | 11,388 | 783 | 1,266 | 268,526 |
+| Gleam | lustre-labs/lustre | 2,524 | 49 | 88 | 5,577 |
+| GLSL | SaschaWillems/Vulkan | 12,244 | 241 | 409 | 26,846 |
 | Gosu | gosu-lang/gosu-lang | 480 | 2 | 5 | 774 |
 | GraphQL | seanpm2001/SNU_2D_ProgrammingTools_IDE_GraphQL | 2 | 0 | 1 | 5 |
-| HCL | khuedoan/homelab | 9,768 | 574 | 928 | 707,552 |
-| HLSL | Blinue/Magpie | 16,820 | 152 | 349 | 6,852 |
+| HCL | khuedoan/homelab | 9,768 | 575 | 928 | 707,875 |
+| HLSL | Blinue/Magpie | 16,827 | 152 | 356 | 6,904 |
 | J | openj/core | 117 | 2 | 5 | 590 |
-| Jsonnet | prometheus-operator/kube-prometheus | 7,768 | 16 | 51 | 3,341 |
+| Jsonnet | prometheus-operator/kube-prometheus | 7,768 | 16 | 51 | 3,339 |
 | Modula-2 | rochus-keller/OberonSystem3Native | 167 | 4 | 8 | 477 |
-| Mojo | modular/modular | 30,277 | 11 | 26 | 1,600 |
-| Odin | odin-lang/Odin | 12,499 | 43 | 77 | 9,278 |
-| Pascal | cheat-engine/cheat-engine | 19,640 | 394 | 684 | 80,970 |
+| Mojo | modular/modular | 30,282 | 11 | 26 | 1,601 |
+| Odin | odin-lang/Odin | 12,507 | 43 | 78 | 9,292 |
+| Pascal | cheat-engine/cheat-engine | 19,643 | 394 | 684 | 80,968 |
 | PL/I | lippard661/multics | 0 | 0 | 0 | 3 |
-| PureScript | sharkdp/insect | 3,169 | 69 | 131 | 6,829 |
-| Q# | microsoft/QuantumLibraries | 571 | 1 | 3 | 702 |
-| REXX | drb-ra/C2IntelFeeds | 766 | 2 | 4 | 547 |
-| Smalltalk | feenkcom/gtoolkit | 1,609 | 36 | 60 | 15,138 |
+| PureScript | sharkdp/insect | 3,168 | 69 | 131 | 6,829 |
+| Q# | microsoft/QuantumLibraries | 572 | 1 | 3 | 702 |
+| REXX | drb-ra/C2IntelFeeds | 767 | 2 | 4 | 547 |
+| Smalltalk | feenkcom/gtoolkit | 1,609 | 36 | 60 | 15,146 |
 | SPARQL | seanpm2001/JacobMGreer_Nitrate-Datasets | 1 | 1 | 1 | 5 |
-| Squirrel | R2Northstar/Northstar | 1,799 | 10 | 23 | 2,794 |
-| SystemVerilog | adam-maj/tiny-gpu | 13,959 | 161 | 292 | 57,774 |
-| Tcl | rdbende/Sun-Valley-ttk-theme | 2,583 | 86 | 179 | 32,209 |
-| V | vlang/v | 38,239 | 39 | 70 | 3,494 |
-| VBScript | abbodi1406/vcredist | 8,348 | 17 | 39 | 11,461 |
-| Verilog | YosysHQ/picorv32 | 4,399 | 364 | 661 | 181,162 |
-| VHDL | ghdl/ghdl | 2,952 | 130 | 242 | 68,885 |
-| C# | Dujltqzv/Some-Many-Books | 27,174 | 44 | 95 | 25,765 |
-| WebAssembly | AssemblyScript/assemblyscript | 18,053 | 53 | 141 | 2,878 |
+| Squirrel | R2Northstar/Northstar | 1,799 | 10 | 23 | 2,799 |
+| SystemVerilog | adam-maj/tiny-gpu | 13,957 | 161 | 292 | 57,894 |
+| Tcl | rdbende/Sun-Valley-ttk-theme | 2,584 | 86 | 179 | 32,230 |
+| V | vlang/v | 38,243 | 39 | 70 | 3,513 |
+| VBScript | abbodi1406/vcredist | 8,353 | 17 | 39 | 11,463 |
+| Verilog | YosysHQ/picorv32 | 4,397 | 364 | 660 | 181,472 |
+| VHDL | ghdl/ghdl | 2,952 | 130 | 242 | 68,924 |
+| C# | Dujltqzv/Some-Many-Books | 27,210 | 44 | 95 | 25,770 |
+| WebAssembly | AssemblyScript/assemblyscript | 18,053 | 53 | 142 | 2,878 |
 | WGSL | alphastrata/shadplay | 733 | 1 | 4 | 554 |
-| XQuery | GuntherRademacher/rr | 555 | 9 | 14 | 2,232 |
-| Xtend | tobykurien/WebApps | 250 | 4 | 14 | 1,497 |
+| XQuery | GuntherRademacher/rr | 555 | 8 | 14 | 2,231 |
+| Xtend | tobykurien/WebApps | 250 | 4 | 14 | 1,496 |
 
 ## Top five repositories per language
 
 ### Top 100 TypeScript repositories
 
-1. morluto/rea — 496,263 stars — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to na…
-2. freeCodeCamp/freeCodeCamp — 460,178 stars — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and comp…
-3. openclaw/openclaw — 396,002 stars — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
-4. nilbuild/developer-roadmap — 373,670 stars — Interactive roadmaps, guides and other educational content to help developers grow in the…
-5. deepseek-ai/deepseek-harness — 293,416 stars — DeepSeek Harness: Everything is a Plugin.
+1. morluto/rea — 497,053 stars — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to na…
+2. freeCodeCamp/freeCodeCamp — 460,185 stars — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and comp…
+3. openclaw/openclaw — 396,034 stars — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+4. nilbuild/developer-roadmap — 373,729 stars — Interactive roadmaps, guides and other educational content to help developers grow in the…
+5. deepseek-ai/deepseek-harness — 293,768 stars — DeepSeek Harness: Everything is a Plugin.
 - Full list: https://havaianasdestruido.github.io/top100/languages/typescript.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/typescript.jsonl
 
 ### Top 100 Python repositories
 
-1. public-apis/public-apis — 504,273 stars — A collective list of free APIs
-2. EbookFoundation/free-programming-books — 403,622 stars — :books: Freely available programming books
-3. donnemartin/system-design-primer — 380,018 stars — Learn how to design large-scale systems. Prep for the system design interview.  Includes…
-4. vinta/awesome-python — 339,350 stars — The definitive list that answers "I want to do X in Python, which tool should I use?"
-5. practical-tutorials/project-based-learning — 291,362 stars — Curated list of project-based tutorials
+1. public-apis/public-apis — 504,438 stars — A collective list of free APIs
+2. EbookFoundation/free-programming-books — 403,677 stars — :books: Freely available programming books
+3. donnemartin/system-design-primer — 380,137 stars — Learn how to design large-scale systems. Prep for the system design interview.  Includes…
+4. vinta/awesome-python — 339,584 stars — The definitive list that answers "I want to do X in Python, which tool should I use?"
+5. practical-tutorials/project-based-learning — 291,418 stars — Curated list of project-based tutorials
 - Full list: https://havaianasdestruido.github.io/top100/languages/python.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/python.jsonl
 
 ### Top 100 JavaScript repositories
 
-1. affaan-m/ECC — 321,106 stars — The agent harness performance optimization system. Skills, instincts, memory, security, a…
-2. react/react — 252,522 stars — The library for web and native user interfaces.
-3. DietrichGebert/ponytail — 208,858 stars — Makes your AI agent think like the laziest senior dev in the room. The best code is the c…
-4. trekhleb/javascript-algorithms — 196,758 stars — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to…
-5. CyC2018/CS-Notes — 186,697 stars — :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
+1. affaan-m/ECC — 321,569 stars — The agent harness performance optimization system. Skills, instincts, memory, security, a…
+2. react/react — 252,549 stars — The library for web and native user interfaces.
+3. DietrichGebert/ponytail — 209,965 stars — Makes your AI agent think like the laziest senior dev in the room. The best code is the c…
+4. trekhleb/javascript-algorithms — 196,765 stars — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to…
+5. CyC2018/CS-Notes — 186,699 stars — :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
 - Full list: https://havaianasdestruido.github.io/top100/languages/javascript.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/javascript.jsonl
 
 ### Top 100 Java repositories
 
-1. NationalSecurityAgency/ghidra — 102,750 stars — Ghidra is a software reverse engineering (SRE) framework
-2. iluwatar/java-design-patterns — 94,918 stars — Design patterns implemented in Java
-3. macrozheng/mall — 85,107 stars — mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品…
-4. spring-projects/spring-boot — 81,925 stars — Spring Boot helps you to create Spring-powered, production-grade applications and service…
-5. elastic/elasticsearch — 79,488 stars — Free and Open Source, Distributed, RESTful Search Engine
+1. NationalSecurityAgency/ghidra — 102,816 stars — Ghidra is a software reverse engineering (SRE) framework
+2. iluwatar/java-design-patterns — 94,914 stars — Design patterns implemented in Java
+3. macrozheng/mall — 85,109 stars — mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品…
+4. spring-projects/spring-boot — 81,902 stars — Spring Boot helps you to create Spring-powered, production-grade applications and service…
+5. elastic/elasticsearch — 79,484 stars — Free and Open Source, Distributed, RESTful Search Engine
 - Full list: https://havaianasdestruido.github.io/top100/languages/java.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/java.jsonl
 
 ### Top 100 C# repositories
 
-1. 2dust/v2rayN — 122,599 stars — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-2. jellyfin/jellyfin — 60,389 stars — The Free Software Media System - Server Backend & API
-3. shadowsocks/shadowsocks-windows — 59,467 stars — A C# port of shadowsocks
-4. PowerShell/PowerShell — 56,484 stars — PowerShell for every system!
-5. files-community/Files — 47,169 stars — A modern file manager that helps users organize their files and folders.
+1. 2dust/v2rayN — 122,658 stars — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+2. jellyfin/jellyfin — 60,413 stars — The Free Software Media System - Server Backend & API
+3. shadowsocks/shadowsocks-windows — 59,464 stars — A C# port of shadowsocks
+4. PowerShell/PowerShell — 56,499 stars — PowerShell for every system!
+5. files-community/Files — 47,201 stars — A modern file manager that helps users organize their files and folders.
 - Full list: https://havaianasdestruido.github.io/top100/languages/csharp.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/c#.jsonl
 
 ### Top 100 C++ repositories
 
-1. tensorflow/tensorflow — 201,393 stars — An Open Source Machine Learning Framework for Everyone
-2. ggml-org/llama.cpp — 138,751 stars — LLM inference in C/C++
-3. react/react-native — 127,096 stars — A framework for building native applications using React
-4. electron/electron — 124,394 stars — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS
-5. godotengine/godot — 121,927 stars — Godot Engine – Multi-platform 2D and 3D game engine
+1. tensorflow/tensorflow — 201,293 stars — An Open Source Machine Learning Framework for Everyone
+2. ggml-org/llama.cpp — 138,899 stars — LLM inference in C/C++
+3. react/react-native — 127,100 stars — A framework for building native applications using React
+4. electron/electron — 124,320 stars — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS
+5. godotengine/godot — 121,989 stars — Godot Engine – Multi-platform 2D and 3D game engine
 - Full list: https://havaianasdestruido.github.io/top100/languages/cpp.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/c++.jsonl
 
 ### Top 100 PHP repositories
 
-1. danielmiessler/SecLists — 75,256 stars — SecLists is the security tester's companion. It's a collection of multiple types of lists…
-2. coollabsio/coolify — 68,171 stars — An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you…
-3. nextcloud/server — 37,790 stars — ☁️ Nextcloud server, a safe home for all your data
-4. laravel/framework — 35,413 stars — Laravel is a web application framework with expressive, elegant syntax.
-5. filamentphp/filament — 32,704 stars — An open-source framework for building polished, maintainable business software with Larav…
+1. danielmiessler/SecLists — 75,273 stars — SecLists is the security tester's companion. It's a collection of multiple types of lists…
+2. coollabsio/coolify — 68,213 stars — An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you…
+3. nextcloud/server — 37,805 stars — ☁️ Nextcloud server, a safe home for all your data
+4. laravel/framework — 35,415 stars — Laravel is a web application framework with expressive, elegant syntax.
+5. filamentphp/filament — 32,709 stars — An open-source framework for building polished, maintainable business software with Larav…
 - Full list: https://havaianasdestruido.github.io/top100/languages/php.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/php.jsonl
 
 ### Top 100 Shell repositories
 
-1. mattpocock/skills — 344,768 stars — Skills for Real Engineers. Straight from my .agents directory.
-2. obra/superpowers — 336,234 stars — An agentic skills framework & software development methodology that works.
-3. ohmyzsh/ohmyzsh — 191,231 stars — 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by…
-4. msitarzewski/agency-agents — 174,167 stars — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninja…
-5. d3/d3 — 114,117 stars — Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:
+1. mattpocock/skills — 345,346 stars — Skills for Real Engineers. Straight from my .agents directory.
+2. obra/superpowers — 336,663 stars — An agentic skills framework & software development methodology that works.
+3. ohmyzsh/ohmyzsh — 191,155 stars — 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by…
+4. msitarzewski/agency-agents — 174,321 stars — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninja…
+5. d3/d3 — 114,122 stars — Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:
 - Full list: https://havaianasdestruido.github.io/top100/languages/shell.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/shell.jsonl
 
 ### Top 100 C repositories
 
-1. torvalds/linux — 257,764 stars — Linux kernel source tree
-2. Genymobile/scrcpy — 157,107 stars — Display and control your Android device
-3. microsoft/PowerToys — 142,092 stars — Microsoft PowerToys is a collection of utilities that supercharge productivity and custom…
-4. ventoy/Ventoy — 81,765 stars — A new bootable USB solution.
-5. obsproject/obs-studio — 80,781 stars — OBS Studio - Free and open source software for live streaming and screen recording
+1. torvalds/linux — 257,754 stars — Linux kernel source tree
+2. Genymobile/scrcpy — 157,164 stars — Display and control your Android device
+3. microsoft/PowerToys — 142,139 stars — Microsoft PowerToys is a collection of utilities that supercharge productivity and custom…
+4. ventoy/Ventoy — 81,809 stars — A new bootable USB solution.
+5. obsproject/obs-studio — 80,829 stars — OBS Studio - Free and open source software for live streaming and screen recording
 - Full list: https://havaianasdestruido.github.io/top100/languages/c.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/c.jsonl
 
 ### Top 100 Go repositories
 
-1. avelino/awesome-go — 198,929 stars — A curated list of awesome Go frameworks, libraries and software
-2. ollama/ollama — 189,924 stars — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…
-3. golang/go — 139,514 stars — The Go programming language
-4. kubernetes/kubernetes — 128,952 stars — Production-Grade Container Scheduling and Management
-5. JuliusBrussee/caveman — 126,129 stars — why use many token when few token do trick. Skill + local proxy for coding agents: shorte…
+1. avelino/awesome-go — 199,129 stars — A curated list of awesome Go frameworks, libraries and software
+2. ollama/ollama — 189,936 stars — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…
+3. golang/go — 139,453 stars — The Go programming language
+4. kubernetes/kubernetes — 128,870 stars — Production-Grade Container Scheduling and Management
+5. JuliusBrussee/caveman — 126,295 stars — why use many token when few token do trick. Skill + local proxy for coding agents: shorte…
 - Full list: https://havaianasdestruido.github.io/top100/languages/go.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/go.jsonl
 
 ### Top 100 Rust repositories
 
-1. ultraworkers/claw-code — 194,630 stars — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed an…
-2. farion1231/cc-switch — 160,505 stars — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek H…
-3. openai/codex — 137,950 stars — Lightweight coding agent that runs in your terminal
-4. rustdesk/rustdesk — 134,611 stars — An open-source remote desktop application designed for self-hosting, as an alternative to…
-5. pbakaus/impeccable — 125,242 stars — The design vocabulary for your coding agent. Steer with polish and bolder, review with cr…
+1. ultraworkers/claw-code — 194,599 stars — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed an…
+2. farion1231/cc-switch — 160,675 stars — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek H…
+3. openai/codex — 138,042 stars — Lightweight coding agent that runs in your terminal
+4. rustdesk/rustdesk — 134,806 stars — An open-source remote desktop application designed for self-hosting, as an alternative to…
+5. pbakaus/impeccable — 125,629 stars — The design vocabulary for your coding agent. Steer with polish and bolder, review with cr…
 - Full list: https://havaianasdestruido.github.io/top100/languages/rust.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/rust.jsonl
 
 ### Top 100 Ruby repositories
 
-1. rails/rails — 59,145 stars — Ruby on Rails
-2. maybe-finance/maybe — 54,162 stars — The personal finance app for everyone
-3. jekyll/jekyll — 51,822 stars — :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
-4. huginn/huginn — 50,757 stars — Create agents that monitor and act on your behalf.  Your agents are standing by!
-5. mastodon/mastodon — 50,653 stars — Your self-hosted, globally interconnected microblogging community
+1. rails/rails — 59,064 stars — Ruby on Rails
+2. maybe-finance/maybe — 54,161 stars — The personal finance app for everyone
+3. jekyll/jekyll — 51,824 stars — :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
+4. huginn/huginn — 50,761 stars — Create agents that monitor and act on your behalf.  Your agents are standing by!
+5. mastodon/mastodon — 50,654 stars — Your self-hosted, globally interconnected microblogging community
 - Full list: https://havaianasdestruido.github.io/top100/languages/ruby.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/ruby.jsonl
 
 ### Top 100 Kotlin repositories
 
-1. 2dust/v2rayNG — 67,535 stars — A V2Ray client for Android, support Xray core and v2fly core
-2. topjohnwu/Magisk — 64,709 stars — The Magic Mask for Android
-3. bannedbook/fanqiang — 58,953 stars — 翻墙-科学上网
-4. JetBrains/kotlin — 53,798 stars — The Kotlin Programming Language.
-5. team-spotube/spotube — 51,295 stars — 🎧 Open source music streaming app! Available for both desktop & mobile!
+1. 2dust/v2rayNG — 67,595 stars — A V2Ray client for Android, support Xray core and v2fly core
+2. topjohnwu/Magisk — 64,730 stars — The Magic Mask for Android
+3. bannedbook/fanqiang — 58,970 stars — 翻墙-科学上网
+4. JetBrains/kotlin — 53,791 stars — The Kotlin Programming Language.
+5. team-spotube/spotube — 51,312 stars — 🎧 Open source music streaming app! Available for both desktop & mobile!
 - Full list: https://havaianasdestruido.github.io/top100/languages/kotlin.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/kotlin.jsonl
 
 ### Top 100 Swift repositories
 
-1. jaywcjlove/awesome-mac — 120,650 stars —  This project is dedicated to collecting high-quality macOS software and organizing them…
-2. swiftlang/swift — 70,689 stars — The Swift Programming Language
-3. vsouza/awesome-ios — 54,272 stars — A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
-4. apple/container — 52,303 stars — A tool for creating and running Linux containers using lightweight virtual machines on a…
-5. iina/iina — 47,508 stars — The modern video player for macOS.
+1. jaywcjlove/awesome-mac — 120,801 stars —  This project is dedicated to collecting high-quality macOS software and organizing them…
+2. swiftlang/swift — 70,693 stars — The Swift Programming Language
+3. vsouza/awesome-ios — 54,279 stars — A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+4. apple/container — 52,320 stars — A tool for creating and running Linux containers using lightweight virtual machines on a…
+5. iina/iina — 47,512 stars — The modern video player for macOS.
 - Full list: https://havaianasdestruido.github.io/top100/languages/swift.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/swift.jsonl
 
 ### Top 100 Dart repositories
 
-1. flutter/flutter — 181,643 stars — Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-2. localsend/localsend — 103,314 stars — An open-source cross-platform alternative to AirDrop
-3. AppFlowy-IO/AppFlowy — 80,258 stars — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative works…
-4. concord-net/FlClash — 68,754 stars — A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and…
-5. Solido/awesome-flutter — 62,183 stars — An awesome list that curates the best Flutter libraries, tools, tutorials, articles and m…
+1. flutter/flutter — 181,596 stars — Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+2. localsend/localsend — 103,471 stars — An open-source cross-platform alternative to AirDrop
+3. AppFlowy-IO/AppFlowy — 80,293 stars — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative works…
+4. concord-net/FlClash — 68,924 stars — A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and…
+5. Solido/awesome-flutter — 62,190 stars — An awesome list that curates the best Flutter libraries, tools, tutorials, articles and m…
 - Full list: https://havaianasdestruido.github.io/top100/languages/dart.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/dart.jsonl
 
 ### Top 100 HTML repositories
 
-1. ossu/computer-science — 212,480 stars — 🎓 Path to a free self-taught education in Computer Science!
-2. ripienaar/free-for-dev — 145,312 stars — A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and in…
-3. cathrynlavery/diagram-design — 81,461 stars — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q…
-4. eternity4719/HowToLiveBetter — 79,027 stars — 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论…
-5. PKUFlyingPig/cs-self-learning — 77,037 stars — 计算机自学指南
+1. ossu/computer-science — 212,921 stars — 🎓 Path to a free self-taught education in Computer Science!
+2. ripienaar/free-for-dev — 145,352 stars — A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and in…
+3. cathrynlavery/diagram-design — 81,648 stars — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q…
+4. eternity4719/HowToLiveBetter — 79,075 stars — 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论…
+5. PKUFlyingPig/cs-self-learning — 77,038 stars — 计算机自学指南
 - Full list: https://havaianasdestruido.github.io/top100/languages/html.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/html.jsonl
 
 ### Top 100 CSS repositories
 
 1. animate-css/animate.css — 83,128 stars — 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.
-2. Nutlope/hallmark — 69,395 stars — Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-3. ryanoasis/nerd-fonts — 65,455 stars — Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Sou…
-4. necolas/normalize.css — 53,480 stars — A modern alternative to CSS resets
-5. jgthms/bulma — 50,019 stars — Modern CSS framework based on Flexbox
+2. Nutlope/hallmark — 69,643 stars — Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+3. ryanoasis/nerd-fonts — 65,457 stars — Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Sou…
+4. necolas/normalize.css — 53,476 stars — A modern alternative to CSS resets
+5. jgthms/bulma — 50,020 stars — Modern CSS framework based on Flexbox
 - Full list: https://havaianasdestruido.github.io/top100/languages/css.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/css.jsonl
 
 ### Top 100 SQL repositories
 
 1. ben-nour/SQL-tips-and-tricks — 2,313 stars — SQL tips and tricks
-2. cahyadsn/wilayah — 1,364 stars — Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 T…
+2. cahyadsn/wilayah — 1,365 stars — Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 T…
 3. Thomas-George-T/HackerRank-SQL-Challenges-Solutions — 818 stars — The solutions of all SQL hackerrank challenges using MySQL environment
 4. basedosdados/sdk — 436 stars — ⚙️ Código de manutenção do datalake (metadados e pacotes de acesso) | 📖 Docs: https://bas…
 5. brunocampos01/banco-de-dados — 426 stars — Aulas, exercícios e resumos sobre banco de dados
@@ -309,171 +309,171 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Scala repositories
 
-1. twitter/the-algorithm — 74,136 stars — Source code for the X Recommendation Algorithm
-2. apache/spark — 44,763 stars — Apache Spark - A unified analytics engine for large-scale data processing
-3. lichess-org/lila — 19,111 stars — ♞ lichess.org: the forever free, adless and open source chess server ♞
-4. prisma/prisma1 — 16,360 stars — 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecat…
-5. scala/scala — 14,551 stars — Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scal…
+1. twitter/the-algorithm — 74,137 stars — Source code for the X Recommendation Algorithm
+2. apache/spark — 44,770 stars — Apache Spark - A unified analytics engine for large-scale data processing
+3. lichess-org/lila — 19,113 stars — ♞ lichess.org: the forever free, adless and open source chess server ♞
+4. prisma/prisma1 — 16,358 stars — 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecat…
+5. scala/scala — 14,515 stars — Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scal…
 - Full list: https://havaianasdestruido.github.io/top100/languages/scala.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/scala.jsonl
 
 ### Top 100 Lua repositories
 
-1. Kong/kong — 44,476 stars — 🦍 The API and AI Gateway
-2. Flowseal/zapret-discord-youtube — 37,925 stars
-3. koreader/koreader — 31,756 stars — An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, runnin…
-4. nvim-lua/kickstart.nvim — 31,742 stars — A launch point for your personal nvim configuration
-5. NvChad/NvChad — 28,584 stars — Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your…
+1. Kong/kong — 44,477 stars — 🦍 The API and AI Gateway
+2. Flowseal/zapret-discord-youtube — 37,970 stars
+3. koreader/koreader — 31,768 stars — An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, runnin…
+4. nvim-lua/kickstart.nvim — 31,743 stars — A launch point for your personal nvim configuration
+5. NvChad/NvChad — 28,581 stars — Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your…
 - Full list: https://havaianasdestruido.github.io/top100/languages/lua.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/lua.jsonl
 
 ### Top 100 Groovy repositories
 
-1. gradle/gradle — 18,979 stars — Adaptable, fast automation for all
+1. gradle/gradle — 18,976 stars — Adaptable, fast automation for all
 2. bregman-arie/devops-resources — 9,755 stars — DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Ku…
-3. rundeck/rundeck — 6,392 stars — Enable Self-Service Operations: Give specific users access to your existing tools, servic…
+3. rundeck/rundeck — 6,394 stars — Enable Self-Service Operations: Give specific users access to your existing tools, servic…
 4. apache/groovy — 5,503 stars — Apache Groovy: A powerful multi-faceted programming language for the JVM platform
-5. jenkinsci/pipeline-examples — 4,280 stars — A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipel…
+5. jenkinsci/pipeline-examples — 4,279 stars — A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipel…
 - Full list: https://havaianasdestruido.github.io/top100/languages/groovy.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/groovy.jsonl
 
 ### Top 100 Objective-C repositories
 
-1. AFNetworking/AFNetworking — 33,308 stars — A delightful networking framework for iOS, macOS, watchOS, and tvOS.
+1. AFNetworking/AFNetworking — 33,306 stars — A delightful networking framework for iOS, macOS, watchOS, and tvOS.
 2. SDWebImage/SDWebImage — 25,610 stars — Asynchronous image downloader with cache support as a UIImageView category
-3. opa334/TrollStore — 22,877 stars — Jailed iOS app that can install IPAs permanently with arbitary entitlements and root help…
-4. MustangYM/WeChatExtension-ForMac — 22,473 stars — A plugin for Mac WeChat
+3. opa334/TrollStore — 22,885 stars — Jailed iOS app that can install IPAs permanently with arbitary entitlements and root help…
+4. MustangYM/WeChatExtension-ForMac — 22,471 stars — A plugin for Mac WeChat
 5. BradLarson/GPUImage — 20,275 stars — An open source iOS framework for GPU-based image and video processing
 - Full list: https://havaianasdestruido.github.io/top100/languages/objective-c.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/objective-c.jsonl
 
 ### Top 100 Perl repositories
 
-1. AlDanial/cloc — 23,716 stars — cloc counts blank lines, comment lines, and physical lines of source code in many program…
-2. brendangregg/FlameGraph — 19,871 stars — Stack trace visualizer
+1. AlDanial/cloc — 23,718 stars — cloc counts blank lines, comment lines, and physical lines of source code in many program…
+2. brendangregg/FlameGraph — 19,872 stars — Stack trace visualizer
 3. so-fancy/diff-so-fancy — 18,131 stars — Make your diffs human readable for improved code quality and faster defect detection. :ta…
-4. sullo/nikto — 10,916 stars — Nikto web server scanner
+4. sullo/nikto — 10,918 stars — Nikto web server scanner
 5. major/MySQLTuner-perl — 9,479 stars — MySQLTuner is a script written in Perl that will assist you with your MySQL configuration…
 - Full list: https://havaianasdestruido.github.io/top100/languages/perl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/perl.jsonl
 
 ### Top 100 Haskell repositories
 
-1. jgm/pandoc — 47,346 stars — Universal markup converter
+1. jgm/pandoc — 47,338 stars — Universal markup converter
 2. koalaman/shellcheck — 40,455 stars — ShellCheck, a static analysis tool for shell scripts
-3. PostgREST/postgrest — 27,783 stars — REST API for any Postgres database
-4. simplex-chat/simplex-chat — 19,881 stars — SimpleX - the first messaging network operating without user identifiers of any kind - 10…
-5. hadolint/hadolint — 12,574 stars — Dockerfile linter, validate inline bash, written in Haskell
+3. PostgREST/postgrest — 27,785 stars — REST API for any Postgres database
+4. simplex-chat/simplex-chat — 19,884 stars — SimpleX - the first messaging network operating without user identifiers of any kind - 10…
+5. hadolint/hadolint — 12,577 stars — Dockerfile linter, validate inline bash, written in Haskell
 - Full list: https://havaianasdestruido.github.io/top100/languages/haskell.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/haskell.jsonl
 
 ### Top 100 Assembly repositories
 
-1. chrislgarry/Apollo-11 — 77,384 stars — Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
-2. microsoft/MS-DOS — 32,251 stars — The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes
-3. vxunderground/MalwareSourceCode — 19,002 stars — Collection of malware source code for a variety of platforms in an array of different pro…
-4. mytechnotalent/Reverse-Engineering — 15,354 stars — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8…
-5. leachim6/hello-world — 12,066 stars — Hello world in every computer language.  Thanks to everyone who contributes to this, make…
+1. chrislgarry/Apollo-11 — 77,410 stars — Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
+2. microsoft/MS-DOS — 32,250 stars — The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes
+3. vxunderground/MalwareSourceCode — 19,006 stars — Collection of malware source code for a variety of platforms in an array of different pro…
+4. mytechnotalent/Reverse-Engineering — 15,359 stars — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8…
+5. leachim6/hello-world — 12,065 stars — Hello world in every computer language.  Thanks to everyone who contributes to this, make…
 - Full list: https://havaianasdestruido.github.io/top100/languages/assembly.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/assembly.jsonl
 
 ### Top 100 R repositories
 
-1. cxli233/FriendsDontLetFriends — 7,228 stars — Friends don't let friends make certain types of data visualization - What are they and wh…
-2. tidyverse/ggplot2 — 7,033 stars — An implementation of the Grammar of Graphics in R
+1. cxli233/FriendsDontLetFriends — 7,229 stars — Friends don't let friends make certain types of data visualization - What are they and wh…
+2. tidyverse/ggplot2 — 7,034 stars — An implementation of the Grammar of Graphics in R
 3. qinwf/awesome-R — 6,548 stars — A curated list of awesome R packages, frameworks and software.
-4. rstudio/shiny — 5,709 stars — Easy interactive web applications with R
-5. hadley/r4ds — 5,221 stars — R for data science: a book
+4. rstudio/shiny — 5,708 stars — Easy interactive web applications with R
+5. hadley/r4ds — 5,220 stars — R for data science: a book
 - Full list: https://havaianasdestruido.github.io/top100/languages/r.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/r.jsonl
 
 ### Top 100 Julia repositories
 
-1. JuliaLang/julia — 49,331 stars — The Julia Programming Language
+1. JuliaLang/julia — 49,335 stars — The Julia Programming Language
 2. FluxML/Flux.jl — 4,756 stars — Relax! Flux is the ML library that doesn't make you tensor
-3. SciML/DifferentialEquations.jl — 3,189 stars — Multi-language suite for high-performance solvers of differential equations and scientifi…
-4. JuliaLang/IJulia.jl — 2,912 stars — Julia kernel for Jupyter
+3. SciML/DifferentialEquations.jl — 3,188 stars — Multi-language suite for high-performance solvers of differential equations and scientifi…
+4. JuliaLang/IJulia.jl — 2,910 stars — Julia kernel for Jupyter
 5. mitmath/computational-thinking — 2,855 stars — Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia
 - Full list: https://havaianasdestruido.github.io/top100/languages/julia.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/julia.jsonl
 
 ### Top 100 Elixir repositories
 
-1. anoma/anoma — 33,493 stars — Reference implementation of Anoma
-2. plausible/analytics — 30,072 stars — Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alter…
-3. openai/symphony — 28,382 stars — Symphony turns project work into isolated, autonomous implementation runs, allowing teams…
-4. elixir-lang/elixir — 26,854 stars — Simple from zero to scale
-5. phoenixframework/phoenix — 23,321 stars — Peace of mind from prototype to production
+1. anoma/anoma — 33,491 stars — Reference implementation of Anoma
+2. plausible/analytics — 30,085 stars — Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alter…
+3. openai/symphony — 28,393 stars — Symphony turns project work into isolated, autonomous implementation runs, allowing teams…
+4. elixir-lang/elixir — 26,773 stars — Simple from zero to scale
+5. phoenixframework/phoenix — 23,239 stars — Peace of mind from prototype to production
 - Full list: https://havaianasdestruido.github.io/top100/languages/elixir.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/elixir.jsonl
 
 ### Top 100 PowerShell repositories
 
-1. ChrisTitusTech/winutil — 67,533 stars — Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
-2. Raphire/Win11Debloat — 65,246 stars — A simple, lightweight PowerShell script that allows you to remove pre-installed apps, dis…
-3. zhaoxuya520/reverse-skill — 46,101 stars — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pac…
-4. cmderdev/cmder — 27,024 stars — Lovely console emulator package for Windows
-5. ScoopInstaller/Scoop — 24,879 stars — A command-line installer for Windows.
+1. ChrisTitusTech/winutil — 67,597 stars — Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
+2. Raphire/Win11Debloat — 65,344 stars — A simple, lightweight PowerShell script that allows you to remove pre-installed apps, dis…
+3. zhaoxuya520/reverse-skill — 46,132 stars — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pac…
+4. cmderdev/cmder — 27,026 stars — Lovely console emulator package for Windows
+5. ScoopInstaller/Scoop — 24,884 stars — A command-line installer for Windows.
 - Full list: https://havaianasdestruido.github.io/top100/languages/powershell.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/powershell.jsonl
 
 ### Top 100 Nix repositories
 
-1. NixOS/nixpkgs — 27,135 stars — Nix Packages collection & NixOS
-2. nix-community/home-manager — 10,618 stars — Manage a user environment using Nix  [maintainer=@khaneliman, @rycee]
-3. zardus/ctf-tools — 9,605 stars — Some setup scripts for security research tools.
-4. nix-darwin/nix-darwin — 6,135 stars — Manage your macOS using Nix
-5. Misterio77/nix-starter-configs — 3,868 stars — Simple and documented config templates to help you get started with NixOS + home-manager…
+1. NixOS/nixpkgs — 27,142 stars — Nix Packages collection & NixOS
+2. nix-community/home-manager — 10,620 stars — Manage a user environment using Nix  [maintainer=@khaneliman, @rycee]
+3. zardus/ctf-tools — 9,606 stars — Some setup scripts for security research tools.
+4. nix-darwin/nix-darwin — 6,141 stars — Manage your macOS using Nix
+5. Misterio77/nix-starter-configs — 3,869 stars — Simple and documented config templates to help you get started with NixOS + home-manager…
 - Full list: https://havaianasdestruido.github.io/top100/languages/nix.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/nix.jsonl
 
 ### Top 100 Zig repositories
 
-1. ghostty-org/ghostty — 65,146 stars — 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platfor…
-2. ziglang/zig — 43,636 stars — Moved to Codeberg
-3. lightpanda-io/browser — 43,116 stars — Lightpanda: the headless browser designed for AI and automation
-4. tigerbeetle/tigerbeetle — 17,687 stars — The financial transactions database designed for mission critical safety and performance.
-5. blackboardsh/electrobun — 13,144 stars — Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, o…
+1. ghostty-org/ghostty — 65,153 stars — 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platfor…
+2. ziglang/zig — 43,549 stars — Moved to Codeberg
+3. lightpanda-io/browser — 43,139 stars — Lightpanda: the headless browser designed for AI and automation
+4. tigerbeetle/tigerbeetle — 17,682 stars — The financial transactions database designed for mission critical safety and performance.
+5. blackboardsh/electrobun — 13,145 stars — Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, o…
 - Full list: https://havaianasdestruido.github.io/top100/languages/zig.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/zig.jsonl
 
 ### Top 100 Clojure repositories
 
-1. tonsky/FiraCode — 82,237 stars — Free monospaced font with programming ligatures
-2. penpot/penpot — 63,402 stars — Penpot: The open-source design platform for Product teams that need scalable collaboratio…
-3. metabase/metabase — 50,885 stars — The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets e…
-4. logseq/logseq — 45,855 stars — A privacy-first, open-source platform for knowledge management and collaboration. Downloa…
-5. LightTable/LightTable — 11,681 stars — The Light Table IDE ⛺
+1. tonsky/FiraCode — 82,235 stars — Free monospaced font with programming ligatures
+2. penpot/penpot — 63,421 stars — Penpot: The open-source design platform for Product teams that need scalable collaboratio…
+3. metabase/metabase — 50,897 stars — The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets e…
+4. logseq/logseq — 45,865 stars — A privacy-first, open-source platform for knowledge management and collaboration. Downloa…
+5. LightTable/LightTable — 11,680 stars — The Light Table IDE ⛺
 - Full list: https://havaianasdestruido.github.io/top100/languages/clojure.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/clojure.jsonl
 
 ### Top 100 Erlang repositories
 
-1. emqx/emqx — 17,004 stars — The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles
-2. erlang/otp — 12,381 stars — Erlang/OTP
+1. emqx/emqx — 17,007 stars — The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles
+2. erlang/otp — 12,348 stars — Erlang/OTP
 3. ninenines/cowboy — 7,526 stars — Small, fast, modern HTTP server for Erlang/OTP.
 4. apache/couchdb — 7,025 stars — Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for rel…
-5. processone/ejabberd — 6,762 stars — Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)
+5. processone/ejabberd — 6,761 stars — Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)
 - Full list: https://havaianasdestruido.github.io/top100/languages/erlang.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/erlang.jsonl
 
 ### Top 100 OCaml repositories
 
 1. meta/infer — 15,785 stars — A static analyzer for Java, C, C++, and Objective-C
-2. reasonml/reason — 10,344 stars — Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems
-3. rescript-lang/rescript — 7,495 stars — ReScript is a robustly typed language that compiles to efficient and human-readable JavaS…
-4. meta/pyre-check — 7,180 stars — Performant type-checking for python.
-5. ocaml/ocaml — 6,670 stars — The core OCaml system: compilers, runtime system, base libraries
+2. reasonml/reason — 10,342 stars — Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems
+3. rescript-lang/rescript — 7,494 stars — ReScript is a robustly typed language that compiles to efficient and human-readable JavaS…
+4. meta/pyre-check — 7,179 stars — Performant type-checking for python.
+5. ocaml/ocaml — 6,672 stars — The core OCaml system: compilers, runtime system, base libraries
 - Full list: https://havaianasdestruido.github.io/top100/languages/ocaml.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/ocaml.jsonl
 
 ### Top 100 Solidity repositories
 
-1. OpenZeppelin/openzeppelin-contracts — 27,388 stars — OpenZeppelin Contracts is a library for secure smart contract development.
+1. OpenZeppelin/openzeppelin-contracts — 27,391 stars — OpenZeppelin Contracts is a library for secure smart contract development.
 2. AmazingAng/WTF-Solidity — 14,076 stars — WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy
-3. QuipNetwork/ethereum-sdk — 11,318 stars
+3. QuipNetwork/ethereum-sdk — 11,319 stars
 4. QuipNetwork/hashsigs-solidity — 11,193 stars — Solidity contracts implementing hash based post quantum signatures
-5. SunWeb3Sec/DeFiHackLabs — 6,860 stars — Reproduce DeFi hacked incidents using Foundry.
+5. SunWeb3Sec/DeFiHackLabs — 6,861 stars — Reproduce DeFi hacked incidents using Foundry.
 - Full list: https://havaianasdestruido.github.io/top100/languages/solidity.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/solidity.jsonl
 
@@ -481,8 +481,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. Reference-LAPACK/lapack — 1,929 stars — LAPACK development repository
 2. wrf-model/WRF — 1,824 stars — The official repository for the Weather Research and Forecasting (WRF) model
-3. ElmerCSC/elmerfem — 1,819 stars — Official git repository of Elmer FEM software
-4. fortran-lang/stdlib — 1,375 stars — Fortran Standard Library
+3. ElmerCSC/elmerfem — 1,818 stars — Official git repository of Elmer FEM software
+4. fortran-lang/stdlib — 1,377 stars — Fortran Standard Library
 5. cp2k/cp2k — 1,256 stars — Quantum chemistry and solid state physics software package
 - Full list: https://havaianasdestruido.github.io/top100/languages/fortran.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/fortran.jsonl
@@ -500,20 +500,20 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 ### Top 100 F# repositories
 
 1. dotnet/fsharp — 4,360 stars — The F# compiler, F# core library, F# language service, and F# tooling integration for Vis…
-2. artempyanykh/marksman — 3,423 stars — Write Markdown with code assist and intelligence in the comfort of your favourite editor.
-3. fable-compiler/Fable — 3,169 stars — F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler
+2. artempyanykh/marksman — 3,424 stars — Write Markdown with code assist and intelligence in the comfort of your favourite editor.
+3. fable-compiler/Fable — 3,168 stars — F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler
 4. giraffe-fsharp/Giraffe — 2,259 stars — A native functional ASP.NET Core web framework for F# developers.
-5. darklang/dark — 2,185 stars — Darklang main repo, including language, backend, and infra
+5. darklang/dark — 2,187 stars — Darklang main repo, including language, backend, and infra
 - Full list: https://havaianasdestruido.github.io/top100/languages/fsharp.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/f#.jsonl
 
 ### Top 100 Ada repositories
 
 1. AdaCore/gnatstudio — 536 stars — GNAT Studio is a powerful and lightweight IDE for Ada and SPARK.
-2. tsoding/eepers — 485 stars — Simple Turn-based Game
+2. tsoding/eepers — 486 stars — Simple Turn-based Game
 3. pyjarrett/septum — 466 stars — Context-based code search tool
 4. alire-project/alire — 421 stars — Command-line tool from the Alire project and supporting library
-5. mk270/whitakers-words — 341 stars — William Whitaker's WORDS, a Latin dictionary
+5. mk270/whitakers-words — 342 stars — William Whitaker's WORDS, a Latin dictionary
 - Full list: https://havaianasdestruido.github.io/top100/languages/ada.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/ada.jsonl
 
@@ -529,9 +529,9 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Crystal repositories
 
-1. iv-org/invidious — 26,364 stars — Invidious is an alternative front-end to YouTube
+1. iv-org/invidious — 26,371 stars — Invidious is an alternative front-end to YouTube
 2. crystal-lang/crystal — 20,541 stars — The Crystal Programming Language
-3. mint-lang/mint — 4,271 stars — 🍃 A refreshing programming language for the front-end web.
+3. mint-lang/mint — 4,270 stars — 🍃 A refreshing programming language for the front-end web.
 4. kemalcr/kemal — 3,934 stars — Fast, Effective, Simple Web Framework
 5. vitobotta/hetzner-k3s — 3,740 stars — The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Clo…
 - Full list: https://havaianasdestruido.github.io/top100/languages/crystal.html
@@ -539,28 +539,28 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 MATLAB repositories
 
-1. MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning — 18,728 stars — This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Le…
-2. luanfujun/deep-photo-styletransfer — 9,973 stars — Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511
-3. TadasBaltrusaitis/OpenFace — 7,810 stars — OpenFace – a state-of-the art tool intended for facial landmark detection, head pose esti…
+1. MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning — 18,731 stars — This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Le…
+2. luanfujun/deep-photo-styletransfer — 9,972 stars — Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511
+3. TadasBaltrusaitis/OpenFace — 7,815 stars — OpenFace – a state-of-the art tool intended for facial landmark detection, head pose esti…
 4. PRML/PRMLT — 6,203 stars — Matlab code of machine learning algorithms in book PRML
-5. personqianduixue/Math_Model — 5,426 stars — 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳…
+5. personqianduixue/Math_Model — 5,428 stars — 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳…
 - Full list: https://havaianasdestruido.github.io/top100/languages/matlab.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/matlab.jsonl
 
 ### Top 100 Nim repositories
 
-1. nim-lang/Nim — 18,434 stars — Nim is a statically typed compiled systems programming language. It combines successful c…
-2. zedeus/nitter — 14,444 stars — Alternative Twitter front-end
-3. WyattBlue/auto-editor — 6,390 stars — Effort free video editing!
-4. PyAV-Org/PyAV — 3,356 stars — ﻿﻿Pythonic bindings for FFmpeg's libraries.
-5. byt3bl33d3r/OffensiveNim — 3,091 stars — My experiments in weaponizing Nim (https://nim-lang.org/)
+1. nim-lang/Nim — 18,357 stars — Nim is a statically typed compiled systems programming language. It combines successful c…
+2. zedeus/nitter — 14,443 stars — Alternative Twitter front-end
+3. WyattBlue/auto-editor — 6,404 stars — Effort free video editing!
+4. byt3bl33d3r/OffensiveNim — 3,092 stars — My experiments in weaponizing Nim (https://nim-lang.org/)
+5. oakes/vim_cubed — 2,730 stars — Vim rendered on a cube for no reason
 - Full list: https://havaianasdestruido.github.io/top100/languages/nim.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/nim.jsonl
 
 ### Top 100 Prolog repositories
 
 1. terminusdb/terminusdb — 3,503 stars — TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, colla…
-2. fossasia/pslab-hardware — 1,710 stars — PSLab Hardware Design and Schematics https://pslab.io
+2. fossasia/pslab-hardware — 1,709 stars — PSLab Hardware Design and Schematics https://pslab.io
 3. fossasia/pslab-grove-shield — 1,518 stars — PSLab Grove Shield https://pslab.io
 4. stipub/stixfonts — 1,014 stars — OpenType Unicode fonts for Scientific, Technical, and Mathematical texts
 5. hackclub/OnBoard — 915 stars — 💡 Join 1,000 teenagers and make your first PCB with a $100 grant!
@@ -569,8 +569,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Scheme repositories
 
-1. cisco/ChezScheme — 7,396 stars — Chez Scheme
-2. opencog/opencog — 2,487 stars — A framework for integrated Artificial Intelligence & Artificial General Intelligence (AGI)
+1. cisco/ChezScheme — 7,393 stars — Chez Scheme
+2. opencog/opencog — 2,486 stars — A framework for integrated Artificial Intelligence & Artificial General Intelligence (AGI)
 3. JeffBezanson/femtolisp — 1,726 stars — a lightweight, robust, scheme-like lisp implementation
 4. addy-dclxvi/i3-starterpack — 1,665 stars — A simple guide (and example of configuration) about how to install i3 & its and essential…
 5. gambit/gambit — 1,447 stars — Gambit is an efficient implementation of the Scheme programming language.
@@ -579,9 +579,9 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Common Lisp repositories
 
-1. atlas-engineer/nyxt — 11,098 stars — Nyxt - the hacker's browser.
+1. atlas-engineer/nyxt — 11,100 stars — Nyxt - the hacker's browser.
 2. kanaka/mal — 10,785 stars — mal - Make a Lisp
-3. lk-geimfari/awesomo — 9,990 stars — Cool open source projects. Choose your project and get involved in Open Source developmen…
+3. lk-geimfari/awesomo — 9,991 stars — Cool open source projects. Choose your project and get involved in Open Source developmen…
 4. norvig/paip-lisp — 7,533 stars — Lisp code for the textbook "Paradigms of Artificial Intelligence Programming"
 5. oldratlee/translations — 6,908 stars — 🐼  Chinese translations for classic software development resources
 - Full list: https://havaianasdestruido.github.io/top100/languages/common-lisp.html
@@ -591,7 +591,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. TerryCavanagh/VVVVVV — 8,071 stars — The source code to VVVVVV! http://thelettervsixtim.es/
 2. open-source-flash/open-source-flash — 7,313 stars — Petition to open source Flash and Shockwave spec
-3. Gamua/Starling-Framework — 3,136 stars — The Cross Platform Game Engine
+3. Gamua/Starling-Framework — 3,137 stars — The Cross Platform Game Engine
 4. jhuckaby/webcamjs — 2,507 stars — HTML5 Webcam Image Capture Library with Flash Fallback
 5. mikechambers/as3corelib — 1,506 stars — An ActionScript 3 Library that contains a number of classes and utilities for working wit…
 - Full list: https://havaianasdestruido.github.io/top100/languages/actionscript.html
@@ -599,10 +599,10 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 AngelScript repositories
 
-1. chen310/BilibiliPotPlayer — 2,476 stars — PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐
+1. chen310/BilibiliPotPlayer — 2,475 stars — PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐
 2. fjqingyou/PotPlayer_Subtitle_Translate_Baidu — 1,473 stars — PotPlayer 字幕在线翻译插件 - 百度平台
 3. Felix3322/PotPlayer_ChatGPT_Translate — 1,093 stars — [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能…
-4. yxyxyz6/PotPlayer_ollama_Translate — 537 stars
+4. yxyxyz6/PotPlayer_ollama_Translate — 538 stars
 5. Exhen/PotplayerChineseSubs_assrt — 345 stars — assrt的Potplayer字幕搜索下载插件
 - Full list: https://havaianasdestruido.github.io/top100/languages/angelscript.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/angelscript.jsonl
@@ -622,7 +622,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 1. Co-dfns/Co-dfns — 803 stars — High-performance, Reliable, and Parallel APL
 2. abrudz/aplcart — 158 stars — A novel approach to finding your way in APL
 3. BobMcDear/trap — 110 stars — Autoregressive transformers in APL
-4. namgyaaal/avoxelgame — 94 stars — Voxel Game written in Dyalog APL and SDL3
+4. namgyaaal/avoxelgame — 95 stars — Voxel Game written in Dyalog APL and SDL3
 5. vendethiel/trying.apl — 72 stars — APL is the greatest language ever
 - Full list: https://havaianasdestruido.github.io/top100/languages/apl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/apl.jsonl
@@ -639,39 +639,39 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Astro repositories
 
-1. ColorlibHQ/AdminLTE — 45,723 stars — AdminLTE - Free admin dashboard template based on Bootstrap 5
-2. HubSpot/youmightnotneedjquery — 14,129 stars
-3. lissy93/awesome-privacy — 10,180 stars — 🦄  A curated list of privacy & security-focused software and services
-4. samber/awesome-prometheus-alerts — 8,285 stars — 🚨 Collection of Prometheus alerting rules
-5. twbs/icons — 8,200 stars — Official open source SVG icon library for Bootstrap.
+1. ColorlibHQ/AdminLTE — 45,722 stars — AdminLTE - Free admin dashboard template based on Bootstrap 5
+2. HubSpot/youmightnotneedjquery — 14,127 stars
+3. lissy93/awesome-privacy — 10,183 stars — 🦄  A curated list of privacy & security-focused software and services
+4. samber/awesome-prometheus-alerts — 8,288 stars — 🚨 Collection of Prometheus alerting rules
+5. twbs/icons — 8,199 stars — Official open source SVG icon library for Bootstrap.
 - Full list: https://havaianasdestruido.github.io/top100/languages/astro.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/astro.jsonl
 
 ### Top 100 AutoHotkey repositories
 
-1. fuhsjr00/bug.n — 3,431 stars — Tiling Window Manager for Windows
-2. NatroTeam/NatroMacro — 2,483 stars — A Bee Swarm Simulator macro for Windows
+1. fuhsjr00/bug.n — 3,432 stars — Tiling Window Manager for Windows
+2. NatroTeam/NatroMacro — 2,484 stars — A Bee Swarm Simulator macro for Windows
 3. Pulover/PuloversMacroCreator — 2,050 stars — Automation Utility - Recorder & Script Generator
-4. sxzxs/Real-time-translation-typing — 1,878 stars — 实时打字翻译软件、语音实时打字、语音实时翻译、LOL 语音打字
+4. sxzxs/Real-time-translation-typing — 1,877 stars — 实时打字翻译软件、语音实时打字、语音实时翻译、LOL 语音打字
 5. sdias/win-10-virtual-desktop-enhancer — 1,792 stars — An application that enhances the Windows 10 multiple desktops feature by adding additiona…
 - Full list: https://havaianasdestruido.github.io/top100/languages/autohotkey.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/autohotkey.jsonl
 
 ### Top 100 AutoIt repositories
 
-1. rcmaehl/WhyNotWin11 — 6,372 stars — Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Suppor…
-2. rcmaehl/MSEdgeRedirect — 5,959 stars — A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser
-3. TheMythologist/GenP — 5,191 stars — Automatically builds GenP executables from source
-4. Bioruebe/UniExtract2 — 4,509 stars — Universal Extractor 2 is a tool to extract files from any type of archive or installer.
-5. J2TEAM/idm-trial-reset — 4,253 stars — Use IDM forever without cracking
+1. rcmaehl/WhyNotWin11 — 6,371 stars — Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Suppor…
+2. rcmaehl/MSEdgeRedirect — 5,960 stars — A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser
+3. TheMythologist/GenP — 5,200 stars — Automatically builds GenP executables from source
+4. Bioruebe/UniExtract2 — 4,510 stars — Universal Extractor 2 is a tool to extract files from any type of archive or installer.
+5. J2TEAM/idm-trial-reset — 4,255 stars — Use IDM forever without cracking
 - Full list: https://havaianasdestruido.github.io/top100/languages/autoit.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/autoit.jsonl
 
 ### Top 100 Awk repositories
 
-1. soimort/translate-shell — 7,542 stars — :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.…
+1. soimort/translate-shell — 7,543 stars — :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.…
 2. x-cmd/x-cmd — 4,779 stars — Shell Superpowers for AI Agents.
-3. TheMozg/awk-raycaster — 2,477 stars — Pseudo-3D shooter written completely in gawk using raycasting technique
+3. TheMozg/awk-raycaster — 2,476 stars — Pseudo-3D shooter written completely in gawk using raycasting technique
 4. mysql2sqlite/mysql2sqlite — 1,983 stars — Converts MySQL dump to SQLite3 compatible dump
 5. djanderson/aho — 819 stars — A git implementation in awk
 - Full list: https://havaianasdestruido.github.io/top100/languages/awk.html
@@ -679,7 +679,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Ballerina repositories
 
-1. ballerina-platform/ballerina-lang — 3,881 stars — The Ballerina Programming Language
+1. ballerina-platform/ballerina-lang — 3,882 stars — The Ballerina Programming Language
 2. ballerina-platform/module-ballerina-graphql — 144 stars — The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-comp…
 3. ballerina-platform/ballerina-library — 143 stars — The Ballerina Library
 4. ballerina-platform/nballerina — 141 stars — Ballerina compiler that generates native executables.
@@ -699,18 +699,18 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Batchfile repositories
 
-1. massgravel/Microsoft-Activation-Scripts — 202,883 stars — Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS a…
-2. realpython/python-guide — 29,959 stars — Python best practices guidebook, written for humans.
-3. AveYo/MediaCreationTool.bat — 10,340 stars — Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2!
-4. ionuttbara/windows-defender-remover — 8,850 stars — A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version…
-5. ntriver-org/IDM-Activation-Script — 7,648 stars — An open source tool to activate and reset trial of Internet Download Manager
+1. massgravel/Microsoft-Activation-Scripts — 202,969 stars — Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS a…
+2. realpython/python-guide — 29,962 stars — Python best practices guidebook, written for humans.
+3. AveYo/MediaCreationTool.bat — 10,342 stars — Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2!
+4. ionuttbara/windows-defender-remover — 8,851 stars — A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version…
+5. ntriver-org/IDM-Activation-Script — 7,646 stars — An open source tool to activate and reset trial of Internet Download Manager
 - Full list: https://havaianasdestruido.github.io/top100/languages/batchfile.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/batchfile.jsonl
 
 ### Top 100 Brainfuck repositories
 
 1. HexHive/printbf — 701 stars — Brainfuck interpreter inside printf
-2. matslina/awib — 605 stars — a brainfuck compiler written in brainfuck
+2. matslina/awib — 606 stars — a brainfuck compiler written in brainfuck
 3. eser/hayalet-sevgilim-sarki-sozleri — 551 stars
 4. kosimst/FiraFlott — 396 stars — Free Operator Mono Alternative based on FiraCode and FlottFlott
 5. howistart/howistart — 245 stars — Articles for How I Start
@@ -719,27 +719,27 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 CoffeeScript repositories
 
-1. FelisCatus/SwitchyOmega — 22,597 stars — No longer maintained, see pinned issues
-2. mojs/mojs — 18,982 stars — The motion graphics toolbelt for the web
+1. FelisCatus/SwitchyOmega — 22,595 stars — No longer maintained, see pinned issues
+2. mojs/mojs — 18,984 stars — The motion graphics toolbelt for the web
 3. jashkenas/coffeescript — 16,597 stars — Unfancy JavaScript
-4. dropbox/zxcvbn — 16,105 stars — Low-Budget Password Strength Estimation
+4. dropbox/zxcvbn — 16,103 stars — Low-Budget Password Strength Estimation
 5. michaelvillar/dynamics.js — 7,530 stars — Javascript library to create physics-based animations
 - Full list: https://havaianasdestruido.github.io/top100/languages/coffeescript.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/coffeescript.jsonl
 
 ### Top 100 Cuda repositories
 
-1. karpathy/llm.c — 31,680 stars — LLM training in simple, raw C/CUDA
-2. NVlabs/instant-ngp — 17,626 stars — Instant neural graphics primitives: lightning fast NeRF and more
+1. karpathy/llm.c — 31,687 stars — LLM training in simple, raw C/CUDA
+2. NVlabs/instant-ngp — 17,625 stars — Instant neural graphics primitives: lightning fast NeRF and more
 3. HigherOrderCO/HVM1 — 11,378 stars — HVM1 (2022): a massively parallel, optimal functional runtime in Rust
-4. deepseek-ai/DeepEP — 10,512 stars — DeepEP: an efficient expert-parallel communication library
-5. deepseek-ai/DeepGEMM — 9,270 stars — DeepGEMM: clean and efficient BLAS kernel library on GPU
+4. deepseek-ai/DeepEP — 10,515 stars — DeepEP: an efficient expert-parallel communication library
+5. deepseek-ai/DeepGEMM — 9,273 stars — DeepGEMM: clean and efficient BLAS kernel library on GPU
 - Full list: https://havaianasdestruido.github.io/top100/languages/cuda.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/cuda.jsonl
 
 ### Top 100 Cypher repositories
 
-1. HimanshuMohanty-Git24/gitaviswa — 162 stars — GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 ver…
+1. HimanshuMohanty-Git24/gitaviswa — 164 stars — GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 ver…
 2. IBM/ai-atlas-nexus — 148 stars — AI Atlas Nexus: tooling to bring together resources related to governance of foundation m…
 3. harblaith7/Neo4j-Crash-Course — 129 stars
 4. mdhabibi/one-graph-two-worlds — 89 stars — An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RD…
@@ -749,20 +749,20 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 D repositories
 
-1. abraunegg/onedrive — 13,069 stars — OneDrive Client for Linux
+1. abraunegg/onedrive — 13,073 stars — OneDrive Client for Linux
 2. gnunn1/tilix — 5,749 stars — A tiling terminal emulator for Linux using GTK+ 3
-3. skilion/onedrive — 3,940 stars — Free Client for OneDrive on Linux
+3. skilion/onedrive — 3,939 stars — Free Client for OneDrive on Linux
 4. dlang/dmd — 3,354 stars — dmd D Programming Language compiler
-5. Inochi2D/inochi2d — 1,905 stars — Inochi2D SDK - Bring your characters to life
+5. Inochi2D/inochi2d — 1,906 stars — Inochi2D SDK - Bring your characters to life
 - Full list: https://havaianasdestruido.github.io/top100/languages/d.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/d.jsonl
 
 ### Top 100 Dockerfile repositories
 
-1. goldbergyoni/nodebestpractices — 105,809 stars — ✅ The Node.js best practices list (July 2026)
-2. kelseyhightower/nocode — 66,270 stars — The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-3. mikeroyal/Self-Hosting-Guide — 23,791 stars — Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers)…
-4. vulhub/vulhub — 21,577 stars — Pre-Built Vulnerable Environments Based on Docker-Compose
+1. goldbergyoni/nodebestpractices — 105,810 stars — ✅ The Node.js best practices list (July 2026)
+2. kelseyhightower/nocode — 66,273 stars — The best way to write secure and reliable applications. Write nothing; deploy nowhere.
+3. mikeroyal/Self-Hosting-Guide — 23,797 stars — Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers)…
+4. vulhub/vulhub — 21,579 stars — Pre-Built Vulnerable Environments Based on Docker-Compose
 5. iggredible/Learn-Vim — 15,385 stars — Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking…
 - Full list: https://havaianasdestruido.github.io/top100/languages/dockerfile.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/dockerfile.jsonl
@@ -781,7 +781,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. rougier/nano-emacs — 2,964 stars — GNU Emacs / N Λ N O - Emacs made simple
 2. Fuco1/smartparens — 1,941 stars — Minor mode for Emacs that deals with parens pairs and tries to be smart about it.
-3. LuxLang/lux — 1,751 stars — The Lux Programming Language
+3. LuxLang/lux — 1,752 stars — The Lux Programming Language
 4. abo-abo/lispy — 1,299 stars — Short and sweet LISP editing
 5. emacs-tree-sitter/elisp-tree-sitter — 859 stars — Emacs Lisp bindings for tree-sitter
 - Full list: https://havaianasdestruido.github.io/top100/languages/emacs-lisp.html
@@ -799,8 +799,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Forth repositories
 
-1. alecjacobson/common-3d-test-models — 1,661 stars — Repository containing common 3D test models in original format with original source if kn…
-2. fuzzballcat/milliForth — 650 stars — A FORTH in 340 bytes — the smallest real programming language ever as of yet.
+1. alecjacobson/common-3d-test-models — 1,660 stars — Repository containing common 3D test models in original format with original source if kn…
+2. fuzzballcat/milliForth — 651 stars — A FORTH in 340 bytes — the smallest real programming language ever as of yet.
 3. JohnEarnest/Mako — 597 stars — A simple virtual game console
 4. larsbrinkhoff/lbForth — 486 stars — Self-hosting metacompiled Forth, bootstrapping from a few lines of C; targets Linux, Wind…
 5. kragen/stoneknifeforth — 446 stars — a tiny self-hosted Forth implementation
@@ -809,19 +809,19 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 GDScript repositories
 
-1. Orama-Interactive/Pixelorama — 11,363 stars — Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art…
-2. godotengine/godot-demo-projects — 9,902 stars — Demonstration and Template Projects
-3. mbrlabs/Lorien — 6,919 stars — Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.
-4. RodZill4/material-maker — 6,466 stars — A procedural textures authoring and 3D model painting tool based on the Godot game engine
-5. dialogic-godot/dialogic — 6,219 stars — 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Ga…
+1. Orama-Interactive/Pixelorama — 11,388 stars — Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art…
+2. godotengine/godot-demo-projects — 9,911 stars — Demonstration and Template Projects
+3. mbrlabs/Lorien — 6,920 stars — Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.
+4. RodZill4/material-maker — 6,475 stars — A procedural textures authoring and 3D model painting tool based on the Godot game engine
+5. dialogic-godot/dialogic — 6,223 stars — 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Ga…
 - Full list: https://havaianasdestruido.github.io/top100/languages/gdscript.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/gdscript.jsonl
 
 ### Top 100 Gleam repositories
 
-1. lustre-labs/lustre — 2,523 stars — A Gleam web framework for building HTML templates, single page applications, and real-tim…
+1. lustre-labs/lustre — 2,524 stars — A Gleam web framework for building HTML templates, single page applications, and real-tim…
 2. gleam-lang/awesome-gleam — 2,072 stars — 💯 A collection of Gleam libraries, projects, and resources
-3. gleam-wisp/wisp — 1,508 stars — 🧚 A practical web framework for Gleam
+3. gleam-wisp/wisp — 1,507 stars — 🧚 A practical web framework for Gleam
 4. gleam-lang/otp — 883 stars — 📫 Fault tolerant multicore programs with actors
 5. gleam-lang/stdlib — 717 stars — 🎁  Gleam's standard library
 - Full list: https://havaianasdestruido.github.io/top100/languages/gleam.html
@@ -829,11 +829,11 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 GLSL repositories
 
-1. SaschaWillems/Vulkan — 12,245 stars — C++ examples for the Vulkan graphics API
-2. hooke007/mpv_PlayKit — 7,890 stars — 🔄 mpv player 播放器折腾记录 Windows conf | 中文注释配置 汉化文档 快速帮助入门 | mpv-lazy 懒人包 Win11 x64 config |…
-3. patriciogonzalezvivo/thebookofshaders — 7,100 stars — Step-by-step guide through the abstract and complex universe of Fragment Shaders.
-4. Richasy/Bili.Copilot — 5,219 stars — B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用
-5. patriciogonzalezvivo/lygia — 3,570 stars — LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shad…
+1. SaschaWillems/Vulkan — 12,244 stars — C++ examples for the Vulkan graphics API
+2. hooke007/mpv_PlayKit — 7,899 stars — 🔄 mpv player 播放器折腾记录 Windows conf | 中文注释配置 汉化文档 快速帮助入门 | mpv-lazy 懒人包 Win11 x64 config |…
+3. patriciogonzalezvivo/thebookofshaders — 7,102 stars — Step-by-step guide through the abstract and complex universe of Fragment Shaders.
+4. Richasy/Bili.Copilot — 5,217 stars — B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用
+5. patriciogonzalezvivo/lygia — 3,572 stars — LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shad…
 - Full list: https://havaianasdestruido.github.io/top100/languages/glsl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/glsl.jsonl
 
@@ -860,20 +860,20 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 ### Top 100 HCL repositories
 
 1. khuedoan/homelab — 9,768 stars — Fully automated self-hosting platform, from empty disks to running services with a single…
-2. iam-veeramalla/Azure-zero-to-hero — 5,520 stars — Repository to learn Azure from Zero. This repository covers the complete Azure fundamenta…
+2. iam-veeramalla/Azure-zero-to-hero — 5,521 stars — Repository to learn Azure from Zero. This repository covers the complete Azure fundamenta…
 3. terraform-aws-modules/terraform-aws-eks — 5,025 stars — Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦
-4. chef/bento — 4,469 stars — Packer templates for building minimal Vagrant baseboxes for multiple platforms
-5. iam-veeramalla/terraform-zero-to-hero — 4,377 stars — Master Terraform in 7 days using this Zero to Hero course.
+4. chef/bento — 4,470 stars — Packer templates for building minimal Vagrant baseboxes for multiple platforms
+5. iam-veeramalla/terraform-zero-to-hero — 4,379 stars — Master Terraform in 7 days using this Zero to Hero course.
 - Full list: https://havaianasdestruido.github.io/top100/languages/hcl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/hcl.jsonl
 
 ### Top 100 HLSL repositories
 
-1. Blinue/Magpie — 16,820 stars — A general-purpose window upscaler for Windows 10/11.
-2. larpcity/larp — 15,873 stars — LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
-3. clshortfuse/renodx — 4,964 stars — Renovation Engine for DirectX Games
-4. JamesCJ60/Universal-x86-Tuning-Utility — 2,990 stars — Your Hardware. Your Rules. Open. Powerful. Unrestricted Tuning.
-5. skuza-oss/vodka — 2,383 stars — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launch…
+1. Blinue/Magpie — 16,827 stars — A general-purpose window upscaler for Windows 10/11.
+2. larpcity/larp — 16,322 stars — LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+3. clshortfuse/renodx — 4,966 stars — Renovation Engine for DirectX Games
+4. skuza-oss/vodka — 4,502 stars — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launch…
+5. JamesCJ60/Universal-x86-Tuning-Utility — 2,991 stars — Your Hardware. Your Rules. Open. Powerful. Unrestricted Tuning.
 - Full list: https://havaianasdestruido.github.io/top100/languages/hlsl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/hlsl.jsonl
 
@@ -891,9 +891,9 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. prometheus-operator/kube-prometheus — 7,768 stars — Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 2. google/jsonnet — 7,607 stars — Jsonnet - The data templating language
-3. kubernetes-sigs/kubernetes-mixin — 2,500 stars — A set of Grafana dashboards and Prometheus alerts for Kubernetes.
+3. kubernetes-sigs/kubernetes-mixin — 2,501 stars — A set of Grafana dashboards and Prometheus alerts for Kubernetes.
 4. monitoringartist/grafana-aws-cloudwatch-dashboards — 2,271 stars — :cloud: 40+ Grafana dashboards for AWS CloudWatch metrics: EC2, Lambda, S3, ELB, EMR, EBS…
-5. argoproj/argocd-example-apps — 2,215 stars — Example Apps to Demonstrate Argo CD
+5. argoproj/argocd-example-apps — 2,217 stars — Example Apps to Demonstrate Argo CD
 - Full list: https://havaianasdestruido.github.io/top100/languages/jsonnet.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/jsonnet.jsonl
 
@@ -909,8 +909,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Mojo repositories
 
-1. modular/modular — 30,277 stars — The Modular Platform (includes MAX & Mojo)
-2. tairov/llama2.mojo — 2,124 stars — Inference Llama 2 in one file of pure 🔥
+1. modular/modular — 30,282 stars — The Modular Platform (includes MAX & Mojo)
+2. tairov/llama2.mojo — 2,125 stars — Inference Llama 2 in one file of pure 🔥
 3. Lightbug-HQ/lightbug_http — 734 stars — Simple and fast HTTP framework for Mojo
 4. modular/mojo-gpu-puzzles — 449 stars — Learn GPU Programming in Mojo🔥 by Solving Puzzles
 5. basalt-org/basalt — 444 stars — A Machine Learning framework from scratch in Pure Mojo 🔥
@@ -919,9 +919,9 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Odin repositories
 
-1. odin-lang/Odin — 12,499 stars — Odin Programming Language
-2. pluk-inc/markdown-preview — 3,074 stars — A simple Markdown viewer for reading .md files
-3. DanielGavin/ols — 1,254 stars — Language server for Odin
+1. odin-lang/Odin — 12,507 stars — Odin Programming Language
+2. pluk-inc/markdown-preview — 3,088 stars — A simple Markdown viewer for reading .md files
+3. DanielGavin/ols — 1,255 stars — Language server for Odin
 4. jakubtomsu/awesome-odin — 1,097 stars — A collection of Odin libraries, bindings, software and resources
 5. odin-lang/examples — 791 stars — Examples of idiomatic Odin code
 - Full list: https://havaianasdestruido.github.io/top100/languages/odin.html
@@ -929,11 +929,11 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Pascal repositories
 
-1. cheat-engine/cheat-engine — 19,640 stars — Cheat Engine. A development environment focused on modding
-2. stascorp/rdpwrap — 17,063 stars — RDP Wrapper Library
-3. peazip/PeaZip — 8,273 stars — Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager…
-4. HeidiSQL/HeidiSQL — 6,355 stars — A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interba…
-5. jrsoftware/issrc — 5,812 stars — Inno Setup is an open-source installation builder for Windows applications by Jordan Russ…
+1. cheat-engine/cheat-engine — 19,643 stars — Cheat Engine. A development environment focused on modding
+2. stascorp/rdpwrap — 17,066 stars — RDP Wrapper Library
+3. peazip/PeaZip — 8,278 stars — Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager…
+4. HeidiSQL/HeidiSQL — 6,356 stars — A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interba…
+5. jrsoftware/issrc — 5,813 stars — Inno Setup is an open-source installation builder for Windows applications by Jordan Russ…
 - Full list: https://havaianasdestruido.github.io/top100/languages/pascal.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/pascal.jsonl
 
@@ -947,7 +947,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 PureScript repositories
 
-1. sharkdp/insect — 3,169 stars — High precision scientific calculator with support for physical units
+1. sharkdp/insect — 3,168 stars — High precision scientific calculator with support for physical units
 2. sharkdp/cube-composer — 2,057 stars — A puzzle game inspired by functional programming
 3. purescript-halogen/purescript-halogen — 1,605 stars — A declarative, type-safe UI library for PureScript.
 4. purescript/spago — 831 stars — 🍝 PureScript package manager and build tool
@@ -957,7 +957,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Q# repositories
 
-1. microsoft/QuantumLibraries — 571 stars — Q# libraries for the Quantum Development Kit
+1. microsoft/QuantumLibraries — 572 stars — Q# libraries for the Quantum Development Kit
 2. microsoft/quantum-curriculum-samples — 81 stars — A demo set of programming assignments developed using Q# and Azure Quantum Development Kit
 3. mikeroyal/Quantum-Computing-Guide — 72 stars — Quantum Computing Guide
 4. qsharp-community/qram — 58 stars — Library for Q# implementing various qRAM proposals
@@ -967,8 +967,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 REXX repositories
 
-1. drb-ra/C2IntelFeeds — 766 stars — Automatically created C2 Feeds
-2. acmeism/RosettaCodeData — 556 stars — RosettaCode Data Project
+1. drb-ra/C2IntelFeeds — 767 stars — Automatically created C2 Feeds
+2. acmeism/RosettaCodeData — 557 stars — RosettaCode Data Project
 3. IBM/IBM-Z-zOS — 470 stars — The helpful and handy location for finding and sharing z/OS files, which are not included…
 4. abend0c1/hidrdd — 116 stars — USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or…
 5. mainframed/DC30_Workshop — 96 stars — DEFCON 30 Mainframe buffer overlow workshop container
@@ -978,8 +978,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 ### Top 100 Smalltalk repositories
 
 1. feenkcom/gtoolkit — 1,609 stars — Glamorous Toolkit is the Moldable Development Environment. It empowers you to make system…
-2. pharo-project/pharo — 1,523 stars — Pharo is a dynamic reflective pure object-oriented language supporting live programming i…
-3. SeasideSt/Seaside — 568 stars — The framework for developing sophisticated web applications in Smalltalk.
+2. pharo-project/pharo — 1,522 stars — Pharo is a dynamic reflective pure object-oriented language supporting live programming i…
+3. SeasideSt/Seaside — 569 stars — The framework for developing sophisticated web applications in Smalltalk.
 4. Cuis-Smalltalk/Cuis-Smalltalk-Dev — 541 stars — Active development of Cuis Smalltalk
 5. dolphinsmalltalk/Dolphin — 330 stars — Dolphin Smalltalk Core Image
 - Full list: https://havaianasdestruido.github.io/top100/languages/smalltalk.html
@@ -999,7 +999,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. R2Northstar/Northstar — 1,799 stars — Northstar mono repo
 2. shabbywu/Battle-Brothers-CN — 657 stars — Battle Brothers(战场兄弟)中文翻译项目
-3. gszabi99/War-Thunder-Datamine — 515 stars — Frequently updated War Thunder Datamine repository
+3. gszabi99/War-Thunder-Datamine — 516 stars — Frequently updated War Thunder Datamine repository
 4. p2r3/HTTPortal — 433 stars — HTTP/1.1 implementation in Portal 2
 5. CafeFPS/r5_flowstate — 399 stars — Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)
 - Full list: https://havaianasdestruido.github.io/top100/languages/squirrel.html
@@ -1007,29 +1007,29 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 SystemVerilog repositories
 
-1. adam-maj/tiny-gpu — 13,959 stars — A minimal GPU design in Verilog to learn how GPUs work from the ground up
+1. adam-maj/tiny-gpu — 13,957 stars — A minimal GPU design in Verilog to learn how GPUs work from the ground up
 2. verilator/verilator — 4,158 stars — Verilator open-source SystemVerilog simulator and lint system
-3. lowRISC/opentitan — 3,839 stars — OpenTitan: Open source silicon root of trust
-4. lowRISC/ibex — 2,223 stars — Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known…
+3. lowRISC/opentitan — 3,838 stars — OpenTitan: Open source silicon root of trust
+4. lowRISC/ibex — 2,222 stars — Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known…
 5. pulp-platform/axi — 1,781 stars — AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-perfo…
 - Full list: https://havaianasdestruido.github.io/top100/languages/systemverilog.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/systemverilog.jsonl
 
 ### Top 100 Tcl repositories
 
-1. rdbende/Sun-Valley-ttk-theme — 2,583 stars — A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨
-2. analogdevicesinc/hdl — 2,078 stars — HDL libraries and projects
+1. rdbende/Sun-Valley-ttk-theme — 2,584 stars — A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨
+2. analogdevicesinc/hdl — 2,079 stars — HDL libraries and projects
 3. macports/macports-ports — 1,890 stars — The MacPorts ports tree
 4. eloqdata/eloqkv — 1,509 stars — High Performance Redis-API Compatible Distributed Database with Persistency, Scalability,…
-5. blobject/agave — 1,131 stars — succulent monospace programming font
+5. blobject/agave — 1,132 stars — succulent monospace programming font
 - Full list: https://havaianasdestruido.github.io/top100/languages/tcl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/tcl.jsonl
 
 ### Top 100 V repositories
 
-1. vlang/v — 38,239 stars — Simple, fast, safe, compiled language for developing maintainable software. Compiles itse…
-2. vinixorg/vinix — 2,736 stars — Vinix is an effort to write a modern, fast, and useful operating system in the V programm…
-3. vlang/ui — 2,551 stars — A cross-platform UI library written in V
+1. vlang/v — 38,243 stars — Simple, fast, safe, compiled language for developing maintainable software. Compiles itse…
+2. vinixorg/vinix — 2,735 stars — Vinix is an effort to write a modern, fast, and useful operating system in the V programm…
+3. vlang/ui — 2,552 stars — A cross-platform UI library written in V
 4. gitlylabs/gitly — 1,547 stars — Light and fast GitHub/GitLab alternative written in V
 5. vededitor/ved-mini — 1,500 stars — 1 MB text editor written in V with hardware accelerated text rendering. Compiles in <1s.
 - Full list: https://havaianasdestruido.github.io/top100/languages/v.html
@@ -1037,9 +1037,9 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 VBScript repositories
 
-1. abbodi1406/vcredist — 8,348 stars — AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes
-2. pyenv-win/pyenv-win — 7,451 stars — pyenv for Windows. pyenv is a simple python version management tool. It lets you easily s…
-3. Da2dalus/The-MALWARE-Repo — 1,759 stars — A repository full of malware samples.
+1. abbodi1406/vcredist — 8,353 stars — AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes
+2. pyenv-win/pyenv-win — 7,450 stars — pyenv for Windows. pyenv is a simple python version management tool. It lets you easily s…
+3. Da2dalus/The-MALWARE-Repo — 1,757 stars — A repository full of malware samples.
 4. abbodi1406/BatUtil — 1,530 stars — Collection of batch scripts utilities for Windows
 5. rootclay/WMIHACKER — 1,465 stars — A Bypass Anti-virus Software Lateral Movement Command Execution Tool
 - Full list: https://havaianasdestruido.github.io/top100/languages/vbscript.html
@@ -1047,29 +1047,29 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### Top 100 Verilog repositories
 
-1. YosysHQ/picorv32 — 4,399 stars — PicoRV32 - A Size-Optimized RISC-V CPU
-2. steveicarus/iverilog — 3,788 stars — Icarus Verilog
-3. The-OpenROAD-Project/OpenROAD — 3,379 stars — OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://…
-4. alexforencich/verilog-ethernet — 3,189 stars — Verilog Ethernet components for FPGA implementation
-5. SI-RISCV/e200_opensource — 2,852 stars — Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/r…
+1. YosysHQ/picorv32 — 4,397 stars — PicoRV32 - A Size-Optimized RISC-V CPU
+2. steveicarus/iverilog — 3,789 stars — Icarus Verilog
+3. The-OpenROAD-Project/OpenROAD — 3,381 stars — OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://…
+4. alexforencich/verilog-ethernet — 3,188 stars — Verilog Ethernet components for FPGA implementation
+5. SI-RISCV/e200_opensource — 2,850 stars — Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/r…
 - Full list: https://havaianasdestruido.github.io/top100/languages/verilog.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/verilog.jsonl
 
 ### Top 100 VHDL repositories
 
 1. ghdl/ghdl — 2,952 stars — VHDL 2008/93/87 simulator
-2. stnolting/neorv32 — 2,332 stars — 🖥️ A small, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microco…
+2. stnolting/neorv32 — 2,334 stars — 🖥️ A small, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microco…
 3. progranism/Open-Source-FPGA-Bitcoin-Miner — 1,387 stars — A completely open source implementation of a Bitcoin Miner for Altera and Xilinx FPGAs. T…
-4. open-logic/open-logic — 1,045 stars — Open Logic FPGA Standard Library
+4. open-logic/open-logic — 1,046 stars — Open Logic FPGA Standard Library
 5. VUnit/vunit — 853 stars — VUnit is a unit testing framework for VHDL/SystemVerilog
 - Full list: https://havaianasdestruido.github.io/top100/languages/vhdl.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/vhdl.jsonl
 
 ### Top 100 C# repositories
 
-1. Dujltqzv/Some-Many-Books — 27,174 stars — 个人收藏书籍列表…
+1. Dujltqzv/Some-Many-Books — 27,210 stars — 个人收藏书籍列表…
 2. dotnet/roslyn — 20,809 stars — The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis A…
-3. C0nw0nk/Nginx-Lua-Anti-DDoS — 1,680 stars — A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based au…
+3. C0nw0nk/Nginx-Lua-Anti-DDoS — 1,679 stars — A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based au…
 4. NiclasOlofsson/MiNET — 879 stars — A (not so) basic Minecraft Pocket Edition server written in C#
 5. NetSparkleUpdater/NetSparkle — 841 stars — NetSparkle is a C#, cross-platform, highly-configurable software update framework with pr…
 - Full list: https://havaianasdestruido.github.io/top100/languages/visual-basic-net.html
@@ -1078,8 +1078,8 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 ### Top 100 WebAssembly repositories
 
 1. AssemblyScript/assemblyscript — 18,053 stars — A TypeScript-like language for WebAssembly.
-2. WebAssembly/binaryen — 8,718 stars — Optimizer and compiler/toolchain library for WebAssembly
-3. WebAssembly/spec — 3,483 stars — WebAssembly specification, reference interpreter, and test suite.
+2. WebAssembly/binaryen — 8,716 stars — Optimizer and compiler/toolchain library for WebAssembly
+3. WebAssembly/spec — 3,482 stars — WebAssembly specification, reference interpreter, and test suite.
 4. iden3/circom — 1,710 stars — zkSnark circuit compiler
 5. torch2424/wasmboy — 1,508 stars — Game Boy / Game Boy Color Emulator Library, 🎮written for WebAssembly using AssemblyScript…
 - Full list: https://havaianasdestruido.github.io/top100/languages/webassembly.html
@@ -1089,7 +1089,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 1. alphastrata/shadplay — 733 stars — Real-time wgsl visualisation tooling for educating oneself in the art of shader programmi…
 2. PistonDevelopers/piston-examples — 355 stars — A collection of examples using the Piston game engine
-3. chenmozhijin/NijiLucid — 253 stars — 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 | A WebGPU browser extension with multiple super-res…
+3. chenmozhijin/NijiLucid — 255 stars — 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 | A WebGPU browser extension with multiple super-res…
 4. Anime4KWebBoost/Anime4K-WebGPU — 139 stars — Implementation of Anime4K in WebGPU
 5. Ludicon/spark.js — 138 stars — Real-Time GPU Texture Codecs for the Web
 - Full list: https://havaianasdestruido.github.io/top100/languages/wgsl.html
@@ -1100,7 +1100,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 1. GuntherRademacher/rr — 555 stars — RR - Railroad Diagram Generator
 2. marklogic-community/roxy — 87 stars — Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery M…
 3. eeditiones/tei-publisher-app — 84 stars — The main TEI Publisher app
-4. PerseusDL/canonical-latinLit — 77 stars — XML Canonical resources for Latin Literature
+4. PerseusDL/canonical-latinLit — 78 stars — XML Canonical resources for Latin Literature
 5. Clear-Bible/macula-greek — 73 stars — Syntax trees, morphology, and linguistic annotations for the Greek Bible
 - Full list: https://havaianasdestruido.github.io/top100/languages/xquery.html
 - JSONL: https://raw.githubusercontent.com/havaianasdestruido/top100/main/data/JSONL/xquery.jsonl
@@ -1119,7 +1119,7 @@ Top100 publishes the 100 most-starred GitHub repositories for 99 programming lan
 
 ### What are the top GitHub repositories by stars right now?
 
-As of 11 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 504,273 stars, morluto/rea with 496,263, freeCodeCamp/freeCodeCamp with 460,178, EbookFoundation/free-programming-books with 403,622 and openclaw/openclaw with 396,002. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old.
+As of 12 December 2026, the most-starred repositories on GitHub are public-apis/public-apis with 504,438 stars, morluto/rea with 497,053, freeCodeCamp/freeCodeCamp with 460,185, EbookFoundation/free-programming-books with 403,677 and openclaw/openclaw with 396,034. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old.
 
 ### Where can I find a top 100 GitHub repositories list?
 
@@ -1147,7 +1147,7 @@ For scheduled scraping, Simon Willison's git-scraping pattern and GitHub's Flat 
 
 ### What is the average number of GitHub stars and how do repos rank by stars?
 
-GitHub ranks repositories by stargazers_count. Across the 9,613 repositories in Top100's lists the median is 547 stars and the mean is 8,320, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 62,602 for Python. See the statistics table for the per-language thresholds.
+GitHub ranks repositories by stargazers_count. Across the 9,613 repositories in Top100's lists the median is 546 stars and the mean is 8,325, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 62,675 for Python. See the statistics table for the per-language thresholds.
 
 ### Is the Top100 dataset free to use?
 
@@ -1163,7 +1163,7 @@ Yes, but it takes one line of configuration. Trigger the workflow from the Actio
 
 ### Do the lists include forks and archived repositories?
 
-Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,613 listed repositories are forks. Archived repositories are included, and 636 of them are archived and read-only.
+Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,613 listed repositories are forks. Archived repositories are included, and 635 of them are archived and read-only.
 
 ### Why is my repository missing from a top 100 list?
 
@@ -1179,7 +1179,7 @@ Not a hosted one — the point of the project is that you do not need one. The J
 
 ### How should I cite or attribute the dataset?
 
-Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 11 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily.
+Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 12 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily.
 
 ## Methodology in one paragraph
 

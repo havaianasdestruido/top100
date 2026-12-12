@@ -1,16 +1,16 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **645** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **646** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-09 | High-performance, Reliable, and Parallel APL |
 | 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 158 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
 | 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 110 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
-| 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 94 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |
+| 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 95 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |
 | 5 | [vendethiel/trying.apl](https://github.com/vendethiel/trying.apl) | 72 | 6 | 8 | — | 2024-12-18 | APL is the greatest language ever |
 | 6 | [ValeryAnisimovsky/GameAudioPlayer](https://github.com/ValeryAnisimovsky/GameAudioPlayer) | 51 | 6 | 1 | GPL-2.0 | 2016-03-13 | Game Audio Player |
-| 7 | [Dyalog/MiServer](https://github.com/Dyalog/MiServer) | 47 | 9 | 8 | NOASSERTION | 2026-11-13 | MiServer- an APL-based web server - requires Dyalog APL available from http://www.dyalog.com |
+| 7 | [Dyalog/MiServer](https://github.com/Dyalog/MiServer) | 46 | 9 | 8 | NOASSERTION | 2026-11-13 | MiServer- an APL-based web server - requires Dyalog APL available from http://www.dyalog.com |
 | 8 | [Co-dfns/mystika](https://github.com/Co-dfns/mystika) | 44 | 26 | 40 | AGPL-3.0 | 2019-11-22 | High-end Cryptographic Library |
 | 9 | [Dyalog/Jarvis](https://github.com/Dyalog/Jarvis) | 42 | 14 | 12 | MIT | 2026-12-10 | APL-based web service framework supporting JSON or REST |
 | 10 | [Dyalog/vecdb](https://github.com/Dyalog/vecdb) | 33 | 2 | 3 | MIT | 2020-02-25 | A simple "columnar database" based on memory-mapped files, written in APL |

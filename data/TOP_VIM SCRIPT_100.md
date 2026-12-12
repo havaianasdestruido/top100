@@ -4,12 +4,12 @@ Ranked by stars. GitHub reports **3,459** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [mileszs/ack.vim](https://github.com/mileszs/ack.vim) | 3,072 | 387 | 85 | NOASSERTION | 2024-03-12 | Vim plugin for the Perl module / CLI script 'ack' |
+| 1 | [mileszs/ack.vim](https://github.com/mileszs/ack.vim) | 3,072 | 386 | 85 | NOASSERTION | 2024-03-12 | Vim plugin for the Perl module / CLI script 'ack' |
 | 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,652 | 160 | 30 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
 | 3 | [msanders/snipmate.vim](https://github.com/msanders/snipmate.vim) | 2,007 | 721 | 40 | — | 2020-08-20 | snipMate.vim aims to be a concise vim script that implements some of TextMate's snippets features in Vim. |
 | 4 | [garybernhardt/dotfiles](https://github.com/garybernhardt/dotfiles) | 1,907 | 390 | 0 | — | 2023-05-05 | ~grb. Things in here are often interdependent. A lot of stuff relies on scripts in bin/. |
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,752 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
-| 6 | [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) | 1,422 | 190 | 0 | — | 2026-07-13 | :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim. |
+| 6 | [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) | 1,423 | 190 | 0 | — | 2026-07-13 | :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim. |
 | 7 | [lambdalisue/vim-fern](https://github.com/lambdalisue/vim-fern) | 1,357 | 54 | 25 | MIT | 2026-10-05 | 🌿 General purpose asynchronous tree viewer written in Pure Vim script |
 | 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 980 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
@@ -20,7 +20,7 @@ Ranked by stars. GitHub reports **3,459** total repositories matching `language:
 | 14 | [tpope/vim-scriptease](https://github.com/tpope/vim-scriptease) | 689 | 38 | 5 | — | 2025-11-21 | scriptease.vim: A Vim plugin for Vim plugins |
 | 15 | [bkad/CamelCaseMotion](https://github.com/bkad/CamelCaseMotion) | 616 | 47 | 11 | — | 2025-08-19 | A vim script to provide CamelCase motion through words (fork of inkarkat's camelcasemotion script) |
 | 16 | [rhysd/8cc.vim](https://github.com/rhysd/8cc.vim) | 445 | 8 | 0 | — | 2016-10-22 | C Compiler written in Vim script |
-| 17 | [dag/vim-fish](https://github.com/dag/vim-fish) | 424 | 59 | 26 | MIT | 2022-03-17 | Vim support for editing fish scripts |
+| 17 | [dag/vim-fish](https://github.com/dag/vim-fish) | 424 | 59 | 25 | MIT | 2022-03-17 | Vim support for editing fish scripts |
 | 18 | [hdima/python-syntax](https://github.com/hdima/python-syntax) | 363 | 101 | 23 | MIT | 2022-01-09 | Python syntax highlighting script for Vim |
 | 19 | [xolox/vim-misc](https://github.com/xolox/vim-misc) | 363 | 56 | 10 | — | 2021-05-22 | Miscellaneous auto-load Vim scripts |
 | 20 | [durdn/cfg](https://github.com/durdn/cfg) | 360 | 81 | 1 | — | 2019-01-18 | dotfiles and related syncing scripts |
@@ -32,12 +32,12 @@ Ranked by stars. GitHub reports **3,459** total repositories matching `language:
 | 26 | [ZSaberLv0/ZFVimIM](https://github.com/ZSaberLv0/ZFVimIM) | 218 | 20 | 0 | — | 2026-11-16 | vim输入法 / Vim Input Method by pure vim script, support: user word, dynamic word priority, cloud db files |
 | 27 | [jamis/fuzzyfinder_textmate](https://github.com/jamis/fuzzyfinder_textmate) | 209 | 27 | 0 | — | 2008-12-31 | A vim script that extends the fuzzyfinder plugin to support TextMate style file searches (e.g. cmd-T) (Unmaintained n... |
 | 28 | [wsdjeg/GitHub.vim](https://github.com/wsdjeg/GitHub.vim) | 199 | 18 | 2 | GPL-3.0 | 2023-04-01 | Another github v3 api implemented in vim script |
-| 29 | [BurntSushi/dotfiles](https://github.com/BurntSushi/dotfiles) | 198 | 10 | 0 | — | 2026-11-21 | My configuration files and personal collection of scripts. |
-| 30 | [Netherdrake/Dotfiles](https://github.com/Netherdrake/Dotfiles) | 187 | 33 | 1 | — | 2026-12-08 | My [NeoVim + Tmux + Fish Shell] Setup /w install scripts |
+| 29 | [BurntSushi/dotfiles](https://github.com/BurntSushi/dotfiles) | 198 | 11 | 0 | — | 2026-11-21 | My configuration files and personal collection of scripts. |
+| 30 | [Netherdrake/Dotfiles](https://github.com/Netherdrake/Dotfiles) | 187 | 34 | 1 | — | 2026-12-08 | My [NeoVim + Tmux + Fish Shell] Setup /w install scripts |
 | 31 | [vim-skk/eskk.vim](https://github.com/vim-skk/eskk.vim) | 182 | 28 | 63 | — | 2026-05-11 | eskk is pure Vim script implementation of input method engine SKK |
 | 32 | [laktak/tome](https://github.com/laktak/tome) | 179 | 4 | 0 | MIT | 2026-08-22 | 🔁 Interactive Script playbooks for your terminal with Vim/Neovim (and Tmux) |
 | 33 | [ciaranm/detectindent](https://github.com/ciaranm/detectindent) | 176 | 47 | 15 | — | 2023-02-26 | Vim script for automatically detecting indent settings |
-| 34 | [vim-jp/vim-vimlparser](https://github.com/vim-jp/vim-vimlparser) | 173 | 30 | 43 | NOASSERTION | 2026-11-23 | Vim script parser |
+| 34 | [vim-jp/vim-vimlparser](https://github.com/vim-jp/vim-vimlparser) | 174 | 30 | 43 | NOASSERTION | 2026-11-23 | Vim script parser |
 | 35 | [blueyed/dotfiles](https://github.com/blueyed/dotfiles) | 171 | 31 | 2 | MIT | 2021-09-25 | My dotfiles (Zsh / Vim / Neovim / Git / scripts) - (not much in sync / outdated) |
 | 36 | [Shougo/context_filetype.vim](https://github.com/Shougo/context_filetype.vim) | 162 | 20 | 2 | NOASSERTION | 2025-03-11 | Context filetype library for Vim script |
 | 37 | [sophacles/vim-processing](https://github.com/sophacles/vim-processing) | 152 | 12 | 9 | — | 2023-07-03 | Create and run processing sketches in Vim. Development repository for vim script 2115. |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **3,459** total repositories matching `language:
 | 48 | [qpkorr/vim-renamer](https://github.com/qpkorr/vim-renamer) | 91 | 13 | 3 | MIT | 2026-11-28 | Git repo for http://www.vim.org/scripts/script.php?script_id=1721 |
 | 49 | [vim-scripts/bash-support.vim](https://github.com/vim-scripts/bash-support.vim) | 91 | 27 | 0 | — | 2014-04-23 | BASH IDE -- Write and run BASH-scripts using menus and hotkeys. |
 | 50 | [itspriddle/vim-shellcheck](https://github.com/itspriddle/vim-shellcheck) | 91 | 4 | 1 | MIT | 2025-07-06 | Vim wrapper for ShellCheck, a static analysis tool for shell scripts. |
-| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 59 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
+| 51 | [mfukar/robotframework-vim](https://github.com/mfukar/robotframework-vim) | 90 | 57 | 4 | — | 2018-02-06 | Some vim scripts for use with the Robot framework. |
 | 52 | [WolfgangMehner/bash-support](https://github.com/WolfgangMehner/bash-support) | 90 | 14 | 2 | — | 2020-11-22 | Edit Bash scripts in Vim/gVim. Insert code snippets, run, check, and debug the code and look up help. |
 | 53 | [vim-scripts/indentpython.vim](https://github.com/vim-scripts/indentpython.vim) | 88 | 21 | 1 | — | 2020-08-07 | An alternative indentation script for python |
 | 54 | [MilesCranmer/gso](https://github.com/MilesCranmer/gso) | 83 | 4 | 1 | MIT | 2020-08-02 | 🏃  Google StackOverflow in Vim. Copy-pastes the code directly in your script. |

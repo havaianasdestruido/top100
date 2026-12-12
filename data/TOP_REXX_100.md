@@ -4,8 +4,8 @@ Ranked by stars. GitHub reports **547** total repositories matching `language:RE
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 766 | 65 | 2 | NOASSERTION | 2026-12-11 | Automatically created C2 Feeds |
-| 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 556 | 186 | 17 | — | 2026-07-16 | RosettaCode Data Project |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 767 | 65 | 2 | NOASSERTION | 2026-12-12 | Automatically created C2 Feeds |
+| 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 186 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 470 | 220 | 16 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 116 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
 | 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 96 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
@@ -17,8 +17,8 @@ Ranked by stars. GitHub reports **547** total repositories matching `language:RE
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
 | 12 | [IBM/zOS-BCPii](https://github.com/IBM/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 13 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
-| 14 | [lbdyck/racfadm](https://github.com/lbdyck/racfadm) | 19 | 5 | 1 | — | 2026-11-19 | User friendly RACF Administration and Reporting ISPF dialog |
-| 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 19 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
+| 14 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
+| 15 | [lbdyck/racfadm](https://github.com/lbdyck/racfadm) | 19 | 5 | 1 | — | 2026-11-19 | User friendly RACF Administration and Reporting ISPF dialog |
 | 16 | [abend0c1/rexxxmlparser](https://github.com/abend0c1/rexxxmlparser) | 18 | 2 | 0 | — | 2021-06-08 | An XML parser written in the REXX programming language. It runs on mainframes (z/OS Rexx) as well as Windows and Linu... |
 | 17 | [moshix/rexxpanels](https://github.com/moshix/rexxpanels) | 16 | 3 | 0 | — | 2023-10-20 | examples of how to get TSO panels to work with REXX |
 | 18 | [neopragma/t-rexx](https://github.com/neopragma/t-rexx) | 15 | 4 | 3 | GPL-3.0 | 2021-07-28 | Unit testing framework for Rexx |

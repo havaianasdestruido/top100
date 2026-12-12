@@ -1,16 +1,16 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,779** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,778** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,964 | 200 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
 | 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,941 | 201 | 254 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
-| 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,751 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
+| 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
 | 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 73 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
 | 6 | [emacs-os/systemE](https://github.com/emacs-os/systemE) | 729 | 13 | 2 | — | 2026-02-19 | 🤣 A lightweight systemd replacement written in Emacs lisp 🤣 |
-| 7 | [emacs-elsa/Elsa](https://github.com/emacs-elsa/Elsa) | 705 | 32 | 98 | GPL-3.0 | 2025-07-17 | Emacs Lisp Static Analyzer and gradual type system. |
+| 7 | [emacs-elsa/Elsa](https://github.com/emacs-elsa/Elsa) | 706 | 32 | 98 | GPL-3.0 | 2025-07-17 | Emacs Lisp Static Analyzer and gradual type system. |
 | 8 | [rougier/notebook-mode](https://github.com/rougier/notebook-mode) | 674 | 27 | 3 | GPL-3.0 | 2023-07-19 | GNU Emacs notebook mode |
 | 9 | [quelpa/quelpa](https://github.com/quelpa/quelpa) | 673 | 38 | 7 | GPL-3.0 | 2026-11-25 | Build and install your Emacs Lisp packages on-the-fly directly from source |
 | 10 | [tkf/emacs-request](https://github.com/tkf/emacs-request) | 647 | 97 | 12 | GPL-3.0 | 2025-02-19 | Request.el -- Easy HTTP request for Emacs Lisp |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **1,779** total repositories matching `language:
 | 18 | [susam/emacs4cl](https://github.com/susam/emacs4cl) | 394 | 29 | 4 | MIT | 2024-02-27 | A tiny DIY kit to set up vanilla Emacs for Common Lisp programming |
 | 19 | [stanaka/dash-at-point](https://github.com/stanaka/dash-at-point) | 388 | 32 | 10 | — | 2021-10-28 | a emacs lisp for searching the word at point with Dash |
 | 20 | [rougier/svg-lib](https://github.com/rougier/svg-lib) | 379 | 31 | 13 | GPL-3.0 | 2025-08-22 | Emacs SVG libraries for creatings tags, icons and bars |
-| 21 | [Wilfred/emacs-refactor](https://github.com/Wilfred/emacs-refactor) | 356 | 27 | 23 | GPL-3.0 | 2023-01-29 | language-specific refactoring in Emacs |
+| 21 | [Wilfred/emacs-refactor](https://github.com/Wilfred/emacs-refactor) | 357 | 27 | 23 | GPL-3.0 | 2023-01-29 | language-specific refactoring in Emacs |
 | 22 | [gongo/emacs-nes](https://github.com/gongo/emacs-nes) | 355 | 8 | 2 | MIT | 2019-02-01 | A NES Emulator written in Emacs Lisp |
 | 23 | [kiwanami/emacs-edbi](https://github.com/kiwanami/emacs-edbi) | 351 | 35 | 20 | — | 2016-07-24 | Database Interface for Emacs Lisp |
 | 24 | [alphapapa/prism.el](https://github.com/alphapapa/prism.el) | 334 | 6 | 21 | GPL-3.0 | 2024-10-24 | Disperse Lisp forms (and other languages) into a spectrum of colors by depth |
@@ -48,7 +48,7 @@ Ranked by stars. GitHub reports **1,779** total repositories matching `language:
 | 42 | [rougier/nano-modeline](https://github.com/rougier/nano-modeline) | 208 | 32 | 15 | GPL-3.0 | 2025-12-23 | GNU Emacs / N Λ N O Modeline |
 | 43 | [kiwanami/emacs-epc](https://github.com/kiwanami/emacs-epc) | 207 | 30 | 13 | — | 2021-10-11 | A RPC stack for Emacs Lisp |
 | 44 | [emacs-eask/cli](https://github.com/emacs-eask/cli) | 198 | 31 | 32 | GPL-3.0 | 2026-12-07 | CLI for building, running, testing, and managing your Emacs Lisp dependencies |
-| 45 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 195 | 12 | 9 | GPL-3.0 | 2026-12-09 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
+| 45 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 195 | 12 | 10 | GPL-3.0 | 2026-12-11 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
 | 46 | [yinwang0/ydiff](https://github.com/yinwang0/ydiff) | 193 | 80 | 1 | GPL-3.0 | 2015-02-06 | A structural comparison tool for Lisp family languages, with experimental C++, JS support |
 | 47 | [s-kostyaev/elisa](https://github.com/s-kostyaev/elisa) | 191 | 9 | 8 | GPL-3.0 | 2025-02-15 | ELISA (Emacs Lisp Information System Assistant) is a system designed to provide informative answers to user queries b... |
 | 48 | [tarsius/paren-face](https://github.com/tarsius/paren-face) | 190 | 14 | 0 | GPL-3.0 | 2026-10-01 | A face dedicated to lisp parentheses |
@@ -71,7 +71,7 @@ Ranked by stars. GitHub reports **1,779** total repositories matching `language:
 | 65 | [vkazanov/elcity](https://github.com/vkazanov/elcity) | 132 | 3 | 0 | — | 2026-03-15 | A simple SimCity clone in Emacs Lisp |
 | 66 | [Wilfred/elisp-refs](https://github.com/Wilfred/elisp-refs) | 131 | 19 | 15 | — | 2023-09-20 | semantic code search for emacs lisp |
 | 67 | [hober/html5-el](https://github.com/hober/html5-el) | 129 | 13 | 0 | MIT | 2014-04-16 | HTML5 and XHTML5 tools in Emacs Lisp |
-| 68 | [cute-jumper/parsec.el](https://github.com/cute-jumper/parsec.el) | 127 | 11 | 3 | — | 2021-05-07 | A parser combinator library for Emacs Lisp, similar to Haskell's Parsec library. |
+| 68 | [cute-jumper/parsec.el](https://github.com/cute-jumper/parsec.el) | 126 | 11 | 3 | — | 2021-05-07 | A parser combinator library for Emacs Lisp, similar to Haskell's Parsec library. |
 | 69 | [borkdude/cljbang.el](https://github.com/borkdude/cljbang.el) | 122 | 1 | 0 | MIT | 2026-10-28 | A Clojure-like language that runs as Emacs Lisp. |
 | 70 | [mmontone/emacs-inspector](https://github.com/mmontone/emacs-inspector) | 121 | 11 | 10 | GPL-3.0 | 2025-12-04 | Inspection tool for Emacs Lisp objects. |
 | 71 | [alphapapa/taxy.el](https://github.com/alphapapa/taxy.el) | 115 | 9 | 9 | GPL-3.0 | 2025-11-29 | Programmable taxonomical hierarchies for arbitrary objects |

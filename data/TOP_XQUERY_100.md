@@ -1,13 +1,13 @@
 # Top 100 XQuery repositories on GitHub
 
-Ranked by stars. GitHub reports **2,232** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,231** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 555 | 56 | 13 | Apache-2.0 | 2026-12-10 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-11-18 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 77 | 76 | 109 | CC-BY-SA-4.0 | 2026-12-09 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 76 | 111 | CC-BY-SA-4.0 | 2026-12-11 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 18 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
@@ -48,59 +48,59 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 42 | [synopsx/synopsx](https://github.com/synopsx/synopsx) | 16 | 9 | 13 | NOASSERTION | 2026-11-24 | SynopsX is a lightweight XML publishing framework |
 | 43 | [msDesc/consolidated-tei-schema](https://github.com/msDesc/consolidated-tei-schema) | 16 | 7 | 16 | BSD-2-Clause | 2026-05-08 | TEI Manuscript Description ODD Customisation |
 | 44 | [srophe/syriac-corpus](https://github.com/srophe/syriac-corpus) | 16 | 5 | 9 | — | 2026-03-10 | This is the development repository for The Oxford-BYU Syriac Corpus project. |
-| 45 | [HistoryAtState/hsg-project](https://github.com/HistoryAtState/hsg-project) | 15 | 11 | 8 | NOASSERTION | 2026-08-05 | Get, build, and deploy hsg3 |
-| 46 | [line-o/xbow](https://github.com/line-o/xbow) | 15 | 1 | 12 | MIT | 2025-09-03 | Shooting arrows fast and accurately |
-| 47 | [marklogic-community/data-explorer](https://github.com/marklogic-community/data-explorer) | 15 | 4 | 75 | NOASSERTION | 2020-02-04 | Data Explorer Tool |
-| 48 | [cmsmcq/Aparecium](https://github.com/cmsmcq/Aparecium) | 14 | 5 | 1 | GPL-3.0 | 2024-06-11 | An invisible-XML processor for XQuery and XSLT |
-| 49 | [eliudmeza/OOXML-Library-XQuery-BaseXdb](https://github.com/eliudmeza/OOXML-Library-XQuery-BaseXdb) | 14 | 3 | 0 | NOASSERTION | 2026-10-26 | Library for BaseX 8.4+ to handle OOXML Workbook [ECMA-376] |
-| 50 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 39 | 62 | — | 2026-12-11 | Documentation of eXist |
-| 51 | [ssire/oppidum](https://github.com/ssire/oppidum) | 14 | 9 | 43 | — | 2026-10-12 | Open source XML MVC framework for eXist-db |
-| 52 | [holmesw/isbn](https://github.com/holmesw/isbn) | 14 | 2 | 1 | — | 2016-09-07 | ISBN Function Library |
-| 53 | [joewiz/punch](https://github.com/joewiz/punch) | 14 | 1 | 2 | — | 2020-01-25 | A simple app demonstrating how to create a dynamic, searchable website for TEI text using XQuery and eXist |
-| 54 | [ediarum/ediarum.DB](https://github.com/ediarum/ediarum.DB) | 14 | 10 | 19 | GPL-3.0 | 2024-03-01 | eXistdb App for ediarum.BASE.edit and ediarum.REGISTER.edit |
-| 55 | [jpcs/xqueryparser.xq](https://github.com/jpcs/xqueryparser.xq) | 13 | 3 | 4 | Apache-2.0 | 2016-03-08 | An parser for XQuery 3.0 and MarkLogic extensions. |
-| 56 | [inspire-eu-validation/ets-repository](https://github.com/inspire-eu-validation/ets-repository) | 13 | 28 | 74 | EUPL-1.2 | 2026-03-17 | Repository for Executable Test Suites of the INSPIRE validator (under development) |
-| 57 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 12 | NOASSERTION | 2026-10-08 | Automated testing for MarkLogic |
-| 58 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 98 | MIT | 2026-12-09 | eXistdb application for dracor.org |
-| 59 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
-| 60 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-11 | A new application generator for TEI Publisher |
-| 61 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |
-| 62 | [xproc/1.0-specification](https://github.com/xproc/1.0-specification) | 12 | 4 | 54 | — | 2016-12-17 | The 1.0 XProc specification and now abandoned drafts of a 2.0 XML specification |
-| 63 | [PersDigUMD/PDL](https://github.com/PersDigUMD/PDL) | 12 | 11 | 2 | — | 2016-08-29 |  |
-| 64 | [baskaufs/guid-o-matic](https://github.com/baskaufs/guid-o-matic) | 12 | 5 | 1 | GPL-3.0 | 2018-12-08 | Xquery scripts to convert fielded text (CSV) files to RDF serialized as XML, Turtle, and JSON-LD |
-| 65 | [hrennau/shax](https://github.com/hrennau/shax) | 12 | 1 | 2 | — | 2019-08-25 | A SHAX processor, transforming SHAX models into SHACL, XSD and JSON Schema. |
-| 66 | [garyvidal/marklogic-ant-tasks](https://github.com/garyvidal/marklogic-ant-tasks) | 12 | 3 | 3 | — | 2013-06-30 | Marklogic Ant Tasks |
-| 67 | [AndrewSales/XQS](https://github.com/AndrewSales/XQS) | 12 | 1 | 13 | Apache-2.0 | 2026-06-28 | XQuery implementation of Schematron |
-| 68 | [hrennau/TopicTools](https://github.com/hrennau/TopicTools) | 12 | 0 | 0 | — | 2024-02-06 | A lightweight framework for developing powerful command-line tools with XQuery. |
-| 69 | [marklogic-community/smart-mastering-core](https://github.com/marklogic-community/smart-mastering-core) | 12 | 13 | 45 | NOASSERTION | 2019-09-27 | Smart Mastering services and libraries for MarkLogic. Documentation: https://marklogic-community.github.io/smart-mast... |
-| 70 | [ryangrimm/mljson](https://github.com/ryangrimm/mljson) | 12 | 6 | 3 | NOASSERTION | 2011-06-30 | A JSON facade on top of MarkLogic |
-| 71 | [dots-suite/dots](https://github.com/dots-suite/dots) | 12 | 5 | 14 | MIT | 2026-12-04 | DoTS – BaseX DTS Tools |
-| 72 | [coding4humanists/xquery4humanists](https://github.com/coding4humanists/xquery4humanists) | 12 | 3 | 10 | — | 2026-12-02 | Companion website for XQuery for Humanists (previously hosted at xquery.forhumanists.org) |
-| 73 | [jpcs/transform.xq](https://github.com/jpcs/transform.xq) | 12 | 3 | 1 | Apache-2.0 | 2012-03-02 | An extensible transformation library for XQuery 3.0 |
-| 74 | [DrRataplan/prettier-plugin-xquery](https://github.com/DrRataplan/prettier-plugin-xquery) | 11 | 1 | 4 | MIT | 2026-11-17 | Prettier plugin for XQuery formatting |
-| 75 | [marklogic-community/ml-rest-lib](https://github.com/marklogic-community/ml-rest-lib) | 11 | 3 | 6 | — | 2012-01-12 | An XQuery library designed to make it easier to develop and deploy RESTful web services on MarkLogic Server |
-| 76 | [marklogic-community/demo-cat](https://github.com/marklogic-community/demo-cat) | 11 | 16 | 45 | NOASSERTION | 2019-03-12 | An application to help SEs find good demos and record bugs and RFEs on them. AngularJS talks to the MarkLogic databas... |
-| 77 | [jpcs/rbtree.xq](https://github.com/jpcs/rbtree.xq) | 11 | 2 | 0 | Apache-2.0 | 2014-02-24 | A red/black tree implemented using XQuery 3.0 higher order functions. |
-| 78 | [eXist-book/using-exist-101](https://github.com/eXist-book/using-exist-101) | 11 | 4 | 0 | BSD-3-Clause | 2014-08-17 | Code examples from the Using eXist 101 chapter |
-| 79 | [HistoryAtState/travels](https://github.com/HistoryAtState/travels) | 11 | 6 | 2 | NOASSERTION | 2026-12-04 | Source data for Foreign Travels of the President and Secretary of State |
-| 80 | [james-jw/xqpm](https://github.com/james-jw/xqpm) | 10 | 0 | 0 | — | 2015-10-26 | Simple Ant like dependency managament script for populating service directories from remote repositories using purely... |
-| 81 | [umd-mith/mishnah](https://github.com/umd-mith/mishnah) | 10 | 6 | 9 | — | 2023-02-06 | Digital Mishnah |
-| 82 | [HistoryAtState/hsg-shell](https://github.com/HistoryAtState/hsg-shell) | 10 | 10 | 83 | NOASSERTION | 2026-11-04 | Source code for the history.state.gov website |
-| 83 | [eeditiones/tuttle](https://github.com/eeditiones/tuttle) | 10 | 3 | 15 | — | 2026-12-07 |  |
-| 84 | [BetaMasaheft/Works](https://github.com/BetaMasaheft/Works) | 10 | 3 | 8 | — | 2026-12-11 | Ethiopian Literature edited in TEI |
-| 85 | [marklogic-community/atompub-server](https://github.com/marklogic-community/atompub-server) | 10 | 0 | 0 | — | 2013-05-28 | An AtomPub Server on MarkLogic |
-| 86 | [nevenjovanovic/croatiae-auctores-latini-textus](https://github.com/nevenjovanovic/croatiae-auctores-latini-textus) | 10 | 4 | 0 | CC-BY-4.0 | 2026-04-11 | XML texts of Croatian Latin authors (published as CroALa digital collection) |
-| 87 | [pulcams/catalogers-workbench](https://github.com/pulcams/catalogers-workbench) | 10 | 0 | 0 | — | 2015-05-25 | Prototype productivity tool and BIBFRAME editor for library catalogers |
-| 88 | [marklogic-community/hands-on-data-modeling](https://github.com/marklogic-community/hands-on-data-modeling) | 10 | 5 | 12 | — | 2016-09-13 | MarkLogic allows tremendous flexibility in how you represent your data. This workshop will help you to master new too... |
-| 89 | [expkg-zone58/ex-xparse](https://github.com/expkg-zone58/ex-xparse) | 9 | 0 | 3 | Apache-2.0 | 2022-10-06 | Parse expressions in XPath or XQuery into XML trees using REx generated parsers |
-| 90 | [ryanjdew/ml-slush-discovery-app](https://github.com/ryanjdew/ml-slush-discovery-app) | 9 | 7 | 23 | NOASSERTION | 2018-09-18 | Quick up and running app for exploring MarkLogic data, based off of the marklogic-node slush template |
-| 91 | [grtjn/marklogic-typescript-definitions](https://github.com/grtjn/marklogic-typescript-definitions) | 9 | 2 | 19 | Apache-2.0 | 2022-12-07 | TypeScript Definition files for MarkLogic built-in functions, available as npm module |
-| 92 | [CliffordAnderson/ninety-nine](https://github.com/CliffordAnderson/ninety-nine) | 9 | 1 | 0 | — | 2018-03-30 | Ninety-Nine Problems, Solved in XQuery, adapted from "Ninety-nine Problems, Solved in Elm" |
-| 93 | [readchina/ReadAct](https://github.com/readchina/ReadAct) | 9 | 7 | 32 | CC-BY-SA-4.0 | 2026-10-26 | Worlds of Reading during China's long 1970s |
-| 94 | [lcahlander/xsd2json](https://github.com/lcahlander/xsd2json) | 9 | 1 | 3 | MIT | 2019-04-09 | XML Schema to JSON Schema Transform - Development and Test Environment |
-| 95 | [HeardLibrary/semantic-web](https://github.com/HeardLibrary/semantic-web) | 9 | 9 | 0 | GPL-3.0 | 2022-06-07 | Repository for the Semantic Web Working Group at Vanderbilt University |
-| 96 | [chartes/dico-topo](https://github.com/chartes/dico-topo) | 9 | 0 | 6 | — | 2026-11-18 | Volumes des Dictionnaires topographiques de la France en XML |
-| 97 | [joemfb/group-by](https://github.com/joemfb/group-by) | 9 | 5 | 4 | NOASSERTION | 2016-12-14 | an XQuery library for computing aggregates over tuples in MarkLogic Server |
-| 98 | [Quodatum/xqdoca](https://github.com/Quodatum/xqdoca) | 9 | 0 | 3 | Apache-2.0 | 2026-10-24 | Document XQuery source code, with a focus on annotations |
-| 99 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 241 | MIT | 2026-12-05 | WDB-eXist |
-| 100 | [xokomola/origami](https://github.com/xokomola/origami) | 9 | 2 | 0 | EPL-1.0 | 2016-03-13 | Templating library for XQuery |
+| 45 | [line-o/xbow](https://github.com/line-o/xbow) | 15 | 1 | 12 | MIT | 2025-09-03 | Shooting arrows fast and accurately |
+| 46 | [marklogic-community/data-explorer](https://github.com/marklogic-community/data-explorer) | 15 | 4 | 75 | NOASSERTION | 2020-02-04 | Data Explorer Tool |
+| 47 | [cmsmcq/Aparecium](https://github.com/cmsmcq/Aparecium) | 14 | 5 | 1 | GPL-3.0 | 2024-06-11 | An invisible-XML processor for XQuery and XSLT |
+| 48 | [eliudmeza/OOXML-Library-XQuery-BaseXdb](https://github.com/eliudmeza/OOXML-Library-XQuery-BaseXdb) | 14 | 3 | 0 | NOASSERTION | 2026-10-26 | Library for BaseX 8.4+ to handle OOXML Workbook [ECMA-376] |
+| 49 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 39 | 62 | — | 2026-12-11 | Documentation of eXist |
+| 50 | [ssire/oppidum](https://github.com/ssire/oppidum) | 14 | 9 | 43 | — | 2026-10-12 | Open source XML MVC framework for eXist-db |
+| 51 | [holmesw/isbn](https://github.com/holmesw/isbn) | 14 | 2 | 1 | — | 2016-09-07 | ISBN Function Library |
+| 52 | [joewiz/punch](https://github.com/joewiz/punch) | 14 | 1 | 2 | — | 2020-01-25 | A simple app demonstrating how to create a dynamic, searchable website for TEI text using XQuery and eXist |
+| 53 | [ediarum/ediarum.DB](https://github.com/ediarum/ediarum.DB) | 14 | 10 | 19 | GPL-3.0 | 2024-03-01 | eXistdb App for ediarum.BASE.edit and ediarum.REGISTER.edit |
+| 54 | [jpcs/xqueryparser.xq](https://github.com/jpcs/xqueryparser.xq) | 13 | 3 | 4 | Apache-2.0 | 2016-03-08 | An parser for XQuery 3.0 and MarkLogic extensions. |
+| 55 | [inspire-eu-validation/ets-repository](https://github.com/inspire-eu-validation/ets-repository) | 13 | 28 | 74 | EUPL-1.2 | 2026-03-17 | Repository for Executable Test Suites of the INSPIRE validator (under development) |
+| 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 12 | NOASSERTION | 2026-10-08 | Automated testing for MarkLogic |
+| 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 98 | MIT | 2026-12-09 | eXistdb application for dracor.org |
+| 58 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
+| 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-11 | A new application generator for TEI Publisher |
+| 60 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |
+| 61 | [xproc/1.0-specification](https://github.com/xproc/1.0-specification) | 12 | 4 | 54 | — | 2016-12-17 | The 1.0 XProc specification and now abandoned drafts of a 2.0 XML specification |
+| 62 | [PersDigUMD/PDL](https://github.com/PersDigUMD/PDL) | 12 | 11 | 2 | — | 2016-08-29 |  |
+| 63 | [baskaufs/guid-o-matic](https://github.com/baskaufs/guid-o-matic) | 12 | 5 | 1 | GPL-3.0 | 2018-12-08 | Xquery scripts to convert fielded text (CSV) files to RDF serialized as XML, Turtle, and JSON-LD |
+| 64 | [hrennau/shax](https://github.com/hrennau/shax) | 12 | 1 | 2 | — | 2019-08-25 | A SHAX processor, transforming SHAX models into SHACL, XSD and JSON Schema. |
+| 65 | [garyvidal/marklogic-ant-tasks](https://github.com/garyvidal/marklogic-ant-tasks) | 12 | 3 | 3 | — | 2013-06-30 | Marklogic Ant Tasks |
+| 66 | [AndrewSales/XQS](https://github.com/AndrewSales/XQS) | 12 | 1 | 13 | Apache-2.0 | 2026-06-28 | XQuery implementation of Schematron |
+| 67 | [hrennau/TopicTools](https://github.com/hrennau/TopicTools) | 12 | 0 | 0 | — | 2024-02-06 | A lightweight framework for developing powerful command-line tools with XQuery. |
+| 68 | [marklogic-community/smart-mastering-core](https://github.com/marklogic-community/smart-mastering-core) | 12 | 13 | 45 | NOASSERTION | 2019-09-27 | Smart Mastering services and libraries for MarkLogic. Documentation: https://marklogic-community.github.io/smart-mast... |
+| 69 | [ryangrimm/mljson](https://github.com/ryangrimm/mljson) | 12 | 6 | 3 | NOASSERTION | 2011-06-30 | A JSON facade on top of MarkLogic |
+| 70 | [dots-suite/dots](https://github.com/dots-suite/dots) | 12 | 5 | 14 | MIT | 2026-12-04 | DoTS – BaseX DTS Tools |
+| 71 | [coding4humanists/xquery4humanists](https://github.com/coding4humanists/xquery4humanists) | 12 | 3 | 10 | — | 2026-12-02 | Companion website for XQuery for Humanists (previously hosted at xquery.forhumanists.org) |
+| 72 | [jpcs/transform.xq](https://github.com/jpcs/transform.xq) | 12 | 3 | 1 | Apache-2.0 | 2012-03-02 | An extensible transformation library for XQuery 3.0 |
+| 73 | [DrRataplan/prettier-plugin-xquery](https://github.com/DrRataplan/prettier-plugin-xquery) | 11 | 1 | 4 | MIT | 2026-11-17 | Prettier plugin for XQuery formatting |
+| 74 | [marklogic-community/ml-rest-lib](https://github.com/marklogic-community/ml-rest-lib) | 11 | 3 | 6 | — | 2012-01-12 | An XQuery library designed to make it easier to develop and deploy RESTful web services on MarkLogic Server |
+| 75 | [marklogic-community/demo-cat](https://github.com/marklogic-community/demo-cat) | 11 | 16 | 45 | NOASSERTION | 2019-03-12 | An application to help SEs find good demos and record bugs and RFEs on them. AngularJS talks to the MarkLogic databas... |
+| 76 | [jpcs/rbtree.xq](https://github.com/jpcs/rbtree.xq) | 11 | 2 | 0 | Apache-2.0 | 2014-02-24 | A red/black tree implemented using XQuery 3.0 higher order functions. |
+| 77 | [eXist-book/using-exist-101](https://github.com/eXist-book/using-exist-101) | 11 | 4 | 0 | BSD-3-Clause | 2014-08-17 | Code examples from the Using eXist 101 chapter |
+| 78 | [HistoryAtState/travels](https://github.com/HistoryAtState/travels) | 11 | 6 | 3 | NOASSERTION | 2026-12-11 | Source data for Foreign Travels of the President and Secretary of State |
+| 79 | [james-jw/xqpm](https://github.com/james-jw/xqpm) | 10 | 0 | 0 | — | 2015-10-26 | Simple Ant like dependency managament script for populating service directories from remote repositories using purely... |
+| 80 | [umd-mith/mishnah](https://github.com/umd-mith/mishnah) | 10 | 6 | 9 | — | 2023-02-06 | Digital Mishnah |
+| 81 | [HistoryAtState/hsg-shell](https://github.com/HistoryAtState/hsg-shell) | 10 | 10 | 81 | NOASSERTION | 2026-12-11 | Source code for the history.state.gov website |
+| 82 | [eeditiones/tuttle](https://github.com/eeditiones/tuttle) | 10 | 3 | 15 | — | 2026-12-07 |  |
+| 83 | [BetaMasaheft/Works](https://github.com/BetaMasaheft/Works) | 10 | 3 | 8 | — | 2026-12-11 | Ethiopian Literature edited in TEI |
+| 84 | [marklogic-community/atompub-server](https://github.com/marklogic-community/atompub-server) | 10 | 0 | 0 | — | 2013-05-28 | An AtomPub Server on MarkLogic |
+| 85 | [nevenjovanovic/croatiae-auctores-latini-textus](https://github.com/nevenjovanovic/croatiae-auctores-latini-textus) | 10 | 4 | 0 | CC-BY-4.0 | 2026-04-11 | XML texts of Croatian Latin authors (published as CroALa digital collection) |
+| 86 | [pulcams/catalogers-workbench](https://github.com/pulcams/catalogers-workbench) | 10 | 0 | 0 | — | 2015-05-25 | Prototype productivity tool and BIBFRAME editor for library catalogers |
+| 87 | [marklogic-community/hands-on-data-modeling](https://github.com/marklogic-community/hands-on-data-modeling) | 10 | 5 | 12 | — | 2016-09-13 | MarkLogic allows tremendous flexibility in how you represent your data. This workshop will help you to master new too... |
+| 88 | [expkg-zone58/ex-xparse](https://github.com/expkg-zone58/ex-xparse) | 9 | 0 | 3 | Apache-2.0 | 2022-10-06 | Parse expressions in XPath or XQuery into XML trees using REx generated parsers |
+| 89 | [ryanjdew/ml-slush-discovery-app](https://github.com/ryanjdew/ml-slush-discovery-app) | 9 | 7 | 23 | NOASSERTION | 2018-09-18 | Quick up and running app for exploring MarkLogic data, based off of the marklogic-node slush template |
+| 90 | [grtjn/marklogic-typescript-definitions](https://github.com/grtjn/marklogic-typescript-definitions) | 9 | 2 | 19 | Apache-2.0 | 2022-12-07 | TypeScript Definition files for MarkLogic built-in functions, available as npm module |
+| 91 | [CliffordAnderson/ninety-nine](https://github.com/CliffordAnderson/ninety-nine) | 9 | 1 | 0 | — | 2018-03-30 | Ninety-Nine Problems, Solved in XQuery, adapted from "Ninety-nine Problems, Solved in Elm" |
+| 92 | [readchina/ReadAct](https://github.com/readchina/ReadAct) | 9 | 7 | 32 | CC-BY-SA-4.0 | 2026-10-26 | Worlds of Reading during China's long 1970s |
+| 93 | [lcahlander/xsd2json](https://github.com/lcahlander/xsd2json) | 9 | 1 | 3 | MIT | 2019-04-09 | XML Schema to JSON Schema Transform - Development and Test Environment |
+| 94 | [HeardLibrary/semantic-web](https://github.com/HeardLibrary/semantic-web) | 9 | 9 | 0 | GPL-3.0 | 2022-06-07 | Repository for the Semantic Web Working Group at Vanderbilt University |
+| 95 | [chartes/dico-topo](https://github.com/chartes/dico-topo) | 9 | 0 | 6 | — | 2026-11-18 | Volumes des Dictionnaires topographiques de la France en XML |
+| 96 | [joemfb/group-by](https://github.com/joemfb/group-by) | 9 | 5 | 4 | NOASSERTION | 2016-12-14 | an XQuery library for computing aggregates over tuples in MarkLogic Server |
+| 97 | [Quodatum/xqdoca](https://github.com/Quodatum/xqdoca) | 9 | 0 | 3 | Apache-2.0 | 2026-10-24 | Document XQuery source code, with a focus on annotations |
+| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 241 | MIT | 2026-12-05 | WDB-eXist |
+| 99 | [xokomola/origami](https://github.com/xokomola/origami) | 9 | 2 | 0 | EPL-1.0 | 2016-03-13 | Templating library for XQuery |
+| 100 | [fgeorges/xproject](https://github.com/fgeorges/xproject) | 8 | 1 | 0 | — | 2018-11-09 | XProject, a project handling framework for XML technologies |

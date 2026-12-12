@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **6,829** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,169 | 213 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
+| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,168 | 213 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,057 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 216 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 138 | 42 | BSD-3-Clause | 2026-12-10 | 🍝 PureScript package manager and build tool |

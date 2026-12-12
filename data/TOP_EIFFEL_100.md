@@ -1,6 +1,6 @@
 # Top 100 Eiffel repositories on GitHub
 
-Ranked by stars. GitHub reports **1,172** total repositories matching `language:Eiffel`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,173** total repositories matching `language:Eiffel`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -68,30 +68,30 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | 62 | [peterfillmore/NIST_STS](https://github.com/peterfillmore/NIST_STS) | 4 | 2 | 0 | — | 2013-05-19 | NIST Statistical Test Suite |
 | 63 | [jvelilla/eMemcache](https://github.com/jvelilla/eMemcache) | 4 | 0 | 2 | — | 2010-04-09 | Eiffel Binding of Memcached |
 | 64 | [tioui/Tetres](https://github.com/tioui/Tetres) | 4 | 1 | 0 | — | 2019-12-09 | A tetris create with The Eiffel Game Library. |
-| 65 | [jvelilla/eMIME](https://github.com/jvelilla/eMIME) | 4 | 2 | 1 | — | 2011-11-15 | Eiffel MIME Parser |
-| 66 | [jvelilla/eZMQ](https://github.com/jvelilla/eZMQ) | 4 | 0 | 0 | — | 2013-07-18 | Eiffel ZMQ binding |
-| 67 | [CI-CSE/reif](https://github.com/CI-CSE/reif) | 4 | 3 | 6 | NOASSERTION | 2025-09-24 | Research Eiffel - Eiffel Studio with Research extensions |
-| 68 | [berenddeboer/eposix](https://github.com/berenddeboer/eposix) | 4 | 1 | 0 | NOASSERTION | 2020-05-01 | Eiffel POSIX binding |
-| 69 | [jvelilla/eCouchDB](https://github.com/jvelilla/eCouchDB) | 4 | 0 | 0 | — | 2010-06-10 | Eiffel library for CouchDB |
-| 70 | [EiffelWebFramework/swagger](https://github.com/EiffelWebFramework/swagger) | 4 | 0 | 0 | — | 2014-07-25 | Eiffel library for Swagger |
-| 71 | [jocelyn/eapml](https://github.com/jocelyn/eapml) | 4 | 2 | 0 | — | 2010-08-07 | Eiffel Arbitrary Precision Mathematics Library |
-| 72 | [rbielak/Eiffel-Versant](https://github.com/rbielak/Eiffel-Versant) | 4 | 1 | 0 | — | 2011-09-24 | Eiffel interface to Versant ODBMS. Code is probably obsolete. I'm putting it up here for reference. |
-| 73 | [jocelyn-old/EiffelWebReloaded](https://github.com/jocelyn-old/EiffelWebReloaded) | 4 | 4 | 0 | — | 2011-08-04 | New Eiffel Web Solution draft |
-| 74 | [jjttcc/market-analysis-system](https://github.com/jjttcc/market-analysis-system) | 4 | 1 | 0 | — | 2019-06-15 | software application that provides tools for analysis of financial markets using technical analysis |
-| 75 | [howardthomson/eiffel-cryptlib](https://github.com/howardthomson/eiffel-cryptlib) | 4 | 2 | 1 | — | 2012-04-20 | Eiffel wrapper of the 'cryptlib' library |
-| 76 | [ZeLarpMaster/Discord.ecf](https://github.com/ZeLarpMaster/Discord.ecf) | 4 | 0 | 0 | MIT | 2018-05-04 | Discord API library implemented in Eiffel |
-| 77 | [EiffelSoftware/es-libraries](https://github.com/EiffelSoftware/es-libraries) | 4 | 2 | 2 | — | 2026-11-27 | Latest source code for the Eiffel libraries (partial mirror of the EiffelStudio git repository's master branch) |
-| 78 | [stesh/Eiffelgrams](https://github.com/stesh/Eiffelgrams) | 3 | 0 | 0 | — | 2011-01-14 | An anagram dictionary implemented in Eiffel |
-| 79 | [aptech/gauss-westerlund-library](https://github.com/aptech/gauss-westerlund-library) | 3 | 0 | 1 | — | 2023-02-01 | The library houses GAUSS code developed by Joakim Westerlund. |
-| 80 | [jocelyn/eiffel_llvm](https://github.com/jocelyn/eiffel_llvm) | 3 | 0 | 0 | — | 2010-09-12 |  |
-| 81 | [cipher1024/void-safe-gobo-eiffel](https://github.com/cipher1024/void-safe-gobo-eiffel) | 3 | 0 | 0 | — | 2009-05-23 | void-safe-gobo-eiffel |
-| 82 | [EiffelWebFramework/WebSocket](https://github.com/EiffelWebFramework/WebSocket) | 3 | 3 | 2 | — | 2016-06-16 | Framework to build WebSocket server in Eiffel |
-| 83 | [1a57danc3/xnetkeeper](https://github.com/1a57danc3/xnetkeeper) | 3 | 0 | 0 | — | 2014-07-01 | xnetkeeper |
-| 84 | [cadrian/mixup](https://github.com/cadrian/mixup) | 3 | 0 | 0 | GPL-3.0 | 2018-03-15 | A tool to engrave sheet music AND produce great-quality midi. It will draw its strengths from several music engraving... |
-| 85 | [safe-eiffel/kernel](https://github.com/safe-eiffel/kernel) | 3 | 1 | 2 | — | 2013-06-24 | Some Kernel support classes |
-| 86 | [Space-at-VT/CubeSatRPO](https://github.com/Space-at-VT/CubeSatRPO) | 3 | 2 | 0 | — | 2017-04-09 | Repository for CubeSat Optimal Maneuvers and Proximity Operations |
-| 87 | [gsingh93/Tetris](https://github.com/gsingh93/Tetris) | 3 | 2 | 0 | — | 2012-04-13 |  |
-| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 5 | MIT | 2026-12-11 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
+| 65 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 4 | 0 | 5 | MIT | 2026-12-11 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
+| 66 | [jvelilla/eMIME](https://github.com/jvelilla/eMIME) | 4 | 2 | 1 | — | 2011-11-15 | Eiffel MIME Parser |
+| 67 | [jvelilla/eZMQ](https://github.com/jvelilla/eZMQ) | 4 | 0 | 0 | — | 2013-07-18 | Eiffel ZMQ binding |
+| 68 | [CI-CSE/reif](https://github.com/CI-CSE/reif) | 4 | 3 | 6 | NOASSERTION | 2025-09-24 | Research Eiffel - Eiffel Studio with Research extensions |
+| 69 | [berenddeboer/eposix](https://github.com/berenddeboer/eposix) | 4 | 1 | 0 | NOASSERTION | 2020-05-01 | Eiffel POSIX binding |
+| 70 | [jvelilla/eCouchDB](https://github.com/jvelilla/eCouchDB) | 4 | 0 | 0 | — | 2010-06-10 | Eiffel library for CouchDB |
+| 71 | [EiffelWebFramework/swagger](https://github.com/EiffelWebFramework/swagger) | 4 | 0 | 0 | — | 2014-07-25 | Eiffel library for Swagger |
+| 72 | [jocelyn/eapml](https://github.com/jocelyn/eapml) | 4 | 2 | 0 | — | 2010-08-07 | Eiffel Arbitrary Precision Mathematics Library |
+| 73 | [rbielak/Eiffel-Versant](https://github.com/rbielak/Eiffel-Versant) | 4 | 1 | 0 | — | 2011-09-24 | Eiffel interface to Versant ODBMS. Code is probably obsolete. I'm putting it up here for reference. |
+| 74 | [jocelyn-old/EiffelWebReloaded](https://github.com/jocelyn-old/EiffelWebReloaded) | 4 | 4 | 0 | — | 2011-08-04 | New Eiffel Web Solution draft |
+| 75 | [jjttcc/market-analysis-system](https://github.com/jjttcc/market-analysis-system) | 4 | 1 | 0 | — | 2019-06-15 | software application that provides tools for analysis of financial markets using technical analysis |
+| 76 | [howardthomson/eiffel-cryptlib](https://github.com/howardthomson/eiffel-cryptlib) | 4 | 2 | 1 | — | 2012-04-20 | Eiffel wrapper of the 'cryptlib' library |
+| 77 | [ZeLarpMaster/Discord.ecf](https://github.com/ZeLarpMaster/Discord.ecf) | 4 | 0 | 0 | MIT | 2018-05-04 | Discord API library implemented in Eiffel |
+| 78 | [EiffelSoftware/es-libraries](https://github.com/EiffelSoftware/es-libraries) | 4 | 2 | 2 | — | 2026-11-27 | Latest source code for the Eiffel libraries (partial mirror of the EiffelStudio git repository's master branch) |
+| 79 | [stesh/Eiffelgrams](https://github.com/stesh/Eiffelgrams) | 3 | 0 | 0 | — | 2011-01-14 | An anagram dictionary implemented in Eiffel |
+| 80 | [aptech/gauss-westerlund-library](https://github.com/aptech/gauss-westerlund-library) | 3 | 0 | 1 | — | 2023-02-01 | The library houses GAUSS code developed by Joakim Westerlund. |
+| 81 | [jocelyn/eiffel_llvm](https://github.com/jocelyn/eiffel_llvm) | 3 | 0 | 0 | — | 2010-09-12 |  |
+| 82 | [cipher1024/void-safe-gobo-eiffel](https://github.com/cipher1024/void-safe-gobo-eiffel) | 3 | 0 | 0 | — | 2009-05-23 | void-safe-gobo-eiffel |
+| 83 | [EiffelWebFramework/WebSocket](https://github.com/EiffelWebFramework/WebSocket) | 3 | 3 | 2 | — | 2016-06-16 | Framework to build WebSocket server in Eiffel |
+| 84 | [1a57danc3/xnetkeeper](https://github.com/1a57danc3/xnetkeeper) | 3 | 0 | 0 | — | 2014-07-01 | xnetkeeper |
+| 85 | [cadrian/mixup](https://github.com/cadrian/mixup) | 3 | 0 | 0 | GPL-3.0 | 2018-03-15 | A tool to engrave sheet music AND produce great-quality midi. It will draw its strengths from several music engraving... |
+| 86 | [safe-eiffel/kernel](https://github.com/safe-eiffel/kernel) | 3 | 1 | 2 | — | 2013-06-24 | Some Kernel support classes |
+| 87 | [Space-at-VT/CubeSatRPO](https://github.com/Space-at-VT/CubeSatRPO) | 3 | 2 | 0 | — | 2017-04-09 | Repository for CubeSat Optimal Maneuvers and Proximity Operations |
+| 88 | [gsingh93/Tetris](https://github.com/gsingh93/Tetris) | 3 | 2 | 0 | — | 2012-04-13 |  |
 | 89 | [kediamanav/Mantra](https://github.com/kediamanav/Mantra) | 3 | 2 | 0 | — | 2015-03-03 | Eiffel as a web service |
 | 90 | [ImageGuidedTherapyLab/KalmanLocalization](https://github.com/ImageGuidedTherapyLab/KalmanLocalization) | 3 | 1 | 0 | — | 2012-04-09 |  |
 | 91 | [jvelilla/ewss](https://github.com/jvelilla/ewss) | 3 | 0 | 0 | — | 2013-11-04 | Eiffel WebSocket Server |

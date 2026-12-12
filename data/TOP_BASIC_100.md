@@ -1,10 +1,10 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,481** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,482** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [maurymarkowitz/101-BASIC-Computer-Games](https://github.com/maurymarkowitz/101-BASIC-Computer-Games) | 371 | 26 | 0 | — | 2026-09-23 | Type-in programs from the original 101 BASIC Computer Games, in their original DEC and Dartmouth dialects. No, this i... |
+| 1 | [maurymarkowitz/101-BASIC-Computer-Games](https://github.com/maurymarkowitz/101-BASIC-Computer-Games) | 371 | 26 | 0 | — | 2026-12-11 | Type-in programs from the original 101 BASIC Computer Games, in their original DEC and Dartmouth dialects. No, this i... |
 | 2 | [coding-horror/donkey.bas](https://github.com/coding-horror/donkey.bas) | 328 | 43 | 2 | — | 2023-05-25 | It's freaking donkey.bas |
 | 3 | [dakk/qc64](https://github.com/dakk/qc64) | 156 | 15 | 10 | MIT | 2023-10-08 | Quantum Computing on the Commodore64 |
 | 4 | [tilleul/apple2](https://github.com/tilleul/apple2) | 145 | 4 | 0 | NOASSERTION | 2022-11-21 | Apple ][ stuff |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **2,481** total repositories matching `language:
 | 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 57 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
-| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-11 | Games and other software for the TRS-80 MC-10 |
+| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-12 | Games and other software for the TRS-80 MC-10 |
 | 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 14 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |
