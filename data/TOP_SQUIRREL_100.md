@@ -1,12 +1,12 @@
 # Top 100 Squirrel repositories on GitHub
 
-Ranked by stars. GitHub reports **2,799** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,810** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,799 | 133 | 55 | — | 2026-12-01 | Northstar mono repo |
+| 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,799 | 133 | 56 | — | 2026-12-01 | Northstar mono repo |
 | 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 657 | 12 | 20 | GPL-3.0 | 2026-12-11 | Battle Brothers(战场兄弟)中文翻译项目 |
-| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 516 | 72 | 2 | — | 2026-12-11 | Frequently updated War Thunder Datamine repository |
+| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 518 | 72 | 2 | — | 2026-12-11 | Frequently updated War Thunder Datamine repository |
 | 4 | [p2r3/HTTPortal](https://github.com/p2r3/HTTPortal) | 433 | 10 | 0 | GPL-3.0 | 2025-05-26 | HTTP/1.1 implementation in Portal 2 |
 | 5 | [CafeFPS/r5_flowstate](https://github.com/CafeFPS/r5_flowstate) | 399 | 56 | 2 | — | 2025-05-05 | Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED) |
 | 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 383 | 36 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **2,799** total repositories matching `language:
 | 13 | [KelvinShadewing/supertux-advance](https://github.com/KelvinShadewing/supertux-advance) | 95 | 20 | 12 | AGPL-3.0 | 2026-08-09 | A SuperTux game made in Brux GDK with 16bit-style graphics. |
 | 14 | [electricimp/reference](https://github.com/electricimp/reference) | 92 | 66 | 8 | MIT | 2020-12-26 | Electric Imp Reference Code |
 | 15 | [samisalreadytaken/vs_library](https://github.com/samisalreadytaken/vs_library) | 87 | 14 | 0 | MIT | 2025-02-15 | vscript library |
-| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 7 | — | 2026-12-12 |  |
+| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 7 | — | 2026-12-13 |  |
 | 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 23 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
 | 18 | [smilz0/Left4Bots](https://github.com/smilz0/Left4Bots) | 80 | 22 | 27 | — | 2026-02-28 | Improvements for the L4D2 survivor bots |
 | 19 | [Tsuey/L4D2-Community-Update](https://github.com/Tsuey/L4D2-Community-Update) | 80 | 23 | 294 | — | 2025-05-19 | Help us shape the potential future of L4D2 vanilla. |
@@ -28,14 +28,14 @@ Ranked by stars. GitHub reports **2,799** total repositories matching `language:
 | 22 | [gflze/CSGO-ZE-Configs](https://github.com/gflze/CSGO-ZE-Configs) | 57 | 68 | 0 | — | 2024-07-11 | A collection of configs for CS:GO ZE |
 | 23 | [misyltoad/riscv-vscript](https://github.com/misyltoad/riscv-vscript) | 56 | 2 | 1 | NOASSERTION | 2022-12-01 | A port of mini-rv32ima to VScript (Squirrel 3) |
 | 24 | [ficool2/TF2Ware_Ultimate](https://github.com/ficool2/TF2Ware_Ultimate) | 55 | 25 | 45 | MIT | 2026-10-31 | TF2Ware Ultimate |
-| 25 | [Battle-Modders/mod-reforged](https://github.com/Battle-Modders/mod-reforged) | 50 | 4 | 98 | — | 2026-12-12 | The main repository for the Battle Brothers Reforged mod. |
+| 25 | [Battle-Modders/mod-reforged](https://github.com/Battle-Modders/mod-reforged) | 50 | 4 | 98 | — | 2026-12-13 | The main repository for the Battle Brothers Reforged mod. |
 | 26 | [L4D2Scripters/vslib](https://github.com/L4D2Scripters/vslib) | 47 | 7 | 6 | — | 2022-10-25 | A simple, powerful VScript library for L4D2 |
 | 27 | [Lin515/L4D2_LinGe_VScripts](https://github.com/Lin515/L4D2_LinGe_VScripts) | 46 | 6 | 1 | MIT | 2026-06-30 | 求生之路2 脚本实现多特控制、伤害与击杀统计、友伤提示、HUD(排行榜、时间)等等 |
 | 28 | [p2sr/Portal2SpeedrunMod](https://github.com/p2sr/Portal2SpeedrunMod) | 42 | 8 | 8 | — | 2026-12-07 | Portal 2 Speedrun Mod - a modification for the game to make it faster to speedrun. |
 | 29 | [samisalreadytaken/keyframes](https://github.com/samisalreadytaken/keyframes) | 38 | 3 | 1 | GPL-2.0 | 2025-05-02 | CS:GO camera path smoothing |
 | 30 | [honey-power/L4D2-Comp-Stripper-Rework](https://github.com/honey-power/L4D2-Comp-Stripper-Rework) | 37 | 7 | 1 | — | 2026-06-09 | Reworking Stripper:Source map changes for competitive L4D2 from scratch. |
 | 31 | [sparkfun/Wimp_Weather_Station](https://github.com/sparkfun/Wimp_Weather_Station) | 37 | 36 | 0 | — | 2015-10-12 | Code for the tutorial available from SparkFun Electronics |
-| 32 | [rei-artist/AAAHogEx](https://github.com/rei-artist/AAAHogEx) | 36 | 4 | 6 | GPL-3.0 | 2026-03-18 | Openttd AI |
+| 32 | [rei-artist/AAAHogEx](https://github.com/rei-artist/AAAHogEx) | 36 | 4 | 7 | GPL-3.0 | 2026-03-18 | Openttd AI |
 | 33 | [p2r3/ppmod](https://github.com/p2r3/ppmod) | 33 | 5 | 4 | — | 2025-06-05 | VScript library for rapid, comfortable prototyping of Portal 2 mods |
 | 34 | [samisalreadytaken/vscripts](https://github.com/samisalreadytaken/vscripts) | 32 | 1 | 0 | GPL-2.0 | 2026-08-19 |  |
 | 35 | [birjj/csgo-vscripts](https://github.com/birjj/csgo-vscripts) | 32 | 1 | 1 | — | 2021-06-19 | Various vscripts for CS:GO I have written |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **2,799** total repositories matching `language:
 | 54 | [notkoen/ze-configs](https://github.com/notkoen/ze-configs) | 21 | 9 | 0 | — | 2026-11-28 | Collection of ZE Configs I have made or received |
 | 55 | [fbef0102/L4D2-Unlimited-Map](https://github.com/fbef0102/L4D2-Unlimited-Map) | 20 | 7 | 0 | — | 2026-10-24 | Original L4D2 maps are modified in this config. Create the Unlimited Map. |
 | 56 | [GlassToadstool/Portal2ArchipelagoMod](https://github.com/GlassToadstool/Portal2ArchipelagoMod) | 19 | 3 | 6 | MIT | 2026-09-17 | Portal 2 Mod for use with Archipelago |
-| 57 | [lcvb1997/R1Delta-PilotBots-Mod](https://github.com/lcvb1997/R1Delta-PilotBots-Mod) | 18 | 1 | 2 | GPL-3.0 | 2026-10-25 | Adds Player inspired Pilot Bots into Titanfall 1 matches |
+| 57 | [lcvb1997/R1Delta-PilotBots-Mod](https://github.com/lcvb1997/R1Delta-PilotBots-Mod) | 18 | 2 | 2 | GPL-3.0 | 2026-10-25 | Adds Player inspired Pilot Bots into Titanfall 1 matches |
 | 58 | [OtherMythos/ProceduralExplorationGame](https://github.com/OtherMythos/ProceduralExplorationGame) | 18 | 3 | 2 | MIT | 2026-09-02 | A work in progress procedurally generated game |
 | 59 | [ficool2/vscript_gamemovement](https://github.com/ficool2/vscript_gamemovement) | 18 | 1 | 0 | — | 2023-08-30 | Source gamemovement ported to VScript |
 | 60 | [ersatzavian/ei-fw-tom](https://github.com/ersatzavian/ei-fw-tom) | 18 | 4 | 1 | — | 2018-02-02 | Electric Imp Firmware by Tom. EI firmware is written in squirrel. |
@@ -96,7 +96,7 @@ Ranked by stars. GitHub reports **2,799** total repositories matching `language:
 | 90 | [sparkfun/Tomatoless_Boots](https://github.com/sparkfun/Tomatoless_Boots) | 11 | 3 | 0 | — | 2014-12-23 | A wireless bootloader for Arduino and Electric Imp |
 | 91 | [simutrans/pak128](https://github.com/simutrans/pak128) | 11 | 13 | 4 | Artistic-2.0 | 2026-10-01 | Graphical pak set 128x128 tile size |
 | 92 | [jacob404/Official-Vscripts-Decompiled](https://github.com/jacob404/Official-Vscripts-Decompiled) | 11 | 6 | 2 | — | 2023-08-23 |  |
-| 93 | [r1delta/CORE](https://github.com/r1delta/CORE) | 11 | 9 | 1 | — | 2026-12-12 | Server scripts, navmeshes and other things |
+| 93 | [r1delta/CORE](https://github.com/r1delta/CORE) | 11 | 9 | 3 | — | 2026-12-12 | Server scripts, navmeshes and other things |
 | 94 | [ersatzavian/flowbright](https://github.com/ersatzavian/flowbright) | 10 | 6 | 0 | — | 2014-05-05 | Hackbright for Good Smart Water Meter |
 | 95 | [electricimp/MCP2515](https://github.com/electricimp/MCP2515) | 10 | 5 | 0 | NOASSERTION | 2019-06-04 | Driver code for the MCP2515, a stand-alone Controller Area Network (CAN) controller. |
 | 96 | [ficool2/vscript_vehicle](https://github.com/ficool2/vscript_vehicle) | 10 | 2 | 0 | — | 2024-12-06 | Adds Source vehicles in VScript |

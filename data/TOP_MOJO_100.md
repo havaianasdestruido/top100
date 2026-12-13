@@ -1,13 +1,13 @@
 # Top 100 Mojo repositories on GitHub
 
-Ranked by stars. GitHub reports **1,601** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,607** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [modular/modular](https://github.com/modular/modular) | 30,282 | 3,282 | 1,206 | NOASSERTION | 2026-12-12 | The Modular Platform (includes MAX & Mojo) |
+| 1 | [modular/modular](https://github.com/modular/modular) | 30,285 | 3,282 | 1,210 | NOASSERTION | 2026-12-12 | The Modular Platform (includes MAX & Mojo) |
 | 2 | [tairov/llama2.mojo](https://github.com/tairov/llama2.mojo) | 2,125 | 141 | 0 | MIT | 2026-09-30 | Inference Llama 2 in one file of pure 🔥 |
 | 3 | [Lightbug-HQ/lightbug_http](https://github.com/Lightbug-HQ/lightbug_http) | 734 | 51 | 9 | MIT | 2026-05-12 | Simple and fast HTTP framework for Mojo |
-| 4 | [modular/mojo-gpu-puzzles](https://github.com/modular/mojo-gpu-puzzles) | 449 | 396 | 3 | NOASSERTION | 2026-12-12 | Learn GPU Programming in Mojo🔥 by Solving Puzzles |
+| 4 | [modular/mojo-gpu-puzzles](https://github.com/modular/mojo-gpu-puzzles) | 451 | 395 | 3 | NOASSERTION | 2026-12-12 | Learn GPU Programming in Mojo🔥 by Solving Puzzles |
 | 5 | [basalt-org/basalt](https://github.com/basalt-org/basalt) | 444 | 28 | 31 | NOASSERTION | 2025-01-18 | A Machine Learning framework from scratch in Pure Mojo 🔥 |
 | 6 | [dorjeduck/llm.mojo](https://github.com/dorjeduck/llm.mojo) | 385 | 17 | 0 | MIT | 2026-10-04 | port of Andrjey Karpathy's llm.c to Mojo |
 | 7 | [Mojo-Numerics-and-Algorithms-group/NuMojo](https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo) | 251 | 30 | 18 | Apache-2.0 | 2026-12-10 | NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python. |
@@ -18,9 +18,9 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 12 | [MoSafi2/BlazeSeq](https://github.com/MoSafi2/BlazeSeq) | 102 | 11 | 3 | MIT | 2026-10-26 | High-Performance FASTQ Parsing for Mojo — Zero-Copy to GPU |
 | 13 | [kszucs/marrow](https://github.com/kszucs/marrow) | 102 | 6 | 12 | Apache-2.0 | 2026-11-02 | Arrow implementation in Mojo |
 | 14 | [modular/modular-community](https://github.com/modular/modular-community) | 88 | 66 | 1 | — | 2026-12-10 | A repo to hold community-submitted rattler-build recipes, to make community packages available via the modular-commun... |
-| 15 | [ehsanmok/flare](https://github.com/ehsanmok/flare) | 86 | 14 | 1 | MIT | 2026-12-09 | Full Networking Stack for Mojo🔥 |
+| 15 | [ehsanmok/flare](https://github.com/ehsanmok/flare) | 86 | 14 | 1 | MIT | 2026-12-13 | Full Networking Stack for Mojo🔥 |
 | 16 | [yetalit/Mojmelo](https://github.com/yetalit/Mojmelo) | 84 | 6 | 0 | BSD-3-Clause | 2026-12-12 | Machine Learning algorithms in pure Mojo 🔥 |
-| 17 | [bgreni/EmberJson](https://github.com/bgreni/EmberJson) | 83 | 18 | 4 | Apache-2.0 | 2026-12-12 | A user friendly json library written in pure Mojo |
+| 17 | [bgreni/EmberJson](https://github.com/bgreni/EmberJson) | 83 | 18 | 4 | Apache-2.0 | 2026-12-13 | A user friendly json library written in pure Mojo |
 | 18 | [thatstoasty/prism](https://github.com/thatstoasty/prism) | 73 | 1 | 1 | MIT | 2026-10-28 | Mojo CLI Library. |
 | 19 | [mmmaudio/mmmaudio](https://github.com/mmmaudio/mmmaudio) | 68 | 15 | 10 | MIT | 2026-11-21 | Python/Mojo audio coding environment |
 | 20 | [TheAlgorithms/Mojo](https://github.com/TheAlgorithms/Mojo) | 66 | 15 | 1 | MIT | 2026-02-09 | All algorithms implemented in Mojo. (The first open-sourced Mojo repository on GitHub) |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 26 | [f0cii/moxt](https://github.com/f0cii/moxt) | 57 | 5 | 1 | MIT | 2025-01-08 | A high-performance trading library, written in Mojo and C++, designed to simplify quantitative trading. |
 | 27 | [mzaks/mojo-csv](https://github.com/mzaks/mojo-csv) | 54 | 5 | 2 | MIT | 2025-08-03 |  |
 | 28 | [bertaveira/mojosplat](https://github.com/bertaveira/mojosplat) | 50 | 4 | 2 | MIT | 2026-11-21 | 3D Gaussian Splatting, training and rendering 100% implemented in 🔥Mojo - Exploring multi-vendor GPU performance |
-| 29 | [modular/devrel-extras](https://github.com/modular/devrel-extras) | 50 | 8 | 5 | NOASSERTION | 2026-12-08 | Contains supporting materials for developer relations blog posts, videos, and workshops |
+| 29 | [modular/devrel-extras](https://github.com/modular/devrel-extras) | 50 | 8 | 5 | NOASSERTION | 2026-12-12 | Contains supporting materials for developer relations blog posts, videos, and workshops |
 | 30 | [mojo-data/arrow.mojo](https://github.com/mojo-data/arrow.mojo) | 49 | 3 | 5 | Apache-2.0 | 2025-03-26 | Apache Arrow in Mojo🔥 |
 | 31 | [Lightbug-HQ/lightbug_api](https://github.com/Lightbug-HQ/lightbug_api) | 42 | 7 | 5 | MIT | 2026-05-12 | Author APIs in pure Mojo |
 | 32 | [thatstoasty/floki](https://github.com/thatstoasty/floki) | 39 | 3 | 0 | MIT | 2026-11-23 | A requests like HTTP client for Mojo, leveraging libcurl under the hood. |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 45 | [Jensen-holm/FireTCP](https://github.com/Jensen-holm/FireTCP) | 30 | 1 | 0 | MIT | 2024-07-30 | TCP Service framework for the mojo programming language 🔥 |
 | 46 | [Moosems/Mojo-Types](https://github.com/Moosems/Mojo-Types) | 28 | 2 | 1 | MIT | 2024-04-02 | Some useful types and functions for use in Mojo code |
 | 47 | [rd4com/mojo-ui-html](https://github.com/rd4com/mojo-ui-html) | 28 | 1 | 0 | MIT | 2025-05-12 | Immediate mode GUI, HTML, CSS, Work in progress, Mojo language |
-| 48 | [martinvuyk/hackathon-fft](https://github.com/martinvuyk/hackathon-fft) | 27 | 2 | 0 | MIT | 2026-11-23 | A State Of The Art Fast Fourier Transform implementation written in Mojo |
+| 48 | [martinvuyk/hackathon-fft](https://github.com/martinvuyk/hackathon-fft) | 27 | 2 | 0 | MIT | 2026-12-12 | A State Of The Art Fast Fourier Transform implementation written in Mojo |
 | 49 | [msteele/mojo-sdl](https://github.com/msteele/mojo-sdl) | 27 | 2 | 2 | Apache-2.0 | 2024-03-14 | Minimal SDL2 binding for Mojo🔥 |
 | 50 | [dmitry-salin/io_uring](https://github.com/dmitry-salin/io_uring) | 26 | 3 | 2 | NOASSERTION | 2025-03-09 | The io_uring library for Mojo |
 | 51 | [mzaks/mojo-flx](https://github.com/mzaks/mojo-flx) | 26 | 2 | 0 | Apache-2.0 | 2024-06-12 | FlexBuffers implementation in Mojo |
@@ -61,7 +61,7 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 55 | [forfudan/argmojo](https://github.com/forfudan/argmojo) | 24 | 2 | 0 | Apache-2.0 | 2026-11-20 | A feature-rich command-line argument parser library for Mojo, with both builder and struct-based declarative APIs. |
 | 56 | [mzaks/mojo-sort](https://github.com/mzaks/mojo-sort) | 24 | 3 | 0 | MIT | 2026-02-07 |  |
 | 57 | [msaelices/mojo-websockets](https://github.com/msaelices/mojo-websockets) | 23 | 0 | 5 | MIT | 2025-06-22 | Library for building WebSocket servers and clients in Mojo |
-| 58 | [HomericIntelligence/Odyssey](https://github.com/HomericIntelligence/Odyssey) | 23 | 5 | 48 | BSD-3-Clause | 2026-12-11 | Training framework written in Mojo |
+| 58 | [HomericIntelligence/Odyssey](https://github.com/HomericIntelligence/Odyssey) | 23 | 5 | 48 | BSD-3-Clause | 2026-12-12 | Training framework written in Mojo |
 | 59 | [larecs/larecs](https://github.com/larecs/larecs) | 22 | 0 | 41 | NOASSERTION | 2026-12-11 | Larecs🌲 – a performance-oriented archetype-based ECS |
 | 60 | [dbusteed/mojolings](https://github.com/dbusteed/mojolings) | 22 | 2 | 3 | — | 2024-05-12 | Learn to read and write Mojo code by fixing small programs |
 | 61 | [Hammad-hab/CombustUI](https://github.com/Hammad-hab/CombustUI) | 21 | 0 | 0 | MIT | 2026-10-03 | Combustible 🔥 UI prototyping with the FLTK-based framework, CombustUI. |
@@ -89,7 +89,7 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 83 | [lsh/lsx](https://github.com/lsh/lsx) | 14 | 2 | 1 | MIT | 2024-05-08 | An experimental library for HTML generation in Mojo |
 | 84 | [Hundo1018/inmojomni](https://github.com/Hundo1018/inmojomni) | 14 | 0 | 1 | MIT | 2026-10-18 | Bare-metal Raspberry Pi Pico (RP2040) and Pico 2 (RP2350) firmware, written in Mojo. |
 | 85 | [franckrasolo/mojo-playground.nix](https://github.com/franckrasolo/mojo-playground.nix) | 14 | 1 | 0 | MIT | 2026-01-08 | Experiments with the Mojo 🔥 programming language on macOS arm64 guided by tests |
-| 86 | [ethqnol/strata-mojo](https://github.com/ethqnol/strata-mojo) | 14 | 2 | 1 | MIT | 2026-12-10 | Strata is a machine learning algorithms library written in Mojo for Mojo, with Scikit-Learn ergonomics |
+| 86 | [ethqnol/strata-mojo](https://github.com/ethqnol/strata-mojo) | 14 | 2 | 0 | MIT | 2026-12-10 | Strata is a machine learning algorithms library written in Mojo for Mojo, with Scikit-Learn ergonomics |
 | 87 | [noeira/noeira](https://github.com/noeira/noeira) | 14 | 0 | 0 | MIT | 2026-12-11 | the end-to-end physical AI stack in pure mojo |
 | 88 | [shivasankarka/mojoBLAS](https://github.com/shivasankarka/mojoBLAS) | 14 | 0 | 0 | MIT | 2026-11-14 | Implementation of BLAS routines in pure Mojo 🔥 |
 | 89 | [rd4com/mojo-new-web-framework](https://github.com/rd4com/mojo-new-web-framework) | 13 | 0 | 0 | MIT | 2024-10-25 | 🐣 web framework, in mojo 🔥, work in progress, websocket |
@@ -98,7 +98,7 @@ Ranked by stars. GitHub reports **1,601** total repositories matching `language:
 | 92 | [ehsanmok/sqlite](https://github.com/ehsanmok/sqlite) | 13 | 3 | 0 | MIT | 2026-11-07 | Safe and idiomatic SQLite binding for Mojo🔥 with ORM support |
 | 93 | [Ryul0rd/vulkan-mojo](https://github.com/Ryul0rd/vulkan-mojo) | 12 | 4 | 1 | MIT | 2026-07-10 | Generated Mojo bindings for the Vulkan graphics API |
 | 94 | [rd4com/ui-terminal-mojo](https://github.com/rd4com/ui-terminal-mojo) | 12 | 0 | 0 | MIT | 2026-03-11 | terminal ui mojo programming language |
-| 95 | [mojolearn/mojolearn](https://github.com/mojolearn/mojolearn) | 12 | 0 | 1 | Apache-2.0 | 2026-12-12 | Bitwise-identical machine learning across GPU and CPU vendors. |
+| 95 | [mojolearn/mojolearn](https://github.com/mojolearn/mojolearn) | 12 | 0 | 1 | Apache-2.0 | 2026-12-13 | Bitwise-identical machine learning across GPU and CPU vendors. |
 | 96 | [Ryul0rd/sdl-bindings](https://github.com/Ryul0rd/sdl-bindings) | 12 | 4 | 1 | — | 2025-01-20 |  |
 | 97 | [Terapines/llama3.mojo](https://github.com/Terapines/llama3.mojo) | 12 | 2 | 0 | MIT | 2024-07-25 | llama3 in mojo🔥 |
 | 98 | [mojomath/stamojo](https://github.com/mojomath/stamojo) | 12 | 1 | 0 | Apache-2.0 | 2026-11-17 | A statistical computing library for Mojo |

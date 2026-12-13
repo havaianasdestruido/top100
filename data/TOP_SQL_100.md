@@ -1,6 +1,6 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **5,056** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,083** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Ranked by stars. GitHub reports **5,056** total repositories matching `language:
 | 5 | [brunocampos01/banco-de-dados](https://github.com/brunocampos01/banco-de-dados) | 426 | 62 | 0 | MIT | 2026-12-12 | Aulas, exercícios e resumos sobre banco de dados |
 | 6 | [Velir/dbt-ga4](https://github.com/Velir/dbt-ga4) | 403 | 167 | 64 | MIT | 2026-09-14 | dbt Package for modeling raw data exported by Google Analytics 4. BigQuery support, only. |
 | 7 | [tony-landis/agilebill](https://github.com/tony-landis/agilebill) | 310 | 168 | 6 | NOASSERTION | 2014-05-18 | Open source billing and invoicing |
-| 8 | [ClickHouse/NoiSQL](https://github.com/ClickHouse/NoiSQL) | 294 | 4 | 1 | Apache-2.0 | 2024-01-01 | NoiSQL — Generating Music With SQL Queries |
+| 8 | [ClickHouse/NoiSQL](https://github.com/ClickHouse/NoiSQL) | 295 | 4 | 1 | Apache-2.0 | 2024-01-01 | NoiSQL — Generating Music With SQL Queries |
 | 9 | [faizanxmulla/sql-portfolio](https://github.com/faizanxmulla/sql-portfolio) | 292 | 54 | 1 | MIT | 2025-04-28 | Repository of SQL projects, case studies, platform solutions, and learning resources to enhance SQL skills through pr... |
 | 10 | [dhaval1406/SQL](https://github.com/dhaval1406/SQL) | 230 | 83 | 3 | — | 2024-07-07 | sql related stuff, interview questions, mySQL complex queries |
 | 11 | [Snowflake-Labs/dbt_constraints](https://github.com/Snowflake-Labs/dbt_constraints) | 181 | 45 | 2 | Apache-2.0 | 2026-10-21 | This package generates database constraints based on the tests in a dbt project |
@@ -63,12 +63,12 @@ Ranked by stars. GitHub reports **5,056** total repositories matching `language:
 | 57 | [andrewmunro/Vanilla](https://github.com/andrewmunro/Vanilla) | 14 | 5 | 1 | — | 2014-05-16 | Vanilla WoW Emulator for Educational Purposes |
 | 58 | [gdsotirov/hr_schema](https://github.com/gdsotirov/hr_schema) | 13 | 0 | 0 | GPL-2.0 | 2026-11-08 | An example HR database for management of company's organization, employees, etc. |
 | 59 | [nextail/pulpocon-data-pipelines](https://github.com/nextail/pulpocon-data-pipelines) | 13 | 8 | 2 | — | 2026-07-17 | Repositorio para el taller "Construyendo pipelines de datos a escala" de la PulpoCon 2022 |
-| 60 | [01walid/Algerian-Wilayas](https://github.com/01walid/Algerian-Wilayas) | 13 | 7 | 3 | MIT | 2014-05-20 | Algerian Wilayas list in different formats (XML, JSON, xsl..etc) for the sake of DRY |
-| 61 | [valencprado/mysql-colinha](https://github.com/valencprado/mysql-colinha) | 13 | 3 | 0 | MIT | 2024-08-22 | Resumos sobre o banco de dados MySQL. |
-| 62 | [grahamwetzler/advent-of-code-dbt-2022](https://github.com/grahamwetzler/advent-of-code-dbt-2022) | 13 | 0 | 0 | — | 2023-02-05 | Advent of Code solutions using dbt, duckdb, dbt-duckdb |
-| 63 | [fhoffa/AdventOfCodeSQL](https://github.com/fhoffa/AdventOfCodeSQL) | 12 | 4 | 0 | Apache-2.0 | 2020-12-16 | advent of code with SQL |
-| 64 | [piotrsobecki/jSQLtuner](https://github.com/piotrsobecki/jSQLtuner) | 12 | 4 | 2 | — | 2014-05-28 | SQL tuner for  improving Java applications ORM performance using NoSQL technologies. |
-| 65 | [nvmaxim/india-atd-postgis-database](https://github.com/nvmaxim/india-atd-postgis-database) | 12 | 0 | 0 | — | 2026-02-07 | PostGIS database for India's Administrative-Territorial Division (ATD). ETL pipeline with hierarchical structure from... |
+| 60 | [nvmaxim/india-atd-postgis-database](https://github.com/nvmaxim/india-atd-postgis-database) | 13 | 0 | 0 | — | 2026-02-07 | PostGIS database for India's Administrative-Territorial Division (ATD). ETL pipeline with hierarchical structure from... |
+| 61 | [01walid/Algerian-Wilayas](https://github.com/01walid/Algerian-Wilayas) | 13 | 7 | 3 | MIT | 2014-05-20 | Algerian Wilayas list in different formats (XML, JSON, xsl..etc) for the sake of DRY |
+| 62 | [valencprado/mysql-colinha](https://github.com/valencprado/mysql-colinha) | 13 | 3 | 0 | MIT | 2024-08-22 | Resumos sobre o banco de dados MySQL. |
+| 63 | [grahamwetzler/advent-of-code-dbt-2022](https://github.com/grahamwetzler/advent-of-code-dbt-2022) | 13 | 0 | 0 | — | 2023-02-05 | Advent of Code solutions using dbt, duckdb, dbt-duckdb |
+| 64 | [fhoffa/AdventOfCodeSQL](https://github.com/fhoffa/AdventOfCodeSQL) | 12 | 4 | 0 | Apache-2.0 | 2020-12-16 | advent of code with SQL |
+| 65 | [piotrsobecki/jSQLtuner](https://github.com/piotrsobecki/jSQLtuner) | 12 | 4 | 2 | — | 2014-05-28 | SQL tuner for  improving Java applications ORM performance using NoSQL technologies. |
 | 66 | [remotehiro/remotehiro](https://github.com/remotehiro/remotehiro) | 12 | 0 | 0 | EUPL-1.2 | 2026-12-08 | find work, anywhere |
 | 67 | [Emon-ProCoder7/sql-Command-Repository](https://github.com/Emon-ProCoder7/sql-Command-Repository) | 11 | 1 | 0 | — | 2021-05-24 | Some of my sql projects with sqlite. |
 | 68 | [vipul-shinde/marketing-analytics-cs](https://github.com/vipul-shinde/marketing-analytics-cs) | 11 | 9 | 0 | MIT | 2021-09-25 | DVD Rental Co Marketing Analytics Case Study - Serious SQL ✨ |

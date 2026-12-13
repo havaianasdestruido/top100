@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,463** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,468** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,353 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,450 | 593 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,355 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 591 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,757 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,530 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,532 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,463** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 24 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 130 | 24 | Apache-2.0 | 2026-12-12 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 24 | Apache-2.0 | 2026-12-13 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
@@ -86,9 +86,9 @@ Ranked by stars. GitHub reports **11,463** total repositories matching `language
 | 80 | [paveleremin/cisco-anyconnect-vpn-save-password](https://github.com/paveleremin/cisco-anyconnect-vpn-save-password) | 22 | 7 | 2 | — | 2026-02-18 | Cisco AnyConnect VPN save password helper |
 | 81 | [williamlegotyler/BonziBuddy_RENEWED](https://github.com/williamlegotyler/BonziBuddy_RENEWED) | 22 | 4 | 1 | Apache-2.0 | 2026-11-08 | Welcome to BonziBuddy RENEWED! This is BonziBuddy built from the ground up, malware-free and with more features than ... |
 | 82 | [8gudbits/idm-is-not-corrupt](https://github.com/8gudbits/idm-is-not-corrupt) | 21 | 3 | 0 | — | 2026-06-28 | Fix "IDM is corrupt" - forever |
-| 83 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 21 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
-| 84 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 21 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
-| 85 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
+| 83 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 21 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
+| 84 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
+| 85 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
 | 86 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
 | 87 | [mrsilver76/itunes_playlist_exporter](https://github.com/mrsilver76/itunes_playlist_exporter) | 20 | 1 | 0 | GPL-2.0 | 2025-06-29 | A script which connects to iTunes and exports all playlists in m3u  format. It can also (optionally) adjust the paths... |
 | 88 | [blackjack4494/MS-WinX-ProductKey-Calculator](https://github.com/blackjack4494/MS-WinX-ProductKey-Calculator) | 19 | 2 | 0 | NOASSERTION | 2021-07-28 | This Project contains information and tools to extract Windows 10 Keys from the encrypted DigitalProductId |

@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **6,829** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,168 | 213 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
-| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,057 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
+| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,058 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 216 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 138 | 42 | BSD-3-Clause | 2026-12-10 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
@@ -26,7 +26,7 @@ Ranked by stars. GitHub reports **6,829** total repositories matching `language:
 | 20 | [bodil/purescript-signal](https://github.com/bodil/purescript-signal) | 260 | 43 | 10 | Apache-2.0 | 2022-04-30 | Elm style FRP library for PureScript |
 | 21 | [juspay/purescript-presto](https://github.com/juspay/purescript-presto) | 243 | 46 | 11 | NOASSERTION | 2024-08-07 | Write Apps like Mathematical Equations! |
 | 22 | [pure-c/purec](https://github.com/pure-c/purec) | 238 | 8 | 16 | — | 2021-02-27 | C backend for PureScript |
-| 23 | [j-keck/zfs-snap-diff](https://github.com/j-keck/zfs-snap-diff) | 234 | 8 | 6 | NOASSERTION | 2021-09-05 | helps you with your zfs snapshots |
+| 23 | [j-keck/zfs-snap-diff](https://github.com/j-keck/zfs-snap-diff) | 235 | 8 | 6 | NOASSERTION | 2021-09-05 | helps you with your zfs snapshots |
 | 24 | [felixSchl/neodoc](https://github.com/felixSchl/neodoc) | 227 | 8 | 44 | MIT | 2021-04-20 | Beautiful, hand-crafted commandline interfaces for node.js |
 | 25 | [aristanetworks/purescript-backend-optimizer](https://github.com/aristanetworks/purescript-backend-optimizer) | 219 | 23 | 18 | MIT | 2026-08-16 | Optimizing backend toolkit and modern ECMAScript backend for PureScript |
 | 26 | [JordanMartinez/purescript-cookbook](https://github.com/JordanMartinez/purescript-cookbook) | 207 | 28 | 46 | MIT | 2023-08-21 | An unofficial Cookbook for PureScript |

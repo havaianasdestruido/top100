@@ -1,19 +1,19 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,105** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,115** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 160 | 8 | Apache-2.0 | 2026-12-11 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,503 | 160 | 8 | Apache-2.0 | 2026-12-13 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,518 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,014 | 57 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,014 | 57 | 115 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 915 | 1,026 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 626 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
 | 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 149 | 42 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
-| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 526 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
+| 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 527 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
 | 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 388 | 51 | 62 | LGPL-2.1 | 2026-12-10 | Embeddable Lambda Prolog Interpreter |
 | 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 51 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **41,105** total repositories matching `language
 | 48 | [carloop/hardware](https://github.com/carloop/hardware) | 110 | 25 | 1 | GPL-3.0 | 2019-07-07 | OBD-II CAN adapter for Particle Electron, Photon, and RedBear Duo |
 | 49 | [sciguy14/Eagle-Tutorial-Series](https://github.com/sciguy14/Eagle-Tutorial-Series) | 108 | 104 | 2 | GPL-3.0 | 2013-10-10 | These are the supporting materials for my series of tutorials on using the Eagle CAD software for PCB design. |
 | 50 | [aartikis/RTEC](https://github.com/aartikis/RTEC) | 108 | 18 | 1 | LGPL-3.0 | 2026-12-09 | RTEC is an Event Calculus implementation optimised for stream reasoning |
-| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 79 | 14 | — | 2026-09-28 | A benchmark library for constraints |
+| 51 | [csplib/csplib](https://github.com/csplib/csplib) | 108 | 78 | 14 | — | 2026-09-28 | A benchmark library for constraints |
 | 52 | [aarroyoc/postgresql-prolog](https://github.com/aarroyoc/postgresql-prolog) | 107 | 6 | 2 | Apache-2.0 | 2026-10-31 | A Prolog library to connect to PostgreSQL databases |
 | 53 | [stefanrodrigues2/Prolog-Adventure-game](https://github.com/stefanrodrigues2/Prolog-Adventure-game) | 105 | 3 | 0 | — | 2023-08-14 | Text Adventure game in SWI Prolog. |
 | 54 | [brunohorta82/BH_OnOfre](https://github.com/brunohorta82/BH_OnOfre) | 103 | 23 | 2 | MIT | 2021-02-25 | O projeto BH OnOfre, é uma solução IoT baseada em ESP8266 com o objetivo de tornar a automação domiciliar muito mais ... |
@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **41,105** total repositories matching `language
 | 57 | [ianthehenry/mixologician](https://github.com/ianthehenry/mixologician) | 98 | 1 | 0 | — | 2022-01-10 | optimize your home bar with ✨logic programming✨ |
 | 58 | [cubewise-code/bedrock](https://github.com/cubewise-code/bedrock) | 92 | 83 | 21 | NOASSERTION | 2025-11-26 | Bedrock is TM1 Best Practice assets built from years of TM1 experience |
 | 59 | [rsennrich/ParZu](https://github.com/rsennrich/ParZu) | 92 | 24 | 1 | GPL-2.0 | 2026-12-09 | The Zurich Dependency Parser for German |
-| 60 | [friguzzi/cplint](https://github.com/friguzzi/cplint) | 89 | 16 | 0 | NOASSERTION | 2026-08-30 | cplint is a suite of programs for reasoning with probabilistic logic programs |
+| 60 | [friguzzi/cplint](https://github.com/friguzzi/cplint) | 89 | 16 | 0 | NOASSERTION | 2026-12-13 | cplint is a suite of programs for reasoning with probabilistic logic programs |
 | 61 | [wouterbeek/prolog_library_collection](https://github.com/wouterbeek/prolog_library_collection) | 87 | 15 | 0 | MIT | 2024-08-31 | A collection of Prolog libraries. |
 | 62 | [QuantumVillage/EntropyLoop](https://github.com/QuantumVillage/EntropyLoop) | 83 | 14 | 8 | MPL-2.0 | 2026-09-01 | A Fully Open Source, Low Cost Phase-Diffusion Quantum Random Number Generator Using Off the Shelf Parts, Brought to y... |
 | 63 | [OpenSprinkler/OpenSprinkler-Hardware](https://github.com/OpenSprinkler/OpenSprinkler-Hardware) | 80 | 46 | 0 | CERN-OHL-S-2.0 | 2026-04-25 | OpenSprinkler Hardware Design files |

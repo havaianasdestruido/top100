@@ -5,15 +5,15 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,795 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
-| 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 320 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
+| 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,084 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,085 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,019 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-12 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-13 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -59,8 +59,8 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 53 | [Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value](https://github.com/Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value) | 104 | 13 | 9 | NOASSERTION | 2021-08-08 | A useful script to simultaneously pair a bluetooth device to your Mac in OS X and Boot Camp Windows |
 | 54 | [dataduke/mac-taskpaper](https://github.com/dataduke/mac-taskpaper) | 103 | 20 | 0 | MIT | 2014-12-05 | TaskPaper for Mac - Themes and Settings |
 | 55 | [PaperKup/csv-toicloudkeychain](https://github.com/PaperKup/csv-toicloudkeychain) | 103 | 34 | 14 | — | 2021-03-08 | Import CSV credentials to iCloud Keychain. |
-| 56 | [50ButtonsEach/hax-with-flic-osx](https://github.com/50ButtonsEach/hax-with-flic-osx) | 103 | 10 | 12 | — | 2022-08-03 | Basic Flic application for Mac. |
-| 57 | [iandol/bookends-tools](https://github.com/iandol/bookends-tools) | 103 | 8 | 6 | MIT | 2026-05-18 | Alfred Workflow to Integrate with Bookends, an academic reference manager/bibliography tool for macOS |
+| 56 | [iandol/bookends-tools](https://github.com/iandol/bookends-tools) | 103 | 8 | 6 | MIT | 2026-05-18 | Alfred Workflow to Integrate with Bookends, an academic reference manager/bibliography tool for macOS |
+| 57 | [50ButtonsEach/hax-with-flic-osx](https://github.com/50ButtonsEach/hax-with-flic-osx) | 102 | 10 | 12 | — | 2022-08-03 | Basic Flic application for Mac. |
 | 58 | [jiwenxing/qimage-mac](https://github.com/jiwenxing/qimage-mac) | 101 | 11 | 11 | MIT | 2023-04-08 | Mac 版本的 Markdown 一键贴图工具，基于 Alfred 实现，支持本地文件、截图、网络图片一键上传七牛云，使用简单方便 |
 | 59 | [jamietr1/evernote-backup](https://github.com/jamietr1/evernote-backup) | 101 | 15 | 1 | MIT | 2016-02-13 | An AppleScript to backup Evernote data |
 | 60 | [Pe8er/Playbox.widget](https://github.com/Pe8er/Playbox.widget) | 100 | 26 | 18 | — | 2024-11-09 |  |

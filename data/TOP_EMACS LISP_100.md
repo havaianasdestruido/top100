@@ -1,6 +1,6 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,778** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,780** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **1,778** total repositories matching `language:
 | 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,941 | 201 | 254 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
-| 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 73 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
+| 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 72 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
 | 6 | [emacs-os/systemE](https://github.com/emacs-os/systemE) | 729 | 13 | 2 | — | 2026-02-19 | 🤣 A lightweight systemd replacement written in Emacs lisp 🤣 |
 | 7 | [emacs-elsa/Elsa](https://github.com/emacs-elsa/Elsa) | 706 | 32 | 98 | GPL-3.0 | 2025-07-17 | Emacs Lisp Static Analyzer and gradual type system. |
 | 8 | [rougier/notebook-mode](https://github.com/rougier/notebook-mode) | 674 | 27 | 3 | GPL-3.0 | 2023-07-19 | GNU Emacs notebook mode |
@@ -63,44 +63,44 @@ Ranked by stars. GitHub reports **1,778** total repositories matching `language:
 | 57 | [enzuru/.emacs.d](https://github.com/enzuru/.emacs.d) | 161 | 4 | 0 | GPL-3.0 | 2026-10-09 | A maximalist Emacs config tracking the latest trends |
 | 58 | [Silex/elmacro](https://github.com/Silex/elmacro) | 160 | 16 | 5 | — | 2026-12-09 | Package to display keyboard macros or latest interactive commands as emacs lisp. |
 | 59 | [purcell/elisp-slime-nav](https://github.com/purcell/elisp-slime-nav) | 159 | 12 | 0 | — | 2026-04-22 | Slime-style navigation of Emacs Lisp source with M-. & M-, |
-| 60 | [rougier/org-bib-mode](https://github.com/rougier/org-bib-mode) | 144 | 6 | 7 | GPL-3.0 | 2022-08-22 | An Emacs minor mode for literate & annotated bibliography |
-| 61 | [burtonsamograd/emacs-jit](https://github.com/burtonsamograd/emacs-jit) | 143 | 8 | 1 | GPL-3.0 | 2016-12-03 | Emacs with an Emacs Lisp JIT (Just In Time) compiler using libjit. |
-| 62 | [jwiegley/emacs-chess](https://github.com/jwiegley/emacs-chess) | 142 | 23 | 19 | NOASSERTION | 2026-03-17 | A complete chess client written in Emacs Lisp. |
-| 63 | [bitspook/spookfox](https://github.com/bitspook/spookfox) | 138 | 11 | 11 | AGPL-3.0 | 2026-02-19 | A tinkerer's bridge b/w Emacs and Web Browser (Firefox and Chrome) |
-| 64 | [Malabarba/Nameless](https://github.com/Malabarba/Nameless) | 136 | 17 | 13 | GPL-2.0 | 2023-01-12 | Less is more. Hide package namespace in your emacs-lisp code |
-| 65 | [vkazanov/elcity](https://github.com/vkazanov/elcity) | 132 | 3 | 0 | — | 2026-03-15 | A simple SimCity clone in Emacs Lisp |
-| 66 | [Wilfred/elisp-refs](https://github.com/Wilfred/elisp-refs) | 131 | 19 | 15 | — | 2023-09-20 | semantic code search for emacs lisp |
-| 67 | [hober/html5-el](https://github.com/hober/html5-el) | 129 | 13 | 0 | MIT | 2014-04-16 | HTML5 and XHTML5 tools in Emacs Lisp |
-| 68 | [cute-jumper/parsec.el](https://github.com/cute-jumper/parsec.el) | 126 | 11 | 3 | — | 2021-05-07 | A parser combinator library for Emacs Lisp, similar to Haskell's Parsec library. |
-| 69 | [borkdude/cljbang.el](https://github.com/borkdude/cljbang.el) | 122 | 1 | 0 | MIT | 2026-10-28 | A Clojure-like language that runs as Emacs Lisp. |
-| 70 | [mmontone/emacs-inspector](https://github.com/mmontone/emacs-inspector) | 121 | 11 | 10 | GPL-3.0 | 2025-12-04 | Inspection tool for Emacs Lisp objects. |
-| 71 | [alphapapa/taxy.el](https://github.com/alphapapa/taxy.el) | 115 | 9 | 9 | GPL-3.0 | 2025-11-29 | Programmable taxonomical hierarchies for arbitrary objects |
-| 72 | [nicferrier/elmarmalade](https://github.com/nicferrier/elmarmalade) | 112 | 20 | 62 | — | 2015-07-03 | emacs-lisp version of the marmalade package repository |
-| 73 | [oakmac/parinfer-elisp](https://github.com/oakmac/parinfer-elisp) | 98 | 3 | 5 | ISC | 2022-06-17 | Parinfer in Emacs Lisp |
-| 74 | [rougier/sideframe](https://github.com/rougier/sideframe) | 95 | 1 | 4 | GPL-3.0 | 2022-09-03 | Emacs side frames |
-| 75 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
-| 76 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
-| 77 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
-| 78 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
-| 79 | [Wilfred/refine](https://github.com/Wilfred/refine) | 85 | 7 | 8 | — | 2024-09-14 | interactive value editing in emacs lisp |
-| 80 | [andreasjansson/language-detection.el](https://github.com/andreasjansson/language-detection.el) | 81 | 8 | 3 | — | 2016-11-23 | Automatic programming language detection of code snippets, in Emacs Lisp |
-| 81 | [redraiment/wechat.el](https://github.com/redraiment/wechat.el) | 80 | 24 | 3 | — | 2013-10-24 | 用Emacs Lisp开发的微信小游戏； Wechat game in Email Lisp |
-| 82 | [Wilfred/tco.el](https://github.com/Wilfred/tco.el) | 80 | 7 | 1 | — | 2019-11-29 | Tail call optimisation in Emacs lisp |
-| 83 | [leotaku/elisp-check](https://github.com/leotaku/elisp-check) | 79 | 5 | 0 | GPL-3.0 | 2026-09-10 | A GitHub Action for Emacs Lisp CI |
-| 84 | [RenWenshan/emacs-lisp-intro-solutions](https://github.com/RenWenshan/emacs-lisp-intro-solutions) | 77 | 10 | 0 | — | 2014-04-19 | Solutions to the exercises in the `An Introduction to Programming in Emacs Lisp' |
-| 85 | [mishoo/elisp-reader.el](https://github.com/mishoo/elisp-reader.el) | 77 | 7 | 5 | — | 2024-08-01 | Customizable reader for Emacs Lisp |
-| 86 | [cyrus-and/comb](https://github.com/cyrus-and/comb) | 77 | 6 | 1 | MIT | 2020-10-10 | Interactive code auditing and grep tool in Emacs Lisp |
-| 87 | [mmontone/lisp-system-browser](https://github.com/mmontone/lisp-system-browser) | 76 | 6 | 5 | — | 2026-03-26 | Smalltalk-like system browser for Common Lisp. |
-| 88 | [aspiers/etrace](https://github.com/aspiers/etrace) | 76 | 3 | 1 | MIT | 2020-10-25 | Emacs Lisp Latency Tracing for the Chromium Catapult Trace Event Format |
-| 89 | [Malabarba/speed-of-thought-lisp](https://github.com/Malabarba/speed-of-thought-lisp) | 74 | 12 | 5 | — | 2023-06-20 | Write elisp at the speed of thought. Emacs minor mode with abbrevs and keybinds. |
-| 90 | [skeeto/at-el](https://github.com/skeeto/at-el) | 72 | 11 | 2 | — | 2024-09-23 | Prototype-based Emacs Lisp object system |
-| 91 | [rougier/emacs-splash](https://github.com/rougier/emacs-splash) | 72 | 7 | 0 | NOASSERTION | 2020-09-22 | An alternative splash screen for GNU Emacs |
-| 92 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 72 | 3 | 1 | MIT | 2026-11-05 | Integrate difftastic into magit |
-| 93 | [Wilfred/elisp-def](https://github.com/Wilfred/elisp-def) | 71 | 7 | 5 | — | 2025-08-21 | Find Emacs Lisp definitions |
-| 94 | [gonewest818/elisp-lint](https://github.com/gonewest818/elisp-lint) | 71 | 8 | 8 | — | 2022-04-19 | Basic linting for Emacs Lisp |
-| 95 | [tumashu/el2org](https://github.com/tumashu/el2org) | 69 | 3 | 1 | — | 2020-04-08 | Convert an emacs-lisp file to org file |
-| 96 | [Fanael/highlight-defined](https://github.com/Fanael/highlight-defined) | 68 | 4 | 1 | — | 2021-04-11 | Highlight known Emacs Lisp symbols |
-| 97 | [positron-solutions/elisp-repo-kit](https://github.com/positron-solutions/elisp-repo-kit) | 64 | 5 | 18 | MIT | 2024-01-03 | Emacs Lisp package for creating an Emacs Lisp Github repo with CI |
-| 98 | [rolandwalker/anaphora](https://github.com/rolandwalker/anaphora) | 64 | 13 | 5 | — | 2026-07-20 | Anaphoric expressions for Emacs Lisp, providing implicit temporary variables. |
-| 99 | [clojure-emacs/parseclj](https://github.com/clojure-emacs/parseclj) | 63 | 11 | 5 | GPL-3.0 | 2026-10-02 | Clojure Parser for Emacs Lisp |
-| 100 | [volrath/treepy.el](https://github.com/volrath/treepy.el) | 63 | 15 | 7 | GPL-3.0 | 2026-06-21 | Generic tree traversing tools for Emacs Lisp |
+| 60 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 155 | 5 | 5 | GPL-3.0 | 2026-12-12 | A Lisp machine in Rust with native agent orchestration. |
+| 61 | [rougier/org-bib-mode](https://github.com/rougier/org-bib-mode) | 144 | 6 | 7 | GPL-3.0 | 2022-08-22 | An Emacs minor mode for literate & annotated bibliography |
+| 62 | [burtonsamograd/emacs-jit](https://github.com/burtonsamograd/emacs-jit) | 143 | 8 | 1 | GPL-3.0 | 2016-12-03 | Emacs with an Emacs Lisp JIT (Just In Time) compiler using libjit. |
+| 63 | [jwiegley/emacs-chess](https://github.com/jwiegley/emacs-chess) | 142 | 23 | 19 | NOASSERTION | 2026-03-17 | A complete chess client written in Emacs Lisp. |
+| 64 | [bitspook/spookfox](https://github.com/bitspook/spookfox) | 138 | 11 | 11 | AGPL-3.0 | 2026-02-19 | A tinkerer's bridge b/w Emacs and Web Browser (Firefox and Chrome) |
+| 65 | [Malabarba/Nameless](https://github.com/Malabarba/Nameless) | 136 | 17 | 13 | GPL-2.0 | 2023-01-12 | Less is more. Hide package namespace in your emacs-lisp code |
+| 66 | [vkazanov/elcity](https://github.com/vkazanov/elcity) | 132 | 3 | 0 | — | 2026-03-15 | A simple SimCity clone in Emacs Lisp |
+| 67 | [Wilfred/elisp-refs](https://github.com/Wilfred/elisp-refs) | 131 | 19 | 15 | — | 2023-09-20 | semantic code search for emacs lisp |
+| 68 | [hober/html5-el](https://github.com/hober/html5-el) | 129 | 13 | 0 | MIT | 2014-04-16 | HTML5 and XHTML5 tools in Emacs Lisp |
+| 69 | [cute-jumper/parsec.el](https://github.com/cute-jumper/parsec.el) | 126 | 11 | 3 | — | 2021-05-07 | A parser combinator library for Emacs Lisp, similar to Haskell's Parsec library. |
+| 70 | [borkdude/cljbang.el](https://github.com/borkdude/cljbang.el) | 122 | 1 | 0 | MIT | 2026-10-28 | A Clojure-like language that runs as Emacs Lisp. |
+| 71 | [mmontone/emacs-inspector](https://github.com/mmontone/emacs-inspector) | 121 | 11 | 10 | GPL-3.0 | 2025-12-04 | Inspection tool for Emacs Lisp objects. |
+| 72 | [alphapapa/taxy.el](https://github.com/alphapapa/taxy.el) | 115 | 9 | 9 | GPL-3.0 | 2025-11-29 | Programmable taxonomical hierarchies for arbitrary objects |
+| 73 | [nicferrier/elmarmalade](https://github.com/nicferrier/elmarmalade) | 112 | 20 | 62 | — | 2015-07-03 | emacs-lisp version of the marmalade package repository |
+| 74 | [oakmac/parinfer-elisp](https://github.com/oakmac/parinfer-elisp) | 98 | 3 | 5 | ISC | 2022-06-17 | Parinfer in Emacs Lisp |
+| 75 | [rougier/sideframe](https://github.com/rougier/sideframe) | 95 | 1 | 4 | GPL-3.0 | 2022-09-03 | Emacs side frames |
+| 76 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
+| 77 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
+| 78 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
+| 79 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
+| 80 | [Wilfred/refine](https://github.com/Wilfred/refine) | 85 | 7 | 8 | — | 2024-09-14 | interactive value editing in emacs lisp |
+| 81 | [andreasjansson/language-detection.el](https://github.com/andreasjansson/language-detection.el) | 81 | 8 | 3 | — | 2016-11-23 | Automatic programming language detection of code snippets, in Emacs Lisp |
+| 82 | [redraiment/wechat.el](https://github.com/redraiment/wechat.el) | 80 | 24 | 3 | — | 2013-10-24 | 用Emacs Lisp开发的微信小游戏； Wechat game in Email Lisp |
+| 83 | [Wilfred/tco.el](https://github.com/Wilfred/tco.el) | 80 | 7 | 1 | — | 2019-11-29 | Tail call optimisation in Emacs lisp |
+| 84 | [leotaku/elisp-check](https://github.com/leotaku/elisp-check) | 79 | 5 | 0 | GPL-3.0 | 2026-09-10 | A GitHub Action for Emacs Lisp CI |
+| 85 | [RenWenshan/emacs-lisp-intro-solutions](https://github.com/RenWenshan/emacs-lisp-intro-solutions) | 77 | 10 | 0 | — | 2014-04-19 | Solutions to the exercises in the `An Introduction to Programming in Emacs Lisp' |
+| 86 | [mishoo/elisp-reader.el](https://github.com/mishoo/elisp-reader.el) | 77 | 7 | 5 | — | 2024-08-01 | Customizable reader for Emacs Lisp |
+| 87 | [cyrus-and/comb](https://github.com/cyrus-and/comb) | 77 | 6 | 1 | MIT | 2020-10-10 | Interactive code auditing and grep tool in Emacs Lisp |
+| 88 | [mmontone/lisp-system-browser](https://github.com/mmontone/lisp-system-browser) | 76 | 6 | 5 | — | 2026-03-26 | Smalltalk-like system browser for Common Lisp. |
+| 89 | [aspiers/etrace](https://github.com/aspiers/etrace) | 76 | 3 | 1 | MIT | 2020-10-25 | Emacs Lisp Latency Tracing for the Chromium Catapult Trace Event Format |
+| 90 | [Malabarba/speed-of-thought-lisp](https://github.com/Malabarba/speed-of-thought-lisp) | 74 | 12 | 5 | — | 2023-06-20 | Write elisp at the speed of thought. Emacs minor mode with abbrevs and keybinds. |
+| 91 | [skeeto/at-el](https://github.com/skeeto/at-el) | 72 | 11 | 2 | — | 2024-09-23 | Prototype-based Emacs Lisp object system |
+| 92 | [rougier/emacs-splash](https://github.com/rougier/emacs-splash) | 72 | 7 | 0 | NOASSERTION | 2020-09-22 | An alternative splash screen for GNU Emacs |
+| 93 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 72 | 3 | 1 | MIT | 2026-11-05 | Integrate difftastic into magit |
+| 94 | [Wilfred/elisp-def](https://github.com/Wilfred/elisp-def) | 71 | 7 | 5 | — | 2025-08-21 | Find Emacs Lisp definitions |
+| 95 | [gonewest818/elisp-lint](https://github.com/gonewest818/elisp-lint) | 71 | 8 | 8 | — | 2022-04-19 | Basic linting for Emacs Lisp |
+| 96 | [tumashu/el2org](https://github.com/tumashu/el2org) | 69 | 3 | 1 | — | 2020-04-08 | Convert an emacs-lisp file to org file |
+| 97 | [Fanael/highlight-defined](https://github.com/Fanael/highlight-defined) | 68 | 4 | 1 | — | 2021-04-11 | Highlight known Emacs Lisp symbols |
+| 98 | [positron-solutions/elisp-repo-kit](https://github.com/positron-solutions/elisp-repo-kit) | 64 | 5 | 18 | MIT | 2024-01-03 | Emacs Lisp package for creating an Emacs Lisp Github repo with CI |
+| 99 | [rolandwalker/anaphora](https://github.com/rolandwalker/anaphora) | 64 | 13 | 5 | — | 2026-07-20 | Anaphoric expressions for Emacs Lisp, providing implicit temporary variables. |
+| 100 | [clojure-emacs/parseclj](https://github.com/clojure-emacs/parseclj) | 63 | 11 | 5 | GPL-3.0 | 2026-10-02 | Clojure Parser for Emacs Lisp |

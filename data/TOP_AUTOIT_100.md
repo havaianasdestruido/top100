@@ -1,15 +1,15 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,762** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,765** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,371 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 125 | 108 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,200 | 317 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,510 | 393 | 124 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,255 | 806 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,480 | 93 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,370 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,961 | 125 | 108 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,215 | 318 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,512 | 393 | 124 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,256 | 806 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,486 | 93 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,350 | 108 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 913 | 244 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 816 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **5,762** total repositories matching `language:
 | 12 | [Enyby/APK-Info](https://github.com/Enyby/APK-Info) | 514 | 82 | 25 | — | 2023-03-28 | APK-Info is a Windows tool to get detailed info about an apk file. |
 | 13 | [chall32/LDWin](https://github.com/chall32/LDWin) | 511 | 57 | 26 | — | 2016-11-23 | Link Discovery for Windows |
 | 14 | [KovaaK/SensitivityMatcher](https://github.com/KovaaK/SensitivityMatcher) | 484 | 29 | 14 | GPL-3.0 | 2022-10-27 | Script that can be used to convert your mouse sensitivity between different 3D games. |
-| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 458 | 89 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
+| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 459 | 89 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
 | 16 | [V1V1/OffensiveAutoIt](https://github.com/V1V1/OffensiveAutoIt) | 449 | 59 | 3 | BSD-2-Clause | 2022-02-24 | Offensive tooling notes and experiments in AutoIt v3 (https://www.autoitscript.com/site/autoit/) |
 | 17 | [KurtisLiggett/Simple-IP-Config](https://github.com/KurtisLiggett/Simple-IP-Config) | 407 | 54 | 25 | GPL-3.0 | 2023-12-07 | View and change your local IP addresses. |
 | 18 | [RattletraPM/Snickerstream](https://github.com/RattletraPM/Snickerstream) | 383 | 24 | 88 | GPL-3.0 | 2022-08-14 | Unified NTR and HzMod streaming client for the 3DS |

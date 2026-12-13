@@ -1,18 +1,18 @@
 # Top 100 Gleam repositories on GitHub
 
-Ranked by stars. GitHub reports **5,577** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,580** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,524 | 159 | 13 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
+| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,523 | 159 | 13 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
 | 2 | [gleam-lang/awesome-gleam](https://github.com/gleam-lang/awesome-gleam) | 2,072 | 113 | 29 | — | 2026-11-23 | 💯 A collection of Gleam libraries, projects, and resources |
 | 3 | [gleam-wisp/wisp](https://github.com/gleam-wisp/wisp) | 1,507 | 75 | 20 | Apache-2.0 | 2026-12-06 | 🧚 A practical web framework for Gleam |
-| 4 | [gleam-lang/otp](https://github.com/gleam-lang/otp) | 883 | 78 | 10 | Apache-2.0 | 2026-10-15 | 📫 Fault tolerant multicore programs with actors |
-| 5 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 717 | 228 | 31 | Apache-2.0 | 2026-12-07 | 🎁  Gleam's standard library |
+| 4 | [gleam-lang/otp](https://github.com/gleam-lang/otp) | 883 | 79 | 11 | Apache-2.0 | 2026-10-15 | 📫 Fault tolerant multicore programs with actors |
+| 5 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 717 | 228 | 31 | Apache-2.0 | 2026-12-12 | 🎁  Gleam's standard library |
 | 6 | [giacomocavalieri/squirrel](https://github.com/giacomocavalieri/squirrel) | 699 | 38 | 13 | Apache-2.0 | 2026-09-10 | 🐿️ Type safe SQL in Gleam |
-| 7 | [rawhat/mist](https://github.com/rawhat/mist) | 532 | 46 | 19 | Apache-2.0 | 2026-04-18 | gleam HTTP server. because it glistens on a web |
+| 7 | [rawhat/mist](https://github.com/rawhat/mist) | 532 | 46 | 21 | Apache-2.0 | 2026-04-18 | gleam HTTP server. because it glistens on a web |
 | 8 | [bcpeinhardt/learn_otp_with_gleam](https://github.com/bcpeinhardt/learn_otp_with_gleam) | 427 | 10 | 1 | — | 2025-03-14 | A resource for learning the OTP framework with the Gleam programming language |
-| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 387 | 15 | 10 | Apache-2.0 | 2026-12-12 | Building better languages and tools; for some measure of better. |
+| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 387 | 15 | 10 | Apache-2.0 | 2026-12-13 | Building better languages and tools; for some measure of better. |
 | 10 | [gleam-lang/http](https://github.com/gleam-lang/http) | 286 | 39 | 2 | Apache-2.0 | 2026-10-09 | 🕸️ Types and functions for HTTP clients and servers! |
 | 11 | [lpil/pog](https://github.com/lpil/pog) | 268 | 36 | 19 | Apache-2.0 | 2026-03-09 | 🐘 A PostgreSQL database client for Gleam, based on PGO |
 | 12 | [gleam-lang/cookbook](https://github.com/gleam-lang/cookbook) | 240 | 7 | 0 | — | 2024-12-08 | 👩🏾‍🍳 How to do many things in Gleam |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **5,577** total repositories matching `language:
 | 21 | [gleam-lang/example-todomvc](https://github.com/gleam-lang/example-todomvc) | 158 | 14 | 5 | — | 2024-07-15 | 📝 An example web application in Gleam |
 | 22 | [gleam-lang/json](https://github.com/gleam-lang/json) | 151 | 22 | 7 | Apache-2.0 | 2026-05-04 | 🐑 Work with JSON in Gleam! |
 | 23 | [bcpeinhardt/simplifile](https://github.com/bcpeinhardt/simplifile) | 147 | 26 | 3 | Apache-2.0 | 2026-10-28 | Simple file operations for Gleam that work on all targets (Erlang/Node/Deno) |
-| 24 | [gleam-lang/website](https://github.com/gleam-lang/website) | 141 | 245 | 52 | Apache-2.0 | 2026-12-10 | 🏡 Gleam's website and guide |
+| 24 | [gleam-lang/website](https://github.com/gleam-lang/website) | 141 | 245 | 52 | Apache-2.0 | 2026-12-12 | 🏡 Gleam's website and guide |
 | 25 | [vshakitskiy/ewe](https://github.com/vshakitskiy/ewe) | 141 | 5 | 1 | Apache-2.0 | 2026-12-12 | 🐑 a fluffy Gleam web server |
 | 26 | [aslilac/nakai](https://github.com/aslilac/nakai) | 141 | 9 | 3 | MIT | 2025-08-04 | An HTML generation library for building web apps with Gleam ✨ |
 | 27 | [gleam-lang/erlang](https://github.com/gleam-lang/erlang) | 136 | 57 | 10 | Apache-2.0 | 2026-11-05 | 🐙 Types and functions for programs running on Erlang! |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **5,577** total repositories matching `language:
 | 34 | [exercism/gleam](https://github.com/exercism/gleam) | 121 | 92 | 27 | MIT | 2026-12-10 | Exercism exercises in Gleam. |
 | 35 | [bitbldr/sprocket](https://github.com/bitbldr/sprocket) | 121 | 4 | 3 | MIT | 2025-12-11 | A library for building server components in Gleam ✨ |
 | 36 | [CrowdHailer/plinth](https://github.com/CrowdHailer/plinth) | 120 | 38 | 3 | Apache-2.0 | 2026-09-24 | node and browser bindings for gleam |
-| 37 | [gleam-lang/packages](https://github.com/gleam-lang/packages) | 120 | 22 | 5 | Apache-2.0 | 2026-12-10 | 📦 Search for Gleam packages |
+| 37 | [gleam-lang/packages](https://github.com/gleam-lang/packages) | 120 | 22 | 5 | Apache-2.0 | 2026-12-12 | 📦 Search for Gleam packages |
 | 38 | [renatillas/tiramisu](https://github.com/renatillas/tiramisu) | 117 | 11 | 2 | MIT | 2026-07-29 | A type-safe 3D game engine for Gleam |
 | 39 | [ghivert/gloogle](https://github.com/ghivert/gloogle) | 117 | 4 | 6 | Apache-2.0 | 2026-11-27 | Search engine for the gleam ecosystem! Search across the entire gleam ecosystem! |
 | 40 | [bgwdotdev/shore](https://github.com/bgwdotdev/shore) | 116 | 9 | 6 | MIT | 2026-06-18 | A Gleam TUI framework. TEA+Erlang |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **5,577** total repositories matching `language:
 | 44 | [Pevensie/pevensie](https://github.com/Pevensie/pevensie) | 109 | 2 | 0 | MIT | 2025-06-24 | The backend application framework for Gleam! |
 | 45 | [lustre-labs/ssg](https://github.com/lustre-labs/ssg) | 107 | 25 | 5 | — | 2026-01-05 |  |
 | 46 | [rawhat/glisten](https://github.com/rawhat/glisten) | 102 | 27 | 17 | Apache-2.0 | 2026-06-27 | A pure gleam TCP library |
-| 47 | [JonasGruenwald/spectator](https://github.com/JonasGruenwald/spectator) | 97 | 3 | 4 | — | 2026-04-21 | A BEAM observer tool written in and compatible with Gleam |
+| 47 | [JonasGruenwald/spectator](https://github.com/JonasGruenwald/spectator) | 98 | 3 | 4 | — | 2026-04-21 | A BEAM observer tool written in and compatible with Gleam |
 | 48 | [hayleigh-dot-dev/nibble](https://github.com/hayleigh-dot-dev/nibble) | 93 | 20 | 1 | MIT | 2026-12-11 | A string parsing library heavily inspired by elm/parser. |
 | 49 | [glimr-org/framework](https://github.com/glimr-org/framework) | 90 | 7 | 1 | MIT | 2026-06-03 | ✨ The Glimr Framework |
 | 50 | [mbuhot/glyn](https://github.com/mbuhot/glyn) | 89 | 1 | 1 | MIT | 2025-08-16 | Type-safe PubSub and Registry for Gleam actors with distributed clustering support, built on Syn. |

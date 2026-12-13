@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **590** total repositories matching `language:J`
 | 12 | [tangentstorm/j-kvm](https://github.com/tangentstorm/j-kvm) | 15 | 1 | 1 | MIT | 2024-03-21 | Keyboard, Video, Mouse driver for console mode programming in J |
 | 13 | [g-ar/jsim](https://github.com/g-ar/jsim) | 15 | 2 | 0 | GPL-2.0 | 2017-12-09 | simulations in J |
 | 14 | [jsoftware/data_jd](https://github.com/jsoftware/data_jd) | 14 | 6 | 0 | — | 2026-09-07 | Jd |
-| 15 | [jsoftware/ide_jhs](https://github.com/jsoftware/ide_jhs) | 14 | 7 | 2 | — | 2026-10-23 | JHS IDE |
+| 15 | [jsoftware/ide_jhs](https://github.com/jsoftware/ide_jhs) | 14 | 7 | 2 | — | 2026-12-12 | JHS IDE |
 | 16 | [jsoftware/j-playground](https://github.com/jsoftware/j-playground) | 13 | 6 | 31 | — | 2026-05-29 | J playground |
 | 17 | [VincentToups/jkmeans](https://github.com/VincentToups/jkmeans) | 13 | 0 | 0 | MIT | 2014-11-28 | An implementation of the clustering algorithm k-means in J. |
 | 18 | [jsoftware/labs_labs](https://github.com/jsoftware/labs_labs) | 13 | 9 | 1 | MIT | 2026-03-12 | LABS |

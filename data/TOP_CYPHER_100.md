@@ -1,10 +1,10 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,628** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,636** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 164 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 166 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
 | 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 35 | Apache-2.0 | 2026-12-10 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
@@ -12,7 +12,7 @@ Ranked by stars. GitHub reports **2,628** total repositories matching `language:
 | 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 62 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
 | 7 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
 | 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
-| 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 31 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
+| 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 57 | 32 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
 | 10 | [neo4j-the-definitive-guide/book](https://github.com/neo4j-the-definitive-guide/book) | 40 | 17 | 0 | — | 2025-09-19 | Accompanying repository to O'Reilly's book "Neo4j - The Definitive Guide" |
 | 11 | [neo4j-graph-examples/northwind](https://github.com/neo4j-graph-examples/northwind) | 38 | 25 | 28 | — | 2026-06-12 | From RDBMS to Graph, using a classic dataset |
 | 12 | [Agh42/oscal4neo4j](https://github.com/Agh42/oscal4neo4j) | 37 | 9 | 0 | NOASSERTION | 2023-01-28 | Scripts to import OSCAL example content into the Neo4J graph database |
@@ -39,9 +39,9 @@ Ranked by stars. GitHub reports **2,628** total repositories matching `language:
 | 33 | [sfrechette/adventureworks-neo4j](https://github.com/sfrechette/adventureworks-neo4j) | 15 | 41 | 1 | — | 2025-06-17 | Importing AdventureWorks (SQL Server Sample Database) to Neo4j |
 | 34 | [ongdb-contrib/graph-qabot-demo](https://github.com/ongdb-contrib/graph-qabot-demo) | 14 | 4 | 1 | Apache-2.0 | 2023-04-11 | Graph QABot Demo\| 图谱问答案例 |
 | 35 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
-| 36 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 12 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
-| 37 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
-| 38 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 12 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 36 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 13 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 37 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 12 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
+| 38 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
 | 39 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
 | 40 | [halftermeyer/semantic-lpg-neo4j](https://github.com/halftermeyer/semantic-lpg-neo4j) | 11 | 0 | 0 | — | 2025-11-06 | labeled property graph native ontologies and reasoning |
 | 41 | [kuczera/Graphentechnologien](https://github.com/kuczera/Graphentechnologien) | 10 | 1 | 0 | — | 2026-02-12 | Digitale Geisteswissenschaften rund um Graphentechnologien |
@@ -66,7 +66,7 @@ Ranked by stars. GitHub reports **2,628** total repositories matching `language:
 | 60 | [martinohanlon/qdrant-neo4j-graphrag](https://github.com/martinohanlon/qdrant-neo4j-graphrag) | 7 | 0 | 0 | — | 2025-09-26 | Qdrant Vector Space Data 2025 - Hands-on GraphRAG |
 | 61 | [GinHikat/Document-Graph-Representation](https://github.com/GinHikat/Document-Graph-Representation) | 6 | 5 | 0 | — | 2026-05-15 | A full-stack knowledge graph-based Retrieval Augmented Generation (RAG) system for Vietnamese tax law documents. Comp... |
 | 62 | [sdaschner/movies-java-quarkus](https://github.com/sdaschner/movies-java-quarkus) | 6 | 2 | 0 | — | 2022-12-28 | Neo4j Movies Example with Quarkus |
-| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 16 | — | 2026-12-11 |  |
+| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 17 | — | 2026-12-11 |  |
 | 64 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 65 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 66 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |

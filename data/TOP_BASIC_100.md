@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,482** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,488** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **2,482** total repositories matching `language:
 | 37 | [mad4j/c64-codeart](https://github.com/mad4j/c64-codeart) | 20 | 3 | 0 | GPL-3.0 | 2023-12-16 | the beauty of source code in Commodore 64 BASIC |
 | 38 | [NicholasPratt/Nova-Star](https://github.com/NicholasPratt/Nova-Star) | 20 | 4 | 0 | GPL-3.0 | 2024-02-18 | An original game for the Agon Light |
 | 39 | [jacmoe/c64adventures](https://github.com/jacmoe/c64adventures) | 20 | 3 | 0 | BSD-2-Clause | 2025-07-23 | (Moved to Codeberg!) Adventures into retro 8 bit Commodore 64 programming |
-| 40 | [KickState/IOEmu_for_MSX](https://github.com/KickState/IOEmu_for_MSX) | 20 | 3 | 1 | — | 2026-11-26 |  |
+| 40 | [KickState/IOEmu_for_MSX](https://github.com/KickState/IOEmu_for_MSX) | 20 | 3 | 1 | — | 2026-12-13 |  |
 | 41 | [mauroxavierneto/gauntlet_cmm2](https://github.com/mauroxavierneto/gauntlet_cmm2) | 19 | 6 | 2 | — | 2021-06-28 | Gauntlet port for Colour Maximite 2 |
 | 42 | [esphynox/eXit](https://github.com/esphynox/eXit) | 19 | 1 | 1 | GPL-3.0 | 2024-04-15 | Apple //e implementation of text game "eXit" that appeared in S4E11 Mr. Robot series |
 | 43 | [christianhujer/expensereport-level-2](https://github.com/christianhujer/expensereport-level-2) | 18 | 6 | 1 | — | 2021-12-20 | Level 2 of the Expense Report Legacy Code Refactoring Kata. Someone added a new feature (HTML output) without refacto... |

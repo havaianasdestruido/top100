@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 23 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 58 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
 | 24 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 52 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 25 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
-| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 47 | 1 | 0 | — | 2026-12-11 | Profile Config |
+| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 48 | 1 | 0 | — | 2026-12-12 | Profile Config |
 | 27 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 46 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
 | 28 | [mohanson/brainfuck](https://github.com/mohanson/brainfuck) | 41 | 17 | 1 | MIT | 2026-01-28 | Brainfuck is an esoteric programming language. |
 | 29 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 41 | 10 | 2 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
@@ -38,7 +38,7 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 32 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
 | 33 | [clarkzjw/one-two-three...infinity](https://github.com/clarkzjw/one-two-three...infinity) | 33 | 16 | 0 | Unlicense | 2025-10-23 | :straight_ruler: Calculating the sum from one to a billion in different programming languages, inspired by https://gi... |
 | 34 | [Truttle1/bf-compiler](https://github.com/Truttle1/bf-compiler) | 33 | 2 | 1 | — | 2025-03-22 | A brainf--k compiler, written in brainf--k itself |
-| 35 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 33 | 1 | 3 | GPL-3.0 | 2026-12-12 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 35 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 33 | 1 | 3 | GPL-3.0 | 2026-12-13 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
 | 36 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
 | 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 29 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
 | 38 | [howistart/howistart.org](https://github.com/howistart/howistart.org) | 29 | 4 | 2 | — | 2024-06-15 | HowIStart.org Hugo Site |
@@ -62,18 +62,18 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 56 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
 | 57 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
 | 58 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
-| 59 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-12 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 59 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-13 | OpenWrt firmware compile scripts with kernel 7.3.y |
 | 60 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
 | 61 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |
 | 62 | [jailctf/challenges-2025](https://github.com/jailctf/challenges-2025) | 16 | 0 | 0 | — | 2025-10-16 | EYES WIDE OPEN |
 | 63 | [WitsOCLab/DLP4710-SLM](https://github.com/WitsOCLab/DLP4710-SLM) | 16 | 5 | 0 | CC-BY-SA-4.0 | 2021-04-05 | A 3D printed modification to the DLP4710EVM DMD to turn it into a lab-usable spatial light modulator. |
 | 64 | [spl0i7/gollvm-bf](https://github.com/spl0i7/gollvm-bf) | 15 | 3 | 0 | — | 2022-12-27 |  |
 | 65 | [rafalagoon/not_enough_nots](https://github.com/rafalagoon/not_enough_nots) | 15 | 10 | 1 | GPL-3.0 | 2024-05-29 | Just a very stupid experiment with logical operators |
-| 66 | [shhivv/bf-interpreter](https://github.com/shhivv/bf-interpreter) | 15 | 1 | 0 | — | 2024-12-15 |  |
-| 67 | [NonerKao/BICIB](https://github.com/NonerKao/BICIB) | 15 | 0 | 0 | GPL-3.0 | 2015-09-25 | BICIB: Brainfuck Interpreter/Compiler In Brainfuck |
-| 68 | [eriknyquist/bfi](https://github.com/eriknyquist/bfi) | 14 | 1 | 1 | MIT | 2025-11-08 | Fast optimizing Brainfuck interpreter in pure python |
-| 69 | [iolivia/fizzbuzz](https://github.com/iolivia/fizzbuzz) | 14 | 15 | 1 | — | 2024-12-22 | FizzBuzz in all the languages |
-| 70 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 14 | 0 | 0 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
+| 66 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 15 | 0 | 0 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
+| 67 | [shhivv/bf-interpreter](https://github.com/shhivv/bf-interpreter) | 15 | 1 | 0 | — | 2024-12-15 |  |
+| 68 | [NonerKao/BICIB](https://github.com/NonerKao/BICIB) | 15 | 0 | 0 | GPL-3.0 | 2015-09-25 | BICIB: Brainfuck Interpreter/Compiler In Brainfuck |
+| 69 | [eriknyquist/bfi](https://github.com/eriknyquist/bfi) | 14 | 1 | 1 | MIT | 2025-11-08 | Fast optimizing Brainfuck interpreter in pure python |
+| 70 | [iolivia/fizzbuzz](https://github.com/iolivia/fizzbuzz) | 14 | 15 | 1 | — | 2024-12-22 | FizzBuzz in all the languages |
 | 71 | [Dash-Lambda/Eso](https://github.com/Dash-Lambda/Eso) | 14 | 1 | 0 | MIT | 2021-10-19 | A (mostly) purely functional console-based esoteric language interpreter. |
 | 72 | [yilbegan/telefuck](https://github.com/yilbegan/telefuck) | 14 | 0 | 0 | — | 2021-08-27 | Telegram bot written in brainfuck and python |
 | 73 | [bf-enterprise-solutions/bf.style](https://github.com/bf-enterprise-solutions/bf.style) | 13 | 0 | 0 | — | 2026-08-06 | State-of-art style guide for medium-to-huge repositories and diverse teams of engineers. |

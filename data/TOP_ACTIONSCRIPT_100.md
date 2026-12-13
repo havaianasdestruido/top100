@@ -5,15 +5,15 @@ Ranked by stars. GitHub reports **25,631** total repositories matching `language
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,071 | 608 | 44 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
-| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,313 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,137 | 813 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
-| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,507 | 1,091 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
-| 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
+| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,314 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,138 | 813 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
+| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,508 | 1,091 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
+| 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,507 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
 | 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,357 | 524 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
-| 8 | [AdamAtomic/flixel](https://github.com/AdamAtomic/flixel) | 1,142 | 197 | 75 | NOASSERTION | 2015-11-05 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over... |
+| 8 | [AdamAtomic/flixel](https://github.com/AdamAtomic/flixel) | 1,143 | 197 | 75 | NOASSERTION | 2015-11-05 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over... |
 | 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,062 | 198 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
-| 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,036 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
+| 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,037 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 961 | 252 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
 | 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 946 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
 | 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 914 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **25,631** total repositories matching `language
 | 38 | [Makeblock-official/mBlock](https://github.com/Makeblock-official/mBlock) | 330 | 238 | 47 | GPL-2.0 | 2017-02-27 | base on scratch offline v2.0 by MIT, Learn more from Makeblock official website |
 | 39 | [Gamua/Starling-Extension-Particle-System](https://github.com/Gamua/Starling-Extension-Particle-System) | 324 | 140 | 1 | NOASSERTION | 2024-07-25 | A particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com |
 | 40 | [SpikeApp/Spike](https://github.com/SpikeApp/Spike) | 322 | 202 | 42 | GPL-3.0 | 2024-11-08 | Get The Most Out Of Your CGM Transmitter |
-| 41 | [schlangster/skyui](https://github.com/schlangster/skyui) | 304 | 163 | 38 | — | 2023-05-11 | SkyUI interface mod for Skyrim. |
+| 41 | [schlangster/skyui](https://github.com/schlangster/skyui) | 305 | 163 | 38 | — | 2023-05-11 | SkyUI interface mod for Skyrim. |
 | 42 | [flowplayer/flash](https://github.com/flowplayer/flash) | 281 | 173 | 103 | — | 2016-01-30 | Flowplayer Flash, the video player for the Web |
 | 43 | [StarlingGraphics/Starling-Extension-Graphics](https://github.com/StarlingGraphics/Starling-Extension-Graphics) | 281 | 79 | 34 | MIT | 2017-03-24 | flash.display.Graphics style extension for the Starling Flash GPU rendering framework |
 | 44 | [tschneidereit/SwiftSuspenders](https://github.com/tschneidereit/SwiftSuspenders) | 278 | 85 | 10 | MIT | 2013-03-22 | NOTE: Find the offical repo at http://github.com/robotlegs/swiftsuspenders |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **25,631** total repositories matching `language
 | 88 | [st33d/red-rogue](https://github.com/st33d/red-rogue) | 151 | 16 | 2 | GPL-3.0 | 2019-01-15 | flex roguelike |
 | 89 | [wardi/django-filebrowser-no-grappelli](https://github.com/wardi/django-filebrowser-no-grappelli) | 149 | 109 | 26 | NOASSERTION | 2021-05-04 | django-filebrowser for default Django admin site.  Based on https://github.com/sehmaschine/django-filebrowser v3.1 (b... |
 | 90 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 149 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
-| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 36 | NOASSERTION | 2026-12-11 | The Backyard Monsters preservation project 🎮 |
+| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 36 | NOASSERTION | 2026-12-12 | The Backyard Monsters preservation project 🎮 |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 141 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
 | 94 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 139 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |

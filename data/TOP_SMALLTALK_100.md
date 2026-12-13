@@ -1,11 +1,11 @@
 # Top 100 Smalltalk repositories on GitHub
 
-Ranked by stars. GitHub reports **15,146** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **15,152** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,609 | 71 | 319 | MIT | 2026-12-11 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
-| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,522 | 438 | 1,421 | NOASSERTION | 2026-12-12 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
+| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,609 | 71 | 319 | MIT | 2026-12-13 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
+| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,522 | 438 | 1,411 | NOASSERTION | 2026-12-12 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
 | 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 163 | MIT | 2026-08-08 | The framework for developing sophisticated web applications in Smalltalk. |
 | 4 | [Cuis-Smalltalk/Cuis-Smalltalk-Dev](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) | 541 | 82 | 19 | MIT | 2026-12-11 | Active development of Cuis Smalltalk |
 | 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 330 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
@@ -15,11 +15,11 @@ Ranked by stars. GitHub reports **15,146** total repositories matching `language
 | 9 | [gnu-smalltalk/smalltalk](https://github.com/gnu-smalltalk/smalltalk) | 205 | 35 | 7 | GPL-2.0 | 2026-01-21 | GNU Smalltalk |
 | 10 | [stasganiev/OnesTemplates](https://github.com/stasganiev/OnesTemplates) | 202 | 36 | 3 | MIT | 2026-10-18 | Шаблоны кода для конфигуратора 1С:Предприятия 8.3 · Code templates (snippets) for 1C Designer |
 | 11 | [multi30k/dataset](https://github.com/multi30k/dataset) | 195 | 57 | 1 | — | 2026-07-07 | Multi30k Dataset |
-| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 177 | 13 | 23 | NOASSERTION | 2026-12-12 | Newspeak is a live object-capability language in the Smalltalk tradition |
+| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 177 | 13 | 23 | NOASSERTION | 2026-12-13 | Newspeak is a live object-capability language in the Smalltalk tradition |
 | 13 | [PolyMathOrg/PolyMath](https://github.com/PolyMathOrg/PolyMath) | 177 | 40 | 58 | MIT | 2026-05-29 | Scientific Computing with Pharo |
 | 14 | [sl4m/gnu_smalltalk_koans](https://github.com/sl4m/gnu_smalltalk_koans) | 175 | 34 | 0 | — | 2020-06-19 | A set of tests to teach you Smalltalk |
 | 15 | [linzehui/mRASP](https://github.com/linzehui/mRASP) | 167 | 31 | 29 | — | 2021-12-24 |  |
-| 16 | [moosetechnology/Moose](https://github.com/moosetechnology/Moose) | 161 | 35 | 19 | MIT | 2026-12-08 | MOOSE - Platform for software and data analysis. |
+| 16 | [moosetechnology/Moose](https://github.com/moosetechnology/Moose) | 161 | 35 | 20 | MIT | 2026-12-08 | MOOSE - Platform for software and data analysis. |
 | 17 | [pavel-krivanek/PharoChipDesigner](https://github.com/pavel-krivanek/PharoChipDesigner) | 154 | 6 | 2 | MIT | 2025-11-21 | A little chip design game inspired by KOHCTPYKTOP: Engineer of the People by Zachtronics |
 | 18 | [DrSleep/nas-segm-pytorch](https://github.com/DrSleep/nas-segm-pytorch) | 151 | 22 | 2 | NOASSERTION | 2020-06-25 | Code for Fast Neural Architecture Search of Compact Semantic Segmentation Models via Auxiliary Cells, CVPR '19 |
 | 19 | [svenvc/ston](https://github.com/svenvc/ston) | 148 | 35 | 3 | MIT | 2026-07-14 | STON - Smalltalk Object Notation - A lightweight text-based, human-readable data interchange format for class-based o... |
@@ -42,13 +42,13 @@ Ranked by stars. GitHub reports **15,146** total repositories matching `language
 | 36 | [ThorstenBrach/SRCI_CLIENT_PLC](https://github.com/ThorstenBrach/SRCI_CLIENT_PLC) | 86 | 17 | 0 | MIT | 2026-12-01 | Standard Robot Command Interface : IEC61131-3 Library for Codesys + TwinCat |
 | 37 | [codeyu/LeetCode](https://github.com/codeyu/LeetCode) | 83 | 31 | 2 | MIT | 2018-05-11 | leetcode problems solution with C# |
 | 38 | [svenvc/P3](https://github.com/svenvc/P3) | 82 | 22 | 7 | MIT | 2026-10-27 | A lean and mean PostgreSQL client for Pharo |
-| 39 | [PolyMathOrg/DataFrame](https://github.com/PolyMathOrg/DataFrame) | 79 | 28 | 38 | MIT | 2025-02-19 | DataFrame in Pharo - tabular data structures for data analysis |
+| 39 | [PolyMathOrg/DataFrame](https://github.com/PolyMathOrg/DataFrame) | 79 | 29 | 40 | MIT | 2025-02-19 | DataFrame in Pharo - tabular data structures for data analysis |
 | 40 | [hpi-swa/Squot](https://github.com/hpi-swa/Squot) | 71 | 30 | 96 | NOASSERTION | 2026-11-20 | Squeak Object Tracker - Version control for arbitrary objects, currently with Git storage |
 | 41 | [magritte-metamodel/magritte](https://github.com/magritte-metamodel/magritte) | 70 | 37 | 11 | — | 2025-04-30 | The Magritte Meta-Model |
 | 42 | [woden-engine/woden](https://github.com/woden-engine/woden) | 70 | 10 | 10 | MIT | 2024-07-07 | World Dynamic Engine - A 3D graphics engine for Pharo |
 | 43 | [rmacnak/primordialsoup](https://github.com/rmacnak/primordialsoup) | 69 | 11 | 0 | NOASSERTION | 2026-12-05 | An implementation of the Newspeak programming language |
 | 44 | [ApptiveGrid/Soil](https://github.com/ApptiveGrid/Soil) | 69 | 15 | 26 | MIT | 2026-12-12 | An object oriented database that is easy to use and fun to play with |
-| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 191 | MIT | 2026-12-11 | Spec is a framework in Pharo for describing user interfaces. |
+| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 189 | MIT | 2026-12-12 | Spec is a framework in Pharo for describing user interfaces. |
 | 46 | [aserg-ufmg/JSClassFinder](https://github.com/aserg-ufmg/JSClassFinder) | 65 | 2 | 0 | MIT | 2020-07-01 | Detecting class-like structures in JavaScript |
 | 47 | [WengerAG/structured-text-utilities](https://github.com/WengerAG/structured-text-utilities) | 64 | 6 | 3 | MIT | 2023-09-18 | Utilities for Structured Text (IEC 61131-3) |
 | 48 | [kyle-github/littlesmalltalk](https://github.com/kyle-github/littlesmalltalk) | 63 | 11 | 3 | BSD-3-Clause | 2025-07-12 | Little Smalltalk fork |
