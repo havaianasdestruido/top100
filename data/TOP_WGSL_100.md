@@ -1,12 +1,12 @@
 # Top 100 WGSL repositories on GitHub
 
-Ranked by stars. GitHub reports **556** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **558** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 733 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
+| 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 734 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
 | 2 | [PistonDevelopers/piston-examples](https://github.com/PistonDevelopers/piston-examples) | 355 | 84 | 26 | MIT | 2026-10-11 | A collection of examples using the Piston game engine |
-| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 259 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
+| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 260 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
 | 4 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 139 | 10 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
 | 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 12 | NOASSERTION | 2026-10-07 | Real-Time GPU Texture Codecs for the Web |
 | 6 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
@@ -16,37 +16,37 @@ Ranked by stars. GitHub reports **556** total repositories matching `language:WG
 | 10 | [byronzr/learn_bevy](https://github.com/byronzr/learn_bevy) | 35 | 1 | 0 | — | 2026-03-06 | 一步步，迈向游戏国度 |
 | 11 | [Gold18K/WebGPU-WGSL-64bit-BigInt](https://github.com/Gold18K/WebGPU-WGSL-64bit-BigInt) | 22 | 6 | 0 | MIT | 2026-05-30 | This repository contains various source codes needed to be able to work with BigInts ("Arbitrary" large signed intege... |
 | 12 | [kaosat-dev/bevy-fun-examples](https://github.com/kaosat-dev/bevy-fun-examples) | 22 | 0 | 0 | MIT | 2023-11-07 | A few "fun" examples for the Bevy engine ! |
-| 13 | [sinchichou/WGFX](https://github.com/sinchichou/WGFX) | 16 | 0 | 0 | NOASSERTION | 2026-11-15 | A WebGPU-based multi-channel real-time shader library, inspired by Magpie //! directives with additional features, su... |
-| 14 | [reeselevine/webgpu-litmus](https://github.com/reeselevine/webgpu-litmus) | 16 | 3 | 0 | Apache-2.0 | 2026-06-30 |  |
-| 15 | [ept-team/equinor-ctf-2023](https://github.com/ept-team/equinor-ctf-2023) | 14 | 25 | 0 | — | 2024-03-13 | Educational guides, writeups and challenges for the 2023 Equinor CTF |
-| 16 | [emcfarlane/webgpu-nanovdb](https://github.com/emcfarlane/webgpu-nanovdb) | 13 | 2 | 1 | NOASSERTION | 2025-12-28 | NanoVDB translated to WGSL |
-| 17 | [SecondHalfGames/sebh-atmosphere-wgpu](https://github.com/SecondHalfGames/sebh-atmosphere-wgpu) | 13 | 1 | 0 | MIT | 2023-08-19 | A port of sebh's atmosphere model to wgpu + WGSL |
-| 18 | [josfeenstra/bevy_bush_shader](https://github.com/josfeenstra/bevy_bush_shader) | 12 | 0 | 1 | — | 2025-07-14 |  |
-| 19 | [SamG-Coder/stratum](https://github.com/SamG-Coder/stratum) | 12 | 2 | 0 | MIT | 2026-09-18 | CUDA-authored procedural city with GPU generated, cached analytic geometry and hierarchical ray visibility. |
-| 20 | [hildlabs/horizon-shaders](https://github.com/hildlabs/horizon-shaders) | 11 | 3 | 0 | MIT | 2026-11-23 | Daybreak: a fast shader pack for Horizon, the Rust reimplementation of Minecraft (WGSL, four quality presets) |
-| 21 | [dominikh/jello](https://github.com/dominikh/jello) | 11 | 1 | 1 | Apache-2.0 | 2025-05-21 | A Go implementation of the Vello 2D renderer |
-| 22 | [cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust](https://github.com/cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust) | 11 | 0 | 0 | GPL-3.0 | 2026-11-21 | Lumina is a native WGSL shader pack designed specifically for Horizon (Minecraft 26.3). It brings natural lighting, c... |
-| 23 | [jeantimex/procedural-clouds](https://github.com/jeantimex/procedural-clouds) | 10 | 3 | 0 | MIT | 2026-02-09 | Real-time procedural volumetric clouds rendered with WebGPU. |
-| 24 | [shanecelis/bevy_plane_cut](https://github.com/shanecelis/bevy_plane_cut) | 10 | 1 | 0 | Apache-2.0 | 2025-07-08 | A plane cut material for bevy |
-| 25 | [crate-crypto/webgpu-exploration](https://github.com/crate-crypto/webgpu-exploration) | 10 | 0 | 0 | — | 2023-11-23 |  |
-| 26 | [SamG-Coder/stratum-hyperdetail](https://github.com/SamG-Coder/stratum-hyperdetail) | 9 | 3 | 0 | MIT | 2026-09-19 |  |
-| 27 | [gokayfem/ember-grove-valley](https://github.com/gokayfem/ember-grove-valley) | 9 | 1 | 0 | — | 2026-11-21 | A fully procedural 720p valley rendered in five GLSL passes |
-| 28 | [ethereumdegen/degen_toon_water](https://github.com/ethereumdegen/degen_toon_water) | 9 | 1 | 0 | — | 2025-04-27 | Toon water shader for bevy |
-| 29 | [jeantimex/pokemon-cards-webgpu](https://github.com/jeantimex/pokemon-cards-webgpu) | 9 | 2 | 0 | GPL-3.0 | 2026-07-03 |  |
-| 30 | [C-none/Web-RTRT](https://github.com/C-none/Web-RTRT) | 9 | 0 | 0 | MIT | 2024-06-17 |  |
-| 31 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 7 | — | 2026-12-13 | Real-time WebGPU shader playground for images, video, and webcam effects. |
-| 32 | [shanecelis/bevy_terminal_shader](https://github.com/shanecelis/bevy_terminal_shader) | 9 | 1 | 1 | Apache-2.0 | 2024-07-23 | An old school terminal shader for the bevy game engine |
-| 33 | [haihala/bevy-shader-testing](https://github.com/haihala/bevy-shader-testing) | 9 | 0 | 0 | — | 2025-10-07 | A repo I use as a playground for testing various shaders. |
-| 34 | [jeantimex/lenticular-lens](https://github.com/jeantimex/lenticular-lens) | 8 | 2 | 1 | MIT | 2026-05-03 | WebGPU Lenticular Lens & Holographic Card Simulator |
-| 35 | [ujjwalvivek/substrate](https://github.com/ujjwalvivek/substrate) | 7 | 0 | 0 | MIT | 2026-11-19 | Substrate is a composable procedural graphics engine. Also includes a tiny (~1000 LOC) vanilla JS procedural wallpape... |
-| 36 | [DeckardGer/Powder-Sim](https://github.com/DeckardGer/Powder-Sim) | 7 | 0 | 1 | MIT | 2026-11-09 | WebGPU-accelerated falling sand simulator using Margolus neighborhood cellular automata |
-| 37 | [slendereater-sketch/vj-engine](https://github.com/slendereater-sketch/vj-engine) | 7 | 0 | 1 | MIT | 2026-05-15 |  |
-| 38 | [WebGPU-Art/protea](https://github.com/WebGPU-Art/protea) | 6 | 0 | 1 | — | 2026-12-06 | compute boids combined with Triadica 3D controls |
-| 39 | [DataArche/SSWorld](https://github.com/DataArche/SSWorld) | 6 | 0 | 0 | Apache-2.0 | 2026-10-19 | Agent-authored 3D worlds on WebGPU with ray tracing, global illumination (GI), real-time reflections and the Lumen Ga... |
-| 40 | [shrekshao/webgpu-3d-gaussian-splat-viewer](https://github.com/shrekshao/webgpu-3d-gaussian-splat-viewer) | 6 | 2 | 1 | MIT | 2024-11-14 |  |
-| 41 | [HectorArellanoDev/WebGPUVoxelConeTracing](https://github.com/HectorArellanoDev/WebGPUVoxelConeTracing) | 6 | 1 | 0 | — | 2024-07-16 | Voxel Cone Tracing for particles in WebGPU |
-| 42 | [0x000000000000000000001/purwgsl](https://github.com/0x000000000000000000001/purwgsl) | 6 | 0 | 0 | MIT | 2026-12-13 | ⚡ A super-optimized PureScript-to-WGSL compiler, leveraging WebGPU for portable compute, graphics shaders, and massiv... |
-| 43 | [schani/winword-shader](https://github.com/schani/winword-shader) | 6 | 0 | 0 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 13 | [schani/winword-shader](https://github.com/schani/winword-shader) | 18 | 0 | 0 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 14 | [sinchichou/WGFX](https://github.com/sinchichou/WGFX) | 16 | 0 | 0 | NOASSERTION | 2026-11-15 | A WebGPU-based multi-channel real-time shader library, inspired by Magpie //! directives with additional features, su... |
+| 15 | [reeselevine/webgpu-litmus](https://github.com/reeselevine/webgpu-litmus) | 16 | 3 | 0 | Apache-2.0 | 2026-06-30 |  |
+| 16 | [ept-team/equinor-ctf-2023](https://github.com/ept-team/equinor-ctf-2023) | 14 | 25 | 0 | — | 2024-03-13 | Educational guides, writeups and challenges for the 2023 Equinor CTF |
+| 17 | [emcfarlane/webgpu-nanovdb](https://github.com/emcfarlane/webgpu-nanovdb) | 13 | 2 | 1 | NOASSERTION | 2025-12-28 | NanoVDB translated to WGSL |
+| 18 | [SecondHalfGames/sebh-atmosphere-wgpu](https://github.com/SecondHalfGames/sebh-atmosphere-wgpu) | 13 | 1 | 0 | MIT | 2023-08-19 | A port of sebh's atmosphere model to wgpu + WGSL |
+| 19 | [SamG-Coder/stratum](https://github.com/SamG-Coder/stratum) | 13 | 2 | 0 | MIT | 2026-09-18 | CUDA-authored procedural city with GPU generated, cached analytic geometry and hierarchical ray visibility. |
+| 20 | [josfeenstra/bevy_bush_shader](https://github.com/josfeenstra/bevy_bush_shader) | 12 | 0 | 1 | — | 2025-07-14 |  |
+| 21 | [hildlabs/horizon-shaders](https://github.com/hildlabs/horizon-shaders) | 11 | 3 | 0 | MIT | 2026-11-23 | Daybreak: a fast shader pack for Horizon, the Rust reimplementation of Minecraft (WGSL, four quality presets) |
+| 22 | [dominikh/jello](https://github.com/dominikh/jello) | 11 | 1 | 1 | Apache-2.0 | 2025-05-21 | A Go implementation of the Vello 2D renderer |
+| 23 | [cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust](https://github.com/cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust) | 11 | 0 | 0 | GPL-3.0 | 2026-11-21 | Lumina is a native WGSL shader pack designed specifically for Horizon (Minecraft 26.3). It brings natural lighting, c... |
+| 24 | [jeantimex/procedural-clouds](https://github.com/jeantimex/procedural-clouds) | 10 | 3 | 0 | MIT | 2026-02-09 | Real-time procedural volumetric clouds rendered with WebGPU. |
+| 25 | [shanecelis/bevy_plane_cut](https://github.com/shanecelis/bevy_plane_cut) | 10 | 1 | 0 | Apache-2.0 | 2025-07-08 | A plane cut material for bevy |
+| 26 | [crate-crypto/webgpu-exploration](https://github.com/crate-crypto/webgpu-exploration) | 10 | 0 | 0 | — | 2023-11-23 |  |
+| 27 | [SamG-Coder/stratum-hyperdetail](https://github.com/SamG-Coder/stratum-hyperdetail) | 9 | 3 | 0 | MIT | 2026-09-19 |  |
+| 28 | [gokayfem/ember-grove-valley](https://github.com/gokayfem/ember-grove-valley) | 9 | 1 | 0 | — | 2026-11-21 | A fully procedural 720p valley rendered in five GLSL passes |
+| 29 | [ethereumdegen/degen_toon_water](https://github.com/ethereumdegen/degen_toon_water) | 9 | 1 | 0 | — | 2025-04-27 | Toon water shader for bevy |
+| 30 | [jeantimex/pokemon-cards-webgpu](https://github.com/jeantimex/pokemon-cards-webgpu) | 9 | 2 | 0 | GPL-3.0 | 2026-12-14 |  |
+| 31 | [C-none/Web-RTRT](https://github.com/C-none/Web-RTRT) | 9 | 0 | 0 | MIT | 2024-06-17 |  |
+| 32 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 13 | — | 2026-12-14 | Real-time WebGPU shader playground for images, video, and webcam effects. |
+| 33 | [shanecelis/bevy_terminal_shader](https://github.com/shanecelis/bevy_terminal_shader) | 9 | 1 | 1 | Apache-2.0 | 2024-07-23 | An old school terminal shader for the bevy game engine |
+| 34 | [haihala/bevy-shader-testing](https://github.com/haihala/bevy-shader-testing) | 9 | 0 | 0 | — | 2025-10-07 | A repo I use as a playground for testing various shaders. |
+| 35 | [jeantimex/lenticular-lens](https://github.com/jeantimex/lenticular-lens) | 8 | 2 | 1 | MIT | 2026-05-03 | WebGPU Lenticular Lens & Holographic Card Simulator |
+| 36 | [ujjwalvivek/substrate](https://github.com/ujjwalvivek/substrate) | 7 | 0 | 0 | MIT | 2026-11-19 | Substrate is a composable procedural graphics engine. Also includes a tiny (~1000 LOC) vanilla JS procedural wallpape... |
+| 37 | [DeckardGer/Powder-Sim](https://github.com/DeckardGer/Powder-Sim) | 7 | 0 | 1 | MIT | 2026-11-09 | WebGPU-accelerated falling sand simulator using Margolus neighborhood cellular automata |
+| 38 | [slendereater-sketch/vj-engine](https://github.com/slendereater-sketch/vj-engine) | 7 | 0 | 1 | MIT | 2026-05-15 |  |
+| 39 | [WebGPU-Art/protea](https://github.com/WebGPU-Art/protea) | 6 | 0 | 1 | — | 2026-12-14 | compute boids combined with Triadica 3D controls |
+| 40 | [DataArche/SSWorld](https://github.com/DataArche/SSWorld) | 6 | 0 | 0 | Apache-2.0 | 2026-10-19 | Agent-authored 3D worlds on WebGPU with ray tracing, global illumination (GI), real-time reflections and the Lumen Ga... |
+| 41 | [shrekshao/webgpu-3d-gaussian-splat-viewer](https://github.com/shrekshao/webgpu-3d-gaussian-splat-viewer) | 6 | 2 | 1 | MIT | 2024-11-14 |  |
+| 42 | [HectorArellanoDev/WebGPUVoxelConeTracing](https://github.com/HectorArellanoDev/WebGPUVoxelConeTracing) | 6 | 1 | 0 | — | 2024-07-16 | Voxel Cone Tracing for particles in WebGPU |
+| 43 | [0x000000000000000000001/purwgsl](https://github.com/0x000000000000000000001/purwgsl) | 6 | 0 | 0 | MIT | 2026-12-13 | ⚡ A super-optimized PureScript-to-WGSL compiler, leveraging WebGPU for portable compute, graphics shaders, and massiv... |
 | 44 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
 | 45 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
 | 46 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
@@ -100,7 +100,7 @@ Ranked by stars. GitHub reports **556** total repositories matching `language:WG
 | 94 | [Aero-Apex/complementary-reimagined-horizon](https://github.com/Aero-Apex/complementary-reimagined-horizon) | 2 | 0 | 0 | — | 2026-11-17 |  |
 | 95 | [Cyborg-Luca/Bloxd-Shaders-Skyboxes](https://github.com/Cyborg-Luca/Bloxd-Shaders-Skyboxes) | 2 | 0 | 0 | Apache-2.0 | 2026-11-14 |  |
 | 96 | [siennathesane/fp64wgsl](https://github.com/siennathesane/fp64wgsl) | 2 | 0 | 0 | CC0-1.0 | 2026-08-19 | High-precision 64-bit floating point math library for WebGPU |
-| 97 | [mokugen/dnam](https://github.com/mokugen/dnam) | 2 | 0 | 6 | NOASSERTION | 2026-12-13 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
+| 97 | [mokugen/dnam](https://github.com/mokugen/dnam) | 2 | 0 | 8 | NOASSERTION | 2026-12-14 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
 | 98 | [voidproc/meteorite](https://github.com/voidproc/meteorite) | 2 | 0 | 0 | MIT | 2023-10-01 | Meteorite Protection System - OpenSiv3D Discord #game-idea のお題「入る」より |
 | 99 | [wkaisertexas/mandelbulb](https://github.com/wkaisertexas/mandelbulb) | 2 | 0 | 0 | — | 2025-11-11 | Mandlebulb rendered using WebGPU |
 | 100 | [Almale02/krajc-runtime](https://github.com/Almale02/krajc-runtime) | 1 | 0 | 0 | — | 2024-08-26 |  |

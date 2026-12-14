@@ -1,6 +1,6 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **648** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **652** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -12,13 +12,13 @@ Ranked by stars. GitHub reports **648** total repositories matching `language:AP
 | 6 | [ValeryAnisimovsky/GameAudioPlayer](https://github.com/ValeryAnisimovsky/GameAudioPlayer) | 51 | 6 | 1 | GPL-2.0 | 2016-03-13 | Game Audio Player |
 | 7 | [Dyalog/MiServer](https://github.com/Dyalog/MiServer) | 46 | 9 | 8 | NOASSERTION | 2026-11-13 | MiServer- an APL-based web server - requires Dyalog APL available from http://www.dyalog.com |
 | 8 | [Co-dfns/mystika](https://github.com/Co-dfns/mystika) | 44 | 26 | 40 | AGPL-3.0 | 2019-11-22 | High-end Cryptographic Library |
-| 9 | [Dyalog/Jarvis](https://github.com/Dyalog/Jarvis) | 42 | 14 | 12 | MIT | 2026-12-10 | APL-based web service framework supporting JSON or REST |
-| 10 | [Dyalog/vecdb](https://github.com/Dyalog/vecdb) | 33 | 2 | 3 | MIT | 2020-02-25 | A simple "columnar database" based on memory-mapped files, written in APL |
-| 11 | [abrudz/Kbd](https://github.com/abrudz/Kbd) | 32 | 2 | 2 | MIT | 2026-09-01 | Alternative unified APL keyboard layouts (AltGr, Backtick, Compositions) |
+| 9 | [Dyalog/Jarvis](https://github.com/Dyalog/Jarvis) | 42 | 14 | 13 | MIT | 2026-12-10 | APL-based web service framework supporting JSON or REST |
+| 10 | [abrudz/Kbd](https://github.com/abrudz/Kbd) | 33 | 2 | 2 | MIT | 2026-09-01 | Alternative unified APL keyboard layouts (AltGr, Backtick, Compositions) |
+| 11 | [Dyalog/vecdb](https://github.com/Dyalog/vecdb) | 33 | 2 | 3 | MIT | 2020-02-25 | A simple "columnar database" based on memory-mapped files, written in APL |
 | 12 | [ghosthamlet/ann.apl](https://github.com/ghosthamlet/ann.apl) | 32 | 1 | 1 | MIT | 2023-06-12 | Simple Neural Network Examples in 8 lines APL |
 | 13 | [arm-hpc-user-group/Cloud-HPC-Hackathon-2021](https://github.com/arm-hpc-user-group/Cloud-HPC-Hackathon-2021) | 31 | 59 | 1 | — | 2022-05-20 | Cloud Hackathon for Arm-based HPC with AWS and Arm |
 | 14 | [abrudz/dyalog-apl-extended](https://github.com/abrudz/dyalog-apl-extended) | 31 | 5 | 0 | MIT | 2024-05-14 | Dyalog APL Extended |
-| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 86 | MIT | 2026-12-11 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
+| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 85 | MIT | 2026-12-14 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
 | 16 | [mattcunningham/naive-apl](https://github.com/mattcunningham/naive-apl) | 25 | 6 | 1 | — | 2018-01-21 | Naive Bayesian Classifier written in APL |
 | 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 32 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
 | 18 | [Co-dfns/APL-Skeleton](https://github.com/Co-dfns/APL-Skeleton) | 25 | 5 | 0 | Unlicense | 2018-02-14 | A basic APL Skeleton to get you started writing with APL |
@@ -67,40 +67,40 @@ Ranked by stars. GitHub reports **648** total repositories matching `language:AP
 | 61 | [jayfoad/DyalogOpenGL](https://github.com/jayfoad/DyalogOpenGL) | 7 | 0 | 0 | — | 2019-02-18 |  |
 | 62 | [iczelia/euler-apl](https://github.com/iczelia/euler-apl) | 7 | 0 | 0 | — | 2023-06-07 | project euler solved in APL |
 | 63 | [rodrigogiraoserrao/ANNAPL](https://github.com/rodrigogiraoserrao/ANNAPL) | 7 | 1 | 0 | Apache-2.0 | 2024-07-08 | Artificial Neural Networks framework written in APL. |
-| 64 | [razetime/aoc](https://github.com/razetime/aoc) | 6 | 0 | 0 | MPL-2.0 | 2023-12-02 | Advent of Code |
-| 65 | [CompOmics/colims](https://github.com/CompOmics/colims) | 6 | 1 | 8 | — | 2022-12-10 | A lims system to automate and expedite proteomics data management, processing and analysis. |
-| 66 | [Dyalog/library-conga](https://github.com/Dyalog/library-conga) | 6 | 1 | 7 | MIT | 2026-05-14 | HTTP tools based on Dyalog APL's core communication library, Conga |
-| 67 | [aplteam/RegExHelp](https://github.com/aplteam/RegExHelp) | 6 | 0 | 0 | MIT | 2025-05-12 | Improved Help for Dyalog APL's Regular Expressions |
-| 68 | [jayfoad/aoc2021apl](https://github.com/jayfoad/aoc2021apl) | 6 | 1 | 0 | — | 2021-12-22 | Advent of Code 2021 solutions in Dyalog APL |
-| 69 | [GJChaitin/gallery-of-mathematical-physics](https://github.com/GJChaitin/gallery-of-mathematical-physics) | 6 | 1 | 0 | — | 2022-12-04 | Code from "A Gallery of Mathematical Physics" by G. J. Chaitin |
-| 70 | [theaplroom/apl-sound-wave](https://github.com/theaplroom/apl-sound-wave) | 6 | 0 | 0 | — | 2016-08-12 |  |
-| 71 | [JoshDavid/KokoStats](https://github.com/JoshDavid/KokoStats) | 6 | 1 | 1 | — | 2024-06-14 | Toolkit for Data Science & Statistics |
-| 72 | [iczelia/apl-misc-math](https://github.com/iczelia/apl-misc-math) | 6 | 1 | 1 | AGPL-3.0 | 2022-02-13 | Miscellaneous mathematical and numerical utilities in APL. |
-| 73 | [LdBeth/CLASSLIB](https://github.com/LdBeth/CLASSLIB) | 6 | 3 | 1 | — | 2021-09-13 | WIP Unicode version of  Charles C. Sims' CLASSLIB used in Abstract Algebra-A Computational Approach |
-| 74 | [Wealthometer/curly-fortnight](https://github.com/Wealthometer/curly-fortnight) | 5 | 0 | 0 | — | 2026-10-05 |  |
-| 75 | [abrudz/agl](https://github.com/abrudz/agl) | 5 | 0 | 0 | Unlicense | 2024-05-14 | APL Golfing Library |
-| 76 | [Dyalog/nuget](https://github.com/Dyalog/nuget) | 5 | 4 | 2 | MIT | 2025-11-14 | Tools to help use NuGet packages from Dyalog APL |
-| 77 | [Dyalog/ullu](https://github.com/Dyalog/ullu) | 5 | 4 | 39 | MIT | 2026-06-03 | Testing primitives of DyalogAPL |
-| 78 | [alexcweiner/APL-Image-Utilities](https://github.com/alexcweiner/APL-Image-Utilities) | 5 | 1 | 0 | NOASSERTION | 2016-09-26 | Utility functions to get images in and out of  (GNU) APL |
-| 79 | [mhaupt/mastering_dyalog_apl](https://github.com/mhaupt/mastering_dyalog_apl) | 5 | 0 | 0 | MIT | 2018-12-29 | A journey through Mastering Dyalog APL. |
-| 80 | [JoshDavid/EasyGUI](https://github.com/JoshDavid/EasyGUI) | 5 | 0 | 1 | MIT | 2021-10-31 | Utility library for creating pages on the Chromium Embedded Framework using HTMLRenderer |
-| 81 | [the-carlisle-group/Rumba](https://github.com/the-carlisle-group/Rumba) | 5 | 1 | 9 | MIT | 2026-07-09 | A Web Server for Dyalog APL |
-| 82 | [ThomasUttendorfer/tdunit](https://github.com/ThomasUttendorfer/tdunit) | 5 | 1 | 1 | MIT | 2022-01-30 | Unit-Test frameword for Gupta SqlWindows TeamDeveloper (OpenText) |
-| 83 | [jayfoad/aoc2019apl](https://github.com/jayfoad/aoc2019apl) | 5 | 1 | 1 | — | 2020-12-29 | Advent of Code 2019 solutions in Dyalog APL |
-| 84 | [koteth/MCL_APL](https://github.com/koteth/MCL_APL) | 5 | 0 | 0 | — | 2018-06-10 | MCL Markov Clustering in APL |
-| 85 | [StoneCypher/sublime-apl](https://github.com/StoneCypher/sublime-apl) | 4 | 2 | 0 | MIT | 2025-10-01 | SublimeText highlighter (and TextMate I think?) for "A Programming Language" (APL) |
-| 86 | [dalywl/APL-Library](https://github.com/dalywl/APL-Library) | 4 | 0 | 0 | GPL-2.0 | 2019-04-05 | Collection of libraryies for gnu-apl |
-| 87 | [Dyalog/Samples](https://github.com/Dyalog/Samples) | 4 | 0 | 1 | MIT | 2020-07-12 | Code Samples and Templates |
-| 88 | [blakemcbride/APL-Sha256](https://github.com/blakemcbride/APL-Sha256) | 4 | 0 | 0 | — | 2020-04-08 | Sha256 for GNU APL |
-| 89 | [tiamatica/mutsu](https://github.com/tiamatica/mutsu) | 4 | 0 | 3 | MIT | 2025-10-06 | Test-framework for Dyalog APL |
-| 90 | [Dyalog/conga-apl](https://github.com/Dyalog/conga-apl) | 4 | 0 | 1 | MIT | 2026-06-11 | Source code, build and test scripts used to build and test Dyalog APL's core communication library, Conga (conga.dws) |
-| 91 | [Dyalog/aplx](https://github.com/Dyalog/aplx) | 4 | 3 | 1 | MIT | 2024-09-02 | Tools to help migrate from APLX to Dyalog APL |
-| 92 | [blakemcbride/APL-Pkg](https://github.com/blakemcbride/APL-Pkg) | 4 | 1 | 2 | MIT | 2021-02-26 | Package manager for GNU APL |
-| 93 | [iczelia/apl-logic](https://github.com/iczelia/apl-logic) | 4 | 0 | 0 | AGPL-3.0 | 2022-02-04 | Logic gate system emulation in APL. |
-| 94 | [TeamDeveloperCommunity/LibGit2TD](https://github.com/TeamDeveloperCommunity/LibGit2TD) | 4 | 0 | 0 | MIT | 2024-09-29 | Language binding for LibGit2 |
-| 95 | [the-carlisle-group/PracticalAPL](https://github.com/the-carlisle-group/PracticalAPL) | 4 | 0 | 0 | — | 2026-08-31 | An Introduction to APL |
-| 96 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
-| 97 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
-| 98 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
-| 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
-| 100 | [laynor/learn-apl](https://github.com/laynor/learn-apl) | 4 | 0 | 0 | — | 2016-04-21 | Exercises from http://aplwiki.com/LearnApl/LearningApl |
+| 64 | [APLPi/APLBot](https://github.com/APLPi/APLBot) | 7 | 0 | 0 | — | 2026-12-14 | APL Code for driving a robot over I2c using an Arduino |
+| 65 | [razetime/aoc](https://github.com/razetime/aoc) | 6 | 0 | 0 | MPL-2.0 | 2023-12-02 | Advent of Code |
+| 66 | [CompOmics/colims](https://github.com/CompOmics/colims) | 6 | 1 | 8 | — | 2022-12-10 | A lims system to automate and expedite proteomics data management, processing and analysis. |
+| 67 | [Dyalog/library-conga](https://github.com/Dyalog/library-conga) | 6 | 1 | 7 | MIT | 2026-05-14 | HTTP tools based on Dyalog APL's core communication library, Conga |
+| 68 | [aplteam/RegExHelp](https://github.com/aplteam/RegExHelp) | 6 | 0 | 0 | MIT | 2025-05-12 | Improved Help for Dyalog APL's Regular Expressions |
+| 69 | [jayfoad/aoc2021apl](https://github.com/jayfoad/aoc2021apl) | 6 | 1 | 0 | — | 2021-12-22 | Advent of Code 2021 solutions in Dyalog APL |
+| 70 | [GJChaitin/gallery-of-mathematical-physics](https://github.com/GJChaitin/gallery-of-mathematical-physics) | 6 | 1 | 0 | — | 2022-12-04 | Code from "A Gallery of Mathematical Physics" by G. J. Chaitin |
+| 71 | [theaplroom/apl-sound-wave](https://github.com/theaplroom/apl-sound-wave) | 6 | 0 | 0 | — | 2016-08-12 |  |
+| 72 | [JoshDavid/KokoStats](https://github.com/JoshDavid/KokoStats) | 6 | 1 | 1 | — | 2024-06-14 | Toolkit for Data Science & Statistics |
+| 73 | [iczelia/apl-misc-math](https://github.com/iczelia/apl-misc-math) | 6 | 1 | 1 | AGPL-3.0 | 2022-02-13 | Miscellaneous mathematical and numerical utilities in APL. |
+| 74 | [LdBeth/CLASSLIB](https://github.com/LdBeth/CLASSLIB) | 6 | 3 | 1 | — | 2021-09-13 | WIP Unicode version of  Charles C. Sims' CLASSLIB used in Abstract Algebra-A Computational Approach |
+| 75 | [Wealthometer/curly-fortnight](https://github.com/Wealthometer/curly-fortnight) | 5 | 0 | 0 | — | 2026-10-05 |  |
+| 76 | [abrudz/agl](https://github.com/abrudz/agl) | 5 | 0 | 0 | Unlicense | 2024-05-14 | APL Golfing Library |
+| 77 | [Dyalog/nuget](https://github.com/Dyalog/nuget) | 5 | 4 | 2 | MIT | 2025-11-14 | Tools to help use NuGet packages from Dyalog APL |
+| 78 | [Dyalog/ullu](https://github.com/Dyalog/ullu) | 5 | 4 | 39 | MIT | 2026-06-03 | Testing primitives of DyalogAPL |
+| 79 | [alexcweiner/APL-Image-Utilities](https://github.com/alexcweiner/APL-Image-Utilities) | 5 | 1 | 0 | NOASSERTION | 2016-09-26 | Utility functions to get images in and out of  (GNU) APL |
+| 80 | [mhaupt/mastering_dyalog_apl](https://github.com/mhaupt/mastering_dyalog_apl) | 5 | 0 | 0 | MIT | 2018-12-29 | A journey through Mastering Dyalog APL. |
+| 81 | [JoshDavid/EasyGUI](https://github.com/JoshDavid/EasyGUI) | 5 | 0 | 1 | MIT | 2021-10-31 | Utility library for creating pages on the Chromium Embedded Framework using HTMLRenderer |
+| 82 | [the-carlisle-group/Rumba](https://github.com/the-carlisle-group/Rumba) | 5 | 1 | 9 | MIT | 2026-07-09 | A Web Server for Dyalog APL |
+| 83 | [ThomasUttendorfer/tdunit](https://github.com/ThomasUttendorfer/tdunit) | 5 | 1 | 1 | MIT | 2022-01-30 | Unit-Test frameword for Gupta SqlWindows TeamDeveloper (OpenText) |
+| 84 | [jayfoad/aoc2019apl](https://github.com/jayfoad/aoc2019apl) | 5 | 1 | 1 | — | 2020-12-29 | Advent of Code 2019 solutions in Dyalog APL |
+| 85 | [koteth/MCL_APL](https://github.com/koteth/MCL_APL) | 5 | 0 | 0 | — | 2018-06-10 | MCL Markov Clustering in APL |
+| 86 | [StoneCypher/sublime-apl](https://github.com/StoneCypher/sublime-apl) | 4 | 2 | 0 | MIT | 2025-10-01 | SublimeText highlighter (and TextMate I think?) for "A Programming Language" (APL) |
+| 87 | [dalywl/APL-Library](https://github.com/dalywl/APL-Library) | 4 | 0 | 0 | GPL-2.0 | 2019-04-05 | Collection of libraryies for gnu-apl |
+| 88 | [Dyalog/Samples](https://github.com/Dyalog/Samples) | 4 | 0 | 1 | MIT | 2020-07-12 | Code Samples and Templates |
+| 89 | [blakemcbride/APL-Sha256](https://github.com/blakemcbride/APL-Sha256) | 4 | 0 | 0 | — | 2020-04-08 | Sha256 for GNU APL |
+| 90 | [tiamatica/mutsu](https://github.com/tiamatica/mutsu) | 4 | 0 | 3 | MIT | 2025-10-06 | Test-framework for Dyalog APL |
+| 91 | [Dyalog/conga-apl](https://github.com/Dyalog/conga-apl) | 4 | 0 | 1 | MIT | 2026-06-11 | Source code, build and test scripts used to build and test Dyalog APL's core communication library, Conga (conga.dws) |
+| 92 | [Dyalog/aplx](https://github.com/Dyalog/aplx) | 4 | 3 | 1 | MIT | 2024-09-02 | Tools to help migrate from APLX to Dyalog APL |
+| 93 | [blakemcbride/APL-Pkg](https://github.com/blakemcbride/APL-Pkg) | 4 | 1 | 2 | MIT | 2021-02-26 | Package manager for GNU APL |
+| 94 | [iczelia/apl-logic](https://github.com/iczelia/apl-logic) | 4 | 0 | 0 | AGPL-3.0 | 2022-02-04 | Logic gate system emulation in APL. |
+| 95 | [TeamDeveloperCommunity/LibGit2TD](https://github.com/TeamDeveloperCommunity/LibGit2TD) | 4 | 0 | 0 | MIT | 2024-09-29 | Language binding for LibGit2 |
+| 96 | [the-carlisle-group/PracticalAPL](https://github.com/the-carlisle-group/PracticalAPL) | 4 | 0 | 0 | — | 2026-08-31 | An Introduction to APL |
+| 97 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
+| 98 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
+| 99 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
+| 100 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |

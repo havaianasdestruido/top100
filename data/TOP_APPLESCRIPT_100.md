@@ -7,13 +7,13 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,795 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,085 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,086 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,019 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-13 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-14 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |

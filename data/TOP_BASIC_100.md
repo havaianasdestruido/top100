@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **2,488** total repositories matching `language:
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
 | 11 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
-| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 57 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 58 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
 | 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-12 | Games and other software for the TRS-80 MC-10 |

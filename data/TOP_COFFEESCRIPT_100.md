@@ -1,15 +1,15 @@
 # Top 100 CoffeeScript repositories on GitHub
 
-Ranked by stars. GitHub reports **63,365** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **63,363** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,595 | 3,662 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
-| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,985 | 915 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
+| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,595 | 3,661 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
+| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,990 | 916 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
 | 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,596 | 1,975 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,102 | 1,005 | 145 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,104 | 1,005 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
 | 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,530 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
-| 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,186 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
+| 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,185 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,231 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
 | 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,956 | 605 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
 | 9 | [danielgtaylor/aglio](https://github.com/danielgtaylor/aglio) | 4,738 | 471 | 135 | — | 2019-05-13 | An API Blueprint renderer with theme support that outputs static HTML |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 16 | [Pagedraw/pagedraw](https://github.com/Pagedraw/pagedraw) | 3,552 | 458 | 103 | MIT | 2023-01-12 | a UI builder for React web apps |
 | 17 | [github/hubot-scripts](https://github.com/github/hubot-scripts) | 3,521 | 1,792 | 0 | MIT | 2017-07-10 | DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in ... |
 | 18 | [turbolinks/turbolinks-classic](https://github.com/turbolinks/turbolinks-classic) | 3,513 | 416 | 45 | MIT | 2017-12-06 | Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5. |
-| 19 | [stripe-archive/jquery.payment](https://github.com/stripe-archive/jquery.payment) | 3,502 | 654 | 0 | MIT | 2017-08-02 | [DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers. |
+| 19 | [stripe-archive/jquery.payment](https://github.com/stripe-archive/jquery.payment) | 3,501 | 654 | 0 | MIT | 2017-08-02 | [DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers. |
 | 20 | [alexkirsz/dispatch-proxy](https://github.com/alexkirsz/dispatch-proxy) | 3,483 | 241 | 31 | MIT | 2022-05-01 | Combine internet connections, increase your download speed |
 | 21 | [jnordberg/wintersmith](https://github.com/jnordberg/wintersmith) | 3,472 | 320 | 18 | MIT | 2021-07-15 | A flexible static site generator |
 | 22 | [basecamp/pow](https://github.com/basecamp/pow) | 3,395 | 246 | 122 | MIT | 2020-05-14 | Zero-configuration Rack server for Mac OS X |
@@ -36,7 +36,7 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 30 | [jkbrzt/cloudtunes](https://github.com/jkbrzt/cloudtunes) | 2,505 | 228 | 20 | NOASSERTION | 2023-08-26 | Web-based music player for the cloud :cloud: :notes: Play music from YouTube, Dropbox, etc. |
 | 31 | [angular-ui/angular-google-maps](https://github.com/angular-ui/angular-google-maps) | 2,501 | 1,050 | 337 | — | 2018-11-14 | AngularJS directives for the Google Maps Javascript API |
 | 32 | [bergie/hallo](https://github.com/bergie/hallo) | 2,433 | 303 | 97 | MIT | 2020-09-03 | Simple rich text editor (contentEditable) for jQuery UI |
-| 33 | [dmotz/oriDomi](https://github.com/dmotz/oriDomi) | 2,415 | 197 | 9 | MIT | 2026-11-23 | 🪭 Fold up DOM elements like paper |
+| 33 | [dmotz/oriDomi](https://github.com/dmotz/oriDomi) | 2,419 | 198 | 9 | MIT | 2026-11-23 | 🪭 Fold up DOM elements like paper |
 | 34 | [node-cache/node-cache](https://github.com/node-cache/node-cache) | 2,372 | 146 | 76 | MIT | 2024-06-04 | a node internal (in-memory) caching module |
 | 35 | [slackapi/hubot-slack](https://github.com/slackapi/hubot-slack) | 2,315 | 631 | 23 | MIT | 2024-08-12 | Slack Developer Kit for Hubot |
 | 36 | [js2coffee/js2coffee](https://github.com/js2coffee/js2coffee) | 2,076 | 195 | 99 | MIT | 2023-11-13 | Compile JavaScript to CoffeeScript |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 44 | [atom/vim-mode](https://github.com/atom/vim-mode) | 1,704 | 248 | 0 | MIT | 2017-06-15 | Next generation vim support for atom |
 | 45 | [sstephenson/eco](https://github.com/sstephenson/eco) | 1,691 | 68 | 33 | MIT | 2019-07-02 | Embedded CoffeeScript templates |
 | 46 | [nathansearles/slidesjs](https://github.com/nathansearles/slidesjs) | 1,677 | 341 | 340 | — | 2020-12-07 | SlidesJS is obsolete and no longer maintained. |
-| 47 | [AshesOfOwls/jquery.shapeshift](https://github.com/AshesOfOwls/jquery.shapeshift) | 1,648 | 295 | 86 | MIT | 2016-12-25 | A dynamic grid system with drag and drop functionality. |
+| 47 | [AshesOfOwls/jquery.shapeshift](https://github.com/AshesOfOwls/jquery.shapeshift) | 1,648 | 294 | 86 | MIT | 2016-12-25 | A dynamic grid system with drag and drop functionality. |
 | 48 | [sgentle/caniuse-cmd](https://github.com/sgentle/caniuse-cmd) | 1,642 | 50 | 16 | MIT | 2018-09-19 | Caniuse command line tool |
 | 49 | [Pathgather/please-wait](https://github.com/Pathgather/please-wait) | 1,575 | 147 | 8 | MIT | 2021-11-17 | A simple library to show your users a beautiful splash page while your application loads. |
 | 50 | [ExpediaGroup/cyclotron](https://github.com/ExpediaGroup/cyclotron) | 1,538 | 108 | 40 | MIT | 2024-03-05 | A web platform for constructing dashboards. |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 59 | [osscafe/gulp-cheatsheet](https://github.com/osscafe/gulp-cheatsheet) | 1,360 | 80 | 4 | — | 2016-08-28 | A cheatsheet for gulp.js |
 | 60 | [replit-archive/repl.it](https://github.com/replit-archive/repl.it) | 1,346 | 226 | 1 | — | 2016-04-11 | https://repl.it/feedback Online REPL for 15+ languages. |
 | 61 | [bevry/cson](https://github.com/bevry/cson) | 1,339 | 55 | 4 | NOASSERTION | 2026-10-18 | CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects. |
-| 62 | [chinakids/atom-simplified-chinese-menu](https://github.com/chinakids/atom-simplified-chinese-menu) | 1,322 | 134 | 25 | MIT | 2018-08-06 | Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化 |
+| 62 | [chinakids/atom-simplified-chinese-menu](https://github.com/chinakids/atom-simplified-chinese-menu) | 1,323 | 134 | 25 | MIT | 2018-08-06 | Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化 |
 | 63 | [dansinker/tacofancy](https://github.com/dansinker/tacofancy) | 1,305 | 432 | 15 | Unlicense | 2024-04-20 | community-driven taco repo. stars stars stars. |
 | 64 | [audiocogs/aurora.js](https://github.com/audiocogs/aurora.js) | 1,271 | 143 | 66 | — | 2019-04-17 | JavaScript audio decoding framework |
 | 65 | [atom/apm](https://github.com/atom/apm) | 1,264 | 290 | 198 | MIT | 2022-09-28 | Atom Package Manager |
@@ -90,7 +90,7 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 84 | [soulwire/Coffee-Physics](https://github.com/soulwire/Coffee-Physics) | 1,047 | 83 | 7 | MIT | 2016-12-12 | A simple, lightweight physics engine written in CoffeeScript |
 | 85 | [bucketsio/buckets](https://github.com/bucketsio/buckets) | 1,045 | 145 | 7 | AGPL-3.0 | 2015-05-31 | [DEPRECATED] Manage content better. |
 | 86 | [sstephenson/stitch](https://github.com/sstephenson/stitch) | 1,037 | 80 | 32 | MIT | 2012-11-02 | Stitch your CommonJS modules together for the browser |
-| 87 | [kossnocorp/jquery.turbolinks](https://github.com/kossnocorp/jquery.turbolinks) | 995 | 65 | 19 | MIT | 2017-09-03 | 💀 Deprecated ⚠️ jQuery plugin for drop-in fix binded events problem caused by Turbolinks |
+| 87 | [kossnocorp/jquery.turbolinks](https://github.com/kossnocorp/jquery.turbolinks) | 995 | 66 | 19 | MIT | 2017-09-03 | 💀 Deprecated ⚠️ jQuery plugin for drop-in fix binded events problem caused by Turbolinks |
 | 88 | [flosse/sloc](https://github.com/flosse/sloc) | 971 | 80 | 41 | MIT | 2025-11-15 | simple tool to count SLOC (source lines of code) |
 | 89 | [lucasmotta/dploy](https://github.com/lucasmotta/dploy) | 966 | 85 | 54 | MIT | 2019-02-05 | ⛔️ currently unmaintained ⛔️ |
 | 90 | [mauricemach/zappa](https://github.com/mauricemach/zappa) | 942 | 77 | 33 | MIT | 2020-04-16 | Node development for the lazy. |
@@ -98,9 +98,9 @@ Ranked by stars. GitHub reports **63,365** total repositories matching `language
 | 92 | [oozcitak/xmlbuilder-js](https://github.com/oozcitak/xmlbuilder-js) | 927 | 106 | 8 | MIT | 2025-12-01 | An XML builder for node.js |
 | 93 | [thingdom/node-neo4j](https://github.com/thingdom/node-neo4j) | 919 | 133 | 42 | Apache-2.0 | 2018-11-20 | [RETIRED] Neo4j graph database driver (REST API client) for Node.js |
 | 94 | [pyalot/webgl-heatmap](https://github.com/pyalot/webgl-heatmap) | 917 | 143 | 10 | — | 2015-06-05 | A high performance WebGL/JS heatmap display library |
-| 95 | [williamngan/pt](https://github.com/williamngan/pt) | 908 | 63 | 10 | Apache-2.0 | 2018-02-13 | An experimental library on point, form, and space. |
+| 95 | [williamngan/pt](https://github.com/williamngan/pt) | 908 | 62 | 10 | Apache-2.0 | 2018-02-13 | An experimental library on point, form, and space. |
 | 96 | [jeremyfa/yaml.js](https://github.com/jeremyfa/yaml.js) | 880 | 140 | 65 | MIT | 2021-03-29 | Standalone JavaScript YAML 1.2 Parser & Encoder. Works under node.js and all major browsers. Also brings command line... |
-| 97 | [openstf/adbkit](https://github.com/openstf/adbkit) | 875 | 260 | 72 | NOASSERTION | 2023-03-24 | A pure Node.js client for the Android Debug Bridge. |
+| 97 | [openstf/adbkit](https://github.com/openstf/adbkit) | 874 | 260 | 72 | NOASSERTION | 2023-03-24 | A pure Node.js client for the Android Debug Bridge. |
 | 98 | [techpines/bone.io](https://github.com/techpines/bone.io) | 850 | 46 | 7 | NOASSERTION | 2014-04-13 | Realtime HTML5 Framework |
 | 99 | [ksylvest/jquery-gridly](https://github.com/ksylvest/jquery-gridly) | 845 | 253 | 20 | MIT | 2026-04-02 | Gridly is a jQuery plugin to enable dragging and dropping as well as resizing on a grid. |
 | 100 | [fredwu/jquery-endless-scroll](https://github.com/fredwu/jquery-endless-scroll) | 837 | 172 | 28 | — | 2017-07-29 | Endless/infinite scrolling/pagination. |

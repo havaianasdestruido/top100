@@ -1,62 +1,62 @@
 # Top 100 Nix repositories on GitHub
 
-Ranked by stars. GitHub reports **90,077** total repositories matching `language:Nix`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **90,137** total repositories matching `language:Nix`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,149 | 21,062 | 23,625 | MIT | 2026-12-13 | Nix Packages collection & NixOS |
-| 2 | [nix-community/home-manager](https://github.com/nix-community/home-manager) | 10,619 | 2,540 | 1,009 | MIT | 2026-12-13 | Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] |
+| 1 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,162 | 21,071 | 23,398 | MIT | 2026-12-14 | Nix Packages collection & NixOS |
+| 2 | [nix-community/home-manager](https://github.com/nix-community/home-manager) | 10,623 | 2,540 | 1,012 | MIT | 2026-12-13 | Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] |
 | 3 | [zardus/ctf-tools](https://github.com/zardus/ctf-tools) | 9,606 | 1,904 | 1 | BSD-3-Clause | 2026-12-04 | Some setup scripts for security research tools. |
-| 4 | [nix-darwin/nix-darwin](https://github.com/nix-darwin/nix-darwin) | 6,143 | 686 | 500 | MIT | 2026-12-13 | Manage your macOS using Nix |
-| 5 | [Misterio77/nix-starter-configs](https://github.com/Misterio77/nix-starter-configs) | 3,869 | 175 | 16 | CC0-1.0 | 2026-04-24 | Simple and documented config templates to help you get started with NixOS + home-manager + flakes. All the boilerplat... |
-| 6 | [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config) | 3,656 | 195 | 29 | BSD-3-Clause | 2026-12-10 | General purpose Nix starter template for macOS or NixOS w/ step-by-step instructions |
-| 7 | [nix-community/disko](https://github.com/nix-community/disko) | 3,486 | 348 | 245 | MIT | 2026-12-10 | Declarative disk partitioning and formatting using nix [maintainers=@Lassulus @Enzime @iFreilicht @Mic92 @phaer] |
-| 8 | [NixOS/nixos-hardware](https://github.com/NixOS/nixos-hardware) | 3,381 | 1,017 | 345 | CC0-1.0 | 2026-12-12 | A collection of NixOS modules covering hardware quirks. |
-| 9 | [Mic92/sops-nix](https://github.com/Mic92/sops-nix) | 3,340 | 250 | 116 | MIT | 2026-12-07 | Atomic secret provisioning for NixOS based on sops |
-| 10 | [nix-community/NixOS-WSL](https://github.com/nix-community/NixOS-WSL) | 3,196 | 167 | 54 | Apache-2.0 | 2026-12-13 | NixOS on WSL [maintainer=@nzbr] |
+| 4 | [nix-darwin/nix-darwin](https://github.com/nix-darwin/nix-darwin) | 6,142 | 686 | 501 | MIT | 2026-12-13 | Manage your macOS using Nix |
+| 5 | [Misterio77/nix-starter-configs](https://github.com/Misterio77/nix-starter-configs) | 3,870 | 175 | 16 | CC0-1.0 | 2026-04-24 | Simple and documented config templates to help you get started with NixOS + home-manager + flakes. All the boilerplat... |
+| 6 | [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config) | 3,659 | 195 | 30 | BSD-3-Clause | 2026-12-13 | General purpose Nix starter template for macOS or NixOS w/ step-by-step instructions |
+| 7 | [nix-community/disko](https://github.com/nix-community/disko) | 3,489 | 348 | 249 | MIT | 2026-12-10 | Declarative disk partitioning and formatting using nix [maintainers=@Lassulus @Enzime @iFreilicht @Mic92 @phaer] |
+| 8 | [NixOS/nixos-hardware](https://github.com/NixOS/nixos-hardware) | 3,384 | 1,017 | 345 | CC0-1.0 | 2026-12-12 | A collection of NixOS modules covering hardware quirks. |
+| 9 | [Mic92/sops-nix](https://github.com/Mic92/sops-nix) | 3,344 | 250 | 116 | MIT | 2026-12-13 | Atomic secret provisioning for NixOS based on sops |
+| 10 | [nix-community/NixOS-WSL](https://github.com/nix-community/NixOS-WSL) | 3,197 | 166 | 55 | Apache-2.0 | 2026-12-13 | NixOS on WSL [maintainer=@nzbr] |
 | 11 | [microvm-nix/microvm.nix](https://github.com/microvm-nix/microvm.nix) | 3,151 | 251 | 51 | MIT | 2026-12-07 | NixOS MicroVMs |
-| 12 | [mitchellh/nixos-config](https://github.com/mitchellh/nixos-config) | 3,143 | 241 | 14 | MIT | 2026-12-11 | My NixOS configurations. |
-| 13 | [nix-community/nixvim](https://github.com/nix-community/nixvim) | 3,005 | 409 | 161 | MIT | 2026-12-13 | Configure Neovim with Nix! [maintainers=@GaetanLepage, @traxys, @mattsturgeon, @khaneliman] |
-| 14 | [ryantm/agenix](https://github.com/ryantm/agenix) | 2,563 | 161 | 123 | CC0-1.0 | 2026-12-04 | age-encrypted secrets for NixOS and Home manager |
-| 15 | [nix-community/stylix](https://github.com/nix-community/stylix) | 2,489 | 379 | 307 | MIT | 2026-12-09 | Theming framework for NixOS, Home Manager, nix-darwin, and Nix-on-Droid [maintainers=@0xda157, @danth, @trueNAHO] |
-| 16 | [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) | 2,402 | 361 | 60 | MIT | 2026-12-13 | Nix packages for AI coding agents and development tools. Automatically updated daily. |
-| 17 | [the-nix-way/dev-templates](https://github.com/the-nix-way/dev-templates) | 2,392 | 184 | 11 | MPL-2.0 | 2026-11-30 | Dev environments for numerous languages based on Nix flakes [maintainer=@lucperkins] |
+| 12 | [mitchellh/nixos-config](https://github.com/mitchellh/nixos-config) | 3,146 | 240 | 14 | MIT | 2026-12-11 | My NixOS configurations. |
+| 13 | [nix-community/nixvim](https://github.com/nix-community/nixvim) | 3,007 | 409 | 161 | MIT | 2026-12-13 | Configure Neovim with Nix! [maintainers=@GaetanLepage, @traxys, @mattsturgeon, @khaneliman] |
+| 14 | [ryantm/agenix](https://github.com/ryantm/agenix) | 2,565 | 162 | 123 | CC0-1.0 | 2026-12-04 | age-encrypted secrets for NixOS and Home manager |
+| 15 | [nix-community/stylix](https://github.com/nix-community/stylix) | 2,488 | 380 | 309 | MIT | 2026-12-09 | Theming framework for NixOS, Home Manager, nix-darwin, and Nix-on-Droid [maintainers=@0xda157, @danth, @trueNAHO] |
+| 16 | [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) | 2,403 | 362 | 61 | MIT | 2026-12-14 | Nix packages for AI coding agents and development tools. Automatically updated daily. |
+| 17 | [the-nix-way/dev-templates](https://github.com/the-nix-way/dev-templates) | 2,394 | 184 | 11 | MPL-2.0 | 2026-11-30 | Dev environments for numerous languages based on Nix flakes [maintainer=@lucperkins] |
 | 18 | [nix-community/nixos-generators](https://github.com/nix-community/nixos-generators) | 2,386 | 154 | 95 | MIT | 2026-01-30 | Collection of image builders [maintainer=@Lassulus] |
-| 19 | [nix-community/nix-on-droid](https://github.com/nix-community/nix-on-droid) | 2,228 | 176 | 138 | MIT | 2026-10-26 | Nix-enabled environment for your Android device. [maintainers=@t184256] |
-| 20 | [ryan4yin/nix-config](https://github.com/ryan4yin/nix-config) | 2,135 | 101 | 0 | MIT | 2026-12-10 | ❄️ My nix config for both desktops(NixOS+macOS) and homelab servers(NixOS). |
-| 21 | [nix-community/impermanence](https://github.com/nix-community/impermanence) | 1,975 | 147 | 110 | MIT | 2026-10-23 | Modules to help you handle persistent state on systems with ephemeral root storage [maintainer=@talyz] |
-| 22 | [numtide/system-manager](https://github.com/numtide/system-manager) | 1,846 | 78 | 75 | NOASSERTION | 2026-12-09 | Manage system config using nix on any distro |
-| 23 | [supabase/postgres](https://github.com/supabase/postgres) | 1,811 | 288 | 109 | PostgreSQL | 2026-12-12 | PostgreSQL with extensions and Supabase stuff |
-| 24 | [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon) | 1,743 | 179 | 6 | MIT | 2026-12-07 | Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka] |
+| 19 | [nix-community/nix-on-droid](https://github.com/nix-community/nix-on-droid) | 2,227 | 176 | 138 | MIT | 2026-10-26 | Nix-enabled environment for your Android device. [maintainers=@t184256] |
+| 20 | [ryan4yin/nix-config](https://github.com/ryan4yin/nix-config) | 2,137 | 101 | 0 | MIT | 2026-12-10 | ❄️ My nix config for both desktops(NixOS+macOS) and homelab servers(NixOS). |
+| 21 | [nix-community/impermanence](https://github.com/nix-community/impermanence) | 1,976 | 147 | 110 | MIT | 2026-10-23 | Modules to help you handle persistent state on systems with ephemeral root storage [maintainer=@talyz] |
+| 22 | [numtide/system-manager](https://github.com/numtide/system-manager) | 1,846 | 78 | 76 | NOASSERTION | 2026-12-14 | Manage system config using nix on any distro |
+| 23 | [supabase/postgres](https://github.com/supabase/postgres) | 1,812 | 288 | 109 | PostgreSQL | 2026-12-14 | PostgreSQL with extensions and Supabase stuff |
+| 24 | [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon) | 1,746 | 180 | 7 | MIT | 2026-12-14 | Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka] |
 | 25 | [NotAShelf/nvf](https://github.com/NotAShelf/nvf) | 1,683 | 243 | 127 | MIT | 2026-12-13 | Modular, extensible and distro-agnostic Neovim configuration framework for Nix/NixOS |
 | 26 | [numtide/flake-utils](https://github.com/numtide/flake-utils) | 1,668 | 87 | 21 | MIT | 2026-11-13 | Pure Nix flake utility functions [maintainer=@zimbatm] |
 | 27 | [niri-wm/awesome-niri](https://github.com/niri-wm/awesome-niri) | 1,603 | 67 | 23 | CC0-1.0 | 2026-11-05 | An awesome list for niri related projects [Maintainer - @Vortriz] |
-| 28 | [oxalica/rust-overlay](https://github.com/oxalica/rust-overlay) | 1,603 | 88 | 26 | MIT | 2026-12-12 | Pure and reproducible nix overlay of binary distributed rust toolchains |
+| 28 | [oxalica/rust-overlay](https://github.com/oxalica/rust-overlay) | 1,603 | 88 | 26 | MIT | 2026-12-13 | Pure and reproducible nix overlay of binary distributed rust toolchains |
 | 29 | [numtide/devshell](https://github.com/numtide/devshell) | 1,577 | 87 | 96 | MIT | 2026-11-16 | Per project developer environments |
-| 30 | [azuwis/pianotrans](https://github.com/azuwis/pianotrans) | 1,548 | 151 | 1 | — | 2026-11-26 | Simple GUI for ByteDance's Piano Transcription with Pedals |
+| 30 | [azuwis/pianotrans](https://github.com/azuwis/pianotrans) | 1,550 | 151 | 2 | — | 2026-12-13 | Simple GUI for ByteDance's Piano Transcription with Pedals |
 | 31 | [hercules-ci/flake-parts](https://github.com/hercules-ci/flake-parts) | 1,539 | 86 | 73 | MIT | 2026-12-01 | ❄️ Simplify Nix Flakes with the module system |
 | 32 | [ipetkov/crane](https://github.com/ipetkov/crane) | 1,524 | 143 | 42 | MIT | 2026-12-04 | A Nix library for building cargo projects. Never build twice thanks to incremental artifact caching. |
 | 33 | [DavHau/nix-portable](https://github.com/DavHau/nix-portable) | 1,451 | 69 | 72 | MIT | 2026-12-10 | Nix - Static, Permissionless, Installation-free, Pre-configured |
-| 34 | [SaumonNet/proxmox-nixos](https://github.com/SaumonNet/proxmox-nixos) | 1,449 | 76 | 37 | AGPL-3.0 | 2026-12-10 | The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka] |
-| 35 | [kamadorueda/alejandra](https://github.com/kamadorueda/alejandra) | 1,438 | 58 | 23 | Unlicense | 2026-12-13 | Format and lint your Nix code |
-| 36 | [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1,357 | 57 | 17 | MIT | 2026-12-10 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
+| 34 | [SaumonNet/proxmox-nixos](https://github.com/SaumonNet/proxmox-nixos) | 1,451 | 76 | 37 | AGPL-3.0 | 2026-12-10 | The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka] |
+| 35 | [kamadorueda/alejandra](https://github.com/kamadorueda/alejandra) | 1,438 | 58 | 25 | Unlicense | 2026-12-14 | Format and lint your Nix code |
+| 36 | [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1,358 | 57 | 17 | MIT | 2026-12-10 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
 | 37 | [nix-community/dream2nix](https://github.com/nix-community/dream2nix) | 1,271 | 147 | 202 | MIT | 2026-08-19 | Simplified nix packaging for various programming language ecosystems [maintainer=@DavHau] |
-| 38 | [nix-community/plasma-manager](https://github.com/nix-community/plasma-manager) | 1,262 | 123 | 127 | MIT | 2026-10-30 | Manage KDE Plasma with Home Manager [maintainer=@HeitorAugustoLN] |
-| 39 | [cloud-gouv/securix](https://github.com/cloud-gouv/securix) | 1,184 | 58 | 50 | — | 2026-12-10 | SécurixOS is a NixOS-based secure operating system tailored for small to medium-sized teams. It provides a minimal, h... |
-| 40 | [AdisonCavani/distro-grub-themes](https://github.com/AdisonCavani/distro-grub-themes) | 1,175 | 61 | 19 | GPL-3.0 | 2026-03-28 | A pack of GRUB2 themes for each Linux distribution |
-| 41 | [Gabriella439/haskell-nix](https://github.com/Gabriella439/haskell-nix) | 1,174 | 108 | 28 | — | 2023-09-22 | Nix and Haskell in production |
-| 42 | [fufexan/dotfiles](https://github.com/fufexan/dotfiles) | 1,165 | 52 | 0 | MIT | 2026-12-08 | NixOS system config & Home-Manager user config |
-| 43 | [nix-community/fenix](https://github.com/nix-community/fenix) | 1,149 | 68 | 41 | MPL-2.0 | 2026-12-12 | Rust toolchains and rust-analyzer nightly for Nix [maintainers=@figsoda, @eureka-cpu] |
+| 38 | [nix-community/plasma-manager](https://github.com/nix-community/plasma-manager) | 1,262 | 123 | 125 | MIT | 2026-12-13 | Manage KDE Plasma with Home Manager [maintainer=@HeitorAugustoLN] |
+| 39 | [cloud-gouv/securix](https://github.com/cloud-gouv/securix) | 1,185 | 58 | 50 | — | 2026-12-10 | SécurixOS is a NixOS-based secure operating system tailored for small to medium-sized teams. It provides a minimal, h... |
+| 40 | [Gabriella439/haskell-nix](https://github.com/Gabriella439/haskell-nix) | 1,174 | 107 | 28 | — | 2023-09-22 | Nix and Haskell in production |
+| 41 | [AdisonCavani/distro-grub-themes](https://github.com/AdisonCavani/distro-grub-themes) | 1,174 | 61 | 19 | GPL-3.0 | 2026-03-28 | A pack of GRUB2 themes for each Linux distribution |
+| 42 | [fufexan/dotfiles](https://github.com/fufexan/dotfiles) | 1,166 | 52 | 0 | MIT | 2026-12-08 | NixOS system config & Home-Manager user config |
+| 43 | [nix-community/fenix](https://github.com/nix-community/fenix) | 1,149 | 68 | 41 | MPL-2.0 | 2026-12-13 | Rust toolchains and rust-analyzer nightly for Nix [maintainers=@figsoda, @eureka-cpu] |
 | 44 | [mikeroyal/NixOS-Guide](https://github.com/mikeroyal/NixOS-Guide) | 1,145 | 31 | 2 | — | 2025-06-27 | NixOS Guide. Learn all about the immutable Nix Operating System and the declarative Nix Expression Language. |
-| 45 | [gvolpe/nix-config](https://github.com/gvolpe/nix-config) | 1,129 | 79 | 1 | Apache-2.0 | 2026-12-10 | :space_invader: NixOS configuration :space_invader: |
+| 45 | [gvolpe/nix-config](https://github.com/gvolpe/nix-config) | 1,129 | 79 | 1 | Apache-2.0 | 2026-12-13 | :space_invader: NixOS configuration :space_invader: |
 | 46 | [nix-community/nixbsd](https://github.com/nix-community/nixbsd) | 1,103 | 41 | 21 | MIT | 2026-10-15 | An unofficial NixOS fork with a FreeBSD kernel [maintainer=@artemist,@rhelmot] |
-| 47 | [max-baz/dotfiles](https://github.com/max-baz/dotfiles) | 1,092 | 92 | 0 | ISC | 2026-11-19 | Configuration for NixOS, sway, kitty, helix, zsh and more |
-| 48 | [0xc000022070/zen-browser-flake](https://github.com/0xc000022070/zen-browser-flake) | 1,075 | 92 | 3 | — | 2026-12-13 | Community-driven Nix Flake for the Zen browser |
-| 49 | [Jovian-Experiments/Jovian-NixOS](https://github.com/Jovian-Experiments/Jovian-NixOS) | 1,057 | 93 | 66 | MIT | 2026-12-13 | Discussions: https://matrix.to/#/#Jovian-Experiments:matrix.org |
+| 47 | [max-baz/dotfiles](https://github.com/max-baz/dotfiles) | 1,093 | 92 | 0 | ISC | 2026-11-19 | Configuration for NixOS, sway, kitty, helix, zsh and more |
+| 48 | [0xc000022070/zen-browser-flake](https://github.com/0xc000022070/zen-browser-flake) | 1,077 | 94 | 5 | — | 2026-12-14 | Community-driven Nix Flake for the Zen browser |
+| 49 | [Jovian-Experiments/Jovian-NixOS](https://github.com/Jovian-Experiments/Jovian-NixOS) | 1,057 | 93 | 66 | MIT | 2026-12-14 | Discussions: https://matrix.to/#/#Jovian-Experiments:matrix.org |
 | 50 | [nix-community/nixGL](https://github.com/nix-community/nixGL) | 1,055 | 154 | 101 | MIT | 2026-11-04 | A wrapper tool for nix OpenGL application [maintainer=@guibou] |
 | 51 | [librephoenix/nixos-config](https://github.com/librephoenix/nixos-config) | 1,047 | 68 | 7 | GPL-3.0 | 2025-12-27 | Nix noob trying to build his system |
 | 52 | [oddlama/nix-topology](https://github.com/oddlama/nix-topology) | 1,044 | 48 | 20 | MIT | 2026-11-16 | 🍁 Generate infrastructure and network diagrams directly from your NixOS configurations |
-| 53 | [nix-community/srvos](https://github.com/nix-community/srvos) | 1,039 | 61 | 11 | MIT | 2026-12-10 | NixOS profiles for servers [maintainer=@numtide] |
+| 53 | [nix-community/srvos](https://github.com/nix-community/srvos) | 1,040 | 62 | 11 | MIT | 2026-12-14 | NixOS profiles for servers [maintainer=@numtide] |
 | 54 | [cleverca22/not-os](https://github.com/cleverca22/not-os) | 1,025 | 44 | 9 | MIT | 2026-07-06 | An operating system generator, based on NixOS, that, given a config, outputs a small (47 MB), read-only squashfs for ... |
 | 55 | [nix-community/naersk](https://github.com/nix-community/naersk) | 1,024 | 101 | 66 | MIT | 2026-11-24 | Build Rust projects in Nix - no configuration, no code generation, no IFD, sandbox friendly. |
 | 56 | [tazjin/nix-1p](https://github.com/tazjin/nix-1p) | 1,018 | 29 | 9 | — | 2025-09-01 | A (more or less) one page introduction to Nix, the language. |
@@ -64,43 +64,43 @@ Ranked by stars. GitHub reports **90,077** total repositories matching `language
 | 58 | [gmodena/nix-flatpak](https://github.com/gmodena/nix-flatpak) | 997 | 34 | 26 | Apache-2.0 | 2026-10-10 | Install flatpaks declaratively |
 | 59 | [sodiboo/niri-flake](https://github.com/sodiboo/niri-flake) | 989 | 152 | 77 | MIT | 2026-12-12 | Nix-native configuration for niri |
 | 60 | [musnix/musnix](https://github.com/musnix/musnix) | 986 | 61 | 12 | BSD-3-Clause | 2026-12-02 | Real-time audio in NixOS |
-| 61 | [fufexan/nix-gaming](https://github.com/fufexan/nix-gaming) | 979 | 87 | 22 | MIT | 2026-12-12 | Gaming on Nix |
+| 61 | [fufexan/nix-gaming](https://github.com/fufexan/nix-gaming) | 979 | 87 | 22 | MIT | 2026-12-13 | Gaming on Nix |
 | 62 | [Frost-Phoenix/nixos-config](https://github.com/Frost-Phoenix/nixos-config) | 938 | 83 | 15 | MIT | 2026-06-25 | ❄️ NixOs / Hyprland rice with Home-Manager ❄️ |
 | 63 | [hercules-ci/arion](https://github.com/hercules-ci/arion) | 932 | 61 | 97 | Apache-2.0 | 2026-12-05 | Run docker-compose with help from Nix/NixOS |
 | 64 | [Mic92/nixos-shell](https://github.com/Mic92/nixos-shell) | 928 | 49 | 12 | MIT | 2026-12-08 | Spawns lightweight nixos vms in a shell |
-| 65 | [nix-community/poetry2nix](https://github.com/nix-community/poetry2nix) | 922 | 454 | 187 | MIT | 2026-12-13 | Convert poetry projects to nix automagically [maintainer=] |
-| 66 | [namishh/crystal](https://github.com/namishh/crystal) | 893 | 21 | 6 | MIT | 2026-01-13 | nix dotfiles for chilly people |
-| 67 | [cachix/git-hooks.nix](https://github.com/cachix/git-hooks.nix) | 888 | 233 | 108 | Apache-2.0 | 2026-12-09 | Seamless integration of https://pre-commit.com git hooks with Nix. |
-| 68 | [linuxmobile/shin](https://github.com/linuxmobile/shin) | 888 | 48 | 0 | — | 2026-04-21 | A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core. |
+| 65 | [nix-community/poetry2nix](https://github.com/nix-community/poetry2nix) | 922 | 454 | 187 | MIT | 2026-12-14 | Convert poetry projects to nix automagically [maintainer=] |
+| 66 | [namishh/crystal](https://github.com/namishh/crystal) | 894 | 21 | 6 | MIT | 2026-01-13 | nix dotfiles for chilly people |
+| 67 | [linuxmobile/shin](https://github.com/linuxmobile/shin) | 890 | 48 | 0 | — | 2026-04-21 | A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core. |
+| 68 | [cachix/git-hooks.nix](https://github.com/cachix/git-hooks.nix) | 889 | 233 | 109 | Apache-2.0 | 2026-12-09 | Seamless integration of https://pre-commit.com git hooks with Nix. |
 | 69 | [nix-community/nix-bundle](https://github.com/nix-community/nix-bundle) | 866 | 59 | 58 | MIT | 2025-09-01 | Bundle Nix derivations to run anywhere! [maintainer=@matthewbauer, @Artturin] |
-| 70 | [nixified-ai/flake](https://github.com/nixified-ai/flake) | 849 | 96 | 52 | AGPL-3.0 | 2026-12-13 | A Nix flake for many AI projects |
+| 70 | [nixified-ai/flake](https://github.com/nixified-ai/flake) | 849 | 96 | 52 | AGPL-3.0 | 2026-12-14 | A Nix flake for many AI projects |
 | 71 | [haskell-nix/hnix](https://github.com/haskell-nix/hnix) | 846 | 119 | 148 | BSD-3-Clause | 2026-03-17 | A Haskell re-implementation of the Nix expression language |
-| 72 | [henrysipp/omarchy-nix](https://github.com/henrysipp/omarchy-nix) | 844 | 64 | 5 | — | 2025-11-13 | An opinionated NixOS config based on DHH's Omarchy |
-| 73 | [xddxdd/nix-cachyos-kernel](https://github.com/xddxdd/nix-cachyos-kernel) | 844 | 31 | 11 | GPL-2.0 | 2026-12-13 | CachyOS kernel for NixOS |
-| 74 | [joshsymonds/nix-config](https://github.com/joshsymonds/nix-config) | 837 | 115 | 3 | MIT | 2026-12-13 |  |
+| 72 | [henrysipp/omarchy-nix](https://github.com/henrysipp/omarchy-nix) | 845 | 64 | 5 | — | 2025-11-13 | An opinionated NixOS config based on DHH's Omarchy |
+| 73 | [xddxdd/nix-cachyos-kernel](https://github.com/xddxdd/nix-cachyos-kernel) | 845 | 31 | 11 | GPL-2.0 | 2026-12-14 | CachyOS kernel for NixOS |
+| 74 | [joshsymonds/nix-config](https://github.com/joshsymonds/nix-config) | 837 | 116 | 3 | MIT | 2026-12-14 |  |
 | 75 | [frectonz/pglite-fusion](https://github.com/frectonz/pglite-fusion) | 836 | 9 | 1 | MIT | 2026-11-22 | Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved. |
-| 76 | [nix-community/robotnix](https://github.com/nix-community/robotnix) | 828 | 102 | 81 | — | 2026-12-10 | Build Android (AOSP) using Nix |
-| 77 | [chaotic-cx/nyx](https://github.com/chaotic-cx/nyx) | 817 | 88 | 7 | MIT | 2026-12-13 | Nix flake for "too much bleeding-edge" and unreleased packages (e.g., mesa_git, linux_cachyos, firefox_nightly, sway_... |
+| 76 | [nix-community/robotnix](https://github.com/nix-community/robotnix) | 827 | 102 | 81 | — | 2026-12-10 | Build Android (AOSP) using Nix |
+| 77 | [chaotic-cx/nyx](https://github.com/chaotic-cx/nyx) | 818 | 88 | 7 | MIT | 2026-12-14 | Nix flake for "too much bleeding-edge" and unreleased packages (e.g., mesa_git, linux_cachyos, firefox_nightly, sway_... |
 | 78 | [pyproject-nix/uv2nix](https://github.com/pyproject-nix/uv2nix) | 804 | 46 | 5 | MIT | 2026-11-30 | Uv2nix - Ingest uv workspaces using Nix [maintainer=@adisbladis] |
-| 79 | [zhaofengli/nix-homebrew](https://github.com/zhaofengli/nix-homebrew) | 801 | 61 | 54 | MIT | 2026-12-11 | Homebrew installation manager for nix-darwin |
-| 80 | [juspay/services-flake](https://github.com/juspay/services-flake) | 786 | 72 | 61 | MIT | 2026-12-06 | NixOS-like services for Nix flakes [maintainer=@shivaraj-bh,@srid] |
-| 81 | [babarot/dotfiles](https://github.com/babarot/dotfiles) | 783 | 91 | 0 | — | 2026-12-13 | A repository that gathered files starting with dot |
-| 82 | [catppuccin/nix](https://github.com/catppuccin/nix) | 776 | 120 | 41 | MIT | 2026-12-12 | ❄️ Soothing pastel theme for Nix |
-| 83 | [NixOS/templates](https://github.com/NixOS/templates) | 773 | 103 | 19 | MIT | 2026-09-14 | Flake templates |
-| 84 | [MatthiasBenaets/nix-config](https://github.com/MatthiasBenaets/nix-config) | 749 | 63 | 0 | — | 2026-12-08 | My Personal Nix, NixOS and Nix-Darwin System Configuration Flake |
-| 85 | [tweag/jupyenv](https://github.com/tweag/jupyenv) | 748 | 151 | 56 | MIT | 2026-12-13 | Declarative and reproducible Jupyter environments - powered by Nix |
-| 86 | [reflex-frp/reflex-platform](https://github.com/reflex-frp/reflex-platform) | 745 | 166 | 53 | BSD-3-Clause | 2025-12-17 | A curated package set and set of tools that let you build Haskell packages so they can run on a variety of platforms.... |
-| 87 | [Gabriella439/simple-twitter](https://github.com/Gabriella439/simple-twitter) | 735 | 36 | 0 | — | 2025-04-09 | A bare-bones Twitter clone implemented in a single file |
-| 88 | [feel-co/hjem](https://github.com/feel-co/hjem) | 733 | 30 | 21 | MPL-2.0 | 2026-12-07 | Streamlined, elegant $HOME management with Nix |
-| 89 | [openclaw/nix-openclaw](https://github.com/openclaw/nix-openclaw) | 718 | 229 | 9 | NOASSERTION | 2026-12-13 | Packages OpenClaw for nix. |
-| 90 | [nvmd/nixos-raspberrypi](https://github.com/nvmd/nixos-raspberrypi) | 715 | 88 | 58 | MIT | 2026-12-13 | Nix flake for a fully declarative NixOS on Raspberry Pi |
-| 91 | [MatthewCroughan/NixThePlanet](https://github.com/MatthewCroughan/NixThePlanet) | 715 | 22 | 11 | MIT | 2026-02-07 | Run macOS, Windows and more via a single Nix command, or simple nixosModules |
-| 92 | [nixpak/nixpak](https://github.com/nixpak/nixpak) | 711 | 41 | 30 | EUPL-1.2 | 2026-12-10 | Runtime sandboxing for Nix |
-| 93 | [BirdeeHub/nixCats-nvim](https://github.com/BirdeeHub/nixCats-nvim) | 697 | 23 | 3 | MIT | 2026-09-14 | the predecessor to nix-wrapper-modules#neovim |
-| 94 | [denful/den](https://github.com/denful/den) | 684 | 57 | 30 | Apache-2.0 | 2026-12-13 | Aspect-oriented, context-driven Nix configurations. |
-| 95 | [Tow-Boot/Tow-Boot](https://github.com/Tow-Boot/Tow-Boot) | 677 | 221 | 157 | MIT | 2025-01-17 | An opinionated distribution of U-Boot. — https://matrix.to/#/#Tow-Boot:matrix.org?via=matrix.org |
-| 96 | [numtide/treefmt-nix](https://github.com/numtide/treefmt-nix) | 675 | 185 | 89 | MIT | 2026-12-07 | treefmt nix configuration |
-| 97 | [ryan4yin/nix-darwin-kickstarter](https://github.com/ryan4yin/nix-darwin-kickstarter) | 671 | 42 | 0 | MIT | 2026-10-03 | macOS as Code! A beginner-friendly nix-darwin + home-manager + flakes startup configuration. 一份易于理解的 nix-darwin 初始配置模... |
-| 98 | [finix-community/finix](https://github.com/finix-community/finix) | 667 | 48 | 63 | MIT | 2026-12-13 | A daily-drivable experimental os, featuring finit as pid 1, to explore the NixOS design space |
-| 99 | [EmergentMind/nix-config](https://github.com/EmergentMind/nix-config) | 663 | 39 | 1 | MIT | 2026-12-11 | A continually evolving multi-user, multi-host NixOS configuration. |
-| 100 | [lilyinstarlight/nixos-cosmic](https://github.com/lilyinstarlight/nixos-cosmic) | 653 | 47 | 56 | MIT | 2026-12-12 | Flake for using COSMIC on NixOS |
+| 79 | [zhaofengli/nix-homebrew](https://github.com/zhaofengli/nix-homebrew) | 800 | 61 | 54 | MIT | 2026-12-11 | Homebrew installation manager for nix-darwin |
+| 80 | [Mic92/dotfiles](https://github.com/Mic92/dotfiles) | 800 | 40 | 2 | MIT | 2026-12-14 | My NixOS dotfiles |
+| 81 | [juspay/services-flake](https://github.com/juspay/services-flake) | 786 | 72 | 61 | MIT | 2026-12-13 | NixOS-like services for Nix flakes [maintainer=@shivaraj-bh,@srid] |
+| 82 | [babarot/dotfiles](https://github.com/babarot/dotfiles) | 784 | 91 | 0 | — | 2026-12-14 | A repository that gathered files starting with dot |
+| 83 | [catppuccin/nix](https://github.com/catppuccin/nix) | 776 | 120 | 42 | MIT | 2026-12-12 | ❄️ Soothing pastel theme for Nix |
+| 84 | [NixOS/templates](https://github.com/NixOS/templates) | 773 | 103 | 19 | MIT | 2026-09-14 | Flake templates |
+| 85 | [MatthiasBenaets/nix-config](https://github.com/MatthiasBenaets/nix-config) | 750 | 63 | 0 | — | 2026-12-08 | My Personal Nix, NixOS and Nix-Darwin System Configuration Flake |
+| 86 | [tweag/jupyenv](https://github.com/tweag/jupyenv) | 748 | 151 | 56 | MIT | 2026-12-13 | Declarative and reproducible Jupyter environments - powered by Nix |
+| 87 | [reflex-frp/reflex-platform](https://github.com/reflex-frp/reflex-platform) | 745 | 166 | 53 | BSD-3-Clause | 2025-12-17 | A curated package set and set of tools that let you build Haskell packages so they can run on a variety of platforms.... |
+| 88 | [Gabriella439/simple-twitter](https://github.com/Gabriella439/simple-twitter) | 735 | 36 | 0 | — | 2025-04-09 | A bare-bones Twitter clone implemented in a single file |
+| 89 | [feel-co/hjem](https://github.com/feel-co/hjem) | 734 | 30 | 21 | MPL-2.0 | 2026-12-14 | Streamlined, elegant $HOME management with Nix |
+| 90 | [openclaw/nix-openclaw](https://github.com/openclaw/nix-openclaw) | 718 | 229 | 12 | NOASSERTION | 2026-12-13 | Packages OpenClaw for nix. |
+| 91 | [nvmd/nixos-raspberrypi](https://github.com/nvmd/nixos-raspberrypi) | 717 | 88 | 57 | MIT | 2026-12-13 | Nix flake for a fully declarative NixOS on Raspberry Pi |
+| 92 | [MatthewCroughan/NixThePlanet](https://github.com/MatthewCroughan/NixThePlanet) | 715 | 22 | 11 | MIT | 2026-02-07 | Run macOS, Windows and more via a single Nix command, or simple nixosModules |
+| 93 | [nixpak/nixpak](https://github.com/nixpak/nixpak) | 711 | 41 | 30 | EUPL-1.2 | 2026-12-10 | Runtime sandboxing for Nix |
+| 94 | [BirdeeHub/nixCats-nvim](https://github.com/BirdeeHub/nixCats-nvim) | 697 | 23 | 3 | MIT | 2026-09-14 | the predecessor to nix-wrapper-modules#neovim |
+| 95 | [denful/den](https://github.com/denful/den) | 686 | 57 | 28 | Apache-2.0 | 2026-12-14 | Aspect-oriented, context-driven Nix configurations. |
+| 96 | [Tow-Boot/Tow-Boot](https://github.com/Tow-Boot/Tow-Boot) | 677 | 221 | 157 | MIT | 2025-01-17 | An opinionated distribution of U-Boot. — https://matrix.to/#/#Tow-Boot:matrix.org?via=matrix.org |
+| 97 | [numtide/treefmt-nix](https://github.com/numtide/treefmt-nix) | 675 | 185 | 89 | MIT | 2026-12-07 | treefmt nix configuration |
+| 98 | [finix-community/finix](https://github.com/finix-community/finix) | 674 | 49 | 63 | MIT | 2026-12-13 | A daily-drivable experimental os, featuring finit as pid 1, to explore the NixOS design space |
+| 99 | [ryan4yin/nix-darwin-kickstarter](https://github.com/ryan4yin/nix-darwin-kickstarter) | 671 | 42 | 0 | MIT | 2026-10-03 | macOS as Code! A beginner-friendly nix-darwin + home-manager + flakes startup configuration. 一份易于理解的 nix-darwin 初始配置模... |
+| 100 | [EmergentMind/nix-config](https://github.com/EmergentMind/nix-config) | 664 | 39 | 1 | MIT | 2026-12-13 | A continually evolving multi-user, multi-host NixOS configuration. |

@@ -1,6 +1,6 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,829** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,832** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -59,9 +59,9 @@ Ranked by stars. GitHub reports **6,829** total repositories matching `language:
 | 53 | [f-o-a-m/purescript-web3](https://github.com/f-o-a-m/purescript-web3) | 126 | 20 | 0 | Apache-2.0 | 2025-01-02 | a purescript library for the web3 api |
 | 54 | [purescript-python/purescript-python](https://github.com/purescript-python/purescript-python) | 124 | 3 | 15 | MIT | 2021-12-03 | A Python backend for PureScript. |
 | 55 | [zrho/purescript-optic-ui](https://github.com/zrho/purescript-optic-ui) | 123 | 10 | 7 | — | 2016-10-10 | PureScript UI framework based on lenses. |
-| 56 | [purescript/trypurescript](https://github.com/purescript/trypurescript) | 123 | 51 | 27 | BSD-3-Clause | 2026-11-18 | PureScript in the browser |
-| 57 | [jeprinz/pantograph](https://github.com/jeprinz/pantograph) | 122 | 5 | 0 | MIT | 2026-04-17 |  |
-| 58 | [purescript-contrib/purescript-affjax](https://github.com/purescript-contrib/purescript-affjax) | 122 | 78 | 19 | Apache-2.0 | 2026-10-11 | An asynchronous AJAX library built using Aff. |
+| 56 | [jeprinz/pantograph](https://github.com/jeprinz/pantograph) | 122 | 5 | 0 | MIT | 2026-04-17 |  |
+| 57 | [purescript-contrib/purescript-affjax](https://github.com/purescript-contrib/purescript-affjax) | 122 | 78 | 19 | Apache-2.0 | 2026-10-11 | An asynchronous AJAX library built using Aff. |
+| 58 | [purescript/trypurescript](https://github.com/purescript/trypurescript) | 122 | 51 | 27 | BSD-3-Clause | 2026-11-18 | PureScript in the browser |
 | 59 | [thomashoneyman/purescript-halogen-hooks](https://github.com/thomashoneyman/purescript-halogen-hooks) | 119 | 12 | 5 | MIT | 2026-10-09 | Reusable stateful logic in Halogen, inspired by React Hooks |
 | 60 | [doolse/purescript-reactnative](https://github.com/doolse/purescript-reactnative) | 118 | 23 | 7 | MIT | 2022-02-11 | React Native bindings for purescript |
 | 61 | [bodil/purescript-is-magic](https://github.com/bodil/purescript-is-magic) | 117 | 13 | 2 | GPL-3.0 | 2017-04-12 | An educational game with ponies |

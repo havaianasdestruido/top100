@@ -1,12 +1,12 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,533** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,534** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,475 | 93 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
-| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 167 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
-| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,093 | 75 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,477 | 94 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
+| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,094 | 75 | 3 | GPL-3.0 | 2026-11-29 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
 | 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 539 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
 | 6 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 277 | 126 | 775 | — | 2026-11-22 | King Arthur's Gold base folder. |
@@ -14,8 +14,8 @@ Ranked by stars. GitHub reports **2,533** total repositories matching `language:
 | 8 | [TwitchPotPlayer/TwitchPotPlayer](https://github.com/TwitchPotPlayer/TwitchPotPlayer) | 270 | 21 | 18 | GPL-3.0 | 2024-09-30 | Extensions for PotPlayer to watch Twitch streams without streamlinks or any crap. |
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
 | 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
-| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 168 | 6 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
-| 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 165 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
+| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 169 | 6 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
+| 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 166 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
 | 13 | [mattbatwings/BatPU-2](https://github.com/mattbatwings/BatPU-2) | 150 | 33 | 1 | — | 2026-11-04 |  |
 | 14 | [veritas501/Potplayer-Subtitle-Translate-GoogleFix](https://github.com/veritas501/Potplayer-Subtitle-Translate-GoogleFix) | 126 | 24 | 2 | — | 2022-10-06 | Fix bug(restriction) in potplayer subtitle google translate |
 | 15 | [gene9831/AliyunDrivePotPlayer](https://github.com/gene9831/AliyunDrivePotPlayer) | 123 | 26 | 0 | — | 2024-04-07 | PotPlayer 在线播放阿里云盘视频外链 |
@@ -53,13 +53,13 @@ Ranked by stars. GitHub reports **2,533** total repositories matching `language:
 | 47 | [Zode/AFBase](https://github.com/Zode/AFBase) | 23 | 11 | 5 | — | 2021-02-09 |  |
 | 48 | [codecat/tm-better-chat](https://github.com/codecat/tm-better-chat) | 23 | 12 | 40 | MIT | 2026-11-05 | A better chat for Trackmania using Openplanet. |
 | 49 | [Chen2226/PotPlayer_Subtitle_Translate](https://github.com/Chen2226/PotPlayer_Subtitle_Translate) | 23 | 2 | 0 | MIT | 2026-08-17 | potpalyer实时字幕翻译插件，接入多个平台 |
-| 50 | [Geekid812/TrackmaniaBingo](https://github.com/Geekid812/TrackmaniaBingo) | 21 | 11 | 79 | — | 2026-11-06 | An Openplanet plugin to race against your friends to be the first team to complete a Bingo board! |
+| 50 | [Geekid812/TrackmaniaBingo](https://github.com/Geekid812/TrackmaniaBingo) | 21 | 11 | 80 | — | 2026-11-06 | An Openplanet plugin to race against your friends to be the first team to complete a Bingo board! |
 | 51 | [TFlippy/kag_territorycontrol](https://github.com/TFlippy/kag_territorycontrol) | 20 | 26 | 34 | — | 2023-04-27 | King Arthur's Gold - Territory Control Mod |
 | 52 | [asantee/ethanon-samples](https://github.com/asantee/ethanon-samples) | 20 | 23 | 0 | — | 2021-02-23 | Ethanon Engine programming samples. |
 | 53 | [ForwardCom/code-examples](https://github.com/ForwardCom/code-examples) | 20 | 3 | 1 | — | 2024-08-11 | Code examples for ForwardCom |
 | 54 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 20 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
 | 55 | [openplanet-nl/example-scripts](https://github.com/openplanet-nl/example-scripts) | 19 | 3 | 2 | — | 2024-04-28 | Example plugins for Openplanet. |
-| 56 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 18 | 0 | 5 | MIT | 2026-11-23 | Amnesia: The Bunker Unofficial VR Port. |
+| 56 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 18 | 0 | 5 | MIT | 2026-12-14 | Amnesia: The Bunker VR mod. A free, unofficial VR port with full motion controls, playable from start to finish. |
 | 57 | [hmatt1/angelscript-intellij](https://github.com/hmatt1/angelscript-intellij) | 18 | 4 | 3 | Apache-2.0 | 2024-05-31 | AngelScript Intellij Plugin Language Support |
 | 58 | [TheUltDev/TibiaFlashClient](https://github.com/TheUltDev/TibiaFlashClient) | 17 | 10 | 0 | — | 2018-10-16 | Decompiled sources of Cipsoft's Tibia Flash Client |
 | 59 | [Phlarx/tm-ultimate-medals](https://github.com/Phlarx/tm-ultimate-medals) | 16 | 15 | 12 | GPL-3.0 | 2026-02-08 | An OpenPlanet plugin to show medal times in Trackmania games |

@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [HexHive/printbf](https://github.com/HexHive/printbf) | 701 | 29 | 1 | — | 2026-03-09 | Brainfuck interpreter inside printf |
-| 2 | [matslina/awib](https://github.com/matslina/awib) | 606 | 21 | 3 | GPL-3.0 | 2025-02-16 | a brainfuck compiler written in brainfuck |
+| 2 | [matslina/awib](https://github.com/matslina/awib) | 607 | 21 | 3 | GPL-3.0 | 2025-02-16 | a brainfuck compiler written in brainfuck |
 | 3 | [eser/hayalet-sevgilim-sarki-sozleri](https://github.com/eser/hayalet-sevgilim-sarki-sozleri) | 551 | 68 | 31 | Apache-2.0 | 2023-08-07 |  |
 | 4 | [kosimst/FiraFlott](https://github.com/kosimst/FiraFlott) | 396 | 26 | 5 | — | 2018-09-03 | Free Operator Mono Alternative based on FiraCode and FlottFlott |
 | 5 | [howistart/howistart](https://github.com/howistart/howistart) | 245 | 38 | 2 | — | 2019-06-25 | Articles for How I Start |
@@ -29,10 +29,10 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 23 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 58 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
 | 24 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 52 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 25 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
-| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 48 | 1 | 0 | — | 2026-12-12 | Profile Config |
+| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 48 | 1 | 0 | — | 2026-12-13 | Profile Config |
 | 27 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 46 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
 | 28 | [mohanson/brainfuck](https://github.com/mohanson/brainfuck) | 41 | 17 | 1 | MIT | 2026-01-28 | Brainfuck is an esoteric programming language. |
-| 29 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 41 | 10 | 2 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
+| 29 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 41 | 9 | 1 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
 | 30 | [abhisek247767/Hello-World](https://github.com/abhisek247767/Hello-World) | 38 | 85 | 2 | MIT | 2025-10-31 | Happy Hacktober! :octocat: This is a beginner friendly repository made specifically for Hacktoberfest that helps you ... |
 | 31 | [remusao/Hodor](https://github.com/remusao/Hodor) | 38 | 5 | 0 | BSD-3-Clause | 2017-03-26 | One Brainfuck interpreter to rule them all! |
 | 32 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 63 | [WitsOCLab/DLP4710-SLM](https://github.com/WitsOCLab/DLP4710-SLM) | 16 | 5 | 0 | CC-BY-SA-4.0 | 2021-04-05 | A 3D printed modification to the DLP4710EVM DMD to turn it into a lab-usable spatial light modulator. |
 | 64 | [spl0i7/gollvm-bf](https://github.com/spl0i7/gollvm-bf) | 15 | 3 | 0 | — | 2022-12-27 |  |
 | 65 | [rafalagoon/not_enough_nots](https://github.com/rafalagoon/not_enough_nots) | 15 | 10 | 1 | GPL-3.0 | 2024-05-29 | Just a very stupid experiment with logical operators |
-| 66 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 15 | 0 | 0 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
+| 66 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 15 | 1 | 7 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
 | 67 | [shhivv/bf-interpreter](https://github.com/shhivv/bf-interpreter) | 15 | 1 | 0 | — | 2024-12-15 |  |
 | 68 | [NonerKao/BICIB](https://github.com/NonerKao/BICIB) | 15 | 0 | 0 | GPL-3.0 | 2015-09-25 | BICIB: Brainfuck Interpreter/Compiler In Brainfuck |
 | 69 | [eriknyquist/bfi](https://github.com/eriknyquist/bfi) | 14 | 1 | 1 | MIT | 2025-11-08 | Fast optimizing Brainfuck interpreter in pure python |

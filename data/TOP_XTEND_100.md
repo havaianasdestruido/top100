@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **1,495** total repositories matching `language:
 | 28 | [tobykurien/Sparkler](https://github.com/tobykurien/Sparkler) | 24 | 4 | 2 | MIT | 2023-11-29 | Sparkler is an attempt to bring developer-friendliness to Java web development by using Rails/Sinatra-style Java libr... |
 | 29 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 30 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
-| 31 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 14 | Apache-2.0 | 2026-12-11 | Write code generators for any language, based on the rosetta DSL |
+| 31 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 24 | 33 | 15 | Apache-2.0 | 2026-12-14 | Write code generators for any language, based on the rosetta DSL |
 | 32 | [oddgen/oddgen](https://github.com/oddgen/oddgen) | 24 | 7 | 8 | Apache-2.0 | 2024-12-02 | SQL Developer extension to invoke dictionary driven code generators |
 | 33 | [dragos/typesafe-config-eclipse](https://github.com/dragos/typesafe-config-eclipse) | 23 | 6 | 8 | Apache-2.0 | 2017-09-08 | An Eclipse plugin for Typesafe Config files |
 | 34 | [itemis/jbc](https://github.com/itemis/jbc) | 22 | 5 | 1 | EPL-1.0 | 2018-06-21 | Java Byte Code Editor Eclipse Plugin |

@@ -1,6 +1,6 @@
 # Top 100 J repositories on GitHub
 
-Ranked by stars. GitHub reports **590** total repositories matching `language:J`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **592** total repositories matching `language:J`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **590** total repositories matching `language:J`
 | 12 | [tangentstorm/j-kvm](https://github.com/tangentstorm/j-kvm) | 15 | 1 | 1 | MIT | 2024-03-21 | Keyboard, Video, Mouse driver for console mode programming in J |
 | 13 | [g-ar/jsim](https://github.com/g-ar/jsim) | 15 | 2 | 0 | GPL-2.0 | 2017-12-09 | simulations in J |
 | 14 | [jsoftware/data_jd](https://github.com/jsoftware/data_jd) | 14 | 6 | 0 | — | 2026-09-07 | Jd |
-| 15 | [jsoftware/ide_jhs](https://github.com/jsoftware/ide_jhs) | 14 | 7 | 2 | — | 2026-12-12 | JHS IDE |
+| 15 | [jsoftware/ide_jhs](https://github.com/jsoftware/ide_jhs) | 14 | 7 | 2 | — | 2026-12-13 | JHS IDE |
 | 16 | [jsoftware/j-playground](https://github.com/jsoftware/j-playground) | 13 | 6 | 31 | — | 2026-05-29 | J playground |
 | 17 | [VincentToups/jkmeans](https://github.com/VincentToups/jkmeans) | 13 | 0 | 0 | MIT | 2014-11-28 | An implementation of the clustering algorithm k-means in J. |
 | 18 | [jsoftware/labs_labs](https://github.com/jsoftware/labs_labs) | 13 | 9 | 1 | MIT | 2026-03-12 | LABS |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **590** total repositories matching `language:J`
 | 23 | [interregna/JArrow](https://github.com/interregna/JArrow) | 11 | 2 | 3 | MIT | 2026-05-17 | J add-on for Apache Arrow, Parquet, CSV, & JSON |
 | 24 | [Pascal-J/Jfire](https://github.com/Pascal-J/Jfire) | 10 | 5 | 0 | GPL-3.0 | 2017-09-18 | Arrayfire bindings for J language |
 | 25 | [DevonMcC/JUtilities](https://github.com/DevonMcC/JUtilities) | 10 | 1 | 0 | — | 2022-06-07 | Generally useful J verbs |
-| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 5 | MIT | 2026-12-11 | Exercism exercises in J. |
+| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 5 | MIT | 2026-12-13 | Exercism exercises in J. |
 | 27 | [vmchale/perceptual-hash](https://github.com/vmchale/perceptual-hash) | 10 | 1 | 1 | BSD-3-Clause | 2020-10-05 | Perceptual Hash in J |
 | 28 | [PlanetAPL/j-language](https://github.com/PlanetAPL/j-language) | 9 | 3 | 0 | GPL-3.0 | 2017-01-28 | The J programming language from J Software |
 | 29 | [jonghough/PermuJ](https://github.com/jonghough/PermuJ) | 9 | 0 | 0 | BSD-2-Clause | 2016-03-09 | J scripts for calculating permutation groups |

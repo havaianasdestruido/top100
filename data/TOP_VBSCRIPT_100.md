@@ -4,10 +4,10 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,355 | 438 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 591 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,356 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 590 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,757 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,532 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,533 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -27,11 +27,11 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 21 | [nak1114/rbenv-win](https://github.com/nak1114/rbenv-win) | 105 | 33 | 15 | MIT | 2022-09-18 | rbenv for Windows |
 | 22 | [hackthebox/uni-ctf-2023](https://github.com/hackthebox/uni-ctf-2023) | 104 | 16 | 0 | — | 2024-12-04 | Official writeups for University CTF 2023: Brains & Bytes |
 | 23 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
-| 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 100 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
+| 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 101 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
 | 25 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
-| 26 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 88 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
-| 27 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 17 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
-| 28 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 87 | 28 | 12 | — | 2026-12-10 | Table patches for VPX Standalone |
+| 26 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 88 | 28 | 12 | — | 2026-12-10 | Table patches for VPX Standalone |
+| 27 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 88 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
+| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 17 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
 | 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
 | 30 | [aikoncwd/win10script](https://github.com/aikoncwd/win10script) | 78 | 30 | 4 | — | 2022-07-13 | Windows 10 Script |
 | 31 | [vbousquet/flexdmd](https://github.com/vbousquet/flexdmd) | 74 | 16 | 21 | Apache-2.0 | 2024-03-10 | A DMD renderer for Visual Pinball original tables. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 24 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 24 | Apache-2.0 | 2026-12-13 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 27 | Apache-2.0 | 2026-12-13 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
