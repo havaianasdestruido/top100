@@ -1,6 +1,6 @@
 # Top 100 Brainfuck repositories on GitHub
 
-Ranked by stars. GitHub reports **2,732** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,736** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -29,78 +29,78 @@ Ranked by stars. GitHub reports **2,732** total repositories matching `language:
 | 23 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 58 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
 | 24 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 52 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 25 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
-| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 48 | 1 | 0 | — | 2026-12-13 | Profile Config |
+| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 48 | 1 | 0 | — | 2026-12-14 | Profile Config |
 | 27 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 46 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
 | 28 | [mohanson/brainfuck](https://github.com/mohanson/brainfuck) | 41 | 17 | 1 | MIT | 2026-01-28 | Brainfuck is an esoteric programming language. |
 | 29 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 41 | 9 | 1 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
 | 30 | [abhisek247767/Hello-World](https://github.com/abhisek247767/Hello-World) | 38 | 85 | 2 | MIT | 2025-10-31 | Happy Hacktober! :octocat: This is a beginner friendly repository made specifically for Hacktoberfest that helps you ... |
 | 31 | [remusao/Hodor](https://github.com/remusao/Hodor) | 38 | 5 | 0 | BSD-3-Clause | 2017-03-26 | One Brainfuck interpreter to rule them all! |
-| 32 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
-| 33 | [clarkzjw/one-two-three...infinity](https://github.com/clarkzjw/one-two-three...infinity) | 33 | 16 | 0 | Unlicense | 2025-10-23 | :straight_ruler: Calculating the sum from one to a billion in different programming languages, inspired by https://gi... |
-| 34 | [Truttle1/bf-compiler](https://github.com/Truttle1/bf-compiler) | 33 | 2 | 1 | — | 2025-03-22 | A brainf--k compiler, written in brainf--k itself |
-| 35 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 33 | 1 | 3 | GPL-3.0 | 2026-12-13 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 32 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 34 | 1 | 3 | GPL-3.0 | 2026-12-13 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 33 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
+| 34 | [clarkzjw/one-two-three...infinity](https://github.com/clarkzjw/one-two-three...infinity) | 33 | 16 | 0 | Unlicense | 2025-10-23 | :straight_ruler: Calculating the sum from one to a billion in different programming languages, inspired by https://gi... |
+| 35 | [Truttle1/bf-compiler](https://github.com/Truttle1/bf-compiler) | 33 | 2 | 1 | — | 2025-03-22 | A brainf--k compiler, written in brainf--k itself |
 | 36 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
 | 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 29 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
 | 38 | [howistart/howistart.org](https://github.com/howistart/howistart.org) | 29 | 4 | 2 | — | 2024-06-15 | HowIStart.org Hugo Site |
 | 39 | [IDouble/Brainfuck-Code-Samples](https://github.com/IDouble/Brainfuck-Code-Samples) | 28 | 3 | 2 | MIT | 2024-02-29 | 🗄 Some Brainfuck Code Samples for my Brainfuck Interpreter ⚙️ |
-| 40 | [nicuveo/advent-of-code](https://github.com/nicuveo/advent-of-code) | 26 | 0 | 0 | — | 2026-12-09 |  |
-| 41 | [munirapp/kodingan-asli-manusia](https://github.com/munirapp/kodingan-asli-manusia) | 26 | 11 | 0 | NOASSERTION | 2024-12-27 | Ini kodingan asli manusia suer dah |
-| 42 | [sit-itmo/DoomBF](https://github.com/sit-itmo/DoomBF) | 25 | 4 | 0 | NOASSERTION | 2026-08-28 | Running classic Doom on Brainfuck |
-| 43 | [erwijet/BrainF.Net](https://github.com/erwijet/BrainF.Net) | 25 | 2 | 0 | — | 2021-07-06 | A .NET brainfuck code parsing and execution library |
-| 44 | [hurbcom/vagas](https://github.com/hurbcom/vagas) | 24 | 5 | 0 | MIT | 2022-06-21 | 💼 É dev? É devops? É bom? Quer mexer com muita tecnologia e desafios? Vem pro match! |
-| 45 | [nixpulvis/brainfuck](https://github.com/nixpulvis/brainfuck) | 23 | 2 | 9 | — | 2026-10-08 | A simple brainfuck interpreter in Rust. |
-| 46 | [project-aki/Hello-World](https://github.com/project-aki/Hello-World) | 23 | 10 | 1 | MIT | 2021-08-13 | "Hello World" Programming languages list |
-| 47 | [VU-Programming/sypp-skeleton](https://github.com/VU-Programming/sypp-skeleton) | 23 | 51 | 0 | NOASSERTION | 2026-06-18 | Systems Programming Project skeleton for C |
-| 48 | [luigibonati/data-driven-CVs](https://github.com/luigibonati/data-driven-CVs) | 22 | 5 | 0 | — | 2024-06-06 | Supporting material for the paper "Data driven collective variables for enhanced sampling" |
-| 49 | [MrxSiN/ThreadsHideAds](https://github.com/MrxSiN/ThreadsHideAds) | 21 | 0 | 0 | GPL-3.0 | 2026-12-10 | A focused Xposed module for removing sponsored feed items from Threads, for LSPosed or LSPatch |
-| 50 | [AllAlgorithms/brainfuck](https://github.com/AllAlgorithms/brainfuck) | 21 | 4 | 0 | MIT | 2022-12-23 | Implementation of All ▲lgorithms in Brainfuck Programming Language |
-| 51 | [segiddins/BF](https://github.com/segiddins/BF) | 20 | 0 | 0 | — | 2015-08-14 | A threaded brainfuck interpreter written in Swift |
-| 52 | [dougaak/Brainfuck-Calculator](https://github.com/dougaak/Brainfuck-Calculator) | 20 | 7 | 0 | Unlicense | 2024-07-01 | A very simple calculator written in Brainfuck. |
-| 53 | [Kimmax/BEE-MOVIE-SCRIPT-BUT-IN-BRAINFUCK](https://github.com/Kimmax/BEE-MOVIE-SCRIPT-BUT-IN-BRAINFUCK) | 20 | 4 | 3 | — | 2016-12-13 | THE ENTIRE BEE MOVIE SCRIPT BUT IN BRAINFUCK |
-| 54 | [arkark/15puzzle-brainfuck](https://github.com/arkark/15puzzle-brainfuck) | 20 | 5 | 0 | MIT | 2020-10-21 | A 15 puzzle written in Brainfuck |
-| 55 | [if-not-nil/dots](https://github.com/if-not-nil/dots) | 19 | 0 | 0 | — | 2026-10-05 | .files |
-| 56 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
-| 57 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
-| 58 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
-| 59 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-13 | OpenWrt firmware compile scripts with kernel 7.3.y |
-| 60 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
-| 61 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |
-| 62 | [jailctf/challenges-2025](https://github.com/jailctf/challenges-2025) | 16 | 0 | 0 | — | 2025-10-16 | EYES WIDE OPEN |
-| 63 | [WitsOCLab/DLP4710-SLM](https://github.com/WitsOCLab/DLP4710-SLM) | 16 | 5 | 0 | CC-BY-SA-4.0 | 2021-04-05 | A 3D printed modification to the DLP4710EVM DMD to turn it into a lab-usable spatial light modulator. |
-| 64 | [spl0i7/gollvm-bf](https://github.com/spl0i7/gollvm-bf) | 15 | 3 | 0 | — | 2022-12-27 |  |
-| 65 | [rafalagoon/not_enough_nots](https://github.com/rafalagoon/not_enough_nots) | 15 | 10 | 1 | GPL-3.0 | 2024-05-29 | Just a very stupid experiment with logical operators |
-| 66 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 15 | 1 | 7 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
-| 67 | [shhivv/bf-interpreter](https://github.com/shhivv/bf-interpreter) | 15 | 1 | 0 | — | 2024-12-15 |  |
-| 68 | [NonerKao/BICIB](https://github.com/NonerKao/BICIB) | 15 | 0 | 0 | GPL-3.0 | 2015-09-25 | BICIB: Brainfuck Interpreter/Compiler In Brainfuck |
-| 69 | [eriknyquist/bfi](https://github.com/eriknyquist/bfi) | 14 | 1 | 1 | MIT | 2025-11-08 | Fast optimizing Brainfuck interpreter in pure python |
-| 70 | [iolivia/fizzbuzz](https://github.com/iolivia/fizzbuzz) | 14 | 15 | 1 | — | 2024-12-22 | FizzBuzz in all the languages |
-| 71 | [Dash-Lambda/Eso](https://github.com/Dash-Lambda/Eso) | 14 | 1 | 0 | MIT | 2021-10-19 | A (mostly) purely functional console-based esoteric language interpreter. |
-| 72 | [yilbegan/telefuck](https://github.com/yilbegan/telefuck) | 14 | 0 | 0 | — | 2021-08-27 | Telegram bot written in brainfuck and python |
-| 73 | [bf-enterprise-solutions/bf.style](https://github.com/bf-enterprise-solutions/bf.style) | 13 | 0 | 0 | — | 2026-08-06 | State-of-art style guide for medium-to-huge repositories and diverse teams of engineers. |
-| 74 | [ulughann/atOnrir](https://github.com/ulughann/atOnrir) | 13 | 0 | 0 | — | 2023-10-22 | Onrir youtube kanalının videolarının kaynakça ve kod örnekleri. |
-| 75 | [chumer/bf](https://github.com/chumer/bf) | 13 | 3 | 3 | UPL-1.0 | 2018-03-07 | Brainf*ck interpreter |
-| 76 | [bf-enterprise-solutions/str.bf](https://github.com/bf-enterprise-solutions/str.bf) | 13 | 0 | 0 | WTFPL | 2024-04-10 | High efficiency string manipulation in Brainfuck, re-imagined. |
-| 77 | [EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery](https://github.com/EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery) | 13 | 0 | 0 | — | 2026-10-07 | 💻NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno). Node.js course from zero to mastery from Udemy site. |
-| 78 | [Lalit-Kumar-Badhotiya/BrainFuck](https://github.com/Lalit-Kumar-Badhotiya/BrainFuck) | 13 | 0 | 0 | GPL-3.0 | 2026-09-30 | Brainfuck is an esoteric programming language created in 1993 by Swiss physics student Urban Müller. |
-| 79 | [adityarajpt/HelloWorldInator](https://github.com/adityarajpt/HelloWorldInator) | 13 | 6 | 1 | — | 2023-11-10 | Repository based on a reddit comment |
-| 80 | [evelance/brainiac](https://github.com/evelance/brainiac) | 12 | 1 | 0 | AGPL-3.0 | 2025-05-24 | Interactive Brainfuck compiler/interpreter/profiler/transpiler written in Zig |
-| 81 | [xlsft/bfetch](https://github.com/xlsft/bfetch) | 12 | 1 | 0 | — | 2026-04-17 | BFetch - fast system fetch written in brainf**k |
-| 82 | [mzattera/FuckBench](https://github.com/mzattera/FuckBench) | 12 | 1 | 8 | GPL-3.0 | 2026-02-22 | FuckBench (FB) is a set of development tools to compile several languages to BrainFuck. |
-| 83 | [mapcode-foundation/mapcode-java](https://github.com/mapcode-foundation/mapcode-java) | 12 | 2 | 0 | Apache-2.0 | 2026-08-17 | Mapcode Library for Java |
-| 84 | [jiangqn/aspect_extraction](https://github.com/jiangqn/aspect_extraction) | 12 | 4 | 0 | — | 2019-02-16 | Auto labeling-tool implemented with PyTorch for aspect-based sentiment analysis. |
-| 85 | [EhsanShahbazii/Coursera-AI-For-Everyone](https://github.com/EhsanShahbazii/Coursera-AI-For-Everyone) | 12 | 0 | 0 | — | 2026-10-07 | AI is not only for engineers. If you want your organization to become better at using AI, this is the course to tell ... |
-| 86 | [EhsanShahbazii/Coursera-JavaScript-Security-Refreshers](https://github.com/EhsanShahbazii/Coursera-JavaScript-Security-Refreshers) | 12 | 0 | 0 | — | 2026-10-07 | This course is a Secure Javascript Programming Overview. It gives the student an introduction to JavaScript security ... |
-| 87 | [yude/ahnmika-white](https://github.com/yude/ahnmika-white) | 12 | 7 | 0 | MIT | 2025-09-20 | 白って200色あんねん |
-| 88 | [ValKmjolnir/brainfuck-jit](https://github.com/ValKmjolnir/brainfuck-jit) | 12 | 1 | 0 | MIT | 2025-08-09 | Brainfuck Just-In-Time compiler written in C++ |
-| 89 | [wolflo/k-brainfuck-semantics](https://github.com/wolflo/k-brainfuck-semantics) | 12 | 0 | 0 | NOASSERTION | 2021-02-01 | Formal semantics of the Brainfuck language in K |
-| 90 | [kanpapa/MC68EZ328](https://github.com/kanpapa/MC68EZ328) | 11 | 3 | 3 | BSD-3-Clause | 2024-02-24 | MC68EZ328 DragonOne SBC |
-| 91 | [dadap/pIqaD-fonts](https://github.com/dadap/pIqaD-fonts) | 11 | 2 | 2 | NOASSERTION | 2018-02-09 | Fonts for the Klingon pIqaD writing system |
-| 92 | [jaywyawhare/Brainfuck-ML](https://github.com/jaywyawhare/Brainfuck-ML) | 11 | 0 | 0 | — | 2026-03-07 | ML/DL/NLP/RL algorithms implemented in Brainfuck. |
-| 93 | [leifniem/ohscript](https://github.com/leifniem/ohscript) | 11 | 1 | 0 | — | 2017-07-02 | An approach to transform my handwriting into a font. |
-| 94 | [saulpw/brainfuck](https://github.com/saulpw/brainfuck) | 11 | 2 | 0 | — | 2016-07-24 | a simple brainfuck interpreter |
-| 95 | [turbio/bfcc](https://github.com/turbio/bfcc) | 11 | 1 | 0 | — | 2024-02-10 | compile llvm to brainfuck |
-| 96 | [jhoviatt/bfi](https://github.com/jhoviatt/bfi) | 10 | 0 | 0 | MIT | 2023-01-21 | A brain*** interpreter in C |
-| 97 | [MrxSiN/GmailHideAds](https://github.com/MrxSiN/GmailHideAds) | 10 | 0 | 1 | GPL-3.0 | 2026-11-23 | A focused Xposed module for removing sponsored rows from the Gmail Android app |
-| 98 | [libfirm/firm-bf](https://github.com/libfirm/firm-bf) | 10 | 3 | 0 | GPL-2.0 | 2019-03-28 | Brainfuck compiler to native code |
-| 99 | [SOF3/brainfuck-cpu](https://github.com/SOF3/brainfuck-cpu) | 10 | 2 | 0 | MIT | 2018-03-09 | A Logisim schematic for a CPU that implements the Brainfuck language. |
-| 100 | [Helowld/Hello-World](https://github.com/Helowld/Hello-World) | 10 | 14 | 37 | CC-BY-SA-4.0 | 2021-09-14 | An attempt to create Hello-World program in all available programming languages, and extra info and fun fact about them |
+| 40 | [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside) | 27 | 1 | 0 | MIT | 2026-12-15 | ** hardware-accelerated brainfuck ** |
+| 41 | [nicuveo/advent-of-code](https://github.com/nicuveo/advent-of-code) | 26 | 0 | 0 | — | 2026-12-09 |  |
+| 42 | [munirapp/kodingan-asli-manusia](https://github.com/munirapp/kodingan-asli-manusia) | 26 | 11 | 0 | NOASSERTION | 2024-12-27 | Ini kodingan asli manusia suer dah |
+| 43 | [sit-itmo/DoomBF](https://github.com/sit-itmo/DoomBF) | 25 | 4 | 0 | NOASSERTION | 2026-08-28 | Running classic Doom on Brainfuck |
+| 44 | [erwijet/BrainF.Net](https://github.com/erwijet/BrainF.Net) | 25 | 2 | 0 | — | 2021-07-06 | A .NET brainfuck code parsing and execution library |
+| 45 | [hurbcom/vagas](https://github.com/hurbcom/vagas) | 24 | 5 | 0 | MIT | 2022-06-21 | 💼 É dev? É devops? É bom? Quer mexer com muita tecnologia e desafios? Vem pro match! |
+| 46 | [nixpulvis/brainfuck](https://github.com/nixpulvis/brainfuck) | 23 | 2 | 9 | — | 2026-10-08 | A simple brainfuck interpreter in Rust. |
+| 47 | [project-aki/Hello-World](https://github.com/project-aki/Hello-World) | 23 | 10 | 1 | MIT | 2021-08-13 | "Hello World" Programming languages list |
+| 48 | [VU-Programming/sypp-skeleton](https://github.com/VU-Programming/sypp-skeleton) | 23 | 51 | 0 | NOASSERTION | 2026-06-18 | Systems Programming Project skeleton for C |
+| 49 | [luigibonati/data-driven-CVs](https://github.com/luigibonati/data-driven-CVs) | 22 | 5 | 0 | — | 2024-06-06 | Supporting material for the paper "Data driven collective variables for enhanced sampling" |
+| 50 | [MrxSiN/ThreadsHideAds](https://github.com/MrxSiN/ThreadsHideAds) | 21 | 0 | 0 | GPL-3.0 | 2026-12-10 | A focused Xposed module for removing sponsored feed items from Threads, for LSPosed or LSPatch |
+| 51 | [AllAlgorithms/brainfuck](https://github.com/AllAlgorithms/brainfuck) | 21 | 4 | 0 | MIT | 2022-12-23 | Implementation of All ▲lgorithms in Brainfuck Programming Language |
+| 52 | [segiddins/BF](https://github.com/segiddins/BF) | 20 | 0 | 0 | — | 2015-08-14 | A threaded brainfuck interpreter written in Swift |
+| 53 | [dougaak/Brainfuck-Calculator](https://github.com/dougaak/Brainfuck-Calculator) | 20 | 7 | 0 | Unlicense | 2024-07-01 | A very simple calculator written in Brainfuck. |
+| 54 | [Kimmax/BEE-MOVIE-SCRIPT-BUT-IN-BRAINFUCK](https://github.com/Kimmax/BEE-MOVIE-SCRIPT-BUT-IN-BRAINFUCK) | 20 | 4 | 3 | — | 2016-12-13 | THE ENTIRE BEE MOVIE SCRIPT BUT IN BRAINFUCK |
+| 55 | [arkark/15puzzle-brainfuck](https://github.com/arkark/15puzzle-brainfuck) | 20 | 5 | 0 | MIT | 2020-10-21 | A 15 puzzle written in Brainfuck |
+| 56 | [if-not-nil/dots](https://github.com/if-not-nil/dots) | 19 | 0 | 0 | — | 2026-10-05 | .files |
+| 57 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
+| 58 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
+| 59 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
+| 60 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-15 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 61 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
+| 62 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 17 | 1 | 7 | MIT | 2026-12-11 | Unlimited Original Backup with Video Boost and Library Management. |
+| 63 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |
+| 64 | [jailctf/challenges-2025](https://github.com/jailctf/challenges-2025) | 16 | 0 | 0 | — | 2025-10-16 | EYES WIDE OPEN |
+| 65 | [WitsOCLab/DLP4710-SLM](https://github.com/WitsOCLab/DLP4710-SLM) | 16 | 5 | 0 | CC-BY-SA-4.0 | 2021-04-05 | A 3D printed modification to the DLP4710EVM DMD to turn it into a lab-usable spatial light modulator. |
+| 66 | [spl0i7/gollvm-bf](https://github.com/spl0i7/gollvm-bf) | 15 | 3 | 0 | — | 2022-12-27 |  |
+| 67 | [rafalagoon/not_enough_nots](https://github.com/rafalagoon/not_enough_nots) | 15 | 10 | 1 | GPL-3.0 | 2024-05-29 | Just a very stupid experiment with logical operators |
+| 68 | [shhivv/bf-interpreter](https://github.com/shhivv/bf-interpreter) | 15 | 1 | 0 | — | 2024-12-15 |  |
+| 69 | [NonerKao/BICIB](https://github.com/NonerKao/BICIB) | 15 | 0 | 0 | GPL-3.0 | 2015-09-25 | BICIB: Brainfuck Interpreter/Compiler In Brainfuck |
+| 70 | [eriknyquist/bfi](https://github.com/eriknyquist/bfi) | 14 | 1 | 1 | MIT | 2025-11-08 | Fast optimizing Brainfuck interpreter in pure python |
+| 71 | [iolivia/fizzbuzz](https://github.com/iolivia/fizzbuzz) | 14 | 15 | 1 | — | 2024-12-22 | FizzBuzz in all the languages |
+| 72 | [Dash-Lambda/Eso](https://github.com/Dash-Lambda/Eso) | 14 | 1 | 0 | MIT | 2021-10-19 | A (mostly) purely functional console-based esoteric language interpreter. |
+| 73 | [yilbegan/telefuck](https://github.com/yilbegan/telefuck) | 14 | 0 | 0 | — | 2021-08-27 | Telegram bot written in brainfuck and python |
+| 74 | [bf-enterprise-solutions/bf.style](https://github.com/bf-enterprise-solutions/bf.style) | 13 | 0 | 0 | — | 2026-08-06 | State-of-art style guide for medium-to-huge repositories and diverse teams of engineers. |
+| 75 | [ulughann/atOnrir](https://github.com/ulughann/atOnrir) | 13 | 0 | 0 | — | 2023-10-22 | Onrir youtube kanalının videolarının kaynakça ve kod örnekleri. |
+| 76 | [chumer/bf](https://github.com/chumer/bf) | 13 | 3 | 3 | UPL-1.0 | 2018-03-07 | Brainf*ck interpreter |
+| 77 | [bf-enterprise-solutions/str.bf](https://github.com/bf-enterprise-solutions/str.bf) | 13 | 0 | 0 | WTFPL | 2024-04-10 | High efficiency string manipulation in Brainfuck, re-imagined. |
+| 78 | [EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery](https://github.com/EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery) | 13 | 0 | 0 | — | 2026-10-07 | 💻NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno). Node.js course from zero to mastery from Udemy site. |
+| 79 | [Lalit-Kumar-Badhotiya/BrainFuck](https://github.com/Lalit-Kumar-Badhotiya/BrainFuck) | 13 | 0 | 0 | GPL-3.0 | 2026-09-30 | Brainfuck is an esoteric programming language created in 1993 by Swiss physics student Urban Müller. |
+| 80 | [adityarajpt/HelloWorldInator](https://github.com/adityarajpt/HelloWorldInator) | 13 | 6 | 1 | — | 2023-11-10 | Repository based on a reddit comment |
+| 81 | [evelance/brainiac](https://github.com/evelance/brainiac) | 12 | 1 | 0 | AGPL-3.0 | 2025-05-24 | Interactive Brainfuck compiler/interpreter/profiler/transpiler written in Zig |
+| 82 | [xlsft/bfetch](https://github.com/xlsft/bfetch) | 12 | 1 | 0 | — | 2026-04-17 | BFetch - fast system fetch written in brainf**k |
+| 83 | [mzattera/FuckBench](https://github.com/mzattera/FuckBench) | 12 | 1 | 8 | GPL-3.0 | 2026-02-22 | FuckBench (FB) is a set of development tools to compile several languages to BrainFuck. |
+| 84 | [mapcode-foundation/mapcode-java](https://github.com/mapcode-foundation/mapcode-java) | 12 | 2 | 0 | Apache-2.0 | 2026-08-17 | Mapcode Library for Java |
+| 85 | [jiangqn/aspect_extraction](https://github.com/jiangqn/aspect_extraction) | 12 | 4 | 0 | — | 2019-02-16 | Auto labeling-tool implemented with PyTorch for aspect-based sentiment analysis. |
+| 86 | [EhsanShahbazii/Coursera-AI-For-Everyone](https://github.com/EhsanShahbazii/Coursera-AI-For-Everyone) | 12 | 0 | 0 | — | 2026-10-07 | AI is not only for engineers. If you want your organization to become better at using AI, this is the course to tell ... |
+| 87 | [EhsanShahbazii/Coursera-JavaScript-Security-Refreshers](https://github.com/EhsanShahbazii/Coursera-JavaScript-Security-Refreshers) | 12 | 0 | 0 | — | 2026-10-07 | This course is a Secure Javascript Programming Overview. It gives the student an introduction to JavaScript security ... |
+| 88 | [yude/ahnmika-white](https://github.com/yude/ahnmika-white) | 12 | 7 | 0 | MIT | 2025-09-20 | 白って200色あんねん |
+| 89 | [ValKmjolnir/brainfuck-jit](https://github.com/ValKmjolnir/brainfuck-jit) | 12 | 1 | 0 | MIT | 2025-08-09 | Brainfuck Just-In-Time compiler written in C++ |
+| 90 | [wolflo/k-brainfuck-semantics](https://github.com/wolflo/k-brainfuck-semantics) | 12 | 0 | 0 | NOASSERTION | 2021-02-01 | Formal semantics of the Brainfuck language in K |
+| 91 | [kanpapa/MC68EZ328](https://github.com/kanpapa/MC68EZ328) | 11 | 3 | 3 | BSD-3-Clause | 2024-02-24 | MC68EZ328 DragonOne SBC |
+| 92 | [dadap/pIqaD-fonts](https://github.com/dadap/pIqaD-fonts) | 11 | 2 | 2 | NOASSERTION | 2018-02-09 | Fonts for the Klingon pIqaD writing system |
+| 93 | [jaywyawhare/Brainfuck-ML](https://github.com/jaywyawhare/Brainfuck-ML) | 11 | 0 | 0 | — | 2026-03-07 | ML/DL/NLP/RL algorithms implemented in Brainfuck. |
+| 94 | [leifniem/ohscript](https://github.com/leifniem/ohscript) | 11 | 1 | 0 | — | 2017-07-02 | An approach to transform my handwriting into a font. |
+| 95 | [saulpw/brainfuck](https://github.com/saulpw/brainfuck) | 11 | 2 | 0 | — | 2016-07-24 | a simple brainfuck interpreter |
+| 96 | [turbio/bfcc](https://github.com/turbio/bfcc) | 11 | 1 | 0 | — | 2024-02-10 | compile llvm to brainfuck |
+| 97 | [MrxSiN/GmailHideAds](https://github.com/MrxSiN/GmailHideAds) | 11 | 0 | 1 | GPL-3.0 | 2026-11-23 | A focused Xposed module for removing sponsored rows from the Gmail Android app |
+| 98 | [jhoviatt/bfi](https://github.com/jhoviatt/bfi) | 10 | 0 | 0 | MIT | 2023-01-21 | A brain*** interpreter in C |
+| 99 | [libfirm/firm-bf](https://github.com/libfirm/firm-bf) | 10 | 3 | 0 | GPL-2.0 | 2019-03-28 | Brainfuck compiler to native code |
+| 100 | [SOF3/brainfuck-cpu](https://github.com/SOF3/brainfuck-cpu) | 10 | 2 | 0 | MIT | 2018-03-09 | A Logisim schematic for a CPU that implements the Brainfuck language. |

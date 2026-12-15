@@ -1,10 +1,10 @@
 # Top 100 Factor repositories on GitHub
 
-Ranked by stars. GitHub reports **326** total repositories matching `language:Factor`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **325** total repositories matching `language:Factor`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [factor/factor](https://github.com/factor/factor) | 1,875 | 225 | 628 | BSD-2-Clause | 2026-12-12 | Factor programming language |
+| 1 | [factor/factor](https://github.com/factor/factor) | 1,874 | 225 | 628 | BSD-2-Clause | 2026-12-12 | Factor programming language |
 | 2 | [mrjbq7/re-factor](https://github.com/mrjbq7/re-factor) | 154 | 16 | 0 | NOASSERTION | 2026-12-06 | Small utilities and vocabularies implemented in the Factor programming language. |
 | 3 | [nicolas-p/skov](https://github.com/nicolas-p/skov) | 104 | 10 | 4 | NOASSERTION | 2019-08-31 | A visual programming environment. |
 | 4 | [forthnutter/USB](https://github.com/forthnutter/USB) | 67 | 24 | 0 | — | 2020-06-21 | Look at interfacing to Embeded USB Devices using Factor |
@@ -12,7 +12,7 @@ Ranked by stars. GitHub reports **326** total repositories matching `language:Fa
 | 6 | [Bubbler-4/factor-problem-solving](https://github.com/Bubbler-4/factor-problem-solving) | 22 | 0 | 0 | BSD-2-Clause | 2021-01-22 | Solutions to various problems written in Factor |
 | 7 | [hustlingchen/ALFM](https://github.com/hustlingchen/ALFM) | 15 | 5 | 0 | — | 2018-09-24 |  |
 | 8 | [mcandre/factcheck](https://github.com/mcandre/factcheck) | 14 | 2 | 0 | — | 2020-05-09 | A Factor port of QuickCheck unit test framework |
-| 9 | [exercism/factor](https://github.com/exercism/factor) | 14 | 18 | 1 | MIT | 2026-12-08 | Exercism exercises in Factor. |
+| 9 | [exercism/factor](https://github.com/exercism/factor) | 14 | 18 | 3 | MIT | 2026-12-08 | Exercism exercises in Factor. |
 | 10 | [selaere/boil](https://github.com/selaere/boil) | 12 | 1 | 0 | MIT | 2026-09-30 | lambda calculus if it was messed up |
 | 11 | [x6j8x/factor-machine](https://github.com/x6j8x/factor-machine) | 10 | 0 | 0 | — | 2022-03-15 | Port of the Erlang webmachine to Factor |
 | 12 | [kusumotonorio/factlog](https://github.com/kusumotonorio/factlog) | 10 | 2 | 0 | — | 2020-04-07 | subset-Prolog-like DSL running on Factor |

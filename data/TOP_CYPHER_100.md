@@ -1,6 +1,6 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,638** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,651** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Ranked by stars. GitHub reports **2,638** total repositories matching `language:
 | 60 | [martinohanlon/qdrant-neo4j-graphrag](https://github.com/martinohanlon/qdrant-neo4j-graphrag) | 7 | 0 | 0 | — | 2025-09-26 | Qdrant Vector Space Data 2025 - Hands-on GraphRAG |
 | 61 | [GinHikat/Document-Graph-Representation](https://github.com/GinHikat/Document-Graph-Representation) | 6 | 5 | 0 | — | 2026-05-15 | A full-stack knowledge graph-based Retrieval Augmented Generation (RAG) system for Vietnamese tax law documents. Comp... |
 | 62 | [sdaschner/movies-java-quarkus](https://github.com/sdaschner/movies-java-quarkus) | 6 | 2 | 0 | — | 2022-12-28 | Neo4j Movies Example with Quarkus |
-| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 17 | — | 2026-12-11 |  |
+| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 17 | — | 2026-12-15 |  |
 | 64 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 65 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 66 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |
@@ -89,18 +89,18 @@ Ranked by stars. GitHub reports **2,638** total repositories matching `language:
 | 83 | [cloud-club/kafka-chill-gi-study](https://github.com/cloud-club/kafka-chill-gi-study) | 3 | 4 | 26 | — | 2025-04-29 | 7기 kafka 스터디 시즌 1 |
 | 84 | [josephazar/graph_of_things](https://github.com/josephazar/graph_of_things) | 3 | 0 | 0 | — | 2025-10-22 |  |
 | 85 | [ndigirigijohn/neo4j-workshops](https://github.com/ndigirigijohn/neo4j-workshops) | 3 | 13 | 0 | — | 2026-06-20 |  |
-| 86 | [kiritosmiles/perfume_web](https://github.com/kiritosmiles/perfume_web) | 3 | 0 | 0 | — | 2026-06-27 | 情绪人格×香水 AI Agent是一款面向 C 端用户的智能香氛推荐系统。系统以大语言模型（LLM）为核心推理引擎，结合 GraphRAG 图结构推理、情感分析和三层分层记忆架构，将用户的情绪状态、人格特征、使用场景与香调知识图谱进行... |
-| 87 | [neo4j-product-examples/demo-fraud](https://github.com/neo4j-product-examples/demo-fraud) | 3 | 3 | 0 | Apache-2.0 | 2026-04-07 |  |
-| 88 | [elizarp/tdc-sp-2025-neo4j](https://github.com/elizarp/tdc-sp-2025-neo4j) | 3 | 1 | 0 | — | 2025-09-23 |  |
-| 89 | [qk0614/MECE_legal](https://github.com/qk0614/MECE_legal) | 3 | 0 | 0 | — | 2026-06-05 |  |
-| 90 | [techristosP/neo4j-project](https://github.com/techristosP/neo4j-project) | 3 | 0 | 0 | — | 2024-05-12 | Social Network Analysis in Neo4j Graph DB with Python |
-| 91 | [graphadvantage/neo4j-na-rail-network](https://github.com/graphadvantage/neo4j-na-rail-network) | 3 | 0 | 0 | — | 2023-10-28 | North American Rail Network in Neo4j + GDS + NeoDash |
-| 92 | [imagines-nummorum/agentic-graph-rag](https://github.com/imagines-nummorum/agentic-graph-rag) | 3 | 1 | 0 | Apache-2.0 | 2026-03-25 | GraphRAG-Driven Agentic Reasoning: A Research Prototype using ADK, MCP, and Neo4j |
-| 93 | [lorenzofavaro/meal-planner-graphrag](https://github.com/lorenzofavaro/meal-planner-graphrag) | 3 | 0 | 0 | MIT | 2025-08-13 | AI meal planning assistant leveraging GraphRAG, Neo4j, and LLMs for personalized recipes and shopping lists. |
-| 94 | [ana-tam/conservation-graphs](https://github.com/ana-tam/conservation-graphs) | 3 | 0 | 0 | NOASSERTION | 2025-02-11 | The companion repository to the PhD thesis 'Applying Graph Theory to Conservation Documentation' by Ana Tam (2024, UAL) |
-| 95 | [chenshaow621-coder/financial-ex](https://github.com/chenshaow621-coder/financial-ex) | 3 | 0 | 1 | — | 2026-05-25 | financial extraction project |
-| 96 | [stolostron/knowledge-graph](https://github.com/stolostron/knowledge-graph) | 3 | 8 | 2 | — | 2025-09-25 |  |
-| 97 | [SylvainBrouwer/neo4j-snomed-cci](https://github.com/SylvainBrouwer/neo4j-snomed-cci) | 3 | 0 | 0 | MIT | 2025-03-25 | Cypher scripts for loading SNOMED CT into Neo4j + queries for terms related to categories in an adaptation of the Cha... |
-| 98 | [RanaRomdhane/neo4j-lab](https://github.com/RanaRomdhane/neo4j-lab) | 3 | 0 | 0 | — | 2025-10-26 | Airlines Routes Graph Database - A Neo4j-based graph database for analyzing airline routes, airports, and flight conn... |
-| 99 | [DeNeRATe-cool/BUAA_Software_resources](https://github.com/DeNeRATe-cool/BUAA_Software_resources) | 3 | 1 | 0 | — | 2026-01-16 | BUAA 23级软件学院 软件工程系列课程资料 含《软件工程基础》、《软件系统分析与设计》 |
-| 100 | [Linkurious/dataset-aml](https://github.com/Linkurious/dataset-aml) | 3 | 2 | 0 | — | 2026-10-02 | AML Dataset |
+| 86 | [neo4j-product-examples/demo-fraud](https://github.com/neo4j-product-examples/demo-fraud) | 3 | 3 | 0 | Apache-2.0 | 2026-04-07 |  |
+| 87 | [elizarp/tdc-sp-2025-neo4j](https://github.com/elizarp/tdc-sp-2025-neo4j) | 3 | 1 | 0 | — | 2025-09-23 |  |
+| 88 | [qk0614/MECE_legal](https://github.com/qk0614/MECE_legal) | 3 | 0 | 0 | — | 2026-06-05 |  |
+| 89 | [techristosP/neo4j-project](https://github.com/techristosP/neo4j-project) | 3 | 0 | 0 | — | 2024-05-12 | Social Network Analysis in Neo4j Graph DB with Python |
+| 90 | [graphadvantage/neo4j-na-rail-network](https://github.com/graphadvantage/neo4j-na-rail-network) | 3 | 0 | 0 | — | 2023-10-28 | North American Rail Network in Neo4j + GDS + NeoDash |
+| 91 | [imagines-nummorum/agentic-graph-rag](https://github.com/imagines-nummorum/agentic-graph-rag) | 3 | 1 | 0 | Apache-2.0 | 2026-03-25 | GraphRAG-Driven Agentic Reasoning: A Research Prototype using ADK, MCP, and Neo4j |
+| 92 | [lorenzofavaro/meal-planner-graphrag](https://github.com/lorenzofavaro/meal-planner-graphrag) | 3 | 0 | 0 | MIT | 2025-08-13 | AI meal planning assistant leveraging GraphRAG, Neo4j, and LLMs for personalized recipes and shopping lists. |
+| 93 | [ana-tam/conservation-graphs](https://github.com/ana-tam/conservation-graphs) | 3 | 0 | 0 | NOASSERTION | 2025-02-11 | The companion repository to the PhD thesis 'Applying Graph Theory to Conservation Documentation' by Ana Tam (2024, UAL) |
+| 94 | [chenshaow621-coder/financial-ex](https://github.com/chenshaow621-coder/financial-ex) | 3 | 0 | 1 | — | 2026-05-25 | financial extraction project |
+| 95 | [stolostron/knowledge-graph](https://github.com/stolostron/knowledge-graph) | 3 | 8 | 2 | — | 2025-09-25 |  |
+| 96 | [SylvainBrouwer/neo4j-snomed-cci](https://github.com/SylvainBrouwer/neo4j-snomed-cci) | 3 | 0 | 0 | MIT | 2025-03-25 | Cypher scripts for loading SNOMED CT into Neo4j + queries for terms related to categories in an adaptation of the Cha... |
+| 97 | [RanaRomdhane/neo4j-lab](https://github.com/RanaRomdhane/neo4j-lab) | 3 | 0 | 0 | — | 2025-10-26 | Airlines Routes Graph Database - A Neo4j-based graph database for analyzing airline routes, airports, and flight conn... |
+| 98 | [DeNeRATe-cool/BUAA_Software_resources](https://github.com/DeNeRATe-cool/BUAA_Software_resources) | 3 | 1 | 0 | — | 2026-01-16 | BUAA 23级软件学院 软件工程系列课程资料 含《软件工程基础》、《软件系统分析与设计》 |
+| 99 | [Linkurious/dataset-aml](https://github.com/Linkurious/dataset-aml) | 3 | 2 | 0 | — | 2026-10-02 | AML Dataset |
+| 100 | [giacomote/TheGraphSquad](https://github.com/giacomote/TheGraphSquad) | 3 | 1 | 0 | BSD-3-Clause | 2026-11-14 | A repo to keep all the Graph Analytics files and exercises. |

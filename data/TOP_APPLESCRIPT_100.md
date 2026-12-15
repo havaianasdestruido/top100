@@ -1,19 +1,19 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,568** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,566** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,795 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
+| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,794 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,086 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
-| 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,019 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,087 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-14 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 1 | MIT | 2026-12-15 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 24 | [codez/ImportPhotoFolders](https://github.com/codez/ImportPhotoFolders) | 248 | 41 | 3 | MIT | 2017-10-18 | Import a folder hierarchy as albums into OS X Photos. |
 | 25 | [stisti/jenkins-app](https://github.com/stisti/jenkins-app) | 247 | 20 | 5 | — | 2014-07-20 | Make Jenkins behave like a Mac application to make it easier to manage. |
 | 26 | [ripperhe/bob-popclip](https://github.com/ripperhe/bob-popclip) | 227 | 16 | 6 | GPL-3.0 | 2026-05-30 | 用于快捷调用 Bob 的 PopClip 插件 |
-| 27 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 226 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
+| 27 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 227 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
 | 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 221 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
@@ -82,7 +82,7 @@ Ranked by stars. GitHub reports **4,568** total repositories matching `language:
 | 76 | [emorydunn/CaptureOneScripts](https://github.com/emorydunn/CaptureOneScripts) | 77 | 8 | 5 | MIT | 2025-04-02 | A collection of AppleScripts for use with Capture One |
 | 77 | [chris1111/Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) | 75 | 9 | 0 | MIT | 2021-02-17 | This tool is design for create OpenCore Themes Visit BLOG : https://com-chris1111.github.io |
 | 78 | [ChristoferK/AppleScriptive](https://github.com/ChristoferK/AppleScriptive) | 75 | 5 | 1 | MIT | 2019-11-17 | Functional AppleScripts operating out of Keyboard Maestro, Alfred and Automator to optimise productivity. |
-| 79 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 73 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |
+| 79 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 74 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |
 | 80 | [erfnzdeh/too-lazy-to-refresh](https://github.com/erfnzdeh/too-lazy-to-refresh) | 73 | 0 | 0 | — | 2026-08-08 | A tiny AppleScript that refreshes my Sharif University course-registration page and blasts an alarm the moment it opens. |
 | 81 | [markokaestner/of-task-actions](https://github.com/markokaestner/of-task-actions) | 73 | 9 | 8 | NOASSERTION | 2013-12-27 | Alfred 2 OmniFocus Task Actions Workflow |
 | 82 | [rayman813/coda2-mode-jquery](https://github.com/rayman813/coda2-mode-jquery) | 72 | 10 | 0 | — | 2014-06-05 | jQuery Syntax Mode/Highlight/Autocomplete for Coda 2 |

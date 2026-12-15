@@ -1,10 +1,10 @@
 # Top 100 Gosu repositories on GitHub
 
-Ranked by stars. GitHub reports **774** total repositories matching `language:Gosu`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **775** total repositories matching `language:Gosu`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [gosu-lang/gosu-lang](https://github.com/gosu-lang/gosu-lang) | 481 | 88 | 70 | Apache-2.0 | 2026-12-09 | The Gosu programming language |
+| 1 | [gosu-lang/gosu-lang](https://github.com/gosu-lang/gosu-lang) | 482 | 88 | 71 | Apache-2.0 | 2026-12-15 | The Gosu programming language |
 | 2 | [entaq/GoogleAppsScript](https://github.com/entaq/GoogleAppsScript) | 264 | 124 | 5 | — | 2014-06-16 | Sample code for Google Apps Script. |
 | 3 | [gsxhq/gsxui](https://github.com/gsxhq/gsxui) | 75 | 2 | 1 | NOASSERTION | 2026-12-14 | shadcn-style components for gsx — copy-in, type-checked, server-rendered |
 | 4 | [kazunori279/Fluent-Dashboard](https://github.com/kazunori279/Fluent-Dashboard) | 72 | 2 | 0 | Apache-2.0 | 2014-04-14 | A Google Spreadsheet designed to receive Fluentd event logs and display charts from them. |
@@ -47,15 +47,15 @@ Ranked by stars. GitHub reports **774** total repositories matching `language:Go
 | 41 | [Ilazki/gsc](https://github.com/Ilazki/gsc) | 7 | 3 | 0 | GPL-3.0 | 2021-01-22 | GreyScript preprocessor |
 | 42 | [seanpm2001/Anime_Studio_Woodblock_Printer](https://github.com/seanpm2001/Anime_Studio_Woodblock_Printer) | 6 | 1 | 0 | GPL-3.0 | 2023-03-14 | 👁️‍🗨️️🖼️🪵️ The Anime Studio woodblock art printer studio. Part of the Anime Studio software project. |
 | 43 | [mcdanielgilbert/gas-mysql](https://github.com/mcdanielgilbert/gas-mysql) | 6 | 3 | 0 | Apache-2.0 | 2014-04-21 | Utilities for using Google Apps Script's JDBC/Google Cloud SQL services |
-| 44 | [gosu-lang/gosu-fundamentals](https://github.com/gosu-lang/gosu-fundamentals) | 6 | 9 | 0 | BSD-3-Clause | 2019-06-06 | Programming fundamentals and common data structures implemented in Gosu |
-| 45 | [seanpm2001/Anime_Studio_SocialShare](https://github.com/seanpm2001/Anime_Studio_SocialShare) | 6 | 1 | 0 | GPL-3.0 | 2023-02-28 | 👁️‍🗨️️🎎️🎴️ The Anime Studio social share content sharing plugin. Part of the Anime Studio software project. |
-| 46 | [jkrshw/fugu-pass](https://github.com/jkrshw/fugu-pass) | 6 | 1 | 0 | GPL-3.0 | 2013-05-06 | Google App script for storing passwords in a spreadsheet encrypted with blowfish using PBKDF2 |
-| 47 | [seanpm2001/Anime_Studio_Manga-File-Format](https://github.com/seanpm2001/Anime_Studio_Manga-File-Format) | 6 | 1 | 0 | GPL-3.0 | 2023-03-14 | 👁️‍🗨️️🖼️📖️ The Anime Studio *.manga file format specification. Part of the Anime Studio software project. |
-| 48 | [seanpm2001/Anime_Studio_ChatBot](https://github.com/seanpm2001/Anime_Studio_ChatBot) | 6 | 1 | 0 | GPL-3.0 | 2023-03-01 | 👁️‍🗨️️🤖️🎴️ The Anime Studio chatbot. Part of the Anime Studio software project. |
-| 49 | [mrterry/latex_files](https://github.com/mrterry/latex_files) | 5 | 46 | 0 | — | 2012-04-20 | stuff for latex |
-| 50 | [akeefer/gosu-git](https://github.com/akeefer/gosu-git) | 5 | 1 | 0 | — | 2011-03-29 | Git wrappers for the Gosu language |
-| 51 | [iznogod/OSJH](https://github.com/iznogod/OSJH) | 5 | 0 | 0 | — | 2019-04-27 |  |
-| 52 | [mailtoharshit/Google-Cloud-Connecter](https://github.com/mailtoharshit/Google-Cloud-Connecter) | 5 | 17 | 0 | — | 2013-09-10 | This application connects Google Cloud Platform with Salesforce using Google Script a |
+| 44 | [mailtoharshit/Google-Cloud-Connecter](https://github.com/mailtoharshit/Google-Cloud-Connecter) | 6 | 17 | 0 | — | 2013-09-10 | This application connects Google Cloud Platform with Salesforce using Google Script a |
+| 45 | [gosu-lang/gosu-fundamentals](https://github.com/gosu-lang/gosu-fundamentals) | 6 | 9 | 0 | BSD-3-Clause | 2019-06-06 | Programming fundamentals and common data structures implemented in Gosu |
+| 46 | [seanpm2001/Anime_Studio_SocialShare](https://github.com/seanpm2001/Anime_Studio_SocialShare) | 6 | 1 | 0 | GPL-3.0 | 2023-02-28 | 👁️‍🗨️️🎎️🎴️ The Anime Studio social share content sharing plugin. Part of the Anime Studio software project. |
+| 47 | [jkrshw/fugu-pass](https://github.com/jkrshw/fugu-pass) | 6 | 1 | 0 | GPL-3.0 | 2013-05-06 | Google App script for storing passwords in a spreadsheet encrypted with blowfish using PBKDF2 |
+| 48 | [seanpm2001/Anime_Studio_Manga-File-Format](https://github.com/seanpm2001/Anime_Studio_Manga-File-Format) | 6 | 1 | 0 | GPL-3.0 | 2023-03-14 | 👁️‍🗨️️🖼️📖️ The Anime Studio *.manga file format specification. Part of the Anime Studio software project. |
+| 49 | [seanpm2001/Anime_Studio_ChatBot](https://github.com/seanpm2001/Anime_Studio_ChatBot) | 6 | 1 | 0 | GPL-3.0 | 2023-03-01 | 👁️‍🗨️️🤖️🎴️ The Anime Studio chatbot. Part of the Anime Studio software project. |
+| 50 | [mrterry/latex_files](https://github.com/mrterry/latex_files) | 5 | 46 | 0 | — | 2012-04-20 | stuff for latex |
+| 51 | [akeefer/gosu-git](https://github.com/akeefer/gosu-git) | 5 | 1 | 0 | — | 2011-03-29 | Git wrappers for the Gosu language |
+| 52 | [iznogod/OSJH](https://github.com/iznogod/OSJH) | 5 | 0 | 0 | — | 2019-04-27 |  |
 | 53 | [Spencer-Easton/Apps-Script-Script-API-Library](https://github.com/Spencer-Easton/Apps-Script-Script-API-Library) | 5 | 2 | 0 | — | 2018-05-22 | A generated library for the Apps Script API |
 | 54 | [esdalmaijer/Gmail_automatic_reply](https://github.com/esdalmaijer/Gmail_automatic_reply) | 5 | 2 | 0 | — | 2014-10-29 | Script for automatic replies to one email address linked to your Gmail account. |
 | 55 | [radicand/gsheet-to-json](https://github.com/radicand/gsheet-to-json) | 5 | 3 | 0 | — | 2012-10-21 | Convert your Google Spreadsheet to JSON |

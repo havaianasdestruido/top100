@@ -1,12 +1,12 @@
 # Top 100 Ballerina repositories on GitHub
 
-Ranked by stars. GitHub reports **5,616** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,620** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,882 | 844 | 1,752 | Apache-2.0 | 2026-12-14 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 72 | 5 | Apache-2.0 | 2026-12-13 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
-| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,508 | Apache-2.0 | 2026-11-25 | The Ballerina Library |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,883 | 844 | 1,751 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 72 | 5 | Apache-2.0 | 2026-12-14 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,509 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
 | 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 33 | 3 | Apache-2.0 | 2026-10-22 | Ballerina JWT module. |
 | 6 | [ballerina-platform/module-ballerina-grpc](https://github.com/ballerina-platform/module-ballerina-grpc) | 130 | 50 | 3 | Apache-2.0 | 2026-10-22 | Ballerina gRPC Module |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **5,616** total repositories matching `language:
 | 29 | [ballerina-platform/module-ballerinax-microsoft.onedrive](https://github.com/ballerina-platform/module-ballerinax-microsoft.onedrive) | 113 | 16 | 1 | Apache-2.0 | 2026-10-07 | The Ballerina connector to perform operations on the files, which is stored on OneDrive |
 | 30 | [ballerina-platform/edi-tools](https://github.com/ballerina-platform/edi-tools) | 113 | 17 | 1 | Apache-2.0 | 2026-09-15 | This library provides the functionality required to process EDI files and implement EDI integrations. |
 | 31 | [ballerina-platform/module-ballerinax-twitter](https://github.com/ballerina-platform/module-ballerinax-twitter) | 113 | 22 | 1 | Apache-2.0 | 2026-10-07 | This repo is to keep Ballerina Twitter connector implementation for Ballerina |
-| 32 | [ballerina-platform/module-ballerinax-java.jms](https://github.com/ballerina-platform/module-ballerinax-java.jms) | 113 | 27 | 1 | Apache-2.0 | 2026-10-14 |  |
+| 32 | [ballerina-platform/module-ballerinax-java.jms](https://github.com/ballerina-platform/module-ballerinax-java.jms) | 113 | 28 | 2 | Apache-2.0 | 2026-10-14 |  |
 | 33 | [ballerina-platform/module-ballerina-time](https://github.com/ballerina-platform/module-ballerina-time) | 113 | 33 | 0 | Apache-2.0 | 2026-12-07 | Ballerina time Module |
 | 34 | [ballerina-platform/module-ballerinai-transaction](https://github.com/ballerina-platform/module-ballerinai-transaction) | 113 | 39 | 0 | Apache-2.0 | 2026-10-20 | Ballerina internal module of transaction implementation |
 | 35 | [ballerina-platform/module-ballerina-uuid](https://github.com/ballerina-platform/module-ballerina-uuid) | 112 | 23 | 0 | Apache-2.0 | 2026-11-27 | Ballerina UUID Module |
@@ -54,13 +54,13 @@ Ranked by stars. GitHub reports **5,616** total repositories matching `language:
 | 48 | [ballerina-platform/module-ballerinax-mysql.driver](https://github.com/ballerina-platform/module-ballerinax-mysql.driver) | 109 | 11 | 1 | Apache-2.0 | 2026-12-07 | Ballerina Azure MySQL Module |
 | 49 | [ballerina-platform/module-ballerinax-mssql.driver](https://github.com/ballerina-platform/module-ballerinax-mssql.driver) | 108 | 10 | 1 | Apache-2.0 | 2026-12-07 | Ballerina MSSQL DB Driver |
 | 50 | [ballerina-platform/module-ballerinax-azure-cosmosdb](https://github.com/ballerina-platform/module-ballerinax-azure-cosmosdb) | 108 | 23 | 2 | Apache-2.0 | 2026-11-10 |  |
-| 51 | [ballerina-platform/persist-tools](https://github.com/ballerina-platform/persist-tools) | 108 | 34 | 2 | Apache-2.0 | 2026-12-08 | Ballerina persist tools |
+| 51 | [ballerina-platform/persist-tools](https://github.com/ballerina-platform/persist-tools) | 108 | 34 | 3 | Apache-2.0 | 2026-12-08 | Ballerina persist tools |
 | 52 | [ballerina-platform/module-ballerinax-aws.sns](https://github.com/ballerina-platform/module-ballerinax-aws.sns) | 107 | 22 | 2 | Apache-2.0 | 2026-10-15 | This repo is to keep the newly written Amazon SNS connector for Ballerina. |
-| 53 | [ballerina-platform/module-ballerinax-aws.s3](https://github.com/ballerina-platform/module-ballerinax-aws.s3) | 107 | 42 | 2 | Apache-2.0 | 2026-10-18 |  |
-| 54 | [ballerina-platform/module-ballerinax-persist.sql](https://github.com/ballerina-platform/module-ballerinax-persist.sql) | 107 | 23 | 5 | Apache-2.0 | 2026-12-07 | SQL database support of Ballerina Persist |
+| 53 | [ballerina-platform/module-ballerinax-persist.sql](https://github.com/ballerina-platform/module-ballerinax-persist.sql) | 107 | 23 | 5 | Apache-2.0 | 2026-12-15 | SQL database support of Ballerina Persist |
+| 54 | [ballerina-platform/module-ballerinax-aws.s3](https://github.com/ballerina-platform/module-ballerinax-aws.s3) | 107 | 42 | 2 | Apache-2.0 | 2026-12-15 |  |
 | 55 | [ballerina-platform/module-ballerinax-ai.agent](https://github.com/ballerina-platform/module-ballerinax-ai.agent) | 106 | 22 | 1 | Apache-2.0 | 2026-09-25 | Ballerina ReAct type Agent module using Large language models (LLMs) |
 | 56 | [ballerina-platform/module-ballerinax-postgresql.driver](https://github.com/ballerina-platform/module-ballerinax-postgresql.driver) | 106 | 9 | 2 | Apache-2.0 | 2026-12-07 | Ballerina PostgreSQL DB Driver |
-| 57 | [ballerina-platform/module-ballerinax-oracledb.driver](https://github.com/ballerina-platform/module-ballerinax-oracledb.driver) | 106 | 8 | 1 | Apache-2.0 | 2026-12-09 | OracleDB driver package for Ballerina |
+| 57 | [ballerina-platform/module-ballerinax-oracledb.driver](https://github.com/ballerina-platform/module-ballerinax-oracledb.driver) | 106 | 8 | 0 | Apache-2.0 | 2026-12-09 | OracleDB driver package for Ballerina |
 | 58 | [ballerina-platform/module-ballerinax-microsoft.excel](https://github.com/ballerina-platform/module-ballerinax-microsoft.excel) | 106 | 16 | 1 | Apache-2.0 | 2026-11-26 | The Ballerina connector to perform operations on Excel workbooks stored in Microsoft OneDrive. |
 | 59 | [ballerina-platform/module-ballerinax-persist.googlesheets](https://github.com/ballerina-platform/module-ballerinax-persist.googlesheets) | 105 | 12 | 3 | Apache-2.0 | 2026-11-06 | Google Sheets support for Ballerina Persist |
 | 60 | [ballerina-platform/module-ballerinax-azure.eventhub](https://github.com/ballerina-platform/module-ballerinax-azure.eventhub) | 105 | 21 | 1 | Apache-2.0 | 2026-10-07 | Azure Eventhub connector |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **5,616** total repositories matching `language:
 | 68 | [ballerina-platform/module-ballerinax-azure.ad](https://github.com/ballerina-platform/module-ballerinax-azure.ad) | 104 | 17 | 1 | Apache-2.0 | 2026-10-05 | The Ballerina connector to perform operations on Azure Advance Directory. |
 | 69 | [ballerina-platform/module-ballerina-yaml](https://github.com/ballerina-platform/module-ballerina-yaml) | 104 | 13 | 0 | Apache-2.0 | 2026-11-02 | Ballerina YAML Parser |
 | 70 | [ballerina-platform/module-ballerinax-scim](https://github.com/ballerina-platform/module-ballerinax-scim) | 103 | 8 | 1 | Apache-2.0 | 2026-10-03 | Ballerina SCIM Module |
-| 71 | [ballerina-platform/module-ballerinax-azure-storage-service](https://github.com/ballerina-platform/module-ballerinax-azure-storage-service) | 103 | 19 | 0 | Apache-2.0 | 2026-11-18 |  |
+| 71 | [ballerina-platform/module-ballerinax-azure-storage-service](https://github.com/ballerina-platform/module-ballerinax-azure-storage-service) | 103 | 20 | 0 | Apache-2.0 | 2026-11-18 |  |
 | 72 | [ballerina-platform/module-ballerinax-h2.driver](https://github.com/ballerina-platform/module-ballerinax-h2.driver) | 103 | 5 | 1 | Apache-2.0 | 2026-10-20 | Ballerina H2 DB Driver |
 | 73 | [ballerina-platform/module-ballerina-math.vector](https://github.com/ballerina-platform/module-ballerina-math.vector) | 103 | 10 | 1 | Apache-2.0 | 2026-10-20 | Ballerina Math Vector Module |
 | 74 | [ballerina-platform/module-ballerinax-peoplehr](https://github.com/ballerina-platform/module-ballerinax-peoplehr) | 102 | 14 | 1 | Apache-2.0 | 2026-10-05 | Ballerina connector for People HR |
@@ -96,10 +96,10 @@ Ranked by stars. GitHub reports **5,616** total repositories matching `language:
 | 90 | [ballerina-platform/module-ballerinax-health.base](https://github.com/ballerina-platform/module-ballerinax-health.base) | 97 | 7 | 0 | Apache-2.0 | 2025-06-06 | Ballerina module containing the common functionalities used across healthcare-related modules. |
 | 91 | [wso2/open-healthcare-prebuilt-services](https://github.com/wso2/open-healthcare-prebuilt-services) | 45 | 36 | 10 | Apache-2.0 | 2026-11-17 | WSO2 Open Healthcare pre-built services |
 | 92 | [wso2/banking-demo](https://github.com/wso2/banking-demo) | 35 | 4 | 0 | Apache-2.0 | 2023-01-23 | This repo contains |
-| 93 | [wso2/choreo-apim-mediation-policies](https://github.com/wso2/choreo-apim-mediation-policies) | 34 | 26 | 0 | Apache-2.0 | 2026-05-26 | A set of mediation policies provided out of the box in Choreo |
+| 93 | [wso2/choreo-apim-mediation-policies](https://github.com/wso2/choreo-apim-mediation-policies) | 34 | 27 | 0 | Apache-2.0 | 2026-05-26 | A set of mediation policies provided out of the box in Choreo |
 | 94 | [ballerina-guides/enterprise-integration-patterns](https://github.com/ballerina-guides/enterprise-integration-patterns) | 34 | 8 | 10 | Apache-2.0 | 2024-10-03 | Enterprise Integration Pattern samples in Ballerina |
-| 95 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 24 | 20 | 8 | Apache-2.0 | 2026-12-07 | The Ballerina AI Library |
-| 96 | [ballerina-platform/module-ballerina-data.xmldata](https://github.com/ballerina-platform/module-ballerina-data.xmldata) | 21 | 20 | 6 | Apache-2.0 | 2026-12-14 | The Ballerina XML Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of XML... |
+| 95 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 24 | 21 | 8 | Apache-2.0 | 2026-12-07 | The Ballerina AI Library |
+| 96 | [ballerina-platform/module-ballerina-data.xmldata](https://github.com/ballerina-platform/module-ballerina-data.xmldata) | 21 | 20 | 6 | Apache-2.0 | 2026-12-15 | The Ballerina XML Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of XML... |
 | 97 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 19 | 4 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
 | 98 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 5 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |
 | 99 | [prabath/ballerina-security](https://github.com/prabath/ballerina-security) | 18 | 10 | 0 | Apache-2.0 | 2020-01-08 | Ballerina is a cloud native programming language, which makes it easy to write microservices that integrate APIs. Her... |

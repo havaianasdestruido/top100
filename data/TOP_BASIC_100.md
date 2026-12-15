@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,488** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,487** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **2,488** total repositories matching `language:
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
 | 11 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
-| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 58 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 59 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
 | 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-12 | Games and other software for the TRS-80 MC-10 |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **2,488** total repositories matching `language:
 | 24 | [DoNOF/DoNOFsw](https://github.com/DoNOF/DoNOFsw) | 31 | 7 | 3 | GPL-3.0 | 2026-05-18 | Donostia Natural Orbital Functional Software |
 | 25 | [philspil66/Hamurabi](https://github.com/philspil66/Hamurabi) | 30 | 2 | 0 | — | 2021-11-02 | Hamurabi is a text-based strategy video game of land and resource management. This is the BASIC source code as printe... |
 | 26 | [chaosotter/basic-games](https://github.com/chaosotter/basic-games) | 30 | 3 | 0 | CC0-1.0 | 2023-02-04 | Vintage BASIC Games for 70s and 80s-era microcomputers. |
-| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 26 | 5 | 0 | — | 2026-12-09 | Code related to the Zilog Z80 microprocessor. |
+| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 26 | 5 | 0 | — | 2026-12-15 | Code related to the Zilog Z80 microprocessor. |
 | 28 | [FellippeHeitor/QB64interpreter](https://github.com/FellippeHeitor/QB64interpreter) | 25 | 11 | 1 | MIT | 2026-11-11 | Run QB64 commands on the fly or load a file and run it, no compilation required. |
 | 29 | [retro-software/B5500-software](https://github.com/retro-software/B5500-software) | 25 | 4 | 0 | MIT | 2023-01-11 | Common source code repository for emulators of the Burroughs B5500 computer system. |
 | 30 | [nzduck/hartnell-exploring-ai-book](https://github.com/nzduck/hartnell-exploring-ai-book) | 25 | 2 | 0 | — | 2025-10-10 | Archive of BASIC listings from Tim Hartnell's book 'Exploring Artificial Intelligence on Your IBM PC'. |
@@ -86,18 +86,18 @@ Ranked by stars. GitHub reports **2,488** total repositories matching `language:
 | 80 | [Dolphin101546015/MSX2_2plus_Projects](https://github.com/Dolphin101546015/MSX2_2plus_Projects) | 10 | 1 | 0 | GPL-3.0 | 2024-05-26 | My Projects for MSX2 compartible platforms |
 | 81 | [catseye/DiskSumo](https://github.com/catseye/DiskSumo) | 10 | 5 | 0 | Unlicense | 2021-07-28 | ARCHIVED: Transfer disk images off Commodore 64 over RS-232 via XMODEM |
 | 82 | [FoxCunning/akalabeth128](https://github.com/FoxCunning/akalabeth128) | 10 | 1 | 1 | CC0-1.0 | 2022-02-09 | Akalabeth: World of Doom (1979) by Richard Garriott, ported to the Commodore 128 (VIC II/40 column mode) in pure BASI... |
-| 83 | [option8/A2QR](https://github.com/option8/A2QR) | 10 | 4 | 0 | CC0-1.0 | 2021-07-22 |  |
-| 84 | [The-Young-Programmer/QBasic](https://github.com/The-Young-Programmer/QBasic) | 10 | 1 | 0 | — | 2022-10-19 | QBasic for Beginners -- Easy to understand. |
-| 85 | [clasqm/amb-utils](https://github.com/clasqm/amb-utils) | 10 | 0 | 0 | WTFPL | 2021-06-08 | Small FreeDOS utilities for the AMB (Ancient Machine Book) format |
-| 86 | [Retrotink/CHIP](https://github.com/Retrotink/CHIP) | 10 | 2 | 1 | — | 2024-06-12 | Complete Homebrew Integrated Processor - The Single board Color Computer |
-| 87 | [8BitVino/draegerman](https://github.com/8BitVino/draegerman) | 10 | 0 | 0 | GPL-3.0 | 2023-12-27 | Draegerman for Agon Light and Console8 |
-| 88 | [psychotimmy/RC2014](https://github.com/psychotimmy/RC2014) | 10 | 1 | 0 | MIT | 2026-01-18 | RC2014 programs |
-| 89 | [Grimakis/TextSweeper](https://github.com/Grimakis/TextSweeper) | 9 | 0 | 0 | NOASSERTION | 2025-12-28 | An implementation of Minesweeper for the Tandy M100 Computer in BASIC and Assembly |
-| 90 | [mauroxavierneto/mstudio_cmm](https://github.com/mauroxavierneto/mstudio_cmm) | 9 | 2 | 0 | Unlicense | 2021-06-28 | Software Studio for the Colour Maximite 1 and 2 |
-| 91 | [Robert-van-Engelen/Enigma](https://github.com/Robert-van-Engelen/Enigma) | 9 | 2 | 0 | BSD-3-Clause | 2023-07-11 | A historically accurate Enigma machine in your pocket to encode and decode secret messages |
-| 92 | [learnagon/bbc-basic-by-example](https://github.com/learnagon/bbc-basic-by-example) | 9 | 3 | 0 | CC0-1.0 | 2025-06-28 | Simple repository to learn BBC BASIC BY EXAMPLE on the Agon Light Microcomputer series! |
-| 93 | [thwill1000/mmbasic-sptools](https://github.com/thwill1000/mmbasic-sptools) | 9 | 2 | 23 | MIT | 2026-11-10 | Development tools for the Colour Maximite 2. |
-| 94 | [deringenieur71/Adventures-in-LOCOMOTIVE-BASIC](https://github.com/deringenieur71/Adventures-in-LOCOMOTIVE-BASIC) | 9 | 4 | 0 | Unlicense | 2026-11-06 | A storage for the listings of adventures I did write or convert for the Armstrad / Schneider CPC classic computers |
+| 83 | [deringenieur71/Adventures-in-LOCOMOTIVE-BASIC](https://github.com/deringenieur71/Adventures-in-LOCOMOTIVE-BASIC) | 10 | 4 | 0 | Unlicense | 2026-11-06 | A storage for the listings of adventures I did write or convert for the Armstrad / Schneider CPC classic computers |
+| 84 | [option8/A2QR](https://github.com/option8/A2QR) | 10 | 4 | 0 | CC0-1.0 | 2021-07-22 |  |
+| 85 | [The-Young-Programmer/QBasic](https://github.com/The-Young-Programmer/QBasic) | 10 | 1 | 0 | — | 2022-10-19 | QBasic for Beginners -- Easy to understand. |
+| 86 | [clasqm/amb-utils](https://github.com/clasqm/amb-utils) | 10 | 0 | 0 | WTFPL | 2021-06-08 | Small FreeDOS utilities for the AMB (Ancient Machine Book) format |
+| 87 | [Retrotink/CHIP](https://github.com/Retrotink/CHIP) | 10 | 2 | 1 | — | 2024-06-12 | Complete Homebrew Integrated Processor - The Single board Color Computer |
+| 88 | [8BitVino/draegerman](https://github.com/8BitVino/draegerman) | 10 | 0 | 0 | GPL-3.0 | 2023-12-27 | Draegerman for Agon Light and Console8 |
+| 89 | [psychotimmy/RC2014](https://github.com/psychotimmy/RC2014) | 10 | 1 | 0 | MIT | 2026-01-18 | RC2014 programs |
+| 90 | [Grimakis/TextSweeper](https://github.com/Grimakis/TextSweeper) | 9 | 0 | 0 | NOASSERTION | 2025-12-28 | An implementation of Minesweeper for the Tandy M100 Computer in BASIC and Assembly |
+| 91 | [mauroxavierneto/mstudio_cmm](https://github.com/mauroxavierneto/mstudio_cmm) | 9 | 2 | 0 | Unlicense | 2021-06-28 | Software Studio for the Colour Maximite 1 and 2 |
+| 92 | [Robert-van-Engelen/Enigma](https://github.com/Robert-van-Engelen/Enigma) | 9 | 2 | 0 | BSD-3-Clause | 2023-07-11 | A historically accurate Enigma machine in your pocket to encode and decode secret messages |
+| 93 | [learnagon/bbc-basic-by-example](https://github.com/learnagon/bbc-basic-by-example) | 9 | 3 | 0 | CC0-1.0 | 2025-06-28 | Simple repository to learn BBC BASIC BY EXAMPLE on the Agon Light Microcomputer series! |
+| 94 | [thwill1000/mmbasic-sptools](https://github.com/thwill1000/mmbasic-sptools) | 9 | 2 | 23 | MIT | 2026-11-10 | Development tools for the Colour Maximite 2. |
 | 95 | [catseye/SITU-SOL](https://github.com/catseye/SITU-SOL) | 9 | 1 | 0 | — | 2023-08-13 | A programming environment that was written by hand during RetroChallenge 2015/07 |
 | 96 | [mobluse/zx81-mob](https://github.com/mobluse/zx81-mob) | 9 | 0 | 0 | GPL-3.0 | 2022-06-08 | Programs for ZX81. Mostly in BASIC. |
 | 97 | [DualBrain/QuickPakPro](https://github.com/DualBrain/QuickPakPro) | 9 | 1 | 0 | MIT | 2024-01-07 | A "clone" of Quick Pak Professional (QB/MS-DOS) |

@@ -1,24 +1,24 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,633** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,634** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,071 | 608 | 44 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
+| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,072 | 609 | 45 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
 | 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,140 | 813 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
-| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,508 | 1,091 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
+| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,508 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,507 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
-| 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,357 | 524 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
+| 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,357 | 523 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
 | 8 | [AdamAtomic/flixel](https://github.com/AdamAtomic/flixel) | 1,143 | 197 | 75 | NOASSERTION | 2015-11-05 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over... |
-| 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,062 | 198 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
+| 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,062 | 197 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
 | 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,037 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 961 | 252 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
 | 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 946 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
-| 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 914 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
+| 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 914 | 375 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
 | 14 | [mangui/flashls](https://github.com/mangui/flashls) | 743 | 257 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
-| 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 716 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |
+| 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 717 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |
 | 16 | [grapefrukt/juicy-breakout](https://github.com/grapefrukt/juicy-breakout) | 697 | 133 | 0 | Zlib | 2017-03-24 |  |
 | 17 | [nesbox/emulator](https://github.com/nesbox/emulator) | 662 | 256 | 91 | MIT | 2015-08-02 | Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles |
 | 18 | [away3d/away3d-core-fp11](https://github.com/away3d/away3d-core-fp11) | 642 | 264 | 111 | NOASSERTION | 2024-06-03 | Away3D engine for Flash Player 11 |
@@ -28,7 +28,7 @@ Ranked by stars. GitHub reports **25,633** total repositories matching `language
 | 22 | [claus/as3swf](https://github.com/claus/as3swf) | 522 | 124 | 15 | MIT | 2018-02-21 | Low level Actionscript 3 library to parse, create, modify and publish SWF files. |
 | 23 | [infusion/jQuery-webcam](https://github.com/infusion/jQuery-webcam) | 513 | 268 | 34 | — | 2024-04-04 | A webcam wrapper plugin for jQuery |
 | 24 | [richardlord/Ash](https://github.com/richardlord/Ash) | 453 | 97 | 6 | NOASSERTION | 2017-04-16 | An Actionscript 3 entity system framework for game development |
-| 25 | [greensock/GreenSock-AS3](https://github.com/greensock/GreenSock-AS3) | 427 | 141 | 3 | — | 2019-05-29 | Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For A... |
+| 25 | [greensock/GreenSock-AS3](https://github.com/greensock/GreenSock-AS3) | 428 | 141 | 3 | — | 2019-05-29 | Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For A... |
 | 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 135 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
 | 27 | [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) | 392 | 38 | 1 | NOASSERTION | 2024-06-04 | Anodyne 1 Source Code |
 | 28 | [tconkling/flump](https://github.com/tconkling/flump) | 384 | 71 | 41 | MIT | 2020-01-27 | Exports Flash .FLAs to GPU-friendly formats |
@@ -94,10 +94,10 @@ Ranked by stars. GitHub reports **25,633** total repositories matching `language
 | 88 | [st33d/red-rogue](https://github.com/st33d/red-rogue) | 151 | 16 | 2 | GPL-3.0 | 2019-01-15 | flex roguelike |
 | 89 | [wardi/django-filebrowser-no-grappelli](https://github.com/wardi/django-filebrowser-no-grappelli) | 149 | 109 | 26 | NOASSERTION | 2021-05-04 | django-filebrowser for default Django admin site.  Based on https://github.com/sehmaschine/django-filebrowser v3.1 (b... |
 | 90 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 149 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
-| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 37 | NOASSERTION | 2026-12-12 | The Backyard Monsters preservation project 🎮 |
+| 91 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 59 | 36 | NOASSERTION | 2026-12-15 | The Backyard Monsters preservation project 🎮 |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 141 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
-| 94 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 139 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |
+| 94 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |
 | 95 | [treefortress/SoundAS](https://github.com/treefortress/SoundAS) | 139 | 43 | 11 | WTFPL | 2023-10-02 | A modern lightweight sound manager for AS3. |
 | 96 | [sephiroth74/purePDF](https://github.com/sephiroth74/purePDF) | 139 | 60 | 9 | — | 2019-04-29 | A complete actionscript PDF library |
 | 97 | [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | 6 | MIT | 2017-04-17 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D g... |

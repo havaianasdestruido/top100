@@ -1,11 +1,11 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,468** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,475** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,356 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,449 | 590 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,359 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,450 | 590 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,757 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
 | 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,533 | 287 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
 | 8 | [bugfan/i996](https://github.com/bugfan/i996) | 336 | 31 | 2 | MIT | 2026-06-03 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
 | 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 303 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
-| 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 180 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
+| 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 181 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
 | 11 | [exp-3/CloudMusic.UWP-Repacked](https://github.com/exp-3/CloudMusic.UWP-Repacked) | 164 | 6 | 0 | — | 2026-10-08 | 网易云音乐UWP  去自动更新+故障修复版 |
 | 12 | [lixk/easy-window](https://github.com/lixk/easy-window) | 158 | 45 | 7 | MIT | 2020-03-23 | HTML5桌面应用程序开发通用工具 |
 | 13 | [vaishnavucv/cybersecurity-note](https://github.com/vaishnavucv/cybersecurity-note) | 154 | 83 | 2 | — | 2026-10-07 | notes |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 25 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
 | 26 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 88 | 28 | 12 | — | 2026-12-10 | Table patches for VPX Standalone |
 | 27 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 88 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
-| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 17 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
+| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
 | 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
 | 30 | [aikoncwd/win10script](https://github.com/aikoncwd/win10script) | 78 | 30 | 4 | — | 2022-07-13 | Windows 10 Script |
 | 31 | [vbousquet/flexdmd](https://github.com/vbousquet/flexdmd) | 74 | 16 | 21 | Apache-2.0 | 2024-03-10 | A DMD renderer for Visual Pinball original tables. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 24 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 27 | Apache-2.0 | 2026-12-13 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 28 | Apache-2.0 | 2026-12-13 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
@@ -91,10 +91,10 @@ Ranked by stars. GitHub reports **11,468** total repositories matching `language
 | 85 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
 | 86 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
 | 87 | [mrsilver76/itunes_playlist_exporter](https://github.com/mrsilver76/itunes_playlist_exporter) | 20 | 1 | 0 | GPL-2.0 | 2025-06-29 | A script which connects to iTunes and exports all playlists in m3u  format. It can also (optionally) adjust the paths... |
-| 88 | [blackjack4494/MS-WinX-ProductKey-Calculator](https://github.com/blackjack4494/MS-WinX-ProductKey-Calculator) | 19 | 2 | 0 | NOASSERTION | 2021-07-28 | This Project contains information and tools to extract Windows 10 Keys from the encrypted DigitalProductId |
-| 89 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 19 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
-| 90 | [oicu/WindowsOEMKeyFinder](https://github.com/oicu/WindowsOEMKeyFinder) | 19 | 5 | 0 | GPL-2.0 | 2025-12-11 | Backup Windows Key, Windows Product Key Finder, Windows OEM Find Finder |
-| 91 | [ferristotle/ILOVEYOU](https://github.com/ferristotle/ILOVEYOU) | 19 | 2 | 1 | — | 2023-05-15 | Formatted and commented source code of the ILOVEYOU computer virus. |
+| 88 | [ferristotle/ILOVEYOU](https://github.com/ferristotle/ILOVEYOU) | 20 | 2 | 1 | — | 2023-05-15 | Formatted and commented source code of the ILOVEYOU computer virus. |
+| 89 | [blackjack4494/MS-WinX-ProductKey-Calculator](https://github.com/blackjack4494/MS-WinX-ProductKey-Calculator) | 19 | 2 | 0 | NOASSERTION | 2021-07-28 | This Project contains information and tools to extract Windows 10 Keys from the encrypted DigitalProductId |
+| 90 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 19 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
+| 91 | [oicu/WindowsOEMKeyFinder](https://github.com/oicu/WindowsOEMKeyFinder) | 19 | 5 | 0 | GPL-2.0 | 2025-12-11 | Backup Windows Key, Windows Product Key Finder, Windows OEM Find Finder |
 | 92 | [Scatty81/zabbix-windows](https://github.com/Scatty81/zabbix-windows) | 19 | 11 | 2 | — | 2020-08-04 | Windows Zabbix scripts |
 | 93 | [AdiMarianMutu/MSHTA-VBS-download-and-execute](https://github.com/AdiMarianMutu/MSHTA-VBS-download-and-execute) | 18 | 10 | 0 | — | 2020-06-26 | Downloads, decode, decrypt and executes a VBScript using cmd and mshta |
 | 94 | [SQL-FineBuild/v3.5](https://github.com/SQL-FineBuild/v3.5) | 18 | 7 | 0 | MS-PL | 2021-12-22 | SQL FineBuild provides 1-click install and best-practice configuration on Windows of SQL Server 2019 through to SQL S... |

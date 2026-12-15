@@ -1,106 +1,106 @@
 # Top 100 Swift repositories on GitHub
 
-Ranked by stars. GitHub reports **1,808,992** total repositories matching `language:Swift`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,811,331** total repositories matching `language:Swift`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 120,946 | 11,288 | 2,971 | CC0-1.0 | 2026-12-14 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different... |
-| 2 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,706 | 11,047 | 9,749 | Apache-2.0 | 2026-12-14 | The Swift Programming Language |
-| 3 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 54,300 | 7,032 | 40 | MIT | 2026-08-27 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects |
-| 4 | [apple/container](https://github.com/apple/container) | 52,334 | 1,835 | 674 | Apache-2.0 | 2026-12-12 | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift,... |
-| 5 | [iina/iina](https://github.com/iina/iina) | 47,532 | 3,032 | 2,029 | GPL-3.0 | 2026-12-14 | The modern video player for macOS. |
-| 6 | [exelban/stats](https://github.com/exelban/stats) | 44,007 | 1,693 | 17 | MIT | 2026-12-13 | macOS system monitor in your menu bar |
-| 7 | [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | 42,390 | 7,634 | 44 | MIT | 2026-12-06 | Elegant HTTP Networking in Swift |
-| 8 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 38,748 | 2,124 | 2,125 | GPL-3.0 | 2026-12-14 | Free and open-source macOS menu bar toolkit. |
-| 9 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,345 | 5,914 | 303 | Unlicense | 2026-12-13 | bluetooth mesh chat, IRC vibes |
-| 10 | [utmapp/UTM](https://github.com/utmapp/UTM) | 37,318 | 1,947 | 1,063 | Apache-2.0 | 2026-11-18 | Virtual machines for iOS and macOS |
-| 11 | [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) | 35,020 | 1,056 | 42 | MIT | 2026-10-14 | 🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys... |
+| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121,031 | 11,352 | 3,034 | CC0-1.0 | 2026-12-15 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different... |
+| 2 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,708 | 11,049 | 9,758 | Apache-2.0 | 2026-12-15 | The Swift Programming Language |
+| 3 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 54,305 | 7,032 | 40 | MIT | 2026-08-27 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects |
+| 4 | [apple/container](https://github.com/apple/container) | 52,358 | 1,819 | 675 | Apache-2.0 | 2026-12-15 | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift,... |
+| 5 | [iina/iina](https://github.com/iina/iina) | 47,542 | 3,029 | 2,028 | GPL-3.0 | 2026-12-15 | The modern video player for macOS. |
+| 6 | [exelban/stats](https://github.com/exelban/stats) | 44,043 | 1,700 | 23 | MIT | 2026-12-13 | macOS system monitor in your menu bar |
+| 7 | [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | 42,392 | 7,632 | 44 | MIT | 2026-12-06 | Elegant HTTP Networking in Swift |
+| 8 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 38,869 | 2,139 | 2,149 | GPL-3.0 | 2026-12-15 | Free and open-source macOS menu bar toolkit. |
+| 9 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,355 | 5,915 | 319 | Unlicense | 2026-12-15 | bluetooth mesh chat, IRC vibes |
+| 10 | [utmapp/UTM](https://github.com/utmapp/UTM) | 37,342 | 1,947 | 1,063 | Apache-2.0 | 2026-11-18 | Virtual machines for iOS and macOS |
+| 11 | [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) | 35,033 | 1,058 | 42 | MIT | 2026-10-14 | 🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys... |
 | 12 | [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | 32,864 | 7,676 | 3 | GPL-3.0 | 2026-12-10 | Shadowsocks GUI client for mac OS |
-| 13 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | 30,506 | 1,062 | 32 | NOASSERTION | 2026-12-07 | Move and resize windows on macOS with keyboard shortcuts and snap areas |
-| 14 | [jordanbaird/Ice](https://github.com/jordanbaird/Ice) | 30,214 | 1,083 | 458 | GPL-3.0 | 2026-10-06 | Powerful menu bar manager for macOS |
-| 15 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,182 | 2,743 | 15,324 | NOASSERTION | 2026-12-14 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multita... |
+| 13 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | 30,515 | 1,066 | 34 | NOASSERTION | 2026-12-15 | Move and resize windows on macOS with keyboard shortcuts and snap areas |
+| 14 | [jordanbaird/Ice](https://github.com/jordanbaird/Ice) | 30,224 | 1,084 | 458 | GPL-3.0 | 2026-10-06 | Powerful menu bar manager for macOS |
+| 15 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,197 | 2,741 | 15,644 | NOASSERTION | 2026-12-15 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multita... |
 | 16 | [kodecocodes/swift-algorithm-club](https://github.com/kodecocodes/swift-algorithm-club) | 29,041 | 4,913 | 62 | MIT | 2024-12-06 | Algorithms and data structures in Swift, with explanations! |
-| 17 | [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) | 27,958 | 5,969 | 978 | Apache-2.0 | 2026-03-07 | Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart. |
-| 18 | [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) | 26,973 | 3,842 | 48 | Apache-2.0 | 2026-11-30 | An iOS library to natively render After Effects vector animations |
-| 19 | [vapor/vapor](https://github.com/vapor/vapor) | 26,228 | 1,546 | 94 | MIT | 2026-12-14 | 💧 A server-side Swift HTTP web framework. |
-| 20 | [slopus/happy](https://github.com/slopus/happy) | 25,075 | 2,172 | 1,142 | MIT | 2026-12-14 | Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for. |
-| 21 | [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) | 24,626 | 4,132 | 22 | MIT | 2026-12-03 | Reactive Programming in Swift |
-| 22 | [onevcat/Kingfisher](https://github.com/onevcat/Kingfisher) | 24,421 | 2,778 | 143 | MIT | 2026-12-13 | A lightweight, pure-Swift library for downloading and caching images from the web. |
-| 23 | [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) | 24,118 | 870 | 260 | MIT | 2026-12-12 | AeroSpace is an i3-like tiling window manager for macOS |
-| 24 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,736 | 2,325 | 20 | MIT | 2026-12-14 | Show usage stats for OpenAI Codex and Claude Code, without having to login. |
-| 25 | [CodeEditApp/CodeEdit](https://github.com/CodeEditApp/CodeEdit) | 23,146 | 1,196 | 214 | MIT | 2026-10-17 | 📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever. |
-| 26 | [SwiftyJSON/SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) | 22,917 | 3,406 | 141 | MIT | 2026-08-18 | The better way to deal with JSON data in Swift. |
-| 27 | [p0deje/Maccy](https://github.com/p0deje/Maccy) | 22,685 | 1,346 | 254 | MIT | 2026-12-06 | Lightweight clipboard manager for macOS |
+| 17 | [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) | 27,957 | 5,966 | 978 | Apache-2.0 | 2026-03-07 | Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart. |
+| 18 | [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) | 26,973 | 3,844 | 49 | Apache-2.0 | 2026-12-15 | An iOS library to natively render After Effects vector animations |
+| 19 | [vapor/vapor](https://github.com/vapor/vapor) | 26,228 | 1,545 | 93 | MIT | 2026-12-15 | 💧 A server-side Swift HTTP web framework. |
+| 20 | [slopus/happy](https://github.com/slopus/happy) | 25,079 | 2,174 | 1,143 | MIT | 2026-12-15 | Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for. |
+| 21 | [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) | 24,626 | 4,131 | 22 | MIT | 2026-12-03 | Reactive Programming in Swift |
+| 22 | [onevcat/Kingfisher](https://github.com/onevcat/Kingfisher) | 24,420 | 2,778 | 143 | MIT | 2026-12-13 | A lightweight, pure-Swift library for downloading and caching images from the web. |
+| 23 | [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) | 24,128 | 871 | 261 | MIT | 2026-12-15 | AeroSpace is an i3-like tiling window manager for macOS |
+| 24 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,752 | 2,329 | 15 | MIT | 2026-12-14 | Show usage stats for OpenAI Codex and Claude Code, without having to login. |
+| 25 | [CodeEditApp/CodeEdit](https://github.com/CodeEditApp/CodeEdit) | 23,147 | 1,196 | 214 | MIT | 2026-10-17 | 📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever. |
+| 26 | [SwiftyJSON/SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) | 22,914 | 3,405 | 141 | MIT | 2026-08-18 | The better way to deal with JSON data in Swift. |
+| 27 | [p0deje/Maccy](https://github.com/p0deje/Maccy) | 22,699 | 1,348 | 258 | MIT | 2026-12-06 | Lightweight clipboard manager for macOS |
 | 28 | [HeroTransitions/Hero](https://github.com/HeroTransitions/Hero) | 22,501 | 1,721 | 42 | MIT | 2025-01-23 | Elegant transition library for iOS & tvOS |
-| 29 | [Caldis/Mos](https://github.com/Caldis/Mos) | 22,134 | 727 | 448 | NOASSERTION | 2026-12-12 | 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  \|  A lightweight tool used to smooth scrolling and set scroll dire... |
-| 30 | [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) | 21,353 | 1,060 | 17 | MIT | 2026-05-16 | Apple TV Aerial Screensaver for Mac |
+| 29 | [Caldis/Mos](https://github.com/Caldis/Mos) | 22,153 | 727 | 449 | NOASSERTION | 2026-12-15 | 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  \|  A lightweight tool used to smooth scrolling and set scroll dire... |
+| 30 | [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) | 21,356 | 1,060 | 17 | MIT | 2026-05-16 | Apple TV Aerial Screensaver for Mac |
 | 31 | [SnapKit/SnapKit](https://github.com/SnapKit/SnapKit) | 20,339 | 2,039 | 12 | MIT | 2026-07-13 | A Swift Autolayout DSL for iOS & OS X |
-| 32 | [realm/SwiftLint](https://github.com/realm/SwiftLint) | 19,822 | 2,356 | 549 | MIT | 2026-12-11 | A tool to enforce Swift style and conventions. |
+| 32 | [realm/SwiftLint](https://github.com/realm/SwiftLint) | 19,822 | 2,357 | 549 | MIT | 2026-12-11 | A tool to enforce Swift style and conventions. |
 | 33 | [ReactiveCocoa/ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) | 19,769 | 3,406 | 12 | MIT | 2025-09-12 | Cocoa framework and Obj-C dynamism bindings for ReactiveSwift. |
-| 34 | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 19,181 | 1,913 | 19 | MIT | 2026-12-10 | The Photoshop alternative for Mac |
-| 35 | [gnachman/iTerm2](https://github.com/gnachman/iTerm2) | 18,374 | 1,596 | 79 | GPL-2.0 | 2026-12-14 | iTerm2 is a terminal emulator for Mac OS X that does amazing things. |
-| 36 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 18,119 | 1,260 | 151 | MIT | 2026-12-13 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
-| 37 | [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) | 17,897 | 1,366 | 437 | — | 2025-10-22 | 🕹 Retro video game emulation for macOS |
-| 38 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | 17,423 | 2,042 | 6 | MIT | 2026-12-14 | Run a virtual iPhone on an Apple Silicon Mac. |
-| 39 | [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | 16,647 | 958 | 45 | GPL-3.0 | 2026-12-03 | Windows alt-tab on macOS |
-| 40 | [hackiftekhar/IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager) | 16,621 | 2,444 | 15 | MIT | 2026-09-28 | Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. ... |
-| 41 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16,363 | 551 | 279 | MIT | 2026-11-22 | Automatic tiling window manager for macOS à la xmonad. |
+| 34 | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 19,206 | 1,916 | 19 | MIT | 2026-12-10 | The Photoshop alternative for Mac |
+| 35 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 18,438 | 1,258 | 152 | MIT | 2026-12-14 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
+| 36 | [gnachman/iTerm2](https://github.com/gnachman/iTerm2) | 18,373 | 1,598 | 80 | GPL-2.0 | 2026-12-15 | iTerm2 is a terminal emulator for Mac OS X that does amazing things. |
+| 37 | [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) | 17,898 | 1,366 | 437 | — | 2025-10-22 | 🕹 Retro video game emulation for macOS |
+| 38 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | 17,443 | 2,046 | 7 | MIT | 2026-12-15 | Run a virtual iPhone on an Apple Silicon Mac. |
+| 39 | [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | 16,656 | 958 | 44 | GPL-3.0 | 2026-12-15 | Windows alt-tab on macOS |
+| 40 | [hackiftekhar/IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager) | 16,619 | 2,444 | 15 | MIT | 2026-09-28 | Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. ... |
+| 41 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16,366 | 552 | 280 | MIT | 2026-11-22 | Automatic tiling window manager for macOS à la xmonad. |
 | 42 | [ipader/SwiftGuide](https://github.com/ipader/SwiftGuide) | 15,987 | 3,472 | 0 | — | 2026-08-22 | Swift Featured Projects in brain Mapping |
-| 43 | [consolelabs/hidden](https://github.com/consolelabs/hidden) | 15,809 | 558 | 18 | MIT | 2026-12-09 | An ultra-light MacOS utility that helps hide menu bar icons |
-| 44 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15,622 | 847 | 204 | GPL-3.0 | 2026-12-14 | 一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A... |
-| 45 | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) | 15,480 | 1,458 | 52 | AGPL-3.0 | 2026-12-14 | Run iOS apps without actually installing them! |
-| 46 | [Moya/Moya](https://github.com/Moya/Moya) | 15,359 | 1,990 | 178 | MIT | 2026-07-14 | Network abstraction layer written in Swift. |
-| 47 | [SwifterSwift/SwifterSwift](https://github.com/SwifterSwift/SwifterSwift) | 15,304 | 1,656 | 22 | MIT | 2026-12-01 | A handy collection of more than 500 native Swift extensions to boost your productivity. |
-| 48 | [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) | 15,296 | 416 | 103 | NOASSERTION | 2026-06-22 | A free, source-available and fair-code licensed mac app cleaner |
-| 49 | [altstoreio/AltStore](https://github.com/altstoreio/AltStore) | 15,238 | 1,886 | 767 | AGPL-3.0 | 2026-11-25 | AltStore is an alternative app store for non-jailbroken iOS devices. |
+| 43 | [consolelabs/hidden](https://github.com/consolelabs/hidden) | 15,837 | 559 | 19 | MIT | 2026-12-09 | An ultra-light MacOS utility that helps hide menu bar icons |
+| 44 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15,642 | 848 | 203 | GPL-3.0 | 2026-12-15 | 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A... |
+| 45 | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) | 15,531 | 1,464 | 55 | AGPL-3.0 | 2026-12-14 | Run iOS apps without actually installing them! |
+| 46 | [Moya/Moya](https://github.com/Moya/Moya) | 15,359 | 1,989 | 178 | MIT | 2026-07-14 | Network abstraction layer written in Swift. |
+| 47 | [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) | 15,301 | 417 | 103 | NOASSERTION | 2026-06-22 | A free, source-available and fair-code licensed mac app cleaner |
+| 48 | [SwifterSwift/SwifterSwift](https://github.com/SwifterSwift/SwifterSwift) | 15,300 | 1,656 | 22 | MIT | 2026-12-01 | A handy collection of more than 500 native Swift extensions to boost your productivity. |
+| 49 | [altstoreio/AltStore](https://github.com/altstoreio/AltStore) | 15,249 | 1,897 | 766 | AGPL-3.0 | 2026-11-25 | AltStore is an alternative app store for non-jailbroken iOS devices. |
 | 50 | [ochococo/Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) | 15,227 | 1,721 | 4 | GPL-3.0 | 2024-08-03 | 📖 Design Patterns implemented in Swift 5.0 |
 | 51 | [Carthage/Carthage](https://github.com/Carthage/Carthage) | 15,148 | 1,545 | 219 | NOASSERTION | 2025-09-10 | A simple, decentralized dependency manager for Cocoa |
-| 52 | [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) | 15,044 | 1,688 | 31 | MIT | 2026-11-05 | A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics... |
-| 53 | [Whisky-App/Whisky](https://github.com/Whisky-App/Whisky) | 15,025 | 654 | 440 | GPL-3.0 | 2025-05-11 | A modern Wine wrapper for macOS built with SwiftUI |
-| 54 | [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) | 14,853 | 1,169 | 109 | GPL-3.0 | 2026-12-12 | macOS video editor built for AI |
-| 55 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 14,370 | 721 | 146 | AGPL-3.0 | 2026-08-17 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
+| 52 | [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) | 15,045 | 1,689 | 34 | MIT | 2026-12-15 | A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics... |
+| 53 | [Whisky-App/Whisky](https://github.com/Whisky-App/Whisky) | 15,024 | 655 | 440 | GPL-3.0 | 2025-05-11 | A modern Wine wrapper for macOS built with SwiftUI |
+| 54 | [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) | 14,856 | 1,172 | 109 | GPL-3.0 | 2026-12-15 | macOS video editor built for AI |
+| 55 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 14,383 | 722 | 146 | AGPL-3.0 | 2026-08-17 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
 | 56 | [mxcl/PromiseKit](https://github.com/mxcl/PromiseKit) | 14,198 | 1,454 | 16 | MIT | 2026-06-03 | Promises for Swift & ObjC. |
-| 57 | [MengTo/Spring](https://github.com/MengTo/Spring) | 14,063 | 1,798 | 163 | MIT | 2023-07-03 | A library to simplify iOS animations in Swift. |
-| 58 | [sunnyyoung/WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | 13,836 | 1,677 | 117 | AGPL-3.0 | 2026-02-08 | A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨 |
-| 59 | [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) | 13,754 | 1,609 | 131 | MIT | 2026-09-09 | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
-| 60 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13,563 | 1,035 | 133 | GPL-3.0 | 2026-12-14 | Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testfli... |
-| 61 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 13,194 | 388 | 24 | GPL-3.0 | 2026-12-14 | The open source menu bar manager. Home of Thaw and Punkto |
-| 62 | [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | 13,176 | 1,548 | 84 | Apache-2.0 | 2026-12-14 | Agent S: the state-of-the-art open source computer use agents |
-| 63 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | 13,085 | 3,325 | 1,430 | MPL-2.0 | 2026-12-14 | Firefox for iOS |
-| 64 | [Juanpe/SkeletonView](https://github.com/Juanpe/SkeletonView) | 12,904 | 1,122 | 98 | MIT | 2026-06-23 | ☠️ An elegant way to show users that something is happening and also prepare them to which contents they are awaiting |
-| 65 | [mas-cli/mas](https://github.com/mas-cli/mas) | 12,448 | 299 | 93 | MIT | 2026-12-04 | :package: Mac App Store command-line interface |
-| 66 | [signalapp/Signal-iOS](https://github.com/signalapp/Signal-iOS) | 12,373 | 3,547 | 160 | AGPL-3.0 | 2026-12-10 | A private messenger for iOS. |
-| 67 | [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) | 12,282 | 1,051 | 466 | GPL-3.0 | 2026-10-22 | Community fork of PlayCover |
-| 68 | [mrkai77/Loop](https://github.com/mrkai77/Loop) | 12,127 | 296 | 49 | GPL-3.0 | 2026-12-05 | Window management made elegant. |
+| 57 | [MengTo/Spring](https://github.com/MengTo/Spring) | 14,062 | 1,798 | 163 | MIT | 2023-07-03 | A library to simplify iOS animations in Swift. |
+| 58 | [sunnyyoung/WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | 13,835 | 1,677 | 117 | AGPL-3.0 | 2026-02-08 | A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨 |
+| 59 | [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) | 13,753 | 1,609 | 131 | MIT | 2026-09-09 | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
+| 60 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13,585 | 1,037 | 143 | GPL-3.0 | 2026-12-15 | Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testfli... |
+| 61 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 13,223 | 391 | 26 | GPL-3.0 | 2026-12-15 | The open source menu bar manager. Home of Thaw and Punkto |
+| 62 | [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | 13,197 | 1,547 | 88 | Apache-2.0 | 2026-12-14 | Agent S: the state-of-the-art open source computer use agents |
+| 63 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | 13,085 | 3,325 | 1,415 | MPL-2.0 | 2026-12-15 | Firefox for iOS |
+| 64 | [Juanpe/SkeletonView](https://github.com/Juanpe/SkeletonView) | 12,906 | 1,122 | 98 | MIT | 2026-06-23 | ☠️ An elegant way to show users that something is happening and also prepare them to which contents they are awaiting |
+| 65 | [mas-cli/mas](https://github.com/mas-cli/mas) | 12,449 | 299 | 94 | MIT | 2026-12-04 | :package: Mac App Store command-line interface |
+| 66 | [signalapp/Signal-iOS](https://github.com/signalapp/Signal-iOS) | 12,372 | 3,548 | 160 | AGPL-3.0 | 2026-12-10 | A private messenger for iOS. |
+| 67 | [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) | 12,290 | 1,052 | 466 | GPL-3.0 | 2026-10-22 | Community fork of PlayCover |
+| 68 | [mrkai77/Loop](https://github.com/mrkai77/Loop) | 12,133 | 295 | 49 | GPL-3.0 | 2026-12-05 | Window management made elegant. |
 | 69 | [CosmicMind/Material](https://github.com/CosmicMind/Material) | 12,035 | 1,261 | 37 | MIT | 2022-05-16 | A UI/UX framework for creating beautiful applications. |
-| 70 | [xmartlabs/Eureka](https://github.com/xmartlabs/Eureka) | 11,802 | 1,304 | 179 | MIT | 2024-09-12 | Elegant iOS form builder in Swift |
-| 71 | [TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.notch) | 11,591 | 1,309 | 456 | GPL-3.0 | 2026-12-14 | TheBoringNotch: Not so boring notch That Rocks 🎸🎶 |
-| 72 | [AudioKit/AudioKit](https://github.com/AudioKit/AudioKit) | 11,521 | 1,619 | 10 | MIT | 2026-07-26 | Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS |
-| 73 | [allenwong/30DaysofSwift](https://github.com/allenwong/30DaysofSwift) | 11,444 | 1,979 | 11 | — | 2022-05-21 | A self-taught project to learn Swift. |
+| 70 | [xmartlabs/Eureka](https://github.com/xmartlabs/Eureka) | 11,800 | 1,304 | 179 | MIT | 2024-09-12 | Elegant iOS form builder in Swift |
+| 71 | [TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.notch) | 11,600 | 1,312 | 457 | GPL-3.0 | 2026-12-15 | TheBoringNotch: Not so boring notch That Rocks 🎸🎶 |
+| 72 | [AudioKit/AudioKit](https://github.com/AudioKit/AudioKit) | 11,520 | 1,619 | 10 | MIT | 2026-07-26 | Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS |
+| 73 | [allenwong/30DaysofSwift](https://github.com/allenwong/30DaysofSwift) | 11,445 | 1,979 | 11 | — | 2022-05-21 | A self-taught project to learn Swift. |
 | 74 | [Ramotion/animated-tab-bar](https://github.com/Ramotion/animated-tab-bar) | 11,077 | 1,299 | 18 | MIT | 2022-01-26 | :octocat: RAMAnimatedTabBarController is a Swift UI module library for adding animation to iOS tabbar items and icons... |
-| 75 | [Sjj1024/PakePlus-iOS](https://github.com/Sjj1024/PakePlus-iOS) | 10,938 | 7,925 | 3 | MIT | 2026-07-12 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
-| 76 | [ninjaprox/NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) | 10,708 | 1,151 | 1 | MIT | 2026-03-18 | A collection of awesome loading animations |
-| 77 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 10,613 | 803 | 600 | MIT | 2026-12-11 | RSS reader for macOS and iOS. |
-| 78 | [krzyzanowskim/CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift) | 10,582 | 1,817 | 6 | NOASSERTION | 2026-08-19 | CryptoSwift is a growing collection of standard and secure cryptographic algorithms implemented in Swift |
-| 79 | [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) | 10,470 | 447 | 256 | GPL-3.0 | 2026-07-09 | FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free a... |
-| 80 | [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | 10,450 | 677 | 6 | NOASSERTION | 2026-12-09 | A native macOS launcher built for productivity. Fast, lightweight, and open source. |
-| 81 | [swiftlang/swift-package-manager](https://github.com/swiftlang/swift-package-manager) | 10,265 | 1,559 | 1,407 | Apache-2.0 | 2026-12-14 | The Package Manager for the Swift Programming Language |
-| 82 | [stephencelis/SQLite.swift](https://github.com/stephencelis/SQLite.swift) | 10,192 | 1,611 | 136 | MIT | 2026-12-03 | A type-safe, Swift-language layer over SQLite3. |
-| 83 | [Ramotion/folding-cell](https://github.com/Ramotion/folding-cell) | 10,173 | 1,127 | 12 | MIT | 2024-04-28 | :octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion |
-| 84 | [pock/pock](https://github.com/pock/pock) | 10,172 | 387 | 76 | MIT | 2022-11-12 | Widgets manager for MacBook Touch Bar |
-| 85 | [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 10,141 | 1,210 | 91 | MIT | 2026-12-13 | Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. \| 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。... |
-| 86 | [gao-sun/eul](https://github.com/gao-sun/eul) | 9,959 | 382 | 78 | MIT | 2024-05-25 | 🖥️ macOS status monitoring app written in SwiftUI. |
-| 87 | [Quick/Quick](https://github.com/Quick/Quick) | 9,822 | 898 | 49 | Apache-2.0 | 2026-05-18 | The Swift (and Objective-C) testing framework. |
-| 88 | [Finb/Bark](https://github.com/Finb/Bark) | 9,757 | 784 | 9 | MIT | 2026-12-09 | Bark is an iOS App which allows you to push custom notifications to your iPhone |
-| 89 | [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | 9,751 | 2,830 | 124 | GPL-3.0 | 2026-12-03 | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. |
-| 90 | [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) | 9,722 | 261 | 205 | MIT | 2026-12-08 | Protect your SSH keys with your Mac's Secure Enclave |
-| 91 | [newlinedotco/FlappySwift](https://github.com/newlinedotco/FlappySwift) | 9,666 | 2,608 | 19 | MIT | 2023-04-29 | swift implementation of flappy bird. More at fullstackedu.com |
-| 92 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9,638 | 3,609 | 822 | — | 2026-12-01 | Telegram-iOS |
-| 93 | [ChenYilong/iOSInterviewQuestions](https://github.com/ChenYilong/iOSInterviewQuestions) | 9,553 | 2,778 | 66 | — | 2026-11-04 | iOS interview questions;iOS面试题集锦（附答案） |
+| 75 | [Sjj1024/PakePlus-iOS](https://github.com/Sjj1024/PakePlus-iOS) | 10,959 | 7,945 | 3 | MIT | 2026-07-12 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
+| 76 | [ninjaprox/NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) | 10,707 | 1,151 | 1 | MIT | 2026-03-18 | A collection of awesome loading animations |
+| 77 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 10,615 | 803 | 599 | MIT | 2026-12-15 | RSS reader for macOS and iOS. |
+| 78 | [krzyzanowskim/CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift) | 10,581 | 1,817 | 6 | NOASSERTION | 2026-08-19 | CryptoSwift is a growing collection of standard and secure cryptographic algorithms implemented in Swift |
+| 79 | [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) | 10,492 | 448 | 256 | GPL-3.0 | 2026-07-09 | FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free a... |
+| 80 | [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | 10,469 | 682 | 9 | NOASSERTION | 2026-12-15 | A native macOS launcher built for productivity. Fast, lightweight, and open source. |
+| 81 | [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 10,305 | 1,229 | 94 | MIT | 2026-12-15 | Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. \| 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。... |
+| 82 | [swiftlang/swift-package-manager](https://github.com/swiftlang/swift-package-manager) | 10,265 | 1,559 | 1,403 | Apache-2.0 | 2026-12-15 | The Package Manager for the Swift Programming Language |
+| 83 | [jberkel/SQLite.swift](https://github.com/jberkel/SQLite.swift) | 10,192 | 1,611 | 137 | MIT | 2026-12-14 | A type-safe, Swift-language layer over SQLite3. |
+| 84 | [Ramotion/folding-cell](https://github.com/Ramotion/folding-cell) | 10,173 | 1,126 | 12 | MIT | 2024-04-28 | :octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion |
+| 85 | [pock/pock](https://github.com/pock/pock) | 10,172 | 387 | 76 | MIT | 2022-11-12 | Widgets manager for MacBook Touch Bar |
+| 86 | [gao-sun/eul](https://github.com/gao-sun/eul) | 9,958 | 382 | 78 | MIT | 2024-05-25 | 🖥️ macOS status monitoring app written in SwiftUI. |
+| 87 | [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | 9,824 | 2,836 | 129 | GPL-3.0 | 2026-12-03 | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. |
+| 88 | [Quick/Quick](https://github.com/Quick/Quick) | 9,822 | 898 | 49 | Apache-2.0 | 2026-05-18 | The Swift (and Objective-C) testing framework. |
+| 89 | [Finb/Bark](https://github.com/Finb/Bark) | 9,772 | 784 | 10 | MIT | 2026-12-15 | Bark is an iOS App which allows you to push custom notifications to your iPhone |
+| 90 | [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) | 9,735 | 262 | 207 | MIT | 2026-12-08 | Protect your SSH keys with your Mac's Secure Enclave |
+| 91 | [newlinedotco/FlappySwift](https://github.com/newlinedotco/FlappySwift) | 9,667 | 2,608 | 19 | MIT | 2023-04-29 | swift implementation of flappy bird. More at fullstackedu.com |
+| 92 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9,647 | 3,618 | 822 | — | 2026-12-01 | Telegram-iOS |
+| 93 | [ChenYilong/iOSInterviewQuestions](https://github.com/ChenYilong/iOSInterviewQuestions) | 9,553 | 2,777 | 65 | — | 2026-12-15 | iOS interview questions;iOS面试题集锦（附答案） |
 | 94 | [mac-cain13/R.swift](https://github.com/mac-cain13/R.swift) | 9,546 | 772 | 79 | MIT | 2025-04-01 | Strong typed, autocompleted resources like images, fonts and segues in Swift projects |
 | 95 | [SwiftGen/SwiftGen](https://github.com/SwiftGen/SwiftGen) | 9,546 | 761 | 160 | MIT | 2026-12-03 | The Swift code generator for your assets, storyboards, Localizable.strings, … — Get rid of all String-based APIs! |
-| 96 | [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) | 9,535 | 298 | 24 | NOASSERTION | 2026-12-11 | macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do |
-| 97 | [AppHouseKitchen/AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) | 9,268 | 336 | 125 | NOASSERTION | 2026-12-01 | Menu bar Tool to set Charge Limits and Prolong Battery Lifespan |
-| 98 | [KrishKrosh/TrackWeight](https://github.com/KrishKrosh/TrackWeight) | 9,230 | 404 | 28 | MIT | 2025-07-27 | Use your Mac trackpad as a weighing scale |
-| 99 | [DevToys-app/DevToysMac](https://github.com/DevToys-app/DevToysMac) | 9,175 | 373 | 77 | MIT | 2024-05-03 | DevToys For mac |
-| 100 | [insidegui/VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | 9,135 | 279 | 4 | BSD-2-Clause | 2026-12-08 | Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4 |
+| 96 | [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) | 9,539 | 298 | 26 | NOASSERTION | 2026-12-15 | macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do |
+| 97 | [AppHouseKitchen/AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) | 9,269 | 336 | 125 | NOASSERTION | 2026-12-01 | Menu bar Tool to set Charge Limits and Prolong Battery Lifespan |
+| 98 | [KrishKrosh/TrackWeight](https://github.com/KrishKrosh/TrackWeight) | 9,229 | 403 | 28 | MIT | 2025-07-27 | Use your Mac trackpad as a weighing scale |
+| 99 | [DevToys-app/DevToysMac](https://github.com/DevToys-app/DevToysMac) | 9,176 | 373 | 77 | MIT | 2024-05-03 | DevToys For mac |
+| 100 | [insidegui/VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | 9,147 | 280 | 2 | BSD-2-Clause | 2026-12-15 | Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4 |
