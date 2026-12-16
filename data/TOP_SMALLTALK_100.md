@@ -1,21 +1,21 @@
 # Top 100 Smalltalk repositories on GitHub
 
-Ranked by stars. GitHub reports **15,147** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **15,151** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,611 | 71 | 316 | MIT | 2026-12-15 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
-| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,523 | 438 | 1,421 | NOASSERTION | 2026-12-15 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
-| 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 163 | MIT | 2026-08-08 | The framework for developing sophisticated web applications in Smalltalk. |
+| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,611 | 71 | 317 | MIT | 2026-12-16 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
+| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,523 | 438 | 1,423 | NOASSERTION | 2026-12-16 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
+| 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 162 | MIT | 2026-12-16 | The framework for developing sophisticated web applications in Smalltalk. |
 | 4 | [Cuis-Smalltalk/Cuis-Smalltalk-Dev](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) | 541 | 82 | 19 | MIT | 2026-12-15 | Active development of Cuis Smalltalk |
 | 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 330 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
 | 6 | [redline-smalltalk/redline-smalltalk](https://github.com/redline-smalltalk/redline-smalltalk) | 321 | 46 | 17 | NOASSERTION | 2017-06-05 | Smalltalk for the JVM |
-| 7 | [h31h31/H31DHTMgr](https://github.com/h31h31/H31DHTMgr) | 211 | 126 | 1 | — | 2016-05-17 |  |
+| 7 | [h31h31/H31DHTMgr](https://github.com/h31h31/H31DHTMgr) | 210 | 126 | 1 | — | 2016-05-17 |  |
 | 8 | [gnu-smalltalk/smalltalk](https://github.com/gnu-smalltalk/smalltalk) | 206 | 35 | 7 | GPL-2.0 | 2026-01-21 | GNU Smalltalk |
 | 9 | [Small-JS/SmallJS](https://github.com/Small-JS/SmallJS) | 205 | 9 | 1 | MIT | 2026-11-11 | Smalltalk development in your browser and Node.js |
 | 10 | [stasganiev/OnesTemplates](https://github.com/stasganiev/OnesTemplates) | 202 | 36 | 3 | MIT | 2026-10-18 | Шаблоны кода для конфигуратора 1С:Предприятия 8.3 · Code templates (snippets) for 1C Designer |
 | 11 | [multi30k/dataset](https://github.com/multi30k/dataset) | 195 | 57 | 1 | — | 2026-07-07 | Multi30k Dataset |
-| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 177 | 13 | 14 | NOASSERTION | 2026-12-15 | Newspeak is a live object-capability language in the Smalltalk tradition |
+| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 177 | 13 | 13 | NOASSERTION | 2026-12-15 | Newspeak is a live object-capability language in the Smalltalk tradition |
 | 13 | [PolyMathOrg/PolyMath](https://github.com/PolyMathOrg/PolyMath) | 177 | 40 | 58 | MIT | 2026-05-29 | Scientific Computing with Pharo |
 | 14 | [sl4m/gnu_smalltalk_koans](https://github.com/sl4m/gnu_smalltalk_koans) | 175 | 34 | 0 | — | 2020-06-19 | A set of tests to teach you Smalltalk |
 | 15 | [linzehui/mRASP](https://github.com/linzehui/mRASP) | 167 | 31 | 29 | — | 2021-12-24 |  |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **15,147** total repositories matching `language
 | 23 | [EiichiroIto/NovaStelo](https://github.com/EiichiroIto/NovaStelo) | 131 | 10 | 0 | MIT | 2026-08-07 | Block-style programming environment for multi agent system, based on MIT Scratch. |
 | 24 | [bonzini/smalltalk](https://github.com/bonzini/smalltalk) | 129 | 21 | 4 | GPL-2.0 | 2016-11-26 | GNU Smalltalk |
 | 25 | [studio/studio](https://github.com/studio/studio) | 121 | 16 | 36 | Apache-2.0 | 2021-01-14 | Studio is an interactive software diagnostics environment |
-| 26 | [pharo-project/pharo-launcher](https://github.com/pharo-project/pharo-launcher) | 119 | 57 | 68 | MIT | 2026-12-15 | Lets you manage your pharo images and download new ones |
+| 26 | [pharo-project/pharo-launcher](https://github.com/pharo-project/pharo-launcher) | 119 | 57 | 68 | MIT | 2026-12-16 | Lets you manage your pharo images and download new ones |
 | 27 | [cdglabs/thinglab](https://github.com/cdglabs/thinglab) | 111 | 7 | 0 | — | 2025-02-18 | Alan Borning's graphical constraint solver from the late 70s, running on our Smalltalk-78 JavaScript VM. |
 | 28 | [svenvc/zinc](https://github.com/svenvc/zinc) | 107 | 66 | 27 | MIT | 2026-12-15 | Zinc HTTP Components is an open-source Smalltalk framework to deal with the HTTP networking protocol. |
 | 29 | [hpi-swa/smalltalkCI](https://github.com/hpi-swa/smalltalkCI) | 107 | 74 | 83 | MIT | 2026-08-31 | Framework for testing Smalltalk projects with GitHub Actions, GitLab CI, Travis CI, AppVeyor, and others. |
@@ -47,8 +47,8 @@ Ranked by stars. GitHub reports **15,147** total repositories matching `language
 | 41 | [magritte-metamodel/magritte](https://github.com/magritte-metamodel/magritte) | 70 | 37 | 11 | — | 2025-04-30 | The Magritte Meta-Model |
 | 42 | [woden-engine/woden](https://github.com/woden-engine/woden) | 70 | 10 | 10 | MIT | 2024-07-07 | World Dynamic Engine - A 3D graphics engine for Pharo |
 | 43 | [rmacnak/primordialsoup](https://github.com/rmacnak/primordialsoup) | 69 | 11 | 0 | NOASSERTION | 2026-12-05 | An implementation of the Newspeak programming language |
-| 44 | [ApptiveGrid/Soil](https://github.com/ApptiveGrid/Soil) | 69 | 15 | 27 | MIT | 2026-12-15 | An object oriented database that is easy to use and fun to play with |
-| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 191 | MIT | 2026-12-12 | Spec is a framework in Pharo for describing user interfaces. |
+| 44 | [ApptiveGrid/Soil](https://github.com/ApptiveGrid/Soil) | 69 | 15 | 29 | MIT | 2026-12-16 | An object oriented database that is easy to use and fun to play with |
+| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 191 | MIT | 2026-12-16 | Spec is a framework in Pharo for describing user interfaces. |
 | 46 | [aserg-ufmg/JSClassFinder](https://github.com/aserg-ufmg/JSClassFinder) | 65 | 2 | 0 | MIT | 2020-07-01 | Detecting class-like structures in JavaScript |
 | 47 | [WengerAG/structured-text-utilities](https://github.com/WengerAG/structured-text-utilities) | 64 | 6 | 3 | MIT | 2023-09-18 | Utilities for Structured Text (IEC 61131-3) |
 | 48 | [kyle-github/littlesmalltalk](https://github.com/kyle-github/littlesmalltalk) | 63 | 11 | 3 | BSD-3-Clause | 2025-07-12 | Little Smalltalk fork |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **15,147** total repositories matching `language
 | 63 | [pharo-contributions/taskit](https://github.com/pharo-contributions/taskit) | 46 | 24 | 16 | MIT | 2024-07-02 | TaskIt is a library that ease Process usage in Pharo. It provides abstractions to execute and synchronize concurrent ... |
 | 64 | [OpenSmock/Pyramid](https://github.com/OpenSmock/Pyramid) | 46 | 9 | 23 | MIT | 2026-11-10 | Pyramid is a Graphical User-Interface (GUI) builder and editor for Bloc and Toplo. |
 | 65 | [webcpu/SmalltalkVimMode](https://github.com/webcpu/SmalltalkVimMode) | 46 | 5 | 4 | MIT | 2021-12-18 | Vim Mode for Playground, System Browser, Debugger in Pharo. |
-| 66 | [hernanwilkinson/LiveTyping](https://github.com/hernanwilkinson/LiveTyping) | 46 | 5 | 2 | — | 2026-11-23 | Type collection implementation for Smalltalk |
+| 66 | [hernanwilkinson/LiveTyping](https://github.com/hernanwilkinson/LiveTyping) | 46 | 5 | 2 | — | 2026-12-16 | Type collection implementation for Smalltalk |
 | 67 | [hpi-swa/sandblocks](https://github.com/hpi-swa/sandblocks) | 45 | 4 | 46 | MIT | 2025-11-19 | A projectional editor for Squeak/Smalltalk. |
 | 68 | [moosetechnology/PetitParser](https://github.com/moosetechnology/PetitParser) | 45 | 14 | 12 | MIT | 2021-06-08 | Petit Parser is a framework for building parsers. |
 | 69 | [mxmnk/psychic-octo-computing-machine](https://github.com/mxmnk/psychic-octo-computing-machine) | 45 | 3 | 0 | — | 2021-09-20 |  |

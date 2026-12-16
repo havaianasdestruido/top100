@@ -1,12 +1,12 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,634** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,636** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,072 | 609 | 45 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,140 | 813 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,140 | 814 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,508 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,507 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
@@ -23,13 +23,13 @@ Ranked by stars. GitHub reports **25,634** total repositories matching `language
 | 17 | [nesbox/emulator](https://github.com/nesbox/emulator) | 662 | 256 | 91 | MIT | 2015-08-02 | Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles |
 | 18 | [away3d/away3d-core-fp11](https://github.com/away3d/away3d-core-fp11) | 642 | 264 | 111 | NOASSERTION | 2024-06-03 | Away3D engine for Flash Player 11 |
 | 19 | [TerryCavanagh/boscaceoil](https://github.com/TerryCavanagh/boscaceoil) | 596 | 69 | 50 | — | 2024-07-11 | A simple music making program |
-| 20 | [DaVikingCode/Citrus-Engine](https://github.com/DaVikingCode/Citrus-Engine) | 556 | 219 | 65 | NOASSERTION | 2026-03-06 | Modern AS3 Game Engine |
+| 20 | [DaVikingCode/Citrus-Engine](https://github.com/DaVikingCode/Citrus-Engine) | 556 | 218 | 65 | NOASSERTION | 2026-03-06 | Modern AS3 Game Engine |
 | 21 | [Tencent/Fanvas](https://github.com/Tencent/Fanvas) | 551 | 189 | 0 | NOASSERTION | 2019-10-24 | Fanvas，一键把swf转为html5 canvas动画。 Fanvas is a tool which can turn flash into canvas animation with just one key! |
 | 22 | [claus/as3swf](https://github.com/claus/as3swf) | 522 | 124 | 15 | MIT | 2018-02-21 | Low level Actionscript 3 library to parse, create, modify and publish SWF files. |
-| 23 | [infusion/jQuery-webcam](https://github.com/infusion/jQuery-webcam) | 513 | 268 | 34 | — | 2024-04-04 | A webcam wrapper plugin for jQuery |
+| 23 | [infusion/jQuery-webcam](https://github.com/infusion/jQuery-webcam) | 513 | 267 | 34 | — | 2024-04-04 | A webcam wrapper plugin for jQuery |
 | 24 | [richardlord/Ash](https://github.com/richardlord/Ash) | 453 | 97 | 6 | NOASSERTION | 2017-04-16 | An Actionscript 3 entity system framework for game development |
-| 25 | [greensock/GreenSock-AS3](https://github.com/greensock/GreenSock-AS3) | 428 | 141 | 3 | — | 2019-05-29 | Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For A... |
-| 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 135 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
+| 25 | [greensock/GreenSock-AS3](https://github.com/greensock/GreenSock-AS3) | 427 | 140 | 3 | — | 2019-05-29 | Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For A... |
+| 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 134 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
 | 27 | [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) | 392 | 38 | 1 | NOASSERTION | 2024-06-04 | Anodyne 1 Source Code |
 | 28 | [tconkling/flump](https://github.com/tconkling/flump) | 384 | 71 | 41 | MIT | 2020-01-27 | Exports Flash .FLAs to GPU-friendly formats |
 | 29 | [apache/royale-asjs](https://github.com/apache/royale-asjs) | 381 | 121 | 263 | Apache-2.0 | 2026-12-06 | Apache Royale ASJS |
@@ -37,9 +37,9 @@ Ranked by stars. GitHub reports **25,634** total repositories matching `language
 | 31 | [apache/flex-sdk](https://github.com/apache/flex-sdk) | 376 | 146 | 4 | Apache-2.0 | 2026-11-04 | Mirror of Apache Flex SDK |
 | 32 | [WeaveTeam/Weave](https://github.com/WeaveTeam/Weave) | 366 | 68 | 8 | — | 2019-01-06 | Weave (Web-based Analysis and Visualization Environment) |
 | 33 | [fljot/Gestouch](https://github.com/fljot/Gestouch) | 356 | 80 | 37 | MIT | 2016-03-01 | Gestouch: multitouch gesture recognition library for Flash (ActionScript) development. |
-| 34 | [gskinner/AS3Libs](https://github.com/gskinner/AS3Libs) | 354 | 40 | 0 | — | 2021-08-25 | A collection of AS3 libraries and sketches that I have built over the years. |
-| 35 | [jesses/wck](https://github.com/jesses/wck) | 354 | 54 | 13 | — | 2015-09-01 | Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine) |
-| 36 | [prefuse/Flare](https://github.com/prefuse/Flare) | 349 | 75 | 4 | NOASSERTION | 2012-08-02 | Flare is an ActionScript library for creating visualizations that run in the Adobe Flash Player. From basic charts an... |
+| 34 | [jesses/wck](https://github.com/jesses/wck) | 355 | 54 | 13 | — | 2015-09-01 | Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine) |
+| 35 | [gskinner/AS3Libs](https://github.com/gskinner/AS3Libs) | 354 | 40 | 0 | — | 2021-08-25 | A collection of AS3 libraries and sketches that I have built over the years. |
+| 36 | [prefuse/Flare](https://github.com/prefuse/Flare) | 350 | 75 | 4 | NOASSERTION | 2012-08-02 | Flare is an ActionScript library for creating visualizations that run in the Adobe Flash Player. From basic charts an... |
 | 37 | [CreateJS/Zoe](https://github.com/CreateJS/Zoe) | 334 | 97 | 7 | — | 2015-09-01 | Zoë is an open source tool for generating spritesheet images and frame data from SWF files. It enables illustrators t... |
 | 38 | [Makeblock-official/mBlock](https://github.com/Makeblock-official/mBlock) | 330 | 238 | 47 | GPL-2.0 | 2017-02-27 | base on scratch offline v2.0 by MIT, Learn more from Makeblock official website |
 | 39 | [Gamua/Starling-Extension-Particle-System](https://github.com/Gamua/Starling-Extension-Particle-System) | 324 | 140 | 1 | NOASSERTION | 2024-07-25 | A particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com |

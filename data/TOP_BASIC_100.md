@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,487** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,488** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -15,16 +15,16 @@ Ranked by stars. GitHub reports **2,487** total repositories matching `language:
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
 | 11 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
-| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 59 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 61 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
 | 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-12 | Games and other software for the TRS-80 MC-10 |
-| 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 14 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
+| 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 13 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |
 | 19 | [norton120/educator-tools-87](https://github.com/norton120/educator-tools-87) | 42 | 5 | 0 | — | 2024-05-21 | A suite of BASICA educator tools originally authored over 40 years ago |
 | 20 | [DualBrain/gw-basic](https://github.com/DualBrain/gw-basic) | 41 | 9 | 4 | MIT | 2024-06-28 | Central Hub for GW-BASIC |
-| 21 | [mcicolella/awesome-commodore-resources](https://github.com/mcicolella/awesome-commodore-resources) | 39 | 3 | 3 | — | 2024-05-18 | Awesome resources about Commodore world |
+| 21 | [mcicolella/awesome-commodore-resources](https://github.com/mcicolella/awesome-commodore-resources) | 39 | 4 | 4 | — | 2024-05-18 | Awesome resources about Commodore world |
 | 22 | [agn453/RSTS-E](https://github.com/agn453/RSTS-E) | 36 | 5 | 0 | BSD-2-Clause | 2023-11-21 | Updates, Information and Software for the PDP-11 RSTS/E V10.1 Operating System |
 | 23 | [RC2014Z80/RC2014-BASIC-Programs](https://github.com/RC2014Z80/RC2014-BASIC-Programs) | 32 | 7 | 0 | — | 2022-11-03 | A collection of BASIC programs that run on RC2014 |
 | 24 | [DoNOF/DoNOFsw](https://github.com/DoNOF/DoNOFsw) | 31 | 7 | 3 | GPL-3.0 | 2026-05-18 | Donostia Natural Orbital Functional Software |

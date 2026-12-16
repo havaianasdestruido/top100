@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **4,566** total repositories matching `language:
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 1 | MIT | 2026-12-15 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-16 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 390 | 28 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 377 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **4,566** total repositories matching `language:
 | 27 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 227 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
-| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 221 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
+| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 220 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
 | 31 | [pawelgrzybek/div](https://github.com/pawelgrzybek/div) | 215 | 17 | 11 | — | 2022-05-19 | Div — a simple Alfred window manager |
 | 32 | [jeongwhanchoi/convert-ppt-to-pdf](https://github.com/jeongwhanchoi/convert-ppt-to-pdf) | 194 | 15 | 4 | — | 2026-03-17 | Batch convert ppt files to pdf files by Automator on MacOS |
 | 33 | [dbyler/omnifocus-scripts](https://github.com/dbyler/omnifocus-scripts) | 188 | 44 | 2 | MIT | 2020-02-16 | Scripts for use with OmniFocus |
@@ -91,8 +91,8 @@ Ranked by stars. GitHub reports **4,566** total repositories matching `language:
 | 85 | [mgax/applescript-json](https://github.com/mgax/applescript-json) | 70 | 11 | 1 | MIT | 2017-09-08 | AppleScript JSON encoder |
 | 86 | [ttscoff/hook_goodies](https://github.com/ttscoff/hook_goodies) | 69 | 5 | 1 | — | 2022-03-16 |  |
 | 87 | [mobvoi/CBbot](https://github.com/mobvoi/CBbot) | 69 | 3 | 1 | MIT | 2026-05-15 | CBbot is a new product form within the CodeBanana ecosystem, positioned as a local-first intelligent agent with full-... |
-| 88 | [samschloegel/qlab-scripts](https://github.com/samschloegel/qlab-scripts) | 65 | 6 | 0 | NOASSERTION | 2026-07-29 | Useful QLab-related applescripts |
-| 89 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 64 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |
+| 88 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 65 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |
+| 89 | [samschloegel/qlab-scripts](https://github.com/samschloegel/qlab-scripts) | 65 | 6 | 0 | NOASSERTION | 2026-07-29 | Useful QLab-related applescripts |
 | 90 | [irmowan/Convert-ppt-to-pdf](https://github.com/irmowan/Convert-ppt-to-pdf) | 63 | 15 | 3 | — | 2018-11-16 | AppleScript to convert doc/ppt to pdf |
 | 91 | [ddeville/spillo-applescript](https://github.com/ddeville/spillo-applescript) | 61 | 9 | 1 | MIT | 2015-01-20 | AppleScript examples for Spillo |
 | 92 | [derickfay/key2txt](https://github.com/derickfay/key2txt) | 61 | 5 | 0 | — | 2018-07-27 | Convert Keynote files to text (Taskpaper and Markdown) and back |

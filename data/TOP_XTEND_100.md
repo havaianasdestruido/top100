@@ -12,7 +12,7 @@ Ranked by stars. GitHub reports **1,495** total repositories matching `language:
 | 6 | [borkdominik/bigER](https://github.com/borkdominik/bigER) | 125 | 20 | 25 | MIT | 2025-02-10 | Entity Relationship Diagram modeling tool realized as a language server that is distributed as a VS Code extension. |
 | 7 | [szabta89/IncA](https://github.com/szabta89/IncA) | 94 | 6 | 0 | EPL-2.0 | 2021-05-07 | Incremental Program Analysis Framework |
 | 8 | [COVESA/capicxx-someip-tools](https://github.com/COVESA/capicxx-someip-tools) | 94 | 53 | 16 | MPL-2.0 | 2024-10-09 | Common API C++ SOMEIP tooling |
-| 9 | [prof7bit/wallet-key-tool](https://github.com/prof7bit/wallet-key-tool) | 85 | 46 | 8 | — | 2017-01-01 | edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between dif... |
+| 9 | [prof7bit/wallet-key-tool](https://github.com/prof7bit/wallet-key-tool) | 85 | 47 | 8 | — | 2017-01-01 | edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between dif... |
 | 10 | [eclipse-cbi/targetplatform-dsl](https://github.com/eclipse-cbi/targetplatform-dsl) | 78 | 39 | 24 | EPL-2.0 | 2026-09-12 | Target Platform Definition DSL and Generator |
 | 11 | [LorenzoBettini/packtpub-xtext-book-2nd-examples](https://github.com/LorenzoBettini/packtpub-xtext-book-2nd-examples) | 74 | 26 | 1 | EPL-1.0 | 2020-04-02 | This contains the examples for the book "Implementing Domain-Specific Languages with Xtext and Xtend, 2nd edition" |
 | 12 | [tobykurien/WebMediaShare](https://github.com/tobykurien/WebMediaShare) | 70 | 11 | 9 | MIT | 2021-12-19 | DEPRECATED ⛔️ A fork of WebApps to allow sharing media from websites for the purpose of casting/sharing/downloading |
@@ -24,14 +24,14 @@ Ranked by stars. GitHub reports **1,495** total repositories matching `language:
 | 18 | [vorburger/opendaylight-eclipse-setup](https://github.com/vorburger/opendaylight-eclipse-setup) | 50 | 7 | 1 | EPL-1.0 | 2021-09-11 | Eclipse "Oomph" setup models for OpenDaylight |
 | 19 | [xtext/xtend-gradle-plugin](https://github.com/xtext/xtend-gradle-plugin) | 46 | 8 | 0 | EPL-1.0 | 2015-12-16 | Deprecated, please see the xtext-gradle-plugin instead |
 | 20 | [COVESA/franca_ara_tools](https://github.com/COVESA/franca_ara_tools) | 46 | 17 | 31 | EPL-2.0 | 2022-04-25 | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
-| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 12 | — | 2026-12-14 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
+| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 12 | — | 2026-12-15 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
-| 23 | [LorenzoBettini/javamm](https://github.com/LorenzoBettini/javamm) | 33 | 3 | 2 | EPL-1.0 | 2026-12-03 | Java-- is a simpler version of Java aiming to teach programming. |
+| 23 | [LorenzoBettini/javamm](https://github.com/LorenzoBettini/javamm) | 33 | 3 | 0 | EPL-1.0 | 2026-12-16 | Java-- is a simpler version of Java aiming to teach programming. |
 | 24 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
 | 25 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 9 | EPL-2.0 | 2026-12-07 | Server implementation for the Sprotty diagramming framework |
 | 26 | [svenefftinge/xtext-lsp-workshop](https://github.com/svenefftinge/xtext-lsp-workshop) | 27 | 11 | 3 | — | 2023-07-15 | Tutorial: Building a language server for your DSL with Xtext |
 | 27 | [UBC-Stat-ML/blangSDK](https://github.com/UBC-Stat-ML/blangSDK) | 26 | 6 | 47 | BSD-2-Clause | 2025-11-26 | Blang's software development kit |
-| 28 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 16 | Apache-2.0 | 2026-12-15 | Write code generators for any language, based on the rosetta DSL |
+| 28 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 14 | Apache-2.0 | 2026-12-16 | Write code generators for any language, based on the rosetta DSL |
 | 29 | [tobykurien/Sparkler](https://github.com/tobykurien/Sparkler) | 24 | 4 | 2 | MIT | 2023-11-29 | Sparkler is an attempt to bring developer-friendliness to Java web development by using Rails/Sinatra-style Java libr... |
 | 30 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 31 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
@@ -58,7 +58,7 @@ Ranked by stars. GitHub reports **1,495** total repositories matching `language:
 | 52 | [PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend](https://github.com/PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend) | 14 | 6 | 0 | MIT | 2023-01-30 | Implementing Domain-Specific Languages with Xtext and Xtend, published by Packt |
 | 53 | [Xpitfire/xtext-dnn](https://github.com/Xpitfire/xtext-dnn) | 14 | 5 | 2 | EPL-1.0 | 2017-04-18 | Deep Learning DSL |
 | 54 | [fuinorg/org.fuin.dsl.ddd](https://github.com/fuinorg/org.fuin.dsl.ddd) | 12 | 2 | 0 | — | 2018-12-30 | Xtext based DSL supporting Domain-driven design (DDD) |
-| 55 | [svenefftinge/jsonized](https://github.com/svenefftinge/jsonized) | 12 | 9 | 3 | EPL-1.0 | 2023-07-15 | A simple statically-typed way to access JSON Data from Java |
+| 55 | [svenefftinge/jsonized](https://github.com/svenefftinge/jsonized) | 12 | 9 | 2 | EPL-1.0 | 2023-07-15 | A simple statically-typed way to access JSON Data from Java |
 | 56 | [spagnuolocarmine/FLY-language](https://github.com/spagnuolocarmine/FLY-language) | 12 | 3 | 6 | MIT | 2023-04-11 | FLY a Domain Specific Language for scientific computing on the Multi Cloud |
 | 57 | [danieldietrich/xtext-protected-regions](https://github.com/danieldietrich/xtext-protected-regions) | 12 | 6 | 7 | — | 2016-09-15 | Xtext Protected Regions |
 | 58 | [TypeFox/xtext2langium](https://github.com/TypeFox/xtext2langium) | 11 | 2 | 0 | MIT | 2023-11-02 | A tool for migrating an Xtext language to Langium |

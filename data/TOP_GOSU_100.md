@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **775** total repositories matching `language:Go
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [gosu-lang/gosu-lang](https://github.com/gosu-lang/gosu-lang) | 482 | 88 | 71 | Apache-2.0 | 2026-12-15 | The Gosu programming language |
+| 1 | [gosu-lang/gosu-lang](https://github.com/gosu-lang/gosu-lang) | 482 | 88 | 70 | Apache-2.0 | 2026-12-15 | The Gosu programming language |
 | 2 | [entaq/GoogleAppsScript](https://github.com/entaq/GoogleAppsScript) | 264 | 124 | 5 | — | 2014-06-16 | Sample code for Google Apps Script. |
 | 3 | [gsxhq/gsxui](https://github.com/gsxhq/gsxui) | 75 | 2 | 1 | NOASSERTION | 2026-12-14 | shadcn-style components for gsx — copy-in, type-checked, server-rendered |
 | 4 | [kazunori279/Fluent-Dashboard](https://github.com/kazunori279/Fluent-Dashboard) | 72 | 2 | 0 | Apache-2.0 | 2014-04-14 | A Google Spreadsheet designed to receive Fluentd event logs and display charts from them. |

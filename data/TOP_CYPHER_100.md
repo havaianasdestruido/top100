@@ -1,10 +1,10 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,651** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,654** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 167 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 168 | 71 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
 | 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 148 | 46 | 34 | Apache-2.0 | 2026-12-14 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 89 | 19 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
@@ -27,9 +27,9 @@ Ranked by stars. GitHub reports **2,651** total repositories matching `language:
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
 | 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 28 | 9 | 0 | — | 2026-03-02 |  |
 | 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 25 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
-| 24 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
-| 25 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
-| 26 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 21 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
+| 24 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 22 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
+| 25 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
+| 26 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
 | 27 | [armijnhemel/compliance-scripts](https://github.com/armijnhemel/compliance-scripts) | 21 | 12 | 2 | GPL-3.0 | 2025-06-16 | A collection of scripts for license compliance scanning, mostly experimental |
 | 28 | [a-s-g93/rag-graph-data-models](https://github.com/a-s-g93/rag-graph-data-models) | 17 | 2 | 0 | — | 2024-03-28 | Graph data models for RAG applications |
 | 29 | [Flyer-Boy/NewApproach](https://github.com/Flyer-Boy/NewApproach) | 17 | 4 | 0 | — | 2026-12-10 | A new approach to application development using Graphs |

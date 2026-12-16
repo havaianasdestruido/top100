@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,627** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,628** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,543 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,780 | 174 | 126 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,545 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,780 | 175 | 127 | Apache-2.0 | 2026-11-24 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,476 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,983 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **3,627** total repositories matching `language:
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 451 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 301 | 125 | 14 | — | 2026-12-14 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 303 | 125 | 14 | — | 2026-12-16 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 1 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **3,627** total repositories matching `language:
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 33 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 227 | 13 | — | 2026-12-15 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-15 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -94,8 +94,8 @@ Ranked by stars. GitHub reports **3,627** total repositories matching `language:
 | 88 | [gibson042/canonicaljson-spec](https://github.com/gibson042/canonicaljson-spec) | 21 | 5 | 8 | — | 2020-08-20 | Specification of canonical-form JSON for equivalence comparison. |
 | 89 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
 | 90 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
-| 91 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 20 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
-| 92 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 20 | 8 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
+| 91 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
+| 92 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 20 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
 | 93 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
 | 94 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
 | 95 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |

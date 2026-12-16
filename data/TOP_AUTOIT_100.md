@@ -1,17 +1,17 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,764** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,765** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,369 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 125 | 108 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,244 | 319 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,514 | 394 | 124 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,260 | 807 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,491 | 93 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
-| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,349 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
-| 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 914 | 244 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,368 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,959 | 126 | 108 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,254 | 320 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,517 | 394 | 124 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,261 | 807 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,494 | 94 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,351 | 110 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
+| 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 915 | 244 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 816 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 777 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
 | 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 110 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **5,764** total repositories matching `language:
 | 45 | [ChackBR/MyBot_v7](https://github.com/ChackBR/MyBot_v7) | 94 | 55 | 0 | GPL-3.0 | 2021-11-24 | mybot.run v7.x.x - A Free Clash of Clans bot |
 | 46 | [chriv/dynephant](https://github.com/chriv/dynephant) | 81 | 22 | 6 | MIT | 2025-03-01 | Dynamic DNS client for Windows (currently for dynv6) |
 | 47 | [TheAlienDoctor/minecraft-resource-pack-converter](https://github.com/TheAlienDoctor/minecraft-resource-pack-converter) | 79 | 4 | 14 | NOASSERTION | 2024-10-14 | Converts Minecraft resource packs between versions (Bedrock and Java) |
-| 48 | [xbebenk/MBR_xbebenkMod](https://github.com/xbebenk/MBR_xbebenkMod) | 79 | 33 | 0 | GPL-3.0 | 2026-11-18 |  |
+| 48 | [xbebenk/MBR_xbebenkMod](https://github.com/xbebenk/MBR_xbebenkMod) | 79 | 33 | 1 | GPL-3.0 | 2026-11-18 |  |
 | 49 | [emendelson/pdftoprinter](https://github.com/emendelson/pdftoprinter) | 77 | 20 | 1 | — | 2026-06-25 | AutoIt project for a PDF-to-printer application for Windows |
 | 50 | [naver/guitar](https://github.com/naver/guitar) | 76 | 18 | 446 | — | 2020-05-07 |  |
 | 51 | [nurupo/chrome-mouse-wheel-tab-scroller](https://github.com/nurupo/chrome-mouse-wheel-tab-scroller) | 76 | 6 | 0 | GPL-3.0 | 2024-04-14 | Scroll Google Chrome tabs using mouse wheel |

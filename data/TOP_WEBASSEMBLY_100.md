@@ -1,15 +1,15 @@
 # Top 100 WebAssembly repositories on GitHub
 
-Ranked by stars. GitHub reports **2,883** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,886** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [AssemblyScript/assemblyscript](https://github.com/AssemblyScript/assemblyscript) | 18,057 | 699 | 222 | Apache-2.0 | 2026-12-12 | A TypeScript-like language for WebAssembly. |
-| 2 | [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) | 8,719 | 929 | 605 | Apache-2.0 | 2026-12-15 | Optimizer and compiler/toolchain library for WebAssembly |
-| 3 | [WebAssembly/spec](https://github.com/WebAssembly/spec) | 3,481 | 553 | 109 | NOASSERTION | 2026-12-11 | WebAssembly specification, reference interpreter, and test suite. |
+| 2 | [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) | 8,720 | 929 | 592 | Apache-2.0 | 2026-12-16 | Optimizer and compiler/toolchain library for WebAssembly |
+| 3 | [WebAssembly/spec](https://github.com/WebAssembly/spec) | 3,482 | 553 | 109 | NOASSERTION | 2026-12-11 | WebAssembly specification, reference interpreter, and test suite. |
 | 4 | [iden3/circom](https://github.com/iden3/circom) | 1,710 | 378 | 153 | GPL-3.0 | 2026-12-14 | zkSnark circuit compiler |
 | 5 | [torch2424/wasmboy](https://github.com/torch2424/wasmboy) | 1,508 | 73 | 88 | GPL-3.0 | 2023-03-04 | Game Boy / Game Boy Color Emulator Library, 🎮written for WebAssembly using AssemblyScript. 🚀Demos built with Preact a... |
-| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,396 | 136 | 155 | NOASSERTION | 2026-12-10 | Repository for design and specification of the Component Model |
+| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,396 | 136 | 153 | NOASSERTION | 2026-12-16 | Repository for design and specification of the Component Model |
 | 7 | [mdn/webassembly-examples](https://github.com/mdn/webassembly-examples) | 1,214 | 268 | 2 | CC0-1.0 | 2026-09-18 | Code examples that accompany the MDN WebAssembly documentation — see https://developer.mozilla.org/en-US/docs/WebAsse... |
 | 8 | [WebAssembly/gc](https://github.com/WebAssembly/gc) | 1,055 | 84 | 22 | NOASSERTION | 2025-04-22 | Branch of the spec repo scoped to discussion of GC integration in WebAssembly |
 | 9 | [wasmlang/awesome-wasm-zh](https://github.com/wasmlang/awesome-wasm-zh) | 1,033 | 69 | 2 | BSD-3-Clause | 2024-10-12 | WebAssembly(wasm)资源精选 |
@@ -21,10 +21,10 @@ Ranked by stars. GitHub reports **2,883** total repositories matching `language:
 | 15 | [libraries/pywasm](https://github.com/libraries/pywasm) | 524 | 48 | 0 | MIT | 2026-11-17 | A WebAssembly interpreter written in pure Python |
 | 16 | [titzer/wizard-engine](https://github.com/titzer/wizard-engine) | 518 | 53 | 19 | — | 2026-12-08 | Research WebAssembly Engine |
 | 17 | [binji/raw-wasm](https://github.com/binji/raw-wasm) | 464 | 19 | 0 | MIT | 2023-11-15 | Raw WebAssembly demos |
-| 18 | [WebAssembly/esm-integration](https://github.com/WebAssembly/esm-integration) | 461 | 40 | 21 | NOASSERTION | 2026-12-15 | ECMAScript module integration |
+| 18 | [WebAssembly/esm-integration](https://github.com/WebAssembly/esm-integration) | 461 | 40 | 21 | NOASSERTION | 2026-12-16 | ECMAScript module integration |
 | 19 | [Evil0ctal/WeChat-Channels-Video-File-Decryption](https://github.com/Evil0ctal/WeChat-Channels-Video-File-Decryption) | 411 | 132 | 0 | MIT | 2026-06-10 | 一个可在线运行的微信视频号加密视频解密工具和 API 服务，基于逆向工程分析实现。本项目使用微信官方的 WebAssembly (WASM) 模块来生成 Isaac64 PRNG 密钥流，并通过 XOR 运算完成视频解密。 |
 | 20 | [danleh/wasabi](https://github.com/danleh/wasabi) | 410 | 52 | 8 | MIT | 2026-02-12 | A dynamic analysis framework for WebAssembly programs. |
-| 21 | [unoplatform/Uno.Wasm.Bootstrap](https://github.com/unoplatform/Uno.Wasm.Bootstrap) | 383 | 58 | 95 | NOASSERTION | 2026-12-14 | A simple nuget package to run C# code in a WASM-compatible browser |
+| 21 | [unoplatform/Uno.Wasm.Bootstrap](https://github.com/unoplatform/Uno.Wasm.Bootstrap) | 383 | 59 | 95 | NOASSERTION | 2026-12-14 | A simple nuget package to run C# code in a WASM-compatible browser |
 | 22 | [WebAssembly/tool-conventions](https://github.com/WebAssembly/tool-conventions) | 379 | 77 | 60 | Artistic-2.0 | 2026-12-09 | Conventions supporting interoperatibility between tools working with WebAssembly. |
 | 23 | [sdiehl/wasm](https://github.com/sdiehl/wasm) | 354 | 14 | 0 | MIT | 2017-12-24 | Haskell compiler infastructure for WebAssembly |
 | 24 | [mbebenita/WasmExplorer](https://github.com/mbebenita/WasmExplorer) | 338 | 50 | 8 | — | 2018-03-02 |  |
@@ -36,13 +36,13 @@ Ranked by stars. GitHub reports **2,883** total repositories matching `language:
 | 30 | [athre0z/wasm](https://github.com/athre0z/wasm) | 267 | 44 | 2 | MIT | 2021-07-20 | WebAssembly decoder & disassembler library |
 | 31 | [Implex-ltd/hcaptcha-reverse](https://github.com/Implex-ltd/hcaptcha-reverse) | 251 | 51 | 2 | — | 2025-09-26 | Reverse engineered hcaptcha. |
 | 32 | [WebAssembly/testsuite](https://github.com/WebAssembly/testsuite) | 250 | 67 | 2 | Apache-2.0 | 2026-12-10 | Mirror of the spec testsuite |
-| 33 | [CharlieTap/chasm](https://github.com/CharlieTap/chasm) | 249 | 13 | 9 | Apache-2.0 | 2026-12-11 | A WebAssembly runtime built on Kotlin Multiplatform |
+| 33 | [CharlieTap/chasm](https://github.com/CharlieTap/chasm) | 249 | 13 | 9 | Apache-2.0 | 2026-12-16 | A WebAssembly runtime built on Kotlin Multiplatform |
 | 34 | [torch2424/as-bind](https://github.com/torch2424/as-bind) | 248 | 24 | 35 | MIT | 2024-01-21 | Isomorphic library to handle passing high-level data structures between AssemblyScript and JavaScript 🤝🚀 |
 | 35 | [yoyow-org/yoyow-core](https://github.com/yoyow-org/yoyow-core) | 235 | 77 | 1 | NOASSERTION | 2021-12-12 | YOYOW Blockchain: You Own Your Own Words |
 | 36 | [Hanks10100/wasm-examples](https://github.com/Hanks10100/wasm-examples) | 224 | 57 | 4 | — | 2019-06-25 | WebAssembly Examples |
 | 37 | [gxchain/gxb-core](https://github.com/gxchain/gxb-core) | 223 | 75 | 8 | GPL-3.0 | 2022-01-26 | GXChain Blockchain implementation |
 | 38 | [SwadicalRag/wasm2lua](https://github.com/SwadicalRag/wasm2lua) | 221 | 15 | 15 | MIT | 2021-12-14 | wasm2lua: converting WASM into Lua |
-| 39 | [WebAssembly/stack-switching](https://github.com/WebAssembly/stack-switching) | 221 | 18 | 37 | NOASSERTION | 2026-12-14 | A repository for the stack switching proposal. |
+| 39 | [WebAssembly/stack-switching](https://github.com/WebAssembly/stack-switching) | 221 | 18 | 36 | NOASSERTION | 2026-12-14 | A repository for the stack switching proposal. |
 | 40 | [HaliteChallenge/Halite-III](https://github.com/HaliteChallenge/Halite-III) | 203 | 111 | 44 | MIT | 2026-12-07 | Season 3 of @twosigma's artificial intelligence programming challenge |
 | 41 | [eliben/wasm-wat-samples](https://github.com/eliben/wasm-wat-samples) | 188 | 9 | 0 | Unlicense | 2026-04-28 | Samples of WebAssembly Text programs |
 | 42 | [jungomi/xxhash-wasm](https://github.com/jungomi/xxhash-wasm) | 186 | 21 | 1 | MIT | 2024-11-19 | A WebAssembly implementation of xxHash |
@@ -67,9 +67,9 @@ Ranked by stars. GitHub reports **2,883** total repositories matching `language:
 | 61 | [kign/c4wa](https://github.com/kign/c4wa) | 110 | 3 | 3 | — | 2022-01-29 | A simplified subset of C transpiled into Web Assembly |
 | 62 | [runtimeverification/wasm-semantics](https://github.com/runtimeverification/wasm-semantics) | 109 | 26 | 27 | NOASSERTION | 2026-08-12 | A Formal Semantics of WebAssembly in K |
 | 63 | [WebAssembly/function-references](https://github.com/WebAssembly/function-references) | 105 | 15 | 3 | NOASSERTION | 2024-12-09 | Proposal for Typed Function References |
-| 64 | [brson/wasm-opt-rs](https://github.com/brson/wasm-opt-rs) | 103 | 24 | 23 | Apache-2.0 | 2026-12-01 | Rust bindings for Binaryen's wasm-opt |
-| 65 | [hemashushu/practice-wasm](https://github.com/hemashushu/practice-wasm) | 102 | 6 | 0 | MPL-2.0 | 2025-07-14 | A WebAssembly VM with a full-featured Web UI debugger implemented in Rust. |
-| 66 | [KhronosGroupArchives/Basis-Universal-Transcoders](https://github.com/KhronosGroupArchives/Basis-Universal-Transcoders) | 102 | 10 | 5 | Apache-2.0 | 2023-07-17 | A collection of optimized WebAssembly transcoders for Basis Universal compressed GPU texture formats. |
+| 64 | [KhronosGroupArchives/Basis-Universal-Transcoders](https://github.com/KhronosGroupArchives/Basis-Universal-Transcoders) | 103 | 10 | 5 | Apache-2.0 | 2023-07-17 | A collection of optimized WebAssembly transcoders for Basis Universal compressed GPU texture formats. |
+| 65 | [brson/wasm-opt-rs](https://github.com/brson/wasm-opt-rs) | 103 | 24 | 23 | Apache-2.0 | 2026-12-15 | Rust bindings for Binaryen's wasm-opt |
+| 66 | [hemashushu/practice-wasm](https://github.com/hemashushu/practice-wasm) | 102 | 6 | 0 | MPL-2.0 | 2025-07-14 | A WebAssembly VM with a full-featured Web UI debugger implemented in Rust. |
 | 67 | [WebAssembly/shared-everything-threads](https://github.com/WebAssembly/shared-everything-threads) | 102 | 7 | 29 | NOASSERTION | 2026-10-02 | A draft proposal for spawning threads in WebAssembly |
 | 68 | [Kimundi/greenwasm](https://github.com/Kimundi/greenwasm) | 101 | 2 | 1 | Apache-2.0 | 2019-01-10 | An implementation of the Webassembly spec in Rust |
 | 69 | [ericfish/EOS-Dev-Book](https://github.com/ericfish/EOS-Dev-Book) | 100 | 37 | 26 | — | 2024-10-29 |  |

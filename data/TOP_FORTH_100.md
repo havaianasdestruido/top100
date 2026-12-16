@@ -1,6 +1,6 @@
 # Top 100 Forth repositories on GitHub
 
-Ranked by stars. GitHub reports **2,539** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,545** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -33,10 +33,10 @@ Ranked by stars. GitHub reports **2,539** total repositories matching `language:
 | 27 | [haryoa/stif-indonesia](https://github.com/haryoa/stif-indonesia) | 124 | 10 | 2 | MIT | 2023-11-23 | Implementation of "Semi-Supervised Low-Resource Style Transfer of Indonesian Informal to Formal Language with Iterati... |
 | 28 | [pzembrod/cc64](https://github.com/pzembrod/cc64) | 121 | 6 | 9 | NOASSERTION | 2026-07-30 | cc64 is a small-C compiler written in Forth, hosted on the Commodore C64, Plus4 and C16 with 64k, and on the Commande... |
 | 29 | [howerj/embed](https://github.com/howerj/embed) | 117 | 22 | 1 | MIT | 2025-04-29 | An embeddable, tiny Forth interpreter with metacompiler. |
-| 30 | [flagxor/ueforth](https://github.com/flagxor/ueforth) | 117 | 29 | 32 | Apache-2.0 | 2026-12-12 |  |
+| 30 | [flagxor/ueforth](https://github.com/flagxor/ueforth) | 116 | 29 | 32 | Apache-2.0 | 2026-12-12 |  |
 | 31 | [larsbrinkhoff/fmacs](https://github.com/larsbrinkhoff/fmacs) | 113 | 9 | 0 | GPL-3.0 | 2020-05-25 | Emacs clone in Forth. |
 | 32 | [lamm-mit/AtomAgents](https://github.com/lamm-mit/AtomAgents) | 106 | 23 | 0 | Apache-2.0 | 2025-05-10 |  |
-| 33 | [savetz/worms](https://github.com/savetz/worms) | 100 | 17 | 0 | MIT | 2022-07-31 | source code for Worms? by David S. Maynard |
+| 33 | [savetz/worms](https://github.com/savetz/worms) | 101 | 17 | 0 | MIT | 2022-07-31 | source code for Worms? by David S. Maynard |
 | 34 | [chmykh/apl-life](https://github.com/chmykh/apl-life) | 99 | 6 | 0 | GPL-2.0 | 2020-07-04 | Conway's Game of Life in APL in FORTH: how to implement a weird programming language using another weird programming ... |
 | 35 | [TheByteAttic/CERBERUS2100](https://github.com/TheByteAttic/CERBERUS2100) | 97 | 13 | 1 | MIT | 2024-03-25 | The amazing multi-processor 8-bit microcomputer, featuring Z80, 6502 and AVR processors. Built with CPLDs, CERBERUS 2... |
 | 36 | [wejgaard/TclForth](https://github.com/wejgaard/TclForth) | 97 | 10 | 4 | NOASSERTION | 2021-07-11 | Multi-platform desktop Forth based on Tcl/Tk |
@@ -90,7 +90,7 @@ Ranked by stars. GitHub reports **2,539** total repositories matching `language:
 | 84 | [nealcrook/hForth](https://github.com/nealcrook/hForth) | 36 | 5 | 0 | — | 2016-04-11 | Wonyong Koh's hForth, for 8086 and Z80, together with my ARM port and a 3/4-baked metacompiler |
 | 85 | [kvasdopil/id205l](https://github.com/kvasdopil/id205l) | 35 | 12 | 8 | — | 2022-12-11 | id205l firmware for espruino |
 | 86 | [ForthHub/FIG-Forth](https://github.com/ForthHub/FIG-Forth) | 33 | 11 | 1 | — | 2018-05-08 | FIG Forth model for Apple II 6502 |
-| 87 | [gre-42/MGame](https://github.com/gre-42/MGame) | 33 | 8 | 7 | MIT | 2026-12-14 | A rally game based on OpenStreetMap data |
+| 87 | [gre-42/MGame](https://github.com/gre-42/MGame) | 33 | 8 | 7 | MIT | 2026-12-15 | A rally game based on OpenStreetMap data |
 | 88 | [Lecrapouille/GraphicsLessonInGforth](https://github.com/Lecrapouille/GraphicsLessonInGforth) | 32 | 4 | 1 | — | 2020-11-01 | [Tutorial] OpenGL Legacy and SDL Graphics Lesson in Gforth |
 | 89 | [bfox9900/CAMEL99-ITC](https://github.com/bfox9900/CAMEL99-ITC) | 31 | 3 | 2 | NOASSERTION | 2026-12-01 | Indirect threaded code version of CAMEL99 Forth for TI-99 computer |
 | 90 | [zuloloxi/mecrisp-ice](https://github.com/zuloloxi/mecrisp-ice) | 31 | 4 | 4 | BSD-3-Clause | 2016-09-03 | http://mecrisp.sourceforge.net/ Mecrisp-Ice is an enhanced version of Swapforth and the J1a stack processor by James ... |

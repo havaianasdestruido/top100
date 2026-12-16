@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **1,174** total repositories matching `language:
 | 2 | [makenowjust/quine](https://github.com/makenowjust/quine) | 348 | 11 | 0 | NOASSERTION | 2026-12-03 | Quine Museum |
 | 3 | [uobdv/Design-Verification](https://github.com/uobdv/Design-Verification) | 70 | 22 | 0 | — | 2026-10-01 | Course content for the University of Bristol Design Verification course. |
 | 4 | [gobo-eiffel/gobo](https://github.com/gobo-eiffel/gobo) | 66 | 26 | 11 | MIT | 2026-12-04 | Gobo Eiffel is an open-source collection of compilers, tools and libraries for the Eiffel programming language. |
-| 5 | [MagerValp/ArcadeGameSelector](https://github.com/MagerValp/ArcadeGameSelector) | 62 | 8 | 5 | — | 2022-05-04 | Amiga game menu |
+| 5 | [MagerValp/ArcadeGameSelector](https://github.com/MagerValp/ArcadeGameSelector) | 63 | 8 | 5 | — | 2022-05-04 | Amiga game menu |
 | 6 | [EiffelSoftware/EiffelStudio](https://github.com/EiffelSoftware/EiffelStudio) | 55 | 27 | 4 | NOASSERTION | 2025-06-25 | Public mirror of https://svn.eiffel.com/eiffelstudio-public/trunk with 12 months delay, see https://github.com/Eiffel... |
 | 7 | [EiffelWebFramework/EWF](https://github.com/EiffelWebFramework/EWF) | 46 | 26 | 65 | NOASSERTION | 2024-03-20 | Eiffel Web Framework -- Provide a common framework to build easily web server application in Eiffel (portable on vari... |
 | 8 | [owencqueen/PolymerGNN](https://github.com/owencqueen/PolymerGNN) | 35 | 14 | 1 | — | 2023-05-31 | Polymer property prediction with GNNs and deep set learning. |
@@ -91,7 +91,7 @@ Ranked by stars. GitHub reports **1,174** total repositories matching `language:
 | 85 | [safe-eiffel/kernel](https://github.com/safe-eiffel/kernel) | 3 | 1 | 2 | — | 2013-06-24 | Some Kernel support classes |
 | 86 | [Space-at-VT/CubeSatRPO](https://github.com/Space-at-VT/CubeSatRPO) | 3 | 2 | 0 | — | 2017-04-09 | Repository for CubeSat Optimal Maneuvers and Proximity Operations |
 | 87 | [gsingh93/Tetris](https://github.com/gsingh93/Tetris) | 3 | 2 | 0 | — | 2012-04-13 |  |
-| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 5 | MIT | 2026-12-15 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
+| 88 | [Aneesh495/gantry](https://github.com/Aneesh495/gantry) | 3 | 0 | 5 | MIT | 2026-12-16 | Industrial control runtime that runs logic on a fixed cycle, simulates the machinery it controls, and exercises safet... |
 | 89 | [kediamanav/Mantra](https://github.com/kediamanav/Mantra) | 3 | 2 | 0 | — | 2015-03-03 | Eiffel as a web service |
 | 90 | [ImageGuidedTherapyLab/KalmanLocalization](https://github.com/ImageGuidedTherapyLab/KalmanLocalization) | 3 | 1 | 0 | — | 2012-04-09 |  |
 | 91 | [jvelilla/ewss](https://github.com/jvelilla/ewss) | 3 | 0 | 0 | — | 2013-11-04 | Eiffel WebSocket Server |

@@ -1,24 +1,24 @@
 # Top 100 CoffeeScript repositories on GitHub
 
-Ranked by stars. GitHub reports **63,363** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **63,364** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,596 | 3,664 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
-| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,991 | 916 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
-| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,598 | 1,975 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,105 | 1,006 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,595 | 3,663 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
+| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,995 | 916 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
+| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,599 | 1,975 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,104 | 1,006 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
 | 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,530 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
-| 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,856 | 1,185 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
+| 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,185 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,231 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
-| 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,957 | 605 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
+| 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,958 | 605 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
 | 9 | [danielgtaylor/aglio](https://github.com/danielgtaylor/aglio) | 4,738 | 471 | 135 | — | 2019-05-13 | An API Blueprint renderer with theme support that outputs static HTML |
 | 10 | [jariz/vibrant.js](https://github.com/jariz/vibrant.js) | 4,574 | 227 | 2 | MIT | 2017-11-28 | Extract prominent colors from an image. JS port of Android's Palette. |
 | 11 | [nicolaskruchten/pivottable](https://github.com/nicolaskruchten/pivottable) | 4,434 | 1,073 | 390 | MIT | 2024-01-06 | Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop. |
-| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,393 | 907 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
+| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,394 | 907 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
 | 13 | [yakyak/yakyak](https://github.com/yakyak/yakyak) | 3,739 | 301 | 108 | MIT | 2025-09-30 | Desktop chat client for Google Hangouts |
 | 14 | [for-GET/http-decision-diagram](https://github.com/for-GET/http-decision-diagram) | 3,724 | 196 | 16 | Apache-2.0 | 2026-10-15 | An activity diagram to describe the resolution of HTTP response status codes, given various headers. |
-| 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,554 | 410 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
+| 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,555 | 410 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
 | 16 | [Pagedraw/pagedraw](https://github.com/Pagedraw/pagedraw) | 3,552 | 458 | 103 | MIT | 2023-01-12 | a UI builder for React web apps |
 | 17 | [github/hubot-scripts](https://github.com/github/hubot-scripts) | 3,521 | 1,793 | 0 | MIT | 2017-07-10 | DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in ... |
 | 18 | [turbolinks/turbolinks-classic](https://github.com/turbolinks/turbolinks-classic) | 3,513 | 416 | 45 | MIT | 2017-12-06 | Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5. |
@@ -49,7 +49,7 @@ Ranked by stars. GitHub reports **63,363** total repositories matching `language
 | 43 | [HubSpot/BuckyClient](https://github.com/HubSpot/BuckyClient) | 1,715 | 93 | 18 | MIT | 2016-08-05 | Collect performance data from the client |
 | 44 | [atom/vim-mode](https://github.com/atom/vim-mode) | 1,704 | 248 | 0 | MIT | 2017-06-15 | Next generation vim support for atom |
 | 45 | [sstephenson/eco](https://github.com/sstephenson/eco) | 1,691 | 68 | 33 | MIT | 2019-07-02 | Embedded CoffeeScript templates |
-| 46 | [nathansearles/slidesjs](https://github.com/nathansearles/slidesjs) | 1,677 | 341 | 340 | — | 2020-12-07 | SlidesJS is obsolete and no longer maintained. |
+| 46 | [nathansearles/slidesjs](https://github.com/nathansearles/slidesjs) | 1,677 | 340 | 340 | — | 2020-12-07 | SlidesJS is obsolete and no longer maintained. |
 | 47 | [AshesOfOwls/jquery.shapeshift](https://github.com/AshesOfOwls/jquery.shapeshift) | 1,648 | 294 | 86 | MIT | 2016-12-25 | A dynamic grid system with drag and drop functionality. |
 | 48 | [sgentle/caniuse-cmd](https://github.com/sgentle/caniuse-cmd) | 1,642 | 50 | 16 | MIT | 2018-09-19 | Caniuse command line tool |
 | 49 | [Pathgather/please-wait](https://github.com/Pathgather/please-wait) | 1,575 | 147 | 8 | MIT | 2021-11-17 | A simple library to show your users a beautiful splash page while your application loads. |
@@ -86,7 +86,7 @@ Ranked by stars. GitHub reports **63,363** total repositories matching `language
 | 80 | [iizukanao/node-rtsp-rtmp-server](https://github.com/iizukanao/node-rtsp-rtmp-server) | 1,097 | 279 | 81 | MIT | 2025-10-11 | RTSP/RTMP/HTTP hybrid server |
 | 81 | [jaymedavis/hubble](https://github.com/jaymedavis/hubble) | 1,074 | 35 | 0 | Apache-2.0 | 2023-02-01 | A dashboard that displays in the terminal |
 | 82 | [dodo/node-slug](https://github.com/dodo/node-slug) | 1,062 | 88 | 39 | MIT | 2019-04-05 | slugifies even utf-8 chars! |
-| 83 | [cdglabs/apparatus](https://github.com/cdglabs/apparatus) | 1,055 | 62 | 40 | MIT | 2023-06-30 | A hybrid graphics editor and programming environment for creating interactive diagrams. |
+| 83 | [cdglabs/apparatus](https://github.com/cdglabs/apparatus) | 1,056 | 62 | 40 | MIT | 2023-06-30 | A hybrid graphics editor and programming environment for creating interactive diagrams. |
 | 84 | [soulwire/Coffee-Physics](https://github.com/soulwire/Coffee-Physics) | 1,047 | 83 | 7 | MIT | 2016-12-12 | A simple, lightweight physics engine written in CoffeeScript |
 | 85 | [bucketsio/buckets](https://github.com/bucketsio/buckets) | 1,045 | 145 | 7 | AGPL-3.0 | 2015-05-31 | [DEPRECATED] Manage content better. |
 | 86 | [sstephenson/stitch](https://github.com/sstephenson/stitch) | 1,037 | 80 | 32 | MIT | 2012-11-02 | Stitch your CommonJS modules together for the browser |

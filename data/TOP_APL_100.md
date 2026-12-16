@@ -1,6 +1,6 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **651** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **652** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 12 | [ghosthamlet/ann.apl](https://github.com/ghosthamlet/ann.apl) | 32 | 1 | 1 | MIT | 2023-06-12 | Simple Neural Network Examples in 8 lines APL |
 | 13 | [arm-hpc-user-group/Cloud-HPC-Hackathon-2021](https://github.com/arm-hpc-user-group/Cloud-HPC-Hackathon-2021) | 31 | 59 | 1 | — | 2022-05-20 | Cloud Hackathon for Arm-based HPC with AWS and Arm |
 | 14 | [abrudz/dyalog-apl-extended](https://github.com/abrudz/dyalog-apl-extended) | 31 | 5 | 0 | MIT | 2024-05-14 | Dyalog APL Extended |
-| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 83 | MIT | 2026-12-14 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
+| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 82 | MIT | 2026-12-16 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
 | 16 | [mattcunningham/naive-apl](https://github.com/mattcunningham/naive-apl) | 25 | 6 | 1 | — | 2018-01-21 | Naive Bayesian Classifier written in APL |
 | 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 34 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
 | 18 | [Co-dfns/APL-Skeleton](https://github.com/Co-dfns/APL-Skeleton) | 25 | 5 | 0 | Unlicense | 2018-02-14 | A basic APL Skeleton to get you started writing with APL |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 26 | [the-carlisle-group/Dado](https://github.com/the-carlisle-group/Dado) | 18 | 2 | 34 | MIT | 2024-12-27 | DevOps for Dyalog APL |
 | 27 | [iczelia/lc-apl](https://github.com/iczelia/lc-apl) | 15 | 0 | 0 | CC0-1.0 | 2023-08-31 | Journey to the Center of the Lambda Calculus |
 | 28 | [Co-dfns/apixlib](https://github.com/Co-dfns/apixlib) | 14 | 2 | 0 | AGPL-3.0 | 2017-06-16 | An Image Dictionary for Co-dfns |
-| 29 | [the-carlisle-group/Abacus](https://github.com/the-carlisle-group/Abacus) | 14 | 2 | 40 | MIT | 2026-12-09 | HTML, CSS, and Markdown for Dyalog APL |
+| 29 | [the-carlisle-group/Abacus](https://github.com/the-carlisle-group/Abacus) | 14 | 2 | 40 | MIT | 2026-12-15 | HTML, CSS, and Markdown for Dyalog APL |
 | 30 | [the-carlisle-group/Acre-Desktop](https://github.com/the-carlisle-group/Acre-Desktop) | 13 | 1 | 5 | MIT | 2022-03-15 | A simple Dyalog APL IDE plugin that introduces "projects" and allows you to keep your source code in Unicode text files. |
 | 31 | [exercism/gnu-apl](https://github.com/exercism/gnu-apl) | 13 | 12 | 0 | MIT | 2022-11-26 | Exercism exercises in GNU APL. |
 | 32 | [Dyalog/HttpCommand](https://github.com/Dyalog/HttpCommand) | 13 | 4 | 0 | MIT | 2026-12-07 | A utility to manage HTTP requests from APL |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 96 | [the-carlisle-group/PracticalAPL](https://github.com/the-carlisle-group/PracticalAPL) | 4 | 0 | 0 | — | 2026-08-31 | An Introduction to APL |
 | 97 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
 | 98 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
-| 99 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
-| 100 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
+| 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
+| 100 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
