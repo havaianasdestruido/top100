@@ -14,11 +14,11 @@ Ranked by stars. GitHub reports **1,174** total repositories matching `language:
 | 8 | [owencqueen/PolymerGNN](https://github.com/owencqueen/PolymerGNN) | 35 | 14 | 1 | — | 2023-05-31 | Polymer property prediction with GNNs and deep set learning. |
 | 9 | [ttencate/aoc2017](https://github.com/ttencate/aoc2017) | 30 | 1 | 0 | — | 2021-04-06 | My solutions for Advent of Code 2017, each in a different language. |
 | 10 | [openEHR/adl-tools](https://github.com/openEHR/adl-tools) | 25 | 16 | 13 | NOASSERTION | 2026-04-10 | openEHR ADL Workbench tool |
-| 11 | [tioui/Eiffel_Game2](https://github.com/tioui/Eiffel_Game2) | 21 | 7 | 10 | NOASSERTION | 2026-03-13 | A game library for EiffelStudio. |
-| 12 | [anilharish/RobotExpert_Tecnomatix](https://github.com/anilharish/RobotExpert_Tecnomatix) | 21 | 3 | 0 | GPL-3.0 | 2019-02-15 | Arc Welding Simulation, Collision Detection, Path Planning, and New Cell from CAD files - 6 Axis Robots (ABB, KUKA, Y... |
+| 11 | [anilharish/RobotExpert_Tecnomatix](https://github.com/anilharish/RobotExpert_Tecnomatix) | 22 | 3 | 0 | GPL-3.0 | 2019-02-15 | Arc Welding Simulation, Collision Detection, Path Planning, and New Cell from CAD files - 6 Axis Robots (ABB, KUKA, Y... |
+| 12 | [tioui/Eiffel_Game2](https://github.com/tioui/Eiffel_Game2) | 21 | 7 | 10 | NOASSERTION | 2026-03-13 | A game library for EiffelStudio. |
 | 13 | [arnobl/structural-typing-examples](https://github.com/arnobl/structural-typing-examples) | 20 | 8 | 0 | GPL-3.0 | 2018-11-16 | Examples in various programming languages about how structural typing is supported |
 | 14 | [eiffelhub/json](https://github.com/eiffelhub/json) | 18 | 13 | 4 | NOASSERTION | 2020-08-26 | Eiffel JSON library |
-| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-09 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
+| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-16 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
 | 16 | [eiffelhub/Traffic3](https://github.com/eiffelhub/Traffic3) | 14 | 7 | 0 | — | 2020-07-20 | City modeling library and applications |
 | 17 | [peberlein/WEE](https://github.com/peberlein/WEE) | 13 | 5 | 2 | MIT | 2018-11-16 | A small editor for Euphoria programming |
 | 18 | [EiffelSoftware/libraries](https://github.com/EiffelSoftware/libraries) | 12 | 5 | 0 | — | 2025-09-19 | Please use the new mirrror https://github.com/EiffelSoftware/es-libraries |

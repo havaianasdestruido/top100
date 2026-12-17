@@ -1,23 +1,23 @@
 # Top 100 Tcl repositories on GitHub
 
-Ranked by stars. GitHub reports **32,256** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **32,258** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rdbende/Sun-Valley-ttk-theme](https://github.com/rdbende/Sun-Valley-ttk-theme) | 2,581 | 128 | 38 | MIT | 2025-06-08 | A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨ |
-| 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,082 | 1,705 | 107 | NOASSERTION | 2026-12-16 | HDL libraries and projects |
-| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,892 | 1,658 | 187 | NOASSERTION | 2026-12-16 | The MacPorts ports tree |
+| 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,082 | 1,706 | 105 | NOASSERTION | 2026-12-16 | HDL libraries and projects |
+| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,893 | 1,659 | 190 | NOASSERTION | 2026-12-17 | The MacPorts ports tree |
 | 4 | [eloqdata/eloqkv](https://github.com/eloqdata/eloqkv) | 1,509 | 59 | 46 | NOASSERTION | 2026-12-01 | High Performance Redis-API Compatible Distributed Database with Persistency, Scalability, Full ACID Transactions, and... |
 | 5 | [blobject/agave](https://github.com/blobject/agave) | 1,132 | 17 | 19 | OFL-1.1 | 2026-09-15 | succulent monospace programming font |
-| 6 | [macports/macports-base](https://github.com/macports/macports-base) | 1,104 | 291 | 35 | BSD-3-Clause | 2026-12-15 | The MacPorts command-line client |
+| 6 | [macports/macports-base](https://github.com/macports/macports-base) | 1,104 | 291 | 36 | BSD-3-Clause | 2026-12-16 | The MacPorts command-line client |
 | 7 | [eugene-tarassov/vivado-risc-v](https://github.com/eugene-tarassov/vivado-risc-v) | 1,104 | 258 | 58 | NOASSERTION | 2026-11-09 | Xilinx Vivado block designs for FPGA RISC-V SoC running Debian Linux distro |
-| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,083 | 190 | 2 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
-| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,052 | 251 | 93 | NOASSERTION | 2026-12-15 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
-| 10 | [envmodules/modules](https://github.com/envmodules/modules) | 873 | 126 | 39 | GPL-2.0 | 2026-12-07 | Environment Modules: provides dynamic modification of a user's environment |
+| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,084 | 191 | 2 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
+| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,053 | 252 | 94 | NOASSERTION | 2026-12-17 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
+| 10 | [envmodules/modules](https://github.com/envmodules/modules) | 872 | 126 | 39 | GPL-2.0 | 2026-12-07 | Environment Modules: provides dynamic modification of a user's environment |
 | 11 | [rdbende/Azure-ttk-theme](https://github.com/rdbende/Azure-ttk-theme) | 851 | 141 | 11 | MIT | 2023-10-30 | A stunning modern theme for ttk inspired by Fluent Design 💠 |
 | 12 | [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205) | 825 | 207 | 8 | MIT | 2026-10-22 | A 5$ Xilinx ZYNQ development board. |
 | 13 | [TPC-Council/HammerDB](https://github.com/TPC-Council/HammerDB) | 804 | 163 | 25 | GPL-3.0 | 2026-12-15 | HammerDB: The industry standard open-source database benchmark |
-| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 767 | 276 | 2 | — | 2026-12-16 | Registry index for crates.io |
+| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 767 | 276 | 2 | — | 2026-12-17 | Registry index for crates.io |
 | 15 | [Digilent/digilent-xdc](https://github.com/Digilent/digilent-xdc) | 737 | 583 | 11 | MIT | 2026-10-13 | A collection of Master XDC files for Digilent FPGA and Zynq boards. |
 | 16 | [texmacs/texmacs](https://github.com/texmacs/texmacs) | 660 | 86 | 27 | GPL-3.0 | 2026-12-14 | Mirror of the GNU TeXmacs SVN |
 | 17 | [flightaware/piaware](https://github.com/flightaware/piaware) | 585 | 83 | 56 | BSD-2-Clause | 2026-08-07 | Client-side package and programs for forwarding ADS-B data to FlightAware |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **32,256** total repositories matching `language
 | 45 | [AlperenAkkuncu/PlainDAQ](https://github.com/AlperenAkkuncu/PlainDAQ) | 208 | 10 | 3 | — | 2023-04-03 | An Open Source DAQ module for Raspberry Pi Pico |
 | 46 | [usnistgov/SFA](https://github.com/usnistgov/SFA) | 206 | 40 | 0 | — | 2026-12-09 | The STEP File Analyzer and Viewer (SFA) generates a spreadsheet and a visualization from an ISO 10303 Part 21 STEP file. |
 | 47 | [fusesoc/blinky](https://github.com/fusesoc/blinky) | 200 | 78 | 9 | MIT | 2026-02-28 | Example LED blinking project for your FPGA dev board of choice |
-| 48 | [azadnaeemi/GT2N](https://github.com/azadnaeemi/GT2N) | 199 | 41 | 19 | BSD-3-Clause | 2026-12-10 | PDK for 2nm Technology Node |
+| 48 | [azadnaeemi/GT2N](https://github.com/azadnaeemi/GT2N) | 200 | 41 | 19 | BSD-3-Clause | 2026-12-10 | PDK for 2nm Technology Node |
 | 49 | [RobertJN64/TKinterModernThemes](https://github.com/RobertJN64/TKinterModernThemes) | 183 | 10 | 0 | MIT | 2026-10-29 | A collection of modern themes with code that makes it easy to integrate into a tkinter project. |
 | 50 | [Duocervisia/e-paper-esp32-frame](https://github.com/Duocervisia/e-paper-esp32-frame) | 182 | 11 | 4 | — | 2026-07-24 |  |
 | 51 | [drichmond/RISC-V-On-PYNQ](https://github.com/drichmond/RISC-V-On-PYNQ) | 177 | 57 | 14 | NOASSERTION | 2019-07-12 | RISC-V Integration for PYNQ |
@@ -81,11 +81,11 @@ Ranked by stars. GitHub reports **32,256** total repositories matching `language
 | 75 | [YILING0013/NaiGenIMG](https://github.com/YILING0013/NaiGenIMG) | 118 | 7 | 3 | — | 2025-06-10 | 这是一个基于Flask编写的NovelAI图像生成脚本 |
 | 76 | [lizhui20/rtl2gds](https://github.com/lizhui20/rtl2gds) | 118 | 0 | 0 | NOASSERTION | 2026-11-15 | 芯片设计虚拟机环境及 RTL2GDS |
 | 77 | [AriPath/MHRWindowsApp](https://github.com/AriPath/MHRWindowsApp) | 114 | 34 | 3 | — | 2026-05-07 | 🛡️ MasterHttpRelayVPN (Windows App) \| 🚀 ابزاری قدرتمند برای عبور از فیلترینگ و سیستم‌های DPI (Deep Packet Inspection... |
-| 78 | [ApacheFriends/xampp-build](https://github.com/ApacheFriends/xampp-build) | 111 | 33 | 53 | Apache-2.0 | 2026-12-15 | XAMPP Build system |
+| 78 | [ApacheFriends/xampp-build](https://github.com/ApacheFriends/xampp-build) | 111 | 33 | 55 | Apache-2.0 | 2026-12-15 | XAMPP Build system |
 | 79 | [rclab-auth/gidopensees](https://github.com/rclab-auth/gidopensees) | 107 | 45 | 18 | GPL-3.0 | 2026-02-08 | GiD+OpenSees Interface |
 | 80 | [landro/TesTcl](https://github.com/landro/TesTcl) | 106 | 31 | 17 | BSD-3-Clause | 2023-11-01 | when you don't have the balls to test your F5 BIG-IP iRules directly in production |
 | 81 | [digistump/DigisparkExamplePrograms](https://github.com/digistump/DigisparkExamplePrograms) | 106 | 72 | 2 | — | 2019-05-12 | Example programs for the DigiUSB library - superseded by DigiCDC VUSB Serial Emulation |
-| 82 | [sorear/metamath-turing-machines](https://github.com/sorear/metamath-turing-machines) | 102 | 15 | 2 | MIT | 2025-11-16 | metamath proof enumerators and other things |
+| 82 | [sorear/metamath-turing-machines](https://github.com/sorear/metamath-turing-machines) | 103 | 15 | 2 | MIT | 2025-11-16 | metamath proof enumerators and other things |
 | 83 | [jiangwx/SkrSkr](https://github.com/jiangwx/SkrSkr) | 101 | 25 | 5 | NOASSERTION | 2022-04-23 | The second place winner for DAC-SDC 2020 |
 | 84 | [cambridgehackers/fpgamake](https://github.com/cambridgehackers/fpgamake) | 100 | 23 | 2 | — | 2022-05-24 | Generates Makefiles to synthesize, place, and route verilog using Vivado |
 | 85 | [hossein1387/BARVINN](https://github.com/hossein1387/BARVINN) | 99 | 16 | 4 | MIT | 2025-01-05 | BARVINN: A Barrel RISC-V Neural Network Accelerator: https://barvinn.readthedocs.io/en/latest/ |
@@ -95,11 +95,11 @@ Ranked by stars. GitHub reports **32,256** total repositories matching `language
 | 89 | [KonohaVio/aLittleEpub](https://github.com/KonohaVio/aLittleEpub) | 92 | 8 | 2 | — | 2022-05-20 | ePubMaker for pictures |
 | 90 | [canteen-man/CNN_FPGA_ZYNQ_PYNQ](https://github.com/canteen-man/CNN_FPGA_ZYNQ_PYNQ) | 92 | 22 | 1 | — | 2019-03-15 | hls code zynq 7020 pynq z2 CNN |
 | 91 | [hirayaku/DAC2018-TGIIF](https://github.com/hirayaku/DAC2018-TGIIF) | 91 | 28 | 4 | — | 2018-11-25 | The 1st place winner's source codes for DAC 2018 System Design Contest, FPGA Track |
-| 92 | [tclssg/tclssg](https://github.com/tclssg/tclssg) | 90 | 16 | 2 | MIT | 2026-07-03 | A static site generator |
-| 93 | [tdiesler/nessus-cardano](https://github.com/tdiesler/nessus-cardano) | 90 | 28 | 0 | — | 2022-05-05 | A Cardano playground that explores various build/runtime aspects of the project. Something like an incubation space, ... |
-| 94 | [zsiki/GeoEasy](https://github.com/zsiki/GeoEasy) | 89 | 44 | 26 | GPL-2.0 | 2026-12-05 | land surveying calculation, network adjustment, digital terrain models, regression calculation |
+| 92 | [zsiki/GeoEasy](https://github.com/zsiki/GeoEasy) | 90 | 44 | 26 | GPL-2.0 | 2026-12-05 | land surveying calculation, network adjustment, digital terrain models, regression calculation |
+| 93 | [tclssg/tclssg](https://github.com/tclssg/tclssg) | 90 | 16 | 2 | MIT | 2026-07-03 | A static site generator |
+| 94 | [tdiesler/nessus-cardano](https://github.com/tdiesler/nessus-cardano) | 90 | 28 | 0 | — | 2022-05-05 | A Cardano playground that explores various build/runtime aspects of the project. Something like an incubation space, ... |
 | 95 | [pkgforge-dev/Static-Binaries](https://github.com/pkgforge-dev/Static-Binaries) | 88 | 17 | 0 | — | 2025-01-10 | Moved to https://github.com/pkgforge/soarpkgs |
-| 96 | [Hog-CERN/Hog](https://github.com/Hog-CERN/Hog) | 88 | 8 | 1 | Apache-2.0 | 2026-12-15 | Hog (HDL-on-git) is an open-source tool to manage FPGA projects on git |
+| 96 | [Hog-CERN/Hog](https://github.com/Hog-CERN/Hog) | 88 | 8 | 1 | Apache-2.0 | 2026-12-16 | Hog (HDL-on-git) is an open-source tool to manage FPGA projects on git |
 | 97 | [bojackchen/digital-flow](https://github.com/bojackchen/digital-flow) | 87 | 29 | 1 | — | 2021-05-24 | This is a tutorial on standard digital design flow |
 | 98 | [ellson/MOTHBALLED-webdot](https://github.com/ellson/MOTHBALLED-webdot) | 87 | 29 | 0 | BSD-2-Clause | 2017-07-25 | Moved to https://gitlab.com/graphviz/webdot |
 | 99 | [AE9RB/ruby-redis](https://github.com/AE9RB/ruby-redis) | 87 | 9 | 3 | BSD-2-Clause | 2011-09-20 | Ruby implementation of Redis server and client protocol in EventMachine with Synchrony support. |

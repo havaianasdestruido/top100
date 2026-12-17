@@ -12,7 +12,7 @@ Ranked by stars. GitHub reports **652** total repositories matching `language:AP
 | 6 | [ValeryAnisimovsky/GameAudioPlayer](https://github.com/ValeryAnisimovsky/GameAudioPlayer) | 51 | 6 | 1 | GPL-2.0 | 2016-03-13 | Game Audio Player |
 | 7 | [Dyalog/MiServer](https://github.com/Dyalog/MiServer) | 46 | 9 | 8 | NOASSERTION | 2026-11-13 | MiServer- an APL-based web server - requires Dyalog APL available from http://www.dyalog.com |
 | 8 | [Co-dfns/mystika](https://github.com/Co-dfns/mystika) | 44 | 26 | 40 | AGPL-3.0 | 2019-11-22 | High-end Cryptographic Library |
-| 9 | [Dyalog/Jarvis](https://github.com/Dyalog/Jarvis) | 42 | 14 | 12 | MIT | 2026-12-15 | APL-based web service framework supporting JSON or REST |
+| 9 | [Dyalog/Jarvis](https://github.com/Dyalog/Jarvis) | 42 | 14 | 11 | MIT | 2026-12-15 | APL-based web service framework supporting JSON or REST |
 | 10 | [abrudz/Kbd](https://github.com/abrudz/Kbd) | 33 | 2 | 2 | MIT | 2026-09-01 | Alternative unified APL keyboard layouts (AltGr, Backtick, Compositions) |
 | 11 | [Dyalog/vecdb](https://github.com/Dyalog/vecdb) | 33 | 2 | 3 | MIT | 2020-02-25 | A simple "columnar database" based on memory-mapped files, written in APL |
 | 12 | [ghosthamlet/ann.apl](https://github.com/ghosthamlet/ann.apl) | 32 | 1 | 1 | MIT | 2023-06-12 | Simple Neural Network Examples in 8 lines APL |

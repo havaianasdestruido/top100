@@ -1,11 +1,11 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,782** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,783** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,965 | 198 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
-| 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,942 | 201 | 254 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
+| 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,943 | 201 | 254 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
 | 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 72 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **1,782** total repositories matching `language:
 | 12 | [rememberYou/.emacs.d](https://github.com/rememberYou/.emacs.d) | 483 | 39 | 0 | Unlicense | 2023-07-20 | 🎉 Personal GNU Emacs configuration |
 | 13 | [ledger/ledger-mode](https://github.com/ledger/ledger-mode) | 462 | 79 | 74 | GPL-2.0 | 2026-11-25 | Emacs Lisp files for interacting with the C++Ledger accounting system |
 | 14 | [rougier/nano-theme](https://github.com/rougier/nano-theme) | 454 | 35 | 24 | GPL-3.0 | 2026-01-01 | GNU Emacs / N Λ N O Theme |
-| 15 | [alphapapa/unpackaged.el](https://github.com/alphapapa/unpackaged.el) | 420 | 12 | 13 | GPL-3.0 | 2024-10-10 | A collection of useful Emacs Lisp code that isn't substantial enough to be packaged |
+| 15 | [alphapapa/unpackaged.el](https://github.com/alphapapa/unpackaged.el) | 419 | 12 | 13 | GPL-3.0 | 2024-10-10 | A collection of useful Emacs Lisp code that isn't substantial enough to be packaged |
 | 16 | [DogLooksGood/parinfer-mode](https://github.com/DogLooksGood/parinfer-mode) | 404 | 33 | 14 | GPL-3.0 | 2021-02-04 | Parinfer for Emacs :) |
 | 17 | [jorgenschaefer/emacs-buttercup](https://github.com/jorgenschaefer/emacs-buttercup) | 397 | 49 | 40 | GPL-3.0 | 2026-10-07 | Behavior-Driven Emacs Lisp Testing |
 | 18 | [susam/emacs4cl](https://github.com/susam/emacs4cl) | 394 | 29 | 4 | MIT | 2024-02-27 | A tiny DIY kit to set up vanilla Emacs for Common Lisp programming |
@@ -38,10 +38,10 @@ Ranked by stars. GitHub reports **1,782** total repositories matching `language:
 | 32 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
 | 33 | [skeeto/emacs-aio](https://github.com/skeeto/emacs-aio) | 250 | 17 | 2 | Unlicense | 2026-09-30 | async/await for Emacs Lisp |
 | 34 | [alhassy/org-special-block-extras](https://github.com/alhassy/org-special-block-extras) | 240 | 17 | 4 | GPL-3.0 | 2026-12-09 | Write once in Org, export everywhere: Org markup in any block; display maths with colours & calculational proofs; Org... |
-| 35 | [riscy/shx-for-emacs](https://github.com/riscy/shx-for-emacs) | 231 | 11 | 11 | GPL-3.0 | 2026-12-16 | An Emacs shell-mode (and comint-mode) extension that enables displaying small plots and graphics and lets users write... |
-| 36 | [promethial/paxedit](https://github.com/promethial/paxedit) | 230 | 8 | 1 | GPL-3.0 | 2020-04-18 | Structured, Context-Driven, LISP Editing and Refactoring |
-| 37 | [emacs-evil/evil-cleverparens](https://github.com/emacs-evil/evil-cleverparens) | 228 | 37 | 5 | — | 2025-05-18 | Evil normal-state minor-mode for editing lisp-like languages |
-| 38 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 226 | 9 | 3 | GPL-3.0 | 2026-12-14 | A Lisp machine in Rust with native agent orchestration. |
+| 35 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 231 | 10 | 3 | GPL-3.0 | 2026-12-14 | A Lisp machine in Rust with native agent orchestration. |
+| 36 | [riscy/shx-for-emacs](https://github.com/riscy/shx-for-emacs) | 231 | 11 | 11 | GPL-3.0 | 2026-12-16 | An Emacs shell-mode (and comint-mode) extension that enables displaying small plots and graphics and lets users write... |
+| 37 | [promethial/paxedit](https://github.com/promethial/paxedit) | 230 | 8 | 1 | GPL-3.0 | 2020-04-18 | Structured, Context-Driven, LISP Editing and Refactoring |
+| 38 | [emacs-evil/evil-cleverparens](https://github.com/emacs-evil/evil-cleverparens) | 228 | 37 | 5 | — | 2025-05-18 | Evil normal-state minor-mode for editing lisp-like languages |
 | 39 | [emacsorphanage/ov](https://github.com/emacsorphanage/ov) | 219 | 19 | 3 | — | 2023-05-22 | Overlay library for Emacs Lisp. |
 | 40 | [ch11ng/xelb](https://github.com/ch11ng/xelb) | 215 | 19 | 6 | — | 2023-05-28 | X protocol Emacs Lisp Binding |
 | 41 | [clojure-emacs/clomacs](https://github.com/clojure-emacs/clomacs) | 214 | 20 | 5 | GPL-3.0 | 2026-09-17 | Simplifies Emacs Lisp interaction with Clojure and vice versa. |
@@ -49,7 +49,7 @@ Ranked by stars. GitHub reports **1,782** total repositories matching `language:
 | 43 | [rougier/nano-modeline](https://github.com/rougier/nano-modeline) | 208 | 32 | 15 | GPL-3.0 | 2025-12-23 | GNU Emacs / N Λ N O Modeline |
 | 44 | [kiwanami/emacs-epc](https://github.com/kiwanami/emacs-epc) | 207 | 30 | 13 | — | 2021-10-11 | A RPC stack for Emacs Lisp |
 | 45 | [emacs-eask/cli](https://github.com/emacs-eask/cli) | 198 | 31 | 32 | GPL-3.0 | 2026-12-15 | CLI for building, running, testing, and managing your Emacs Lisp dependencies |
-| 46 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 196 | 12 | 9 | GPL-3.0 | 2026-12-16 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
+| 46 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 196 | 12 | 8 | GPL-3.0 | 2026-12-16 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
 | 47 | [yinwang0/ydiff](https://github.com/yinwang0/ydiff) | 193 | 80 | 1 | GPL-3.0 | 2015-02-06 | A structural comparison tool for Lisp family languages, with experimental C++, JS support |
 | 48 | [s-kostyaev/elisa](https://github.com/s-kostyaev/elisa) | 191 | 9 | 8 | GPL-3.0 | 2025-02-15 | ELISA (Emacs Lisp Information System Assistant) is a system designed to provide informative answers to user queries b... |
 | 49 | [tarsius/paren-face](https://github.com/tarsius/paren-face) | 190 | 14 | 0 | GPL-3.0 | 2026-10-01 | A face dedicated to lisp parentheses |
@@ -97,7 +97,7 @@ Ranked by stars. GitHub reports **1,782** total repositories matching `language:
 | 91 | [skeeto/at-el](https://github.com/skeeto/at-el) | 72 | 11 | 2 | — | 2024-09-23 | Prototype-based Emacs Lisp object system |
 | 92 | [gonewest818/elisp-lint](https://github.com/gonewest818/elisp-lint) | 72 | 8 | 8 | — | 2022-04-19 | Basic linting for Emacs Lisp |
 | 93 | [rougier/emacs-splash](https://github.com/rougier/emacs-splash) | 72 | 7 | 0 | NOASSERTION | 2020-09-22 | An alternative splash screen for GNU Emacs |
-| 94 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 72 | 3 | 2 | MIT | 2026-11-05 | Integrate difftastic into magit |
+| 94 | [rschmukler/magit-difftastic](https://github.com/rschmukler/magit-difftastic) | 72 | 3 | 1 | MIT | 2026-12-16 | Integrate difftastic into magit |
 | 95 | [Wilfred/elisp-def](https://github.com/Wilfred/elisp-def) | 71 | 7 | 5 | — | 2025-08-21 | Find Emacs Lisp definitions |
 | 96 | [tumashu/el2org](https://github.com/tumashu/el2org) | 69 | 3 | 1 | — | 2020-04-08 | Convert an emacs-lisp file to org file |
 | 97 | [Fanael/highlight-defined](https://github.com/Fanael/highlight-defined) | 68 | 4 | 1 | — | 2021-04-11 | Highlight known Emacs Lisp symbols |

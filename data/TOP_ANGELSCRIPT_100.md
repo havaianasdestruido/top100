@@ -1,10 +1,10 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,534** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,537** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,479 | 94 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,477 | 94 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
 | 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,473 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
 | 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,097 | 75 | 3 | GPL-3.0 | 2026-12-14 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
 | 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 538 | 61 | 3 | MIT | 2026-03-12 |  |
@@ -31,11 +31,11 @@ Ranked by stars. GitHub reports **2,534** total repositories matching `language:
 | 25 | [nyfelix/wikimindmap](https://github.com/nyfelix/wikimindmap) | 60 | 12 | 9 | — | 2018-08-29 | Source of wikimindmap.org |
 | 26 | [gnh1201/potplayer-lingva](https://github.com/gnh1201/potplayer-lingva) | 56 | 3 | 0 | MIT | 2025-07-28 | Lingva Translate integration for PotPlayer subtitles realtime translation |
 | 27 | [PhantomAppDevelopment/firebase-as3](https://github.com/PhantomAppDevelopment/firebase-as3) | 54 | 10 | 13 | MIT | 2019-05-25 | Integrate Firebase Auth, Realtime Database and Storage in your Adobe AIR projects. |
-| 28 | [cenfun/cmp](https://github.com/cenfun/cmp) | 53 | 88 | 0 | — | 2018-10-06 | cenfun music player |
-| 29 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 53 | 22 | 2 | MIT | 2026-12-15 | FOnline: The Life After |
-| 30 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 53 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
+| 28 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 53 | 22 | 2 | MIT | 2026-12-15 | FOnline: The Life After |
+| 29 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 53 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
+| 30 | [cenfun/cmp](https://github.com/cenfun/cmp) | 52 | 88 | 0 | — | 2018-10-06 | cenfun music player |
 | 31 | [donaldturinglee/potplayer-subtitle-translate-deepl](https://github.com/donaldturinglee/potplayer-subtitle-translate-deepl) | 51 | 6 | 1 | MIT | 2026-01-26 | Integrate DeepL for real-time translation of PotPlayer subtitles |
-| 32 | [isco2/SubtitleTranslate_DeepL](https://github.com/isco2/SubtitleTranslate_DeepL) | 47 | 12 | 3 | — | 2021-09-22 | subtitle translate extension for potplayer with DeepL api |
+| 32 | [isco2/SubtitleTranslate_DeepL](https://github.com/isco2/SubtitleTranslate_DeepL) | 47 | 13 | 3 | — | 2021-09-22 | subtitle translate extension for potplayer with DeepL api |
 | 33 | [KernCore91/-SC-Insurgency-Weapons-Project](https://github.com/KernCore91/-SC-Insurgency-Weapons-Project) | 46 | 7 | 5 | NOASSERTION | 2026-04-30 | Custom weapons pack for Sven Co-op. |
 | 34 | [rcbotCheeseh/RCBotSven5](https://github.com/rcbotCheeseh/RCBotSven5) | 40 | 12 | 8 | GPL-3.0 | 2026-10-21 | RCBot (Angelscript) for Svencoop 5 |
 | 35 | [AlkimiaInteractive/G1R-Modkit](https://github.com/AlkimiaInteractive/G1R-Modkit) | 37 | 8 | 3 | NOASSERTION | 2026-10-29 | Everything you need to mod the Gothic 1 Remake |
@@ -55,10 +55,10 @@ Ranked by stars. GitHub reports **2,534** total repositories matching `language:
 | 49 | [Chen2226/PotPlayer_Subtitle_Translate](https://github.com/Chen2226/PotPlayer_Subtitle_Translate) | 23 | 2 | 0 | MIT | 2026-08-17 | potpalyer实时字幕翻译插件，接入多个平台 |
 | 50 | [Geekid812/TrackmaniaBingo](https://github.com/Geekid812/TrackmaniaBingo) | 21 | 11 | 80 | — | 2026-11-06 | An Openplanet plugin to race against your friends to be the first team to complete a Bingo board! |
 | 51 | [ForwardCom/code-examples](https://github.com/ForwardCom/code-examples) | 21 | 3 | 1 | — | 2024-08-11 | Code examples for ForwardCom |
-| 52 | [TFlippy/kag_territorycontrol](https://github.com/TFlippy/kag_territorycontrol) | 20 | 26 | 34 | — | 2023-04-27 | King Arthur's Gold - Territory Control Mod |
-| 53 | [asantee/ethanon-samples](https://github.com/asantee/ethanon-samples) | 20 | 23 | 0 | — | 2021-02-23 | Ethanon Engine programming samples. |
-| 54 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 20 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
-| 55 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 19 | 0 | 4 | MIT | 2026-12-15 | Amnesia: The Bunker VR mod. A free, unofficial VR port with full motion controls, playable from start to finish. |
+| 52 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 20 | 0 | 0 | MIT | 2026-12-15 | Amnesia: The Bunker VR mod. A free, unofficial VR port with full motion controls, playable from start to finish. |
+| 53 | [TFlippy/kag_territorycontrol](https://github.com/TFlippy/kag_territorycontrol) | 20 | 26 | 34 | — | 2023-04-27 | King Arthur's Gold - Territory Control Mod |
+| 54 | [asantee/ethanon-samples](https://github.com/asantee/ethanon-samples) | 20 | 23 | 0 | — | 2021-02-23 | Ethanon Engine programming samples. |
+| 55 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 20 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
 | 56 | [openplanet-nl/example-scripts](https://github.com/openplanet-nl/example-scripts) | 19 | 3 | 2 | — | 2024-04-28 | Example plugins for Openplanet. |
 | 57 | [hmatt1/angelscript-intellij](https://github.com/hmatt1/angelscript-intellij) | 18 | 4 | 3 | Apache-2.0 | 2024-05-31 | AngelScript Intellij Plugin Language Support |
 | 58 | [TheUltDev/TibiaFlashClient](https://github.com/TheUltDev/TibiaFlashClient) | 17 | 10 | 0 | — | 2018-10-16 | Decompiled sources of Cipsoft's Tibia Flash Client |
@@ -81,9 +81,9 @@ Ranked by stars. GitHub reports **2,534** total repositories matching `language:
 | 75 | [transhumandesign/kag-modded-server-mods](https://github.com/transhumandesign/kag-modded-server-mods) | 13 | 2 | 0 | — | 2020-05-29 | A collection of mods for the KAG official modded server |
 | 76 | [codecat/hoh-trainer](https://github.com/codecat/hoh-trainer) | 13 | 4 | 0 | — | 2019-03-15 | Trainer mod for Heroes of Hammerwatch, which can also be extended upon by other mods. |
 | 77 | [DaveOff/SubscenePotplayer](https://github.com/DaveOff/SubscenePotplayer) | 13 | 6 | 2 | — | 2021-07-28 | DAUM PotPlayer Extension For Subscene.com |
-| 78 | [openplanet-nl/plugin-manager](https://github.com/openplanet-nl/plugin-manager) | 12 | 9 | 30 | MIT | 2026-10-12 | In-game plugin manager, installer, and updater. |
+| 78 | [openplanet-nl/plugin-manager](https://github.com/openplanet-nl/plugin-manager) | 12 | 9 | 28 | MIT | 2026-10-12 | In-game plugin manager, installer, and updater. |
 | 79 | [Ne4to-podobnoe/cbmrserver](https://github.com/Ne4to-podobnoe/cbmrserver) | 12 | 3 | 0 | — | 2026-11-02 | Official SCP Containment Breach 2 Dedicated Server and a toolkit for scripts and addons. |
-| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-12-14 | Settings and components pack for PotPlayer |
+| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-12-16 | Settings and components pack for PotPlayer |
 | 81 | [GHmods/scze](https://github.com/GHmods/scze) | 12 | 0 | 1 | GPL-3.0 | 2023-07-17 | Half-Life: Zombie Edition Port for Sven Co-op |
 | 82 | [GFL-Castling-Staff/GFL-Castling](https://github.com/GFL-Castling-Staff/GFL-Castling) | 11 | 4 | 27 | — | 2026-11-27 | 少女前线Mod |
 | 83 | [iotzo/pot_addic7ed](https://github.com/iotzo/pot_addic7ed) | 11 | 5 | 0 | — | 2019-04-12 | DAUM PotPlayer extension for addic7ed.com subtitle search |
@@ -99,7 +99,7 @@ Ranked by stars. GitHub reports **2,534** total repositories matching `language:
 | 93 | [Paril/quake2-angelscript](https://github.com/Paril/quake2-angelscript) | 9 | 2 | 3 | GPL-2.0 | 2025-05-16 | Quake II AngelScript Runtime Library |
 | 94 | [XaderaDiddle/Nimin](https://github.com/XaderaDiddle/Nimin) | 9 | 7 | 0 | — | 2018-02-11 |  |
 | 95 | [urho3d-tools/font-generator](https://github.com/urho3d-tools/font-generator) | 9 | 8 | 1 | — | 2021-10-09 |  |
-| 96 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 9 | 13 | 16 | Unlicense | 2026-09-24 |  |
+| 96 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 9 | 13 | 17 | Unlicense | 2026-09-24 |  |
 | 97 | [R4to0/CrackLifeSC5](https://github.com/R4to0/CrackLifeSC5) | 9 | 1 | 0 | — | 2022-04-02 | Total (re)conversion of the original Crack-Life mod for Sven Co-op |
 | 98 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 9 | 2 | 5 | — | 2026-12-11 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
 | 99 | [NoahTheLegend/kaww](https://github.com/NoahTheLegend/kaww) | 9 | 3 | 13 | — | 2026-01-25 | Revived and newest version of Armored Warfare mod (earlier - King Arthur's Wooden Warfare) for King Arthur's Gold, or... |

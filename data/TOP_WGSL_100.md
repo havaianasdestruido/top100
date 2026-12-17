@@ -1,6 +1,6 @@
 # Top 100 WGSL repositories on GitHub
 
-Ranked by stars. GitHub reports **562** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **563** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Ranked by stars. GitHub reports **562** total repositories matching `language:WG
 | 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 261 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
 | 4 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 139 | 10 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
 | 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 12 | NOASSERTION | 2026-12-15 | Real-Time GPU Texture Codecs for the Web |
-| 6 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 120 | 19 | 0 | MIT | 2026-12-14 | 러스트기반 구동 AI 잡다한 연구 |
+| 6 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 131 | 20 | 0 | MIT | 2026-12-14 | 러스트기반 구동 AI 잡다한 연구 |
 | 7 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
 | 8 | [kirillsurkov/bevy-clipmap](https://github.com/kirillsurkov/bevy-clipmap) | 50 | 6 | 1 | MIT | 2026-07-15 | Render huge 3D worlds using Bevy! |
 | 9 | [bonsairobo/bevy_triplanar_splatting](https://github.com/bonsairobo/bevy_triplanar_splatting) | 47 | 13 | 4 | — | 2024-09-27 | Triplanar Mapping and Material Blending for Bevy Engine |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **562** total repositories matching `language:WG
 | 45 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
 | 46 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
 | 47 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
-| 48 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 17 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
+| 48 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 18 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
 | 49 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
 | 50 | [al1h3n/apple-skills](https://github.com/al1h3n/apple-skills) | 5 | 0 | 0 | — | 2026-11-29 | Skills for Apple Human Interface Guidelines, iOS interface design, and Liquid Glass materials. |
 | 51 | [almarklein/ppaa-experiments](https://github.com/almarklein/ppaa-experiments) | 4 | 0 | 1 | MIT | 2026-10-27 | Compare post-processing aa methods (and ssaa) |
@@ -68,8 +68,8 @@ Ranked by stars. GitHub reports **562** total repositories matching `language:WG
 | 62 | [WebGPU-Art/protea-ts-workflow](https://github.com/WebGPU-Art/protea-ts-workflow) | 3 | 0 | 0 | — | 2023-11-26 | Fireworks example based on Protea |
 | 63 | [seanpm2001/Learn-WGSL](https://github.com/seanpm2001/Learn-WGSL) | 3 | 1 | 0 | GPL-3.0 | 2024-05-22 | 📚️ A repository for showcasing my knowledge of the WGSL programming language, and continuing to learn the language. |
 | 64 | [Elabajaba/bevy_cmaa2](https://github.com/Elabajaba/bevy_cmaa2) | 3 | 1 | 2 | — | 2024-03-04 |  |
-| 65 | [cut-hand/spektra-web](https://github.com/cut-hand/spektra-web) | 3 | 0 | 0 | GPL-3.0 | 2026-10-31 | 纯浏览器胶片暗房：25 款胶片、9 款印相材料、RAW 本地显影、TIFF 与批量导出。基于 SpektraLab / spektrafilm 的实验移植。 |
-| 66 | [Wealthometer/scaling-giggle](https://github.com/Wealthometer/scaling-giggle) | 3 | 0 | 0 | — | 2026-11-08 |  |
+| 65 | [Wealthometer/scaling-giggle](https://github.com/Wealthometer/scaling-giggle) | 3 | 0 | 0 | — | 2026-11-08 |  |
+| 66 | [cut-hand/spektra-web](https://github.com/cut-hand/spektra-web) | 3 | 0 | 0 | GPL-3.0 | 2026-10-31 | 纯浏览器胶片暗房：25 款胶片、9 款印相材料、RAW 本地显影、TIFF 与批量导出。基于 SpektraLab / spektrafilm 的实验移植。 |
 | 67 | [entrenchedosx/GTA5](https://github.com/entrenchedosx/GTA5) | 3 | 7 | 1 | MIT | 2026-10-15 | WebAssembly/WebGPU browser client, local setup tools and measured performance work |
 | 68 | [weijiekoh/wgsl-experiments](https://github.com/weijiekoh/wgsl-experiments) | 3 | 1 | 0 | — | 2023-09-07 |  |
 | 69 | [aresbit/game-dev-skill](https://github.com/aresbit/game-dev-skill) | 3 | 1 | 0 | MIT | 2026-10-15 | Claude Code skill: 用 AI 从零制作可玩 3D 游戏的流水线——PRD → 多视角参考图 → text-to-3D 资产 → 引擎 MCP 搭场景写代码 → 独立 agent 多机位盲审。Five-stage pi... |

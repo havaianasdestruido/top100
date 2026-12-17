@@ -16,7 +16,7 @@ Ranked by stars. GitHub reports **478** total repositories matching `language:Mo
 | 10 | [jtempl/ofront](https://github.com/jtempl/ofront) | 49 | 9 | 11 | — | 2020-01-02 | Oberon-2 to C translator |
 | 11 | [Vostok-space/vostok](https://github.com/Vostok-space/vostok) | 49 | 3 | 0 | NOASSERTION | 2026-04-06 | Oberon-07 translator |
 | 12 | [sergundo/A2OS](https://github.com/sergundo/A2OS) | 48 | 12 | 0 | NOASSERTION | 2022-12-18 | Unofficial mirror of the ETH A2 repository |
-| 13 | [Oric4ever/Turbo-Modula-2-Reloaded](https://github.com/Oric4ever/Turbo-Modula-2-Reloaded) | 44 | 4 | 1 | — | 2022-01-18 | This is a Modula-2 system (operating system + compiler + editor) for tiny microcomputers with 64 KB ram : it has a 16... |
+| 13 | [Oric4ever/Turbo-Modula-2-Reloaded](https://github.com/Oric4ever/Turbo-Modula-2-Reloaded) | 44 | 4 | 2 | — | 2022-01-18 | This is a Modula-2 system (operating system + compiler + editor) for tiny microcomputers with 64 KB ram : it has a 16... |
 | 14 | [pdewacht/project-norebo](https://github.com/pdewacht/project-norebo) | 41 | 27 | 1 | NOASSERTION | 2020-09-02 | Project Norebo |
 | 15 | [excelsior-oss/xds-2.60](https://github.com/excelsior-oss/xds-2.60) | 41 | 15 | 4 | Apache-2.0 | 2024-05-22 | XDS Modula-2/Oberon-2 programing system v2.60 |
 | 16 | [aixp/O7](https://github.com/aixp/O7) | 36 | 5 | 1 | NOASSERTION | 2026-12-08 | Oberon → ARMv{6,7E}-M compiler |
@@ -32,13 +32,13 @@ Ranked by stars. GitHub reports **478** total repositories matching `language:Mo
 | 26 | [k-john-gough/gpmclr](https://github.com/k-john-gough/gpmclr) | 18 | 4 | 0 | NOASSERTION | 2017-05-11 | GPM/CLR is an implementation of the historical Gardens-Point Modula-2 compiler for the .NET runtime. It provides an e... |
 | 27 | [hansklav/Oberon-07](https://github.com/hansklav/Oberon-07) | 18 | 1 | 0 | — | 2024-10-02 | My favourite programming language. |
 | 28 | [m2sf/m2bsk](https://github.com/m2sf/m2bsk) | 17 | 2 | 2 | — | 2026-08-24 | Modula-2 R10 Compiler supporting the M2 R10 Bootstrap Kernel subset (BSK). |
-| 29 | [sergundo/A2Community](https://github.com/sergundo/A2Community) | 15 | 13 | 0 | — | 2019-12-20 | Unofficial mirror of the Oberon Community Repository |
-| 30 | [illuria/manush](https://github.com/illuria/manush) | 14 | 1 | 1 | BSD-2-Clause | 2025-08-08 | Simple, efficient, and highly customisable menu shell. |
-| 31 | [andreaspirklbauer/Oberon-retro-compiler](https://github.com/andreaspirklbauer/Oberon-retro-compiler) | 13 | 2 | 0 | — | 2026-12-13 | Oberon compiler which supports LOOP, EXIT, WITH, multiple RETURNs and forward declarations of procedures |
-| 32 | [GunterMueller/DEC-Modula-2](https://github.com/GunterMueller/DEC-Modula-2) | 13 | 2 | 0 | — | 2026-03-14 | A Modula-2 compiler for VAX BSD + ULTRIX and for MIPS/ULTRIX is available with sources. In comp.lang.modula2 this one... |
-| 33 | [gh055/m2emul](https://github.com/gh055/m2emul) | 13 | 6 | 0 | GPL-3.0 | 2022-05-09 | Modula-2 M-Code Interpreter |
-| 34 | [trijezdci/m2cc](https://github.com/trijezdci/m2cc) | 13 | 1 | 0 | — | 2017-06-08 | Modula-2 Core Compiler |
-| 35 | [DosWorld/toc](https://github.com/DosWorld/toc) | 13 | 0 | 3 | Unlicense | 2026-09-09 | Self-hosted Trubo Oberon Compiler for DOS, produces pure 8086/87 code. |
+| 29 | [DosWorld/toc](https://github.com/DosWorld/toc) | 16 | 0 | 4 | Unlicense | 2026-09-09 | Self-hosted Trubo Oberon Compiler for DOS, produces pure 8086/87 code. |
+| 30 | [sergundo/A2Community](https://github.com/sergundo/A2Community) | 15 | 13 | 0 | — | 2019-12-20 | Unofficial mirror of the Oberon Community Repository |
+| 31 | [illuria/manush](https://github.com/illuria/manush) | 14 | 1 | 1 | BSD-2-Clause | 2025-08-08 | Simple, efficient, and highly customisable menu shell. |
+| 32 | [andreaspirklbauer/Oberon-retro-compiler](https://github.com/andreaspirklbauer/Oberon-retro-compiler) | 13 | 2 | 0 | — | 2026-12-13 | Oberon compiler which supports LOOP, EXIT, WITH, multiple RETURNs and forward declarations of procedures |
+| 33 | [GunterMueller/DEC-Modula-2](https://github.com/GunterMueller/DEC-Modula-2) | 13 | 2 | 0 | — | 2026-03-14 | A Modula-2 compiler for VAX BSD + ULTRIX and for MIPS/ULTRIX is available with sources. In comp.lang.modula2 this one... |
+| 34 | [gh055/m2emul](https://github.com/gh055/m2emul) | 13 | 6 | 0 | GPL-3.0 | 2022-05-09 | Modula-2 M-Code Interpreter |
+| 35 | [trijezdci/m2cc](https://github.com/trijezdci/m2cc) | 13 | 1 | 0 | — | 2017-06-08 | Modula-2 Core Compiler |
 | 36 | [m2sf/m2pp](https://github.com/m2sf/m2pp) | 12 | 2 | 1 | LGPL-2.1 | 2026-07-22 | Modula-2 Preprocessor |
 | 37 | [andreaspirklbauer/Oberon-generic-heap-allocation](https://github.com/andreaspirklbauer/Oberon-generic-heap-allocation) | 12 | 2 | 0 | — | 2024-11-04 | Generic heap allocation procedures Memory.New(ptr, size) for the Project Oberon 2013 operating system |
 | 38 | [kekcleader/Karax](https://github.com/kekcleader/Karax) | 12 | 1 | 0 | GPL-3.0 | 2018-05-27 | Step-by-step game written in Free Oberon |

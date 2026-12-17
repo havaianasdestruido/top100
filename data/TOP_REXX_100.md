@@ -1,10 +1,10 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **549** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **550** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 767 | 65 | 3 | NOASSERTION | 2026-12-16 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 768 | 65 | 3 | NOASSERTION | 2026-12-17 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 471 | 220 | 17 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 116 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **549** total repositories matching `language:RE
 | 29 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 30 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |
 | 31 | [GerardWassink/SCEPSIS](https://github.com/GerardWassink/SCEPSIS) | 7 | 1 | 0 | GPL-3.0 | 2021-06-27 | Simple CPU Emulator Program (Student Instruction System) |
-| 32 | [IBM/CSM-Rexx-Collection](https://github.com/IBM/CSM-Rexx-Collection) | 7 | 1 | 0 | Apache-2.0 | 2022-04-06 | Collection of z/OS Rexx scripts and tools for automation of IBM Copy Services Manager |
+| 32 | [IBM-Labs/CSM-Rexx-Collection](https://github.com/IBM-Labs/CSM-Rexx-Collection) | 7 | 1 | 0 | Apache-2.0 | 2022-04-06 | Collection of z/OS Rexx scripts and tools for automation of IBM Copy Services Manager |
 | 33 | [lbdyck/pdsegen](https://github.com/lbdyck/pdsegen) | 7 | 3 | 2 | — | 2026-10-02 | PDSE Version 2 Member Generation ISPF Application |
 | 34 | [frank-e/rexx-fan](https://github.com/frank-e/rexx-fan) | 7 | 2 | 0 | NOASSERTION | 2020-04-17 | Stand-alone Rexx tools: ooRexx or Regina not limited to Windows NT |
 | 35 | [RexOps/rex-build](https://github.com/RexOps/rex-build) | 7 | 1 | 10 | — | 2018-06-15 | Rex Build and Test Scripts |

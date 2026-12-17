@@ -4,11 +4,11 @@ Ranked by stars. GitHub reports **5,623** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,883 | 845 | 1,754 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 6 | Apache-2.0 | 2026-12-16 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
-| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,518 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,883 | 846 | 1,756 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 4 | Apache-2.0 | 2026-12-16 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,519 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
-| 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 33 | 3 | Apache-2.0 | 2026-10-22 | Ballerina JWT module. |
+| 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 34 | 4 | Apache-2.0 | 2026-10-22 | Ballerina JWT module. |
 | 6 | [ballerina-platform/module-ballerina-grpc](https://github.com/ballerina-platform/module-ballerina-grpc) | 130 | 50 | 3 | Apache-2.0 | 2026-10-22 | Ballerina gRPC Module |
 | 7 | [ballerina-platform/module-ballerinax-mongodb](https://github.com/ballerina-platform/module-ballerinax-mongodb) | 128 | 47 | 3 | Apache-2.0 | 2026-10-22 |  |
 | 8 | [ballerina-platform/module-ballerinax-googleapis.gmail](https://github.com/ballerina-platform/module-ballerinax-googleapis.gmail) | 127 | 54 | 0 | Apache-2.0 | 2026-10-06 |  |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **5,623** total repositories matching `language:
 | 34 | [ballerina-platform/module-ballerinai-transaction](https://github.com/ballerina-platform/module-ballerinai-transaction) | 113 | 39 | 0 | Apache-2.0 | 2026-10-20 | Ballerina internal module of transaction implementation |
 | 35 | [ballerina-platform/module-ballerina-uuid](https://github.com/ballerina-platform/module-ballerina-uuid) | 112 | 23 | 0 | Apache-2.0 | 2026-11-27 | Ballerina UUID Module |
 | 36 | [ballerina-platform/module-ballerinax-gcalendar](https://github.com/ballerina-platform/module-ballerinax-gcalendar) | 112 | 21 | 1 | Apache-2.0 | 2026-10-08 | Connector repository for Google Calendar API. |
-| 37 | [ballerina-platform/module-ballerinax-netsuite](https://github.com/ballerina-platform/module-ballerinax-netsuite) | 112 | 19 | 1 | Apache-2.0 | 2026-12-16 | The Ballerina connector to perform operations on Netsuite integrate cloud system. |
+| 37 | [ballerina-platform/module-ballerinax-netsuite](https://github.com/ballerina-platform/module-ballerinax-netsuite) | 112 | 19 | 0 | Apache-2.0 | 2026-12-16 | The Ballerina connector to perform operations on Netsuite integrate cloud system. |
 | 38 | [ballerina-platform/module-ballerina-xmldata](https://github.com/ballerina-platform/module-ballerina-xmldata) | 111 | 34 | 2 | Apache-2.0 | 2026-10-20 | Ballerina xml utils Module |
 | 39 | [ballerina-platform/module-ballerinax-postgresql](https://github.com/ballerina-platform/module-ballerinax-postgresql) | 111 | 32 | 6 | Apache-2.0 | 2026-12-09 | Ballerina PostgreSQL DB module |
 | 40 | [ballerina-platform/module-ballerina-jballerina.java.arrays](https://github.com/ballerina-platform/module-ballerina-jballerina.java.arrays) | 111 | 24 | 2 | Apache-2.0 | 2026-12-16 | Ballerina Java Array Module |

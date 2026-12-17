@@ -1,6 +1,6 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,654** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,659** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Ranked by stars. GitHub reports **2,654** total repositories matching `language:
 | 60 | [martinohanlon/qdrant-neo4j-graphrag](https://github.com/martinohanlon/qdrant-neo4j-graphrag) | 7 | 0 | 0 | — | 2025-09-26 | Qdrant Vector Space Data 2025 - Hands-on GraphRAG |
 | 61 | [GinHikat/Document-Graph-Representation](https://github.com/GinHikat/Document-Graph-Representation) | 6 | 5 | 0 | — | 2026-05-15 | A full-stack knowledge graph-based Retrieval Augmented Generation (RAG) system for Vietnamese tax law documents. Comp... |
 | 62 | [sdaschner/movies-java-quarkus](https://github.com/sdaschner/movies-java-quarkus) | 6 | 2 | 0 | — | 2022-12-28 | Neo4j Movies Example with Quarkus |
-| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 17 | — | 2026-12-15 |  |
+| 63 | [neo4j/studio-agent-use-cases](https://github.com/neo4j/studio-agent-use-cases) | 6 | 3 | 10 | — | 2026-12-16 |  |
 | 64 | [JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset](https://github.com/JehadOumer/Ifta-Sunnah-Hadith-and-Narrators-Dataset) | 6 | 1 | 0 | — | 2026-04-24 | Curated Ifta’ Sunnah hadith data and derived graph/NLP releases for automatic isnad parsing and narration-chain analy... |
 | 65 | [xiz675/MICRO](https://github.com/xiz675/MICRO) | 5 | 0 | 0 | — | 2026-10-24 | for ICDE submission |
 | 66 | [imagines-nummorum/idea-graph-framework](https://github.com/imagines-nummorum/idea-graph-framework) | 5 | 0 | 0 | Apache-2.0 | 2026-03-21 | IN.IDEA: A Graph Framework for Describing Visual Compositions and Modelling Uncertainty |

@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **592** total repositories matching `language:J`
 | 23 | [interregna/JArrow](https://github.com/interregna/JArrow) | 11 | 2 | 3 | MIT | 2026-05-17 | J add-on for Apache Arrow, Parquet, CSV, & JSON |
 | 24 | [Pascal-J/Jfire](https://github.com/Pascal-J/Jfire) | 10 | 5 | 0 | GPL-3.0 | 2017-09-18 | Arrayfire bindings for J language |
 | 25 | [DevonMcC/JUtilities](https://github.com/DevonMcC/JUtilities) | 10 | 1 | 0 | — | 2022-06-07 | Generally useful J verbs |
-| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 7 | MIT | 2026-12-15 | Exercism exercises in J. |
+| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 8 | MIT | 2026-12-17 | Exercism exercises in J. |
 | 27 | [vmchale/perceptual-hash](https://github.com/vmchale/perceptual-hash) | 10 | 1 | 1 | BSD-3-Clause | 2020-10-05 | Perceptual Hash in J |
 | 28 | [PlanetAPL/j-language](https://github.com/PlanetAPL/j-language) | 9 | 3 | 0 | GPL-3.0 | 2017-01-28 | The J programming language from J Software |
 | 29 | [jonghough/PermuJ](https://github.com/jonghough/PermuJ) | 9 | 0 | 0 | BSD-2-Clause | 2016-03-09 | J scripts for calculating permutation groups |
@@ -50,13 +50,13 @@ Ranked by stars. GitHub reports **592** total repositories matching `language:J`
 | 44 | [jdan/j-by-example](https://github.com/jdan/j-by-example) | 6 | 0 | 0 | — | 2015-09-15 | Some programs to learn the J programming language |
 | 45 | [ndpar/j](https://github.com/ndpar/j) | 6 | 0 | 0 | — | 2018-03-23 | Exercises in J language — www.jsoftware.com |
 | 46 | [ajnirp/aplj](https://github.com/ajnirp/aplj) | 6 | 1 | 0 | — | 2026-08-12 | Collection of J and APL scripts, along with some explanations. Updated sporadically. |
-| 47 | [rpherman/JLang](https://github.com/rpherman/JLang) | 5 | 0 | 0 | — | 2020-04-12 | My J learning exercises and all things J-related. |
-| 48 | [Ryan-Rutledge/ProjectEuler-J](https://github.com/Ryan-Rutledge/ProjectEuler-J) | 5 | 0 | 0 | — | 2014-11-15 | Solutions to Project Euler problems in the J programming language |
-| 49 | [jsoftware/math_arrayfire](https://github.com/jsoftware/math_arrayfire) | 5 | 0 | 0 | — | 2026-03-06 | Arrayfire addon |
-| 50 | [jdan/j](https://github.com/jdan/j) | 5 | 1 | 5 | — | 2018-02-19 | Some code examples for the J programming language |
-| 51 | [jitwit/bonsai](https://github.com/jitwit/bonsai) | 5 | 1 | 0 | GPL-3.0 | 2026-05-29 | statistical benchmarking in J |
-| 52 | [yikelu/j_table](https://github.com/yikelu/j_table) | 5 | 1 | 0 | LGPL-3.0 | 2014-02-28 | Table Utilities for J (assumption is column-dictionary style) |
-| 53 | [Pascal-J/records-j](https://github.com/Pascal-J/records-j) | 4 | 0 | 0 | LGPL-3.0 | 2015-07-23 | records system (builds on type-system-j) |
+| 47 | [Pascal-J/records-j](https://github.com/Pascal-J/records-j) | 5 | 0 | 0 | LGPL-3.0 | 2015-07-23 | records system (builds on type-system-j) |
+| 48 | [rpherman/JLang](https://github.com/rpherman/JLang) | 5 | 0 | 0 | — | 2020-04-12 | My J learning exercises and all things J-related. |
+| 49 | [Ryan-Rutledge/ProjectEuler-J](https://github.com/Ryan-Rutledge/ProjectEuler-J) | 5 | 0 | 0 | — | 2014-11-15 | Solutions to Project Euler problems in the J programming language |
+| 50 | [jsoftware/math_arrayfire](https://github.com/jsoftware/math_arrayfire) | 5 | 0 | 0 | — | 2026-03-06 | Arrayfire addon |
+| 51 | [jdan/j](https://github.com/jdan/j) | 5 | 1 | 5 | — | 2018-02-19 | Some code examples for the J programming language |
+| 52 | [jitwit/bonsai](https://github.com/jitwit/bonsai) | 5 | 1 | 0 | GPL-3.0 | 2026-05-29 | statistical benchmarking in J |
+| 53 | [yikelu/j_table](https://github.com/yikelu/j_table) | 5 | 1 | 0 | LGPL-3.0 | 2014-02-28 | Table Utilities for J (assumption is column-dictionary style) |
 | 54 | [jitwit/joggle](https://github.com/jitwit/joggle) | 4 | 0 | 0 | GPL-3.0 | 2021-10-15 | Boggle solver in J |
 | 55 | [dimgeo/IC-covid](https://github.com/dimgeo/IC-covid) | 4 | 0 | 0 | GPL-3.0 | 2021-01-27 | J script to calculate Intensive Care hospital bed impact based on number of ciritcal patients and predicted cases |
 | 56 | [mk12/aoc](https://github.com/mk12/aoc) | 4 | 0 | 0 | MIT | 2025-08-24 | Solutions to Advent of Code problems. |

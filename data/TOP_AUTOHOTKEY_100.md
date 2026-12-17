@@ -5,25 +5,25 @@ Ranked by stars. GitHub reports **27,258** total repositories matching `language
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [fuhsjr00/bug.n](https://github.com/fuhsjr00/bug.n) | 3,431 | 215 | 119 | GPL-3.0 | 2023-01-05 | Tiling Window Manager for Windows |
-| 2 | [NatroTeam/NatroMacro](https://github.com/NatroTeam/NatroMacro) | 2,498 | 244 | 219 | GPL-3.0 | 2026-04-27 | A Bee Swarm Simulator macro for Windows |
-| 3 | [Pulover/PuloversMacroCreator](https://github.com/Pulover/PuloversMacroCreator) | 2,050 | 281 | 85 | NOASSERTION | 2022-07-25 | Automation Utility - Recorder & Script Generator |
-| 4 | [sxzxs/Real-time-translation-typing](https://github.com/sxzxs/Real-time-translation-typing) | 1,877 | 169 | 23 | — | 2026-12-14 | 实时打字翻译软件、语音实时打字、语音实时翻译、LOL 语音打字 |
-| 5 | [sdias/win-10-virtual-desktop-enhancer](https://github.com/sdias/win-10-virtual-desktop-enhancer) | 1,792 | 260 | 68 | MIT | 2023-10-19 | An application that enhances the Windows 10 multiple desktops feature by adding additional keyboard shortcuts and sup... |
-| 6 | [TaranVH/2nd-keyboard](https://github.com/TaranVH/2nd-keyboard) | 1,711 | 512 | 77 | — | 2026-12-11 | ALL of Taran's scripts - not just for the 2nd keyboard. |
+| 2 | [NatroTeam/NatroMacro](https://github.com/NatroTeam/NatroMacro) | 2,497 | 244 | 219 | GPL-3.0 | 2026-04-27 | A Bee Swarm Simulator macro for Windows |
+| 3 | [Pulover/PuloversMacroCreator](https://github.com/Pulover/PuloversMacroCreator) | 2,051 | 281 | 85 | NOASSERTION | 2022-07-25 | Automation Utility - Recorder & Script Generator |
+| 4 | [sxzxs/Real-time-translation-typing](https://github.com/sxzxs/Real-time-translation-typing) | 1,878 | 169 | 24 | — | 2026-12-16 | 实时打字翻译软件、语音实时打字、语音实时翻译、LOL 语音打字 |
+| 5 | [sdias/win-10-virtual-desktop-enhancer](https://github.com/sdias/win-10-virtual-desktop-enhancer) | 1,792 | 259 | 68 | MIT | 2023-10-19 | An application that enhances the Windows 10 multiple desktops feature by adding additional keyboard shortcuts and sup... |
+| 6 | [TaranVH/2nd-keyboard](https://github.com/TaranVH/2nd-keyboard) | 1,712 | 512 | 77 | — | 2026-12-11 | ALL of Taran's scripts - not just for the 2nd keyboard. |
 | 7 | [phonowell/genshin-impact-script](https://github.com/phonowell/genshin-impact-script) | 1,448 | 135 | 17 | MIT | 2026-12-01 | 原神脚本，包含自动钓鱼、自动拾取、自动跳过对话等多项实用功能。A Genshin Impact script includes many useful features such as automatic fishing, autom... |
-| 8 | [Lailloken/Exile-UI](https://github.com/Lailloken/Exile-UI) | 1,446 | 84 | 30 | MIT | 2026-12-13 | UI and QoL overlay for Path of Exile 1 and 2. Emphasizes ease of use, minimalist design, and seamless integration. Fo... |
+| 8 | [Lailloken/Exile-UI](https://github.com/Lailloken/Exile-UI) | 1,447 | 85 | 31 | MIT | 2026-12-16 | UI and QoL overlay for Path of Exile 1 and 2. Emphasizes ease of use, minimalist design, and seamless integration. Fo... |
 | 9 | [pmb6tz/windows-desktop-switcher](https://github.com/pmb6tz/windows-desktop-switcher) | 1,414 | 242 | 36 | MIT | 2025-08-14 | An AutoHotKey script for Windows that lets a user change virtual desktops by pressing CapsLock + <num>. |
-| 10 | [wo52616111/capslock-plus](https://github.com/wo52616111/capslock-plus) | 1,316 | 215 | 72 | GPL-2.0 | 2026-05-30 | An efficiency tool that provides various functions by enhancing the Caps Lock key into a modifier key. |
-| 11 | [Nigh/I-wanna-clean-keyboard](https://github.com/Nigh/I-wanna-clean-keyboard) | 1,193 | 41 | 0 | MIT | 2026-09-25 | Block the keyboard input while you were eating instant noodles on your laptop keyboard. |
-| 12 | [zclucas/RMT](https://github.com/zclucas/RMT) | 1,188 | 100 | 0 | AGPL-3.0 | 2026-12-16 | RMT (RuoMengTu) is a free, open-source macro tool built on AHKv2. Let the code handle the tedious work—you have more ... |
-| 13 | [hui-Zz/RunAny](https://github.com/hui-Zz/RunAny) | 1,070 | 102 | 37 | — | 2023-10-05 | 【RunAny】一劳永逸的快速启动软件，拥有三键启动、一键直达、规则启动、批量搜索、全局热键、短语输出、热键映射、脚本插件等功能 |
+| 10 | [wo52616111/capslock-plus](https://github.com/wo52616111/capslock-plus) | 1,315 | 215 | 72 | GPL-2.0 | 2026-05-30 | An efficiency tool that provides various functions by enhancing the Caps Lock key into a modifier key. |
+| 11 | [Nigh/I-wanna-clean-keyboard](https://github.com/Nigh/I-wanna-clean-keyboard) | 1,191 | 41 | 0 | MIT | 2026-09-25 | Block the keyboard input while you were eating instant noodles on your laptop keyboard. |
+| 12 | [zclucas/RMT](https://github.com/zclucas/RMT) | 1,187 | 101 | 1 | AGPL-3.0 | 2026-12-17 | RMT (RuoMengTu) is a free, open-source macro tool built on AHKv2. Let the code handle the tedious work—you have more ... |
+| 13 | [hui-Zz/RunAny](https://github.com/hui-Zz/RunAny) | 1,069 | 102 | 37 | — | 2023-10-05 | 【RunAny】一劳永逸的快速启动软件，拥有三键启动、一键直达、规则启动、批量搜索、全局热键、短语输出、热键映射、脚本插件等功能 |
 | 14 | [flyinclouds/KBLAutoSwitch](https://github.com/flyinclouds/KBLAutoSwitch) | 1,053 | 77 | 74 | — | 2022-09-18 | AHK自动切换中英文输入法，输入法，自动切换 |
-| 15 | [xianyukang/MyKeymap](https://github.com/xianyukang/MyKeymap) | 1,022 | 91 | 39 | GPL-3.0 | 2025-06-09 | 一款基于 AutoHotkey 的键盘映射工具 |
+| 15 | [xianyukang/MyKeymap](https://github.com/xianyukang/MyKeymap) | 1,021 | 90 | 39 | GPL-3.0 | 2025-06-09 | 一款基于 AutoHotkey 的键盘映射工具 |
 | 16 | [1204244136/DoroHelper](https://github.com/1204244136/DoroHelper) | 863 | 49 | 3 | AGPL-3.0 | 2026-08-26 | Nikke日常任务脚本。A Time-Saving Script for Goddess of Victory: Nikke. |
 | 17 | [rcmdnk/vim_ahk](https://github.com/rcmdnk/vim_ahk) | 842 | 111 | 16 | MIT | 2026-10-14 | Setting file to emulate vim with AutoHotkey |
 | 18 | [AutoHotkey/Ahk2Exe](https://github.com/AutoHotkey/Ahk2Exe) | 833 | 138 | 0 | WTFPL | 2026-03-19 | Official AutoHotkey script compiler - written itself in AutoHotkey |
 | 19 | [mmikeww/AHK-v2-script-converter](https://github.com/mmikeww/AHK-v2-script-converter) | 802 | 56 | 44 | Unlicense | 2026-09-12 | AHK v1 -> v2 script converter |
-| 20 | [tranht17/WinTune](https://github.com/tranht17/WinTune) | 710 | 33 | 4 | GPL-3.0 | 2026-03-18 | Tweak & optimize your Windows system |
+| 20 | [tranht17/WinTune](https://github.com/tranht17/WinTune) | 710 | 32 | 4 | GPL-3.0 | 2026-03-18 | Tweak & optimize your Windows system |
 | 21 | [TheMCHK/HWIDGEN](https://github.com/TheMCHK/HWIDGEN) | 707 | 115 | 6 | — | 2023-09-16 | HWIDGEN |
 | 22 | [umageddon/namDHC](https://github.com/umageddon/namDHC) | 679 | 26 | 8 | GPL-3.0 | 2026-04-05 | Windows frontend for CHDMAN - written in Autohotkey |
 | 23 | [davidz-yt/desk-controller](https://github.com/davidz-yt/desk-controller) | 679 | 35 | 0 | — | 2023-03-02 | A Keypad to Control my Entire Desk Setup |
@@ -33,20 +33,20 @@ Ranked by stars. GitHub reports **27,258** total repositories matching `language
 | 27 | [FuPeiJiang/VD.ahk](https://github.com/FuPeiJiang/VD.ahk) | 557 | 58 | 51 | MIT | 2026-10-11 | Windows Virtual Desktop, AutoHotkey, Windows 11 support, Windows Server 2022, switch desktop, move window(wintitle) t... |
 | 28 | [telppa/KMCounter](https://github.com/telppa/KMCounter) | 539 | 46 | 9 | — | 2025-02-28 | Use heatmap to show mouse and keyboard usage. 使用热力图显示鼠标与键盘使用情况的工具。 |
 | 29 | [Descolada/UIA-v2](https://github.com/Descolada/UIA-v2) | 513 | 50 | 23 | MIT | 2026-04-23 | UIAutomation library for AHK v2, based on thqby's UIA library |
-| 30 | [AutoHotkey/AutoHotkeyDocs](https://github.com/AutoHotkey/AutoHotkeyDocs) | 506 | 1,181 | 0 | — | 2026-12-11 | Documentation for AutoHotkey |
+| 30 | [AutoHotkey/AutoHotkeyDocs](https://github.com/AutoHotkey/AutoHotkeyDocs) | 506 | 1,182 | 0 | — | 2026-12-11 | Documentation for AutoHotkey |
 | 31 | [stroebjo/autohotkey-windows-mac-keyboard](https://github.com/stroebjo/autohotkey-windows-mac-keyboard) | 501 | 141 | 6 | — | 2024-05-19 | AutoHotkey Mappings to emulate OSX behaviour with a Mac keyboard on Windows |
 | 32 | [Ixiko/AHK-libs-and-classes-collection](https://github.com/Ixiko/AHK-libs-and-classes-collection) | 500 | 80 | 4 | — | 2024-06-19 | This is a collection of currently around 3600 Autohotkey libraries, classes with examples. |
-| 33 | [zhugecaomao/ALTRun](https://github.com/zhugecaomao/ALTRun) | 497 | 21 | 0 | GPL-3.0 | 2026-12-16 | A lightweight, open-source Alfred-style launcher for Windows. |
+| 33 | [zhugecaomao/ALTRun](https://github.com/zhugecaomao/ALTRun) | 499 | 21 | 2 | GPL-3.0 | 2026-12-17 | A lightweight, open-source Alfred-style launcher for Windows. |
 | 34 | [XUJINKAI/OneQuick.AHK-legacy](https://github.com/XUJINKAI/OneQuick.AHK-legacy) | 493 | 58 | 2 | — | 2018-09-11 | windows快捷键工具（屏幕边缘操作, 剪贴板增强）.  Autohotkey tool (screen border operation, clipboard manager). |
-| 35 | [CloudTracey/arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | 485 | 20 | 8 | GPL-3.0 | 2026-12-15 | 明日方舟帧操小助手 ArknightsFrameAssistant，简称 AFA。这是一个用于优化明日方舟 PC 端体验的简单小工具，提供全按键自定义、高精度操作等功能 |
+| 35 | [CloudTracey/arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | 484 | 20 | 8 | GPL-3.0 | 2026-12-16 | 明日方舟帧操小助手 ArknightsFrameAssistant，简称 AFA。这是一个用于优化明日方舟 PC 端体验的简单小工具，提供全按键自定义、高精度操作等功能 |
 | 36 | [ThioJoe/ThioJoe-AHK-Scripts](https://github.com/ThioJoe/ThioJoe-AHK-Scripts) | 477 | 19 | 23 | MIT | 2026-05-07 | Various AutoHotkey scripts I've made |
-| 37 | [SeriousOldMan/Simulator-Controller](https://github.com/SeriousOldMan/Simulator-Controller) | 470 | 47 | 0 | NOASSERTION | 2026-12-16 | A virtual AI-based pit crew  for Sim Racing. Use the latest GPT technology to create a real life like experience when... |
+| 37 | [SeriousOldMan/Simulator-Controller](https://github.com/SeriousOldMan/Simulator-Controller) | 471 | 47 | 0 | NOASSERTION | 2026-12-16 | A virtual AI-based pit crew  for Sim Racing. Use the latest GPT technology to create a real life like experience when... |
 | 38 | [chaohershi/cclose](https://github.com/chaohershi/cclose) | 468 | 16 | 1 | MIT | 2026-02-02 | A Windows utility that helps you close windows faster or pin windows always on top. |
 | 39 | [telppa/SciTE4AutoHotkey-Plus](https://github.com/telppa/SciTE4AutoHotkey-Plus) | 450 | 50 | 1 | — | 2025-08-19 | 这是最适合中文与新人用户的AHK IDE 由于原版早已不更新了 故多年来在原版基础上做了非常多的改进 目的只有一个 让大家用得更顺手 |
 | 40 | [goreliu/vimdesktop](https://github.com/goreliu/vimdesktop) | 444 | 73 | 3 | MIT | 2026-11-18 | 让所有 Windows 桌面程序拥有 Vim 操作风格的辅助工具 |
 | 41 | [DreymaR/BigBagKbdTrixPKL](https://github.com/DreymaR/BigBagKbdTrixPKL) | 441 | 40 | 44 | NOASSERTION | 2026-09-21 | "DreymaR's Big Bag of Keyboard Tricks" for Windows with EPKL |
-| 42 | [john-walks-slow/window-summoner](https://github.com/john-walks-slow/window-summoner) | 439 | 38 | 22 | — | 2024-06-10 | 呼来唤去 - 全局老板键 |
-| 43 | [hiforrest/PopDrop](https://github.com/hiforrest/PopDrop) | 433 | 12 | 3 | — | 2026-09-27 | 按快捷键呼出一个置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 |
+| 42 | [john-walks-slow/window-summoner](https://github.com/john-walks-slow/window-summoner) | 439 | 38 | 23 | — | 2024-06-10 | 呼来唤去 - 全局老板键 |
+| 43 | [hiforrest/PopDrop](https://github.com/hiforrest/PopDrop) | 432 | 12 | 1 | — | 2026-12-16 | 按快捷键呼出一个置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 |
 | 44 | [marius-sucan/KeyPress-OSD](https://github.com/marius-sucan/KeyPress-OSD) | 420 | 37 | 2 | — | 2026-04-02 | This program is an On-Screen Display or a Heads-Up Display for keys. It displays every key press at a clearly visible... |
 | 45 | [DannyBen/FlicFlac](https://github.com/DannyBen/FlicFlac) | 409 | 41 | 4 | MIT | 2026-02-03 | Tiny portable audio converter for Windows (WAV FLAC MP3 OGG APE M4A AAC) |
 | 46 | [aviaryan/Clipjump](https://github.com/aviaryan/Clipjump) | 397 | 69 | 46 | — | 2021-04-06 | :clipboard: Clipboard Manager for Windows, built in AutoHotkey |
@@ -59,12 +59,12 @@ Ranked by stars. GitHub reports **27,258** total repositories matching `language
 | 53 | [vvyoko/SmartZip](https://github.com/vvyoko/SmartZip) | 367 | 21 | 6 | MIT | 2023-11-24 | 用于扩展7-Zip的脚本 |
 | 54 | [Apsu/Canary](https://github.com/Apsu/Canary) | 366 | 11 | 2 | MIT | 2025-02-16 | Canary keyboard layout |
 | 55 | [goreliu/runz](https://github.com/goreliu/runz) | 355 | 72 | 2 | MIT | 2025-02-27 | RunZ，专业的快速启动工具 |
-| 56 | [jgpaiva/GridMove](https://github.com/jgpaiva/GridMove) | 349 | 62 | 14 | — | 2021-10-05 | GridMove is a program that aims at making windows management easier. It helps you with this task by defining a visual... |
+| 56 | [jgpaiva/GridMove](https://github.com/jgpaiva/GridMove) | 348 | 62 | 14 | — | 2021-10-05 | GridMove is a program that aims at making windows management easier. It helps you with this task by defining a visual... |
 | 57 | [lch319/XiaoYao_QuickJump](https://github.com/lch319/XiaoYao_QuickJump) | 343 | 18 | 14 | — | 2026-11-30 | 在打开或保存对话框中，快速跳转到当前 资源管理器/TC/DO/XY/Q-Dir中打开的文件夹路径 |
 | 58 | [schalkburger/ExplorerF11Fix](https://github.com/schalkburger/ExplorerF11Fix) | 340 | 7 | 2 | — | 2025-12-21 | An AutoHotkey script that opens File Explorer and switches in and out of fullscreen mode (F11) |
 | 59 | [lintalist/lintalist](https://github.com/lintalist/lintalist) | 321 | 34 | 40 | GPL-2.0 | 2026-04-26 | Searchable interactive texts to copy & paste text, run scripts, using easily exchangeable bundles |
 | 60 | [plul/Public-AutoHotKey-Scripts](https://github.com/plul/Public-AutoHotKey-Scripts) | 314 | 60 | 15 | MIT | 2024-05-23 | For sharing some of my AutoHotKey example scripts |
-| 61 | [XgHao/WeChat-Contact](https://github.com/XgHao/WeChat-Contact) | 310 | 32 | 13 | — | 2026-01-30 | 微信联系人导出/微信好友导出。Export WeChat Contact |
+| 61 | [XgHao/WeChat-Contact](https://github.com/XgHao/WeChat-Contact) | 311 | 32 | 13 | — | 2026-01-30 | 微信联系人导出/微信好友导出。Export WeChat Contact |
 | 62 | [camerb/AHKs](https://github.com/camerb/AHKs) | 307 | 114 | 0 | — | 2022-04-27 | My AHK library |
 | 63 | [Nigh/Genshin-fishing](https://github.com/Nigh/Genshin-fishing) | 304 | 20 | 2 | LGPL-2.1 | 2025-11-11 | Auto fishing in Genshin Impact |
 | 64 | [adampash/texter](https://github.com/adampash/texter) | 303 | 75 | 21 | — | 2017-08-09 | Text replacement/substitution application written in AutoHotkey scripting language. |
@@ -72,8 +72,8 @@ Ranked by stars. GitHub reports **27,258** total repositories matching `language
 | 66 | [SaifAqqad/AHK_MicMute](https://github.com/SaifAqqad/AHK_MicMute) | 290 | 24 | 13 | Unlicense | 2026-12-14 | Super simple mic control with all the tweaks you could ever want |
 | 67 | [cocobelgica/AutoHotkey-JSON](https://github.com/cocobelgica/AutoHotkey-JSON) | 287 | 94 | 24 | — | 2020-10-26 | JSON module for AutoHotkey |
 | 68 | [CemraJC/clickfix](https://github.com/CemraJC/clickfix) | 281 | 16 | 14 | NOASSERTION | 2024-02-08 | Stop annoying repeat clicks - tame your mouse |
-| 69 | [psychicEgg/EDHM](https://github.com/psychicEgg/EDHM) | 278 | 14 | 1 | NOASSERTION | 2026-12-16 | Elite Dangerous HUD Mod |
-| 70 | [Arturo-1212/PTCGPB](https://github.com/Arturo-1212/PTCGPB) | 274 | 94 | 19 | NOASSERTION | 2025-08-04 | AHK Pokemon Trading Card Game Pocket Bot to reroll accounts and find god packs |
+| 69 | [psychicEgg/EDHM](https://github.com/psychicEgg/EDHM) | 279 | 14 | 1 | NOASSERTION | 2026-12-16 | Elite Dangerous HUD Mod |
+| 70 | [Arturo-1212/PTCGPB](https://github.com/Arturo-1212/PTCGPB) | 274 | 95 | 19 | NOASSERTION | 2025-08-04 | AHK Pokemon Trading Card Game Pocket Bot to reroll accounts and find god packs |
 | 71 | [gepruts/QuickSwitch](https://github.com/gepruts/QuickSwitch) | 255 | 24 | 13 | — | 2022-04-25 | Uses opened file manager folders in File dialogs |
 | 72 | [vvyoko/EditRename](https://github.com/vvyoko/EditRename) | 252 | 10 | 0 | MIT | 2023-12-26 | 借助文本编辑器重命名 |
 | 73 | [octalmage/mDesktop](https://github.com/octalmage/mDesktop) | 251 | 43 | 15 | NOASSERTION | 2019-03-22 | mDesktop is a lightweight application that allows the user to utilize multiple virtual desktops. |
@@ -94,8 +94,8 @@ Ranked by stars. GitHub reports **27,258** total repositories matching `language
 | 88 | [Descolada/OCR](https://github.com/Descolada/OCR) | 206 | 20 | 4 | MIT | 2025-11-09 | UWP OCR for AHK v2 |
 | 89 | [jiwenxing/qimage-win](https://github.com/jiwenxing/qimage-win) | 203 | 27 | 34 | MIT | 2018-11-20 | Windows 版本 Markdown 一键贴图工具，支持本地文件、截图、网络图片一键上传七牛云并返回图片引用，让 Markdown 中贴图变成一种享受。 |
 | 90 | [scifx/Real-GUI](https://github.com/scifx/Real-GUI) | 202 | 16 | 4 | — | 2022-07-21 | 简单易用的图像分辨率放大软件(基于Real-ESRGAN) |
-| 91 | [ltguillaume/librewolf-winupdater](https://github.com/ltguillaume/librewolf-winupdater) | 199 | 11 | 2 | GPL-3.0 | 2026-11-15 | Mirror of https://librewolf.dev/librewolf/winupdater. An attempt to make (automatic) updating of LibreWolf for Window... |
-| 92 | [Descolada/AHK-v2-libraries](https://github.com/Descolada/AHK-v2-libraries) | 198 | 24 | 6 | MIT | 2026-07-05 | Useful libraries for AHK v2 |
+| 91 | [Descolada/AHK-v2-libraries](https://github.com/Descolada/AHK-v2-libraries) | 198 | 24 | 6 | MIT | 2026-07-05 | Useful libraries for AHK v2 |
+| 92 | [ltguillaume/librewolf-winupdater](https://github.com/ltguillaume/librewolf-winupdater) | 198 | 11 | 2 | GPL-3.0 | 2026-11-15 | Mirror of https://librewolf.dev/librewolf/winupdater. An attempt to make (automatic) updating of LibreWolf for Window... |
 | 93 | [Qiasfah/Null-Movement-Script](https://github.com/Qiasfah/Null-Movement-Script) | 191 | 23 | 2 | — | 2024-08-11 |  |
 | 94 | [usi3/emacs.ahk](https://github.com/usi3/emacs.ahk) | 190 | 83 | 3 | — | 2023-03-16 | An autohotkey script that allows you to use emacs-like key bindings on Windows environment |
 | 95 | [denolfe/AutoHotkey](https://github.com/denolfe/AutoHotkey) | 183 | 21 | 4 | — | 2020-06-05 | :gear: My Autohotkey productivity suite that includes shortcuts, hotstrings, hotkeys, apps/utilities, AutoCorrect |
