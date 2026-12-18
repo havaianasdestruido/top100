@@ -9,11 +9,11 @@ Ranked by stars. GitHub reports **3,625** total repositories matching `language:
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,476 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,983 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 819 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
-| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 783 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
+| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 784 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 451 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 303 | 125 | 14 | — | 2026-12-16 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 304 | 125 | 14 | — | 2026-12-16 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 1 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -22,14 +22,14 @@ Ranked by stars. GitHub reports **3,625** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 4 | — | 2026-12-15 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 4 | — | 2026-12-17 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 33 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-15 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-17 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **3,625** total repositories matching `language:
 | 37 | [cheusov/runawk](https://github.com/cheusov/runawk) | 82 | 3 | 2 | — | 2026-11-08 | Powerful wrapper for AWK interpreter |
 | 38 | [huijunchen9260/bib.awk](https://github.com/huijunchen9260/bib.awk) | 75 | 0 | 0 | — | 2025-09-01 | Bibliography manager written in awk |
 | 39 | [patsie75/awk-fps](https://github.com/patsie75/awk-fps) | 63 | 0 | 0 | — | 2021-03-02 | First Person Shooter in gawk |
-| 40 | [msherry/ical2org](https://github.com/msherry/ical2org) | 61 | 31 | 8 | — | 2024-03-28 | A fork of http://orgmode.org/worg/code/awk/ical2org.awk with some improvements. |
+| 40 | [msherry/ical2org](https://github.com/msherry/ical2org) | 61 | 30 | 8 | — | 2024-03-28 | A fork of http://orgmode.org/worg/code/awk/ical2org.awk with some improvements. |
 | 41 | [mikkun/AWKTC](https://github.com/mikkun/AWKTC) | 56 | 4 | 0 | MIT | 2023-10-10 | AWKTC is Workable Klutzy Time-wasting Command |
 | 42 | [cosimo/vlogdump](https://github.com/cosimo/vlogdump) | 55 | 6 | 0 | — | 2018-09-05 | Small tool to filter/convert/match raw varnishlog output |
 | 43 | [xonixx/intellij-awk](https://github.com/xonixx/intellij-awk) | 53 | 2 | 34 | MIT | 2026-10-01 | The missing IntelliJ IDEA language support plugin for AWK |
@@ -70,7 +70,7 @@ Ranked by stars. GitHub reports **3,625** total repositories matching `language:
 | 64 | [kroger/humdrum](https://github.com/kroger/humdrum) | 31 | 4 | 0 | — | 2020-02-18 | The Humdrum Toolkit provides a set of free software tools intended to assist in music research |
 | 65 | [jtsiomb/gbs-cgaega](https://github.com/jtsiomb/gbs-cgaega) | 30 | 10 | 0 | GPL-3.0 | 2021-07-28 | CGA/EGA input board for the GBS-8200 VGA converter |
 | 66 | [Pab0/album_splitter](https://github.com/Pab0/album_splitter) | 30 | 4 | 0 | GPL-3.0 | 2025-11-29 | Awk/bash script to split an album from YouTube into separate tracks. Depends on youtube-dl |
-| 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-12-14 | Framework of tools and libraries for building and running bots on Wikipedia |
+| 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-12-17 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
 | 70 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |
@@ -91,11 +91,11 @@ Ranked by stars. GitHub reports **3,625** total repositories matching `language:
 | 85 | [shane-kerr/AWK-base64decode](https://github.com/shane-kerr/AWK-base64decode) | 23 | 2 | 0 | AGPL-3.0 | 2017-03-10 | Sample code to decode Base64 strings in AWK |
 | 86 | [patsie75/awk-videoplayer](https://github.com/patsie75/awk-videoplayer) | 23 | 0 | 0 | — | 2022-05-31 | A console videoplayer in gawk |
 | 87 | [larsbrinkhoff/its-archives](https://github.com/larsbrinkhoff/its-archives) | 22 | 2 | 2 | — | 2024-11-11 | BUG-ITS, ITS-LOVERS, ITS-HACKERS, AI & LCS & DMCG memos |
-| 88 | [gibson042/canonicaljson-spec](https://github.com/gibson042/canonicaljson-spec) | 21 | 5 | 8 | — | 2020-08-20 | Specification of canonical-form JSON for equivalence comparison. |
-| 89 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
-| 90 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
-| 91 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
-| 92 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 20 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
+| 88 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 21 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
+| 89 | [gibson042/canonicaljson-spec](https://github.com/gibson042/canonicaljson-spec) | 21 | 5 | 8 | — | 2020-08-20 | Specification of canonical-form JSON for equivalence comparison. |
+| 90 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
+| 91 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
+| 92 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
 | 93 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
 | 94 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
 | 95 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |

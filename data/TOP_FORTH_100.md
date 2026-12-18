@@ -1,6 +1,6 @@
 # Top 100 Forth repositories on GitHub
 
-Ranked by stars. GitHub reports **2,545** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,547** total repositories matching `language:Forth`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,9 +13,9 @@ Ranked by stars. GitHub reports **2,545** total repositories matching `language:
 | 7 | [urlysses/1991](https://github.com/urlysses/1991) | 406 | 16 | 4 | Unlicense | 2024-01-26 | A server-side web framework written in Forth. |
 | 8 | [nineties/planckforth](https://github.com/nineties/planckforth) | 380 | 14 | 0 | MIT | 2022-08-18 | Bootstrapping a Forth interpreter from hand-written tiny ELF binary. Just for fun. |
 | 9 | [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) | 368 | 48 | 39 | MIT | 2026-12-15 | A not-so-small Forth for Cortex-M |
-| 10 | [jamesbowman/swapforth](https://github.com/jamesbowman/swapforth) | 307 | 62 | 35 | BSD-3-Clause | 2023-12-26 | Swapforth is a cross-platform ANS Forth |
+| 10 | [jamesbowman/swapforth](https://github.com/jamesbowman/swapforth) | 308 | 62 | 35 | BSD-3-Clause | 2023-12-26 | Swapforth is a cross-platform ANS Forth |
 | 11 | [jkotlinski/durexforth](https://github.com/jkotlinski/durexforth) | 277 | 36 | 27 | NOASSERTION | 2026-06-25 | Modern C64 Forth |
-| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 238 | 12 | 0 | MIT | 2026-12-15 | r3 programing language - ColorForth inspired |
+| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 238 | 12 | 0 | MIT | 2026-12-17 | r3 programing language - ColorForth inspired |
 | 13 | [asrp/flpc](https://github.com/asrp/flpc) | 225 | 6 | 2 | — | 2022-02-20 | Forth Lisp Python Continuum: A small highly dynamic self-bootstrapping language |
 | 14 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | 206 | 16 | 32 | GPL-3.0 | 2026-01-20 | Compiler for the M language, used to compute the income tax of French taxpayers |
 | 15 | [forthy42/gforth](https://github.com/forthy42/gforth) | 192 | 38 | 25 | GPL-3.0 | 2026-11-20 | Gforth mirror on GitHub (original is on Savannah) |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **2,545** total repositories matching `language:
 | 27 | [joelreymont/dots](https://github.com/joelreymont/dots) | 123 | 8 | 5 | MIT | 2026-11-30 | Connect the dots - minimal task tracker in Habu |
 | 28 | [pzembrod/cc64](https://github.com/pzembrod/cc64) | 121 | 6 | 9 | NOASSERTION | 2026-07-30 | cc64 is a small-C compiler written in Forth, hosted on the Commodore C64, Plus4 and C16 with 64k, and on the Commande... |
 | 29 | [howerj/embed](https://github.com/howerj/embed) | 117 | 22 | 1 | MIT | 2025-04-29 | An embeddable, tiny Forth interpreter with metacompiler. |
-| 30 | [flagxor/ueforth](https://github.com/flagxor/ueforth) | 116 | 29 | 32 | Apache-2.0 | 2026-12-12 |  |
+| 30 | [flagxor/ueforth](https://github.com/flagxor/ueforth) | 116 | 29 | 33 | Apache-2.0 | 2026-12-12 |  |
 | 31 | [larsbrinkhoff/fmacs](https://github.com/larsbrinkhoff/fmacs) | 113 | 9 | 0 | GPL-3.0 | 2020-05-25 | Emacs clone in Forth. |
 | 32 | [lamm-mit/AtomAgents](https://github.com/lamm-mit/AtomAgents) | 106 | 23 | 0 | Apache-2.0 | 2025-05-10 |  |
 | 33 | [savetz/worms](https://github.com/savetz/worms) | 101 | 17 | 0 | MIT | 2022-07-31 | source code for Worms? by David S. Maynard |
@@ -44,20 +44,20 @@ Ranked by stars. GitHub reports **2,545** total repositories matching `language:
 | 38 | [M2IHP13-admin/JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm) | 89 | 53 | 0 | LGPL-3.0 | 2015-12-03 |  |
 | 39 | [uho/preForth](https://github.com/uho/preForth) | 88 | 11 | 17 | GPL-3.0 | 2022-05-01 | a minimalistic Forth kernel that can bootstrap |
 | 40 | [Forth-Standard/forth-standard-test-suite](https://github.com/Forth-Standard/forth-standard-test-suite) | 85 | 25 | 23 | — | 2026-09-05 | Test programs for Forth 2012 and ANS Forth |
-| 41 | [benhoyt/third](https://github.com/benhoyt/third) | 85 | 7 | 0 | BSD-3-Clause | 2015-10-01 | Third, a small Forth compiler for 8086 DOS |
-| 42 | [MitchBradley/openfirmware](https://github.com/MitchBradley/openfirmware) | 84 | 20 | 11 | — | 2022-04-26 | Open Firmware (IEE1275-1994) implementation by its inventor. |
-| 43 | [albertvanderhorst/ciforth](https://github.com/albertvanderhorst/ciforth) | 84 | 11 | 0 | GPL-2.0 | 2024-04-24 | A generic system for creating i86 implementations of the language Forth. |
-| 44 | [howerj/subleq](https://github.com/howerj/subleq) | 84 | 9 | 0 | Unlicense | 2026-12-09 | 16-bit SUBLEQ CPU running eForth - just for fun |
+| 41 | [howerj/subleq](https://github.com/howerj/subleq) | 85 | 9 | 0 | Unlicense | 2026-12-09 | 16-bit SUBLEQ CPU running eForth - just for fun |
+| 42 | [benhoyt/third](https://github.com/benhoyt/third) | 85 | 7 | 0 | BSD-3-Clause | 2015-10-01 | Third, a small Forth compiler for 8086 DOS |
+| 43 | [MitchBradley/openfirmware](https://github.com/MitchBradley/openfirmware) | 84 | 20 | 11 | — | 2022-04-26 | Open Firmware (IEE1275-1994) implementation by its inventor. |
+| 44 | [albertvanderhorst/ciforth](https://github.com/albertvanderhorst/ciforth) | 84 | 11 | 0 | GPL-2.0 | 2024-04-24 | A generic system for creating i86 implementations of the language Forth. |
 | 45 | [forth-ev/VolksForth](https://github.com/forth-ev/VolksForth) | 83 | 17 | 10 | BSD-2-Clause | 2026-11-09 | volksFORTH is a 16bit Forth System maintained by the German Forth Gesellschaft e.V. |
 | 46 | [irdvo/ffl](https://github.com/irdvo/ffl) | 82 | 18 | 3 | NOASSERTION | 2017-07-29 | A general purpose Forth library |
 | 47 | [larsbrinkhoff/nybbleForth](https://github.com/larsbrinkhoff/nybbleForth) | 81 | 6 | 5 | — | 2017-12-14 | Stack machine with 4-bit instructions |
-| 48 | [MPETREMANN11/ESP32forth](https://github.com/MPETREMANN11/ESP32forth) | 79 | 5 | 0 | — | 2026-12-03 | FORTH developments for ESP32 |
+| 48 | [MPETREMANN11/ESP32forth](https://github.com/MPETREMANN11/ESP32forth) | 79 | 5 | 0 | — | 2026-12-17 | FORTH developments for ESP32 |
 | 49 | [schierlm/collapseos-uxn](https://github.com/schierlm/collapseos-uxn) | 79 | 3 | 0 | GPL-3.0 | 2022-06-07 | Port of CollapseOS to uxn Tal |
 | 50 | [ramenengine/RamenEngine](https://github.com/ramenengine/RamenEngine) | 75 | 3 | 4 | MIT | 2019-10-12 | A game engine written in SwiftForth. |
 | 51 | [openbios/openboot](https://github.com/openbios/openboot) | 72 | 11 | 0 | — | 2016-01-15 | Sun's OpenBoot implementation of OpenFirmware |
 | 52 | [RickCarlino/fbbs2](https://github.com/RickCarlino/fbbs2) | 70 | 2 | 3 | — | 2022-01-16 | Forth BBS 2, 1985 Bulletin Board software written in Forth (historic reconstruction) |
 | 53 | [larsbrinkhoff/xForth](https://github.com/larsbrinkhoff/xForth) | 70 | 16 | 32 | GPL-3.0 | 2025-08-03 | Experimental Forth cross compiler for tiny devices |
-| 54 | [rufig/spf](https://github.com/rufig/spf) | 69 | 6 | 3 | — | 2026-12-10 | SP-Forth |
+| 54 | [rufig/spf](https://github.com/rufig/spf) | 69 | 6 | 3 | — | 2026-12-17 | SP-Forth |
 | 55 | [phreda4/r3d4](https://github.com/phreda4/r3d4) | 64 | 4 | 1 | MIT | 2023-06-24 | r3 programing language for 64 bits Windows/Linux/Mac/Rasberry Pi 4 |
 | 56 | [comp-ime-eb-br/open-rcs](https://github.com/comp-ime-eb-br/open-rcs) | 63 | 15 | 4 | — | 2024-10-19 | Open RCS: an open source platform for calculating Radar Cross Section from 3D targets. |
 | 57 | [typeswitch-dev/yotta](https://github.com/typeswitch-dev/yotta) | 63 | 2 | 0 | 0BSD | 2024-04-25 |  |

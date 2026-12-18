@@ -1,28 +1,28 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,763** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,764** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,367 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
 | 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,957 | 126 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,264 | 322 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,515 | 393 | 123 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,261 | 807 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,496 | 94 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
-| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,351 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,271 | 322 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,515 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,262 | 807 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,499 | 94 | 13 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,349 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 916 | 244 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 816 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 777 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
 | 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 110 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
 | 12 | [Enyby/APK-Info](https://github.com/Enyby/APK-Info) | 514 | 82 | 25 | — | 2023-03-28 | APK-Info is a Windows tool to get detailed info about an apk file. |
-| 13 | [chall32/LDWin](https://github.com/chall32/LDWin) | 511 | 57 | 26 | — | 2016-11-23 | Link Discovery for Windows |
+| 13 | [chall32/LDWin](https://github.com/chall32/LDWin) | 512 | 57 | 26 | — | 2016-11-23 | Link Discovery for Windows |
 | 14 | [KovaaK/SensitivityMatcher](https://github.com/KovaaK/SensitivityMatcher) | 484 | 29 | 14 | GPL-3.0 | 2022-10-27 | Script that can be used to convert your mouse sensitivity between different 3D games. |
-| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 459 | 89 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
+| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 459 | 88 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
 | 16 | [V1V1/OffensiveAutoIt](https://github.com/V1V1/OffensiveAutoIt) | 449 | 59 | 3 | BSD-2-Clause | 2022-02-24 | Offensive tooling notes and experiments in AutoIt v3 (https://www.autoitscript.com/site/autoit/) |
 | 17 | [KurtisLiggett/Simple-IP-Config](https://github.com/KurtisLiggett/Simple-IP-Config) | 407 | 55 | 26 | GPL-3.0 | 2023-12-07 | View and change your local IP addresses. |
 | 18 | [RattletraPM/Snickerstream](https://github.com/RattletraPM/Snickerstream) | 383 | 24 | 88 | GPL-3.0 | 2022-08-14 | Unified NTR and HzMod streaming client for the 3DS |
-| 19 | [sandwichdoge/MinimizeToTray](https://github.com/sandwichdoge/MinimizeToTray) | 345 | 28 | 11 | MIT | 2026-04-28 | Hide any Windows to tray icon to be restored later. |
+| 19 | [sandwichdoge/MinimizeToTray](https://github.com/sandwichdoge/MinimizeToTray) | 346 | 28 | 11 | MIT | 2026-04-28 | Hide any Windows to tray icon to be restored later. |
 | 20 | [KovaaK/InterAccel](https://github.com/KovaaK/InterAccel) | 338 | 44 | 47 | GPL-3.0 | 2021-02-21 | QuakeLive style mouse acceleration across your entire OS and any game |
 | 21 | [jschicht/RawCopy](https://github.com/jschicht/RawCopy) | 327 | 43 | 10 | NOASSERTION | 2019-07-30 | Commandline low level file extractor for NTFS |
 | 22 | [igromanru/Dark-Souls-III-Cheat-Engine-Guide](https://github.com/igromanru/Dark-Souls-III-Cheat-Engine-Guide) | 315 | 92 | 1 | — | 2024-03-20 | CE table and guide for Dark Souls 3 |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **5,763** total repositories matching `language:
 | 25 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 274 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
 | 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 219 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
 | 27 | [Universal-Rom-Tools/Universal-XML-Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) | 198 | 43 | 86 | — | 2019-02-27 | Scraper de Rom |
-| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 189 | 63 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
+| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 189 | 64 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
 | 29 | [broodplank/APKtoJava](https://github.com/broodplank/APKtoJava) | 186 | 53 | 9 | — | 2014-06-01 | Decompile your APKs easily (to java/smali or/and resource) |
 | 30 | [EsportToys/TPMouse](https://github.com/EsportToys/TPMouse) | 157 | 4 | 0 | GPL-3.0 | 2025-05-13 | A virtual trackball for Windows, via vim-like homerow controls. |
 | 31 | [sucresware/voicemeeter-activator-autoit](https://github.com/sucresware/voicemeeter-activator-autoit) | 156 | 14 | 8 | — | 2020-08-01 | VoiceMeeter Potato activator, written in AutoIt3 |

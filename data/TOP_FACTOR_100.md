@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **325** total repositories matching `language:Fa
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [factor/factor](https://github.com/factor/factor) | 1,875 | 225 | 628 | BSD-2-Clause | 2026-12-16 | Factor programming language |
+| 1 | [factor/factor](https://github.com/factor/factor) | 1,875 | 225 | 628 | BSD-2-Clause | 2026-12-18 | Factor programming language |
 | 2 | [mrjbq7/re-factor](https://github.com/mrjbq7/re-factor) | 154 | 16 | 0 | NOASSERTION | 2026-12-06 | Small utilities and vocabularies implemented in the Factor programming language. |
 | 3 | [nicolas-p/skov](https://github.com/nicolas-p/skov) | 104 | 10 | 4 | NOASSERTION | 2019-08-31 | A visual programming environment. |
 | 4 | [forthnutter/USB](https://github.com/forthnutter/USB) | 67 | 24 | 0 | — | 2020-06-21 | Look at interfacing to Embeded USB Devices using Factor |

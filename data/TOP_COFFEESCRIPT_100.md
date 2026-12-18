@@ -1,33 +1,33 @@
 # Top 100 CoffeeScript repositories on GitHub
 
-Ranked by stars. GitHub reports **63,360** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **63,355** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,593 | 3,664 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
-| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,995 | 916 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
-| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,597 | 1,975 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,105 | 1,006 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 18,998 | 915 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
+| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,597 | 1,974 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,106 | 1,006 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
 | 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,530 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
 | 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,184 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,231 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
 | 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,958 | 605 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
 | 9 | [danielgtaylor/aglio](https://github.com/danielgtaylor/aglio) | 4,737 | 471 | 135 | — | 2019-05-13 | An API Blueprint renderer with theme support that outputs static HTML |
 | 10 | [jariz/vibrant.js](https://github.com/jariz/vibrant.js) | 4,574 | 227 | 2 | MIT | 2017-11-28 | Extract prominent colors from an image. JS port of Android's Palette. |
-| 11 | [nicolaskruchten/pivottable](https://github.com/nicolaskruchten/pivottable) | 4,434 | 1,073 | 390 | MIT | 2024-01-06 | Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop. |
-| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,393 | 906 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
+| 11 | [nicolaskruchten/pivottable](https://github.com/nicolaskruchten/pivottable) | 4,433 | 1,073 | 390 | MIT | 2024-01-06 | Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop. |
+| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,393 | 905 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
 | 13 | [yakyak/yakyak](https://github.com/yakyak/yakyak) | 3,739 | 301 | 108 | MIT | 2025-09-30 | Desktop chat client for Google Hangouts |
 | 14 | [for-GET/http-decision-diagram](https://github.com/for-GET/http-decision-diagram) | 3,723 | 196 | 16 | Apache-2.0 | 2026-10-15 | An activity diagram to describe the resolution of HTTP response status codes, given various headers. |
 | 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,555 | 410 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
 | 16 | [Pagedraw/pagedraw](https://github.com/Pagedraw/pagedraw) | 3,552 | 458 | 103 | MIT | 2023-01-12 | a UI builder for React web apps |
-| 17 | [github/hubot-scripts](https://github.com/github/hubot-scripts) | 3,521 | 1,793 | 0 | MIT | 2017-07-10 | DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in ... |
+| 17 | [github/hubot-scripts](https://github.com/github/hubot-scripts) | 3,520 | 1,792 | 0 | MIT | 2017-07-10 | DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in ... |
 | 18 | [turbolinks/turbolinks-classic](https://github.com/turbolinks/turbolinks-classic) | 3,513 | 416 | 45 | MIT | 2017-12-06 | Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5. |
-| 19 | [stripe-archive/jquery.payment](https://github.com/stripe-archive/jquery.payment) | 3,501 | 652 | 0 | MIT | 2017-08-02 | [DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers. |
+| 19 | [stripe-archive/jquery.payment](https://github.com/stripe-archive/jquery.payment) | 3,502 | 652 | 0 | MIT | 2017-08-02 | [DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers. |
 | 20 | [alexkirsz/dispatch-proxy](https://github.com/alexkirsz/dispatch-proxy) | 3,483 | 241 | 31 | MIT | 2022-05-01 | Combine internet connections, increase your download speed |
 | 21 | [jnordberg/wintersmith](https://github.com/jnordberg/wintersmith) | 3,472 | 320 | 18 | MIT | 2021-07-15 | A flexible static site generator |
 | 22 | [basecamp/pow](https://github.com/basecamp/pow) | 3,395 | 246 | 122 | MIT | 2020-05-14 | Zero-configuration Rack server for Mac OS X |
 | 23 | [dmauro/Keypress](https://github.com/dmauro/Keypress) | 3,146 | 307 | 35 | Apache-2.0 | 2020-09-06 | A keyboard input capturing utility in which any key can be a modifier key. |
-| 24 | [docpad/docpad](https://github.com/docpad/docpad) | 3,045 | 235 | 37 | NOASSERTION | 2024-02-11 | Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials... |
+| 24 | [docpad/docpad](https://github.com/docpad/docpad) | 3,046 | 235 | 37 | NOASSERTION | 2024-02-11 | Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials... |
 | 25 | [paradoxxxzero/butterfly](https://github.com/paradoxxxzero/butterfly) | 2,901 | 309 | 86 | NOASSERTION | 2020-05-25 | A web terminal based on websocket and tornado |
 | 26 | [leafo/sticky-kit](https://github.com/leafo/sticky-kit) | 2,867 | 493 | 155 | — | 2021-02-23 | A jQuery plugin for creating smart sticky elements |
 | 27 | [gss/engine](https://github.com/gss/engine) | 2,849 | 99 | 114 | MIT | 2019-12-17 | GSS engine |
@@ -64,7 +64,7 @@ Ranked by stars. GitHub reports **63,360** total repositories matching `language
 | 58 | [t9md/atom-vim-mode-plus](https://github.com/t9md/atom-vim-mode-plus) | 1,387 | 107 | 127 | MIT | 2021-10-07 | vim-mode improved |
 | 59 | [osscafe/gulp-cheatsheet](https://github.com/osscafe/gulp-cheatsheet) | 1,360 | 80 | 4 | — | 2016-08-28 | A cheatsheet for gulp.js |
 | 60 | [replit-archive/repl.it](https://github.com/replit-archive/repl.it) | 1,346 | 226 | 1 | — | 2016-04-11 | https://repl.it/feedback Online REPL for 15+ languages. |
-| 61 | [bevry/cson](https://github.com/bevry/cson) | 1,339 | 55 | 4 | NOASSERTION | 2026-10-18 | CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects. |
+| 61 | [bevry/cson](https://github.com/bevry/cson) | 1,340 | 55 | 4 | NOASSERTION | 2026-10-18 | CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects. |
 | 62 | [chinakids/atom-simplified-chinese-menu](https://github.com/chinakids/atom-simplified-chinese-menu) | 1,323 | 134 | 25 | MIT | 2018-08-06 | Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化 |
 | 63 | [dansinker/tacofancy](https://github.com/dansinker/tacofancy) | 1,305 | 432 | 15 | Unlicense | 2024-04-20 | community-driven taco repo. stars stars stars. |
 | 64 | [audiocogs/aurora.js](https://github.com/audiocogs/aurora.js) | 1,271 | 142 | 66 | — | 2019-04-17 | JavaScript audio decoding framework |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **63,360** total repositories matching `language
 | 81 | [jaymedavis/hubble](https://github.com/jaymedavis/hubble) | 1,074 | 35 | 0 | Apache-2.0 | 2023-02-01 | A dashboard that displays in the terminal |
 | 82 | [dodo/node-slug](https://github.com/dodo/node-slug) | 1,062 | 88 | 39 | MIT | 2019-04-05 | slugifies even utf-8 chars! |
 | 83 | [cdglabs/apparatus](https://github.com/cdglabs/apparatus) | 1,056 | 62 | 40 | MIT | 2023-06-30 | A hybrid graphics editor and programming environment for creating interactive diagrams. |
-| 84 | [soulwire/Coffee-Physics](https://github.com/soulwire/Coffee-Physics) | 1,047 | 83 | 7 | MIT | 2016-12-12 | A simple, lightweight physics engine written in CoffeeScript |
+| 84 | [soulwire/Coffee-Physics](https://github.com/soulwire/Coffee-Physics) | 1,048 | 83 | 7 | MIT | 2016-12-12 | A simple, lightweight physics engine written in CoffeeScript |
 | 85 | [bucketsio/buckets](https://github.com/bucketsio/buckets) | 1,045 | 145 | 7 | AGPL-3.0 | 2015-05-31 | [DEPRECATED] Manage content better. |
 | 86 | [sstephenson/stitch](https://github.com/sstephenson/stitch) | 1,037 | 80 | 32 | MIT | 2012-11-02 | Stitch your CommonJS modules together for the browser |
 | 87 | [kossnocorp/jquery.turbolinks](https://github.com/kossnocorp/jquery.turbolinks) | 995 | 66 | 19 | MIT | 2017-09-03 | 💀 Deprecated ⚠️ jQuery plugin for drop-in fix binded events problem caused by Turbolinks |

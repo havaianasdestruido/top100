@@ -4,20 +4,20 @@ Ranked by stars. GitHub reports **563** total repositories matching `language:WG
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 734 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
+| 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 735 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
 | 2 | [PistonDevelopers/piston-examples](https://github.com/PistonDevelopers/piston-examples) | 355 | 84 | 26 | MIT | 2026-10-11 | A collection of examples using the Piston game engine |
-| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 261 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
+| 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 262 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
 | 4 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 139 | 10 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
-| 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 12 | NOASSERTION | 2026-12-15 | Real-Time GPU Texture Codecs for the Web |
-| 6 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 131 | 20 | 0 | MIT | 2026-12-14 | 러스트기반 구동 AI 잡다한 연구 |
+| 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 12 | NOASSERTION | 2026-12-17 | Real-Time GPU Texture Codecs for the Web |
+| 6 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 137 | 20 | 0 | MIT | 2026-12-14 | 러스트기반 구동 AI 잡다한 연구 |
 | 7 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
 | 8 | [kirillsurkov/bevy-clipmap](https://github.com/kirillsurkov/bevy-clipmap) | 50 | 6 | 1 | MIT | 2026-07-15 | Render huge 3D worlds using Bevy! |
 | 9 | [bonsairobo/bevy_triplanar_splatting](https://github.com/bonsairobo/bevy_triplanar_splatting) | 47 | 13 | 4 | — | 2024-09-27 | Triplanar Mapping and Material Blending for Bevy Engine |
 | 10 | [Lowband21/bevy_audioviz](https://github.com/Lowband21/bevy_audioviz) | 39 | 7 | 0 | MIT | 2025-06-25 |  |
 | 11 | [byronzr/learn_bevy](https://github.com/byronzr/learn_bevy) | 35 | 1 | 0 | — | 2026-03-06 | 一步步，迈向游戏国度 |
-| 12 | [Gold18K/WebGPU-WGSL-64bit-BigInt](https://github.com/Gold18K/WebGPU-WGSL-64bit-BigInt) | 22 | 6 | 0 | MIT | 2026-05-30 | This repository contains various source codes needed to be able to work with BigInts ("Arbitrary" large signed intege... |
-| 13 | [kaosat-dev/bevy-fun-examples](https://github.com/kaosat-dev/bevy-fun-examples) | 22 | 0 | 0 | MIT | 2023-11-07 | A few "fun" examples for the Bevy engine ! |
-| 14 | [schani/winword-shader](https://github.com/schani/winword-shader) | 18 | 1 | 0 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 12 | [schani/winword-shader](https://github.com/schani/winword-shader) | 23 | 2 | 1 | — | 2026-12-10 | Word for Windows 1.0 in a GPU shader |
+| 13 | [Gold18K/WebGPU-WGSL-64bit-BigInt](https://github.com/Gold18K/WebGPU-WGSL-64bit-BigInt) | 22 | 6 | 0 | MIT | 2026-05-30 | This repository contains various source codes needed to be able to work with BigInts ("Arbitrary" large signed intege... |
+| 14 | [kaosat-dev/bevy-fun-examples](https://github.com/kaosat-dev/bevy-fun-examples) | 22 | 0 | 0 | MIT | 2023-11-07 | A few "fun" examples for the Bevy engine ! |
 | 15 | [sinchichou/WGFX](https://github.com/sinchichou/WGFX) | 16 | 0 | 0 | NOASSERTION | 2026-11-15 | A WebGPU-based multi-channel real-time shader library, inspired by Magpie //! directives with additional features, su... |
 | 16 | [reeselevine/webgpu-litmus](https://github.com/reeselevine/webgpu-litmus) | 16 | 3 | 0 | Apache-2.0 | 2026-06-30 |  |
 | 17 | [ept-team/equinor-ctf-2023](https://github.com/ept-team/equinor-ctf-2023) | 14 | 25 | 0 | — | 2024-03-13 | Educational guides, writeups and challenges for the 2023 Equinor CTF |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **563** total repositories matching `language:WG
 | 28 | [crate-crypto/webgpu-exploration](https://github.com/crate-crypto/webgpu-exploration) | 10 | 0 | 0 | — | 2023-11-23 |  |
 | 29 | [SamG-Coder/stratum-hyperdetail](https://github.com/SamG-Coder/stratum-hyperdetail) | 9 | 3 | 0 | MIT | 2026-09-19 |  |
 | 30 | [gokayfem/ember-grove-valley](https://github.com/gokayfem/ember-grove-valley) | 9 | 1 | 0 | — | 2026-11-21 | A fully procedural 720p valley rendered in five GLSL passes |
-| 31 | [ethereumdegen/degen_toon_water](https://github.com/ethereumdegen/degen_toon_water) | 9 | 1 | 0 | — | 2025-04-27 | Toon water shader for bevy |
+| 31 | [ethereumdegen/degen_toon_water](https://github.com/ethereumdegen/degen_toon_water) | 9 | 1 | 0 | — | 2026-12-18 | Toon water shader for bevy |
 | 32 | [C-none/Web-RTRT](https://github.com/C-none/Web-RTRT) | 9 | 0 | 0 | MIT | 2024-06-17 |  |
 | 33 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 2 | — | 2026-12-15 | Real-time WebGPU shader playground for images, video, and webcam effects. |
 | 34 | [shanecelis/bevy_terminal_shader](https://github.com/shanecelis/bevy_terminal_shader) | 9 | 1 | 1 | Apache-2.0 | 2024-07-23 | An old school terminal shader for the bevy game engine |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **563** total repositories matching `language:WG
 | 45 | [WenZoo1982/Concat-Chinese-Effects](https://github.com/WenZoo1982/Concat-Chinese-Effects) | 6 | 0 | 0 | AGPL-3.0 | 2026-11-19 | Concat 内置特效的汉化扩展。Chinese localization for Concat built-in effects. |
 | 46 | [ReimuA/Fractured](https://github.com/ReimuA/Fractured) | 5 | 0 | 1 | MIT | 2024-11-22 |  |
 | 47 | [ajmwagar/hyperspace](https://github.com/ajmwagar/hyperspace) | 5 | 0 | 0 | — | 2026-08-19 |  |
-| 48 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 18 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
+| 48 | [SipOnDaBajaBlast/gta5-webport-vercel](https://github.com/SipOnDaBajaBlast/gta5-webport-vercel) | 5 | 19 | 0 | — | 2026-10-29 | GTA V browser port prepared for Vercel hosting |
 | 49 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
 | 50 | [al1h3n/apple-skills](https://github.com/al1h3n/apple-skills) | 5 | 0 | 0 | — | 2026-11-29 | Skills for Apple Human Interface Guidelines, iOS interface design, and Liquid Glass materials. |
 | 51 | [almarklein/ppaa-experiments](https://github.com/almarklein/ppaa-experiments) | 4 | 0 | 1 | MIT | 2026-10-27 | Compare post-processing aa methods (and ssaa) |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **563** total repositories matching `language:WG
 | 96 | [Cyborg-Luca/Bloxd-Shaders-Skyboxes](https://github.com/Cyborg-Luca/Bloxd-Shaders-Skyboxes) | 2 | 0 | 0 | Apache-2.0 | 2026-11-14 |  |
 | 97 | [siennathesane/fp64wgsl](https://github.com/siennathesane/fp64wgsl) | 2 | 0 | 0 | CC0-1.0 | 2026-08-19 | High-precision 64-bit floating point math library for WebGPU |
 | 98 | [mokugen/dnam](https://github.com/mokugen/dnam) | 2 | 0 | 6 | NOASSERTION | 2026-12-14 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
-| 99 | [anriku-ventures/webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | 2 | 0 | 0 | MIT | 2026-12-15 | How we use WebGPU and WGSL to draw the clouds and lightning on anriku.com. |
+| 99 | [anriku-ventures/webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | 2 | 0 | 0 | MIT | 2026-12-17 | How we use WebGPU and WGSL to draw the clouds and lightning on anriku.com. |
 | 100 | [voidproc/meteorite](https://github.com/voidproc/meteorite) | 2 | 0 | 0 | MIT | 2023-10-01 | Meteorite Protection System - OpenSiv3D Discord #game-idea のお題「入る」より |

@@ -14,11 +14,11 @@ Ranked by stars. GitHub reports **2,487** total repositories matching `language:
 | 8 | [guidol70/RunCPM_RPi_Pico](https://github.com/guidol70/RunCPM_RPi_Pico) | 125 | 17 | 2 | — | 2026-07-06 | RunCPM for the Raspberry Pico |
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
-| 11 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
-| 12 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 61 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 11 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 62 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 12 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
-| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-12 | Games and other software for the TRS-80 MC-10 |
+| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-17 | Games and other software for the TRS-80 MC-10 |
 | 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 13 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **2,487** total repositories matching `language:
 | 28 | [FellippeHeitor/QB64interpreter](https://github.com/FellippeHeitor/QB64interpreter) | 25 | 11 | 1 | MIT | 2026-11-11 | Run QB64 commands on the fly or load a file and run it, no compilation required. |
 | 29 | [retro-software/B5500-software](https://github.com/retro-software/B5500-software) | 25 | 4 | 0 | MIT | 2023-01-11 | Common source code repository for emulators of the Burroughs B5500 computer system. |
 | 30 | [nzduck/hartnell-exploring-ai-book](https://github.com/nzduck/hartnell-exploring-ai-book) | 25 | 2 | 0 | — | 2025-10-10 | Archive of BASIC listings from Tim Hartnell's book 'Exploring Artificial Intelligence on Your IBM PC'. |
-| 31 | [jonatasdemello/gwbasic](https://github.com/jonatasdemello/gwbasic) | 25 | 9 | 1 | — | 2025-12-19 | A Collection of old classic GW-Basic, BASICA, Applesoft BASIC, MSX BASIC and others. |
+| 31 | [jonatasdemello/gwbasic](https://github.com/jonatasdemello/gwbasic) | 25 | 10 | 1 | — | 2025-12-19 | A Collection of old classic GW-Basic, BASICA, Applesoft BASIC, MSX BASIC and others. |
 | 32 | [thwill1000/mmbasic-zmim](https://github.com/thwill1000/mmbasic-zmim) | 24 | 4 | 1 | MIT | 2026-11-02 | Z-machine interpreter for MMBasic |
 | 33 | [plattysoft/MSX](https://github.com/plattysoft/MSX) | 22 | 2 | 2 | Apache-2.0 | 2025-10-30 | playing around with MSX Basic |
 | 34 | [thwill1000/cmm2-welcome](https://github.com/thwill1000/cmm2-welcome) | 21 | 4 | 6 | NOASSERTION | 2026-11-01 | A "Welcome Tape" for the Colour Maximite 2 |
