@@ -1,13 +1,13 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,640** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,651** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,069 | 612 | 45 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,143 | 814 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
-| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,508 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,142 | 814 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
+| 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,507 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,507 | 450 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
 | 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,357 | 523 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
@@ -68,8 +68,8 @@ Ranked by stars. GitHub reports **25,640** total repositories matching `language
 | 62 | [noio/kingdom](https://github.com/noio/kingdom) | 214 | 53 | 2 | NOASSERTION | 2021-01-20 | A minimal game. |
 | 63 | [tinyspeck/glitch-avatars](https://github.com/tinyspeck/glitch-avatars) | 213 | 98 | 1 | — | 2013-12-03 | Art and source for Glitch's customizable avatars |
 | 64 | [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO) | 208 | 70 | 13 | — | 2016-09-22 | Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers. |
-| 65 | [devon-o/Starling-Filters](https://github.com/devon-o/Starling-Filters) | 207 | 48 | 0 | — | 2017-12-12 | A collection of filters for use with the Starling AS3 framework. |
-| 66 | [kutu/GrindPlayer](https://github.com/kutu/GrindPlayer) | 207 | 59 | 7 | MIT | 2014-10-02 | OSMF + Flex based flash video player, which provides most needed functionality in nowadays |
+| 65 | [kutu/GrindPlayer](https://github.com/kutu/GrindPlayer) | 207 | 59 | 7 | MIT | 2014-10-02 | OSMF + Flex based flash video player, which provides most needed functionality in nowadays |
+| 66 | [devon-o/Starling-Filters](https://github.com/devon-o/Starling-Filters) | 206 | 48 | 0 | — | 2017-12-12 | A collection of filters for use with the Starling AS3 framework. |
 | 67 | [cure53/Flashbang](https://github.com/cure53/Flashbang) | 205 | 46 | 14 | MPL-2.0 | 2015-04-19 | Project "Flashbang" - An open-source Flash-security helper |
 | 68 | [flex-users/flexlib](https://github.com/flex-users/flexlib) | 203 | 86 | 285 | MIT | 2017-05-29 | Open Source Flex components library. |
 | 69 | [grapefrukt/grapefrukt-export](https://github.com/grapefrukt/grapefrukt-export) | 199 | 27 | 5 | — | 2013-02-27 | a set of actionscript tools to export animations and graphic assets made in flash authoring to other formats. |
@@ -82,8 +82,8 @@ Ranked by stars. GitHub reports **25,640** total repositories matching `language
 | 76 | [claus/fzip](https://github.com/claus/fzip) | 183 | 62 | 5 | — | 2010-11-06 | FZip is an Actionscript 3 class library to load, modify and create standard ZIP archives. |
 | 77 | [tinyspeck/glitch-client](https://github.com/tinyspeck/glitch-client) | 180 | 94 | 0 | — | 2014-01-22 | Source for the Flash-based Glitch client |
 | 78 | [denivip/osmf-hls-plugin](https://github.com/denivip/osmf-hls-plugin) | 180 | 86 | 31 | ISC | 2016-04-04 | OSMF HLS Plugin |
-| 79 | [drewbourne/hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) | 176 | 25 | 21 | — | 2012-03-21 | Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing ... |
-| 80 | [Ruin0x11/ElonaPlusCustom-GX](https://github.com/Ruin0x11/ElonaPlusCustom-GX) | 175 | 28 | 24 | — | 2023-01-24 | Elona+ variant based on Custom-G |
+| 79 | [Ruin0x11/ElonaPlusCustom-GX](https://github.com/Ruin0x11/ElonaPlusCustom-GX) | 175 | 28 | 24 | — | 2023-01-24 | Elona+ variant based on Custom-G |
+| 80 | [drewbourne/hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) | 175 | 25 | 21 | — | 2012-03-21 | Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing ... |
 | 81 | [LePtC/AutoAni](https://github.com/LePtC/AutoAni) | 175 | 37 | 2 | GPL-3.0 | 2019-11-05 | 免编译自适应 swf 可视化模版 |
 | 82 | [OpenRTMFP/ArcusNode](https://github.com/OpenRTMFP/ArcusNode) | 174 | 35 | 10 | GPL-3.0 | 2017-07-08 | A RTMFP Rendevouz Service For Peer Assisted Networking With Adobe Flash on Node JS |
 | 83 | [inspirit/GPUImage](https://github.com/inspirit/GPUImage) | 169 | 28 | 4 | — | 2012-09-14 | AS3 framework for GPU-based image processing |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **25,640** total repositories matching `language
 | 97 | [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | 6 | MIT | 2017-04-17 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D g... |
 | 98 | [WordPress/secure-swfupload](https://github.com/WordPress/secure-swfupload) | 136 | 45 | 2 | — | 2020-06-19 | A fork of the long-abandoned SWFUpload project, maintained by WordPress and others to ensure that a secure version of... |
 | 99 | [Esri/arcgis-viewer-flex](https://github.com/Esri/arcgis-viewer-flex) | 134 | 147 | 0 | Apache-2.0 | 2014-11-25 | Source code for ArcGIS Viewer for Flex - a great application framework for web applications. |
-| 100 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 132 | 30 | 1 | GPL-3.0 | 2026-12-03 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
+| 100 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 132 | 29 | 1 | GPL-3.0 | 2026-12-03 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |

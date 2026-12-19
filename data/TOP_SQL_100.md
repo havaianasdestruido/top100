@@ -1,12 +1,12 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **5,113** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,121** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [ben-nour/SQL-tips-and-tricks](https://github.com/ben-nour/SQL-tips-and-tricks) | 2,314 | 110 | 2 | MIT | 2025-11-23 | SQL tips and tricks |
-| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,369 | 434 | 1 | MIT | 2026-12-18 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
-| 3 | [Thomas-George-T/HackerRank-SQL-Challenges-Solutions](https://github.com/Thomas-George-T/HackerRank-SQL-Challenges-Solutions) | 818 | 240 | 6 | MIT | 2024-04-30 | The solutions of all SQL hackerrank challenges using MySQL environment |
+| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,368 | 434 | 1 | MIT | 2026-12-18 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
+| 3 | [Thomas-George-T/HackerRank-SQL-Challenges-Solutions](https://github.com/Thomas-George-T/HackerRank-SQL-Challenges-Solutions) | 817 | 240 | 6 | MIT | 2024-04-30 | The solutions of all SQL hackerrank challenges using MySQL environment |
 | 4 | [basedosdados/sdk](https://github.com/basedosdados/sdk) | 437 | 91 | 36 | MIT | 2026-12-16 | ⚙️ Código de manutenção do datalake (metadados e pacotes de acesso) \| 📖 Docs: https://basedosdados.org/docs/home |
 | 5 | [brunocampos01/banco-de-dados](https://github.com/brunocampos01/banco-de-dados) | 426 | 62 | 0 | MIT | 2026-12-12 | Aulas, exercícios e resumos sobre banco de dados |
 | 6 | [Velir/dbt-ga4](https://github.com/Velir/dbt-ga4) | 404 | 167 | 64 | MIT | 2026-09-14 | dbt Package for modeling raw data exported by Google Analytics 4. BigQuery support, only. |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **5,113** total repositories matching `language:
 | 24 | [maf345/sql-hands-on](https://github.com/maf345/sql-hands-on) | 50 | 23 | 0 | — | 2026-07-29 | This repository contains SQL queries from various popular online learning resources e.g. Vertabelo Academy, SQLZoo etc. |
 | 25 | [cahyadsn/wilayah_kodepos](https://github.com/cahyadsn/wilayah_kodepos) | 48 | 13 | 0 | MIT | 2026-07-17 | Kodepos berdasarkan kode wilayah Indonesia Kepmendagri No 300.2.2-3128 Tahun 2025 |
 | 26 | [SomiaNasir/Google-Data-Analytics-Capstone-Cyclistic-Case-Study](https://github.com/SomiaNasir/Google-Data-Analytics-Capstone-Cyclistic-Case-Study) | 46 | 16 | 2 | — | 2024-01-29 |  |
-| 27 | [tnightengale/dbt-activity-schema](https://github.com/tnightengale/dbt-activity-schema) | 44 | 9 | 13 | GPL-3.0 | 2024-04-11 | A dbt-Core package for generating models from an activity stream. |
+| 27 | [tnightengale/dbt-activity-schema](https://github.com/tnightengale/dbt-activity-schema) | 45 | 9 | 13 | GPL-3.0 | 2024-04-11 | A dbt-Core package for generating models from an activity stream. |
 | 28 | [biljana-zobenica/SQL-complete-tutorial](https://github.com/biljana-zobenica/SQL-complete-tutorial) | 42 | 10 | 0 | — | 2026-01-29 | This is a comprehensive SQL tutorial by Mosh Hamedani that covers both fundamentals and advanced topics. Additionally... |
 | 29 | [Victor-Kipruto-Rop/SQL-for-Data-Engineering](https://github.com/Victor-Kipruto-Rop/SQL-for-Data-Engineering) | 42 | 0 | 0 | — | 2026-05-26 |  |
 | 30 | [ACEmulator/ACE-World-16PY-Patches](https://github.com/ACEmulator/ACE-World-16PY-Patches) | 37 | 71 | 2 | AGPL-3.0 | 2026-10-08 | World Database Releases for ACEmulator. This repo uses ACE-World-16PY as the base and combines it with patches to cre... |
@@ -90,17 +90,17 @@ Ranked by stars. GitHub reports **5,113** total repositories matching `language:
 | 84 | [hacker9/Donor9](https://github.com/hacker9/Donor9) | 9 | 2 | 0 | BSD-3-Clause | 2014-06-02 |  |
 | 85 | [j-b-ferguson/relational-database-design-and-test](https://github.com/j-b-ferguson/relational-database-design-and-test) | 8 | 0 | 0 | — | 2021-02-04 | Designing and testing a relational database for The Happy Phone Company. |
 | 86 | [AlysterF/8week-SQL-challenge](https://github.com/AlysterF/8week-SQL-challenge) | 8 | 2 | 0 | — | 2021-10-31 | 8 case studies to apply SQL query solutions! |
-| 87 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
-| 88 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 8 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
-| 89 | [ndleah/dvd-rental-marketing-analytics](https://github.com/ndleah/dvd-rental-marketing-analytics) | 8 | 4 | 0 | — | 2021-09-14 | 🎥 Email marketing campaign analysis |
-| 90 | [Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers](https://github.com/Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers) | 8 | 2 | 0 | MIT | 2022-11-18 | This repository contains practice questions and solutions and is solely dedicated to mastering SQL |
-| 91 | [sondosaabed/TNB-MySQL](https://github.com/sondosaabed/TNB-MySQL) | 8 | 0 | 0 | — | 2024-07-08 | The MySQL code queries for The National Bank of Palestine |
-| 92 | [zikwall/clickhouse-docs](https://github.com/zikwall/clickhouse-docs) | 8 | 1 | 0 | — | 2020-02-25 | 🐾 ClickHouse Database + Apache Kafka + Zookeeper + Configure Cluster (Shards, Replicated) |
-| 93 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 8 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
-| 94 | [SANKALP1011/LibraryDatabase](https://github.com/SANKALP1011/LibraryDatabase) | 8 | 0 | 0 | MIT | 2022-02-08 | This is an library database build using sql . |
-| 95 | [synthesized-io/pagila-data-generation](https://github.com/synthesized-io/pagila-data-generation) | 8 | 0 | 0 | BSD-3-Clause | 2023-03-15 | A set of SQL scripts for random data generation for the Pagila database |
-| 96 | [shukkkur/International-Debt-Statistics](https://github.com/shukkkur/International-Debt-Statistics) | 8 | 0 | 0 | Unlicense | 2021-06-19 | SQL queries to answer interesting questions about international debt using data from The World Bank. |
-| 97 | [FL-Marine/SQL_best_practices](https://github.com/FL-Marine/SQL_best_practices) | 8 | 2 | 0 | — | 2023-10-02 | Personal SQL best practices README |
-| 98 | [vincentclee/mh370_satellite_data_communication_logs](https://github.com/vincentclee/mh370_satellite_data_communication_logs) | 8 | 5 | 0 | — | 2014-05-31 | Data from communications between Inmarsat satellites and the missing Boeing 777 Malaysia Airlines Flight MH370 (9M-MRO) |
-| 99 | [echlebek/nutes](https://github.com/echlebek/nutes) | 7 | 2 | 1 | MIT | 2017-02-12 | SQL import of USDA nutrient database |
-| 100 | [al-ghaly/Airline-Company-Data-Warehouse](https://github.com/al-ghaly/Airline-Company-Data-Warehouse) | 7 | 6 | 0 | MIT | 2024-02-29 | Data Warehouse modeling, design, implementation, and analysis for an Airline Company. |
+| 87 | [GiuseppeBellamacina/DentistBase](https://github.com/GiuseppeBellamacina/DentistBase) | 8 | 0 | 0 | — | 2024-11-05 |  |
+| 88 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
+| 89 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 8 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
+| 90 | [ndleah/dvd-rental-marketing-analytics](https://github.com/ndleah/dvd-rental-marketing-analytics) | 8 | 4 | 0 | — | 2021-09-14 | 🎥 Email marketing campaign analysis |
+| 91 | [Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers](https://github.com/Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers) | 8 | 2 | 0 | MIT | 2022-11-18 | This repository contains practice questions and solutions and is solely dedicated to mastering SQL |
+| 92 | [sondosaabed/TNB-MySQL](https://github.com/sondosaabed/TNB-MySQL) | 8 | 0 | 0 | — | 2024-07-08 | The MySQL code queries for The National Bank of Palestine |
+| 93 | [zikwall/clickhouse-docs](https://github.com/zikwall/clickhouse-docs) | 8 | 1 | 0 | — | 2020-02-25 | 🐾 ClickHouse Database + Apache Kafka + Zookeeper + Configure Cluster (Shards, Replicated) |
+| 94 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 8 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
+| 95 | [SANKALP1011/LibraryDatabase](https://github.com/SANKALP1011/LibraryDatabase) | 8 | 0 | 0 | MIT | 2022-02-08 | This is an library database build using sql . |
+| 96 | [synthesized-io/pagila-data-generation](https://github.com/synthesized-io/pagila-data-generation) | 8 | 0 | 0 | BSD-3-Clause | 2023-03-15 | A set of SQL scripts for random data generation for the Pagila database |
+| 97 | [shukkkur/International-Debt-Statistics](https://github.com/shukkkur/International-Debt-Statistics) | 8 | 0 | 0 | Unlicense | 2021-06-19 | SQL queries to answer interesting questions about international debt using data from The World Bank. |
+| 98 | [FL-Marine/SQL_best_practices](https://github.com/FL-Marine/SQL_best_practices) | 8 | 2 | 0 | — | 2023-10-02 | Personal SQL best practices README |
+| 99 | [vincentclee/mh370_satellite_data_communication_logs](https://github.com/vincentclee/mh370_satellite_data_communication_logs) | 8 | 5 | 0 | — | 2014-05-31 | Data from communications between Inmarsat satellites and the missing Boeing 777 Malaysia Airlines Flight MH370 (9M-MRO) |
+| 100 | [echlebek/nutes](https://github.com/echlebek/nutes) | 7 | 2 | 1 | MIT | 2017-02-12 | SQL import of USDA nutrient database |

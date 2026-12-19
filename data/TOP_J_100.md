@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **592** total repositories matching `language:J`
 | 23 | [interregna/JArrow](https://github.com/interregna/JArrow) | 11 | 2 | 3 | MIT | 2026-05-17 | J add-on for Apache Arrow, Parquet, CSV, & JSON |
 | 24 | [Pascal-J/Jfire](https://github.com/Pascal-J/Jfire) | 10 | 5 | 0 | GPL-3.0 | 2017-09-18 | Arrayfire bindings for J language |
 | 25 | [DevonMcC/JUtilities](https://github.com/DevonMcC/JUtilities) | 10 | 1 | 0 | — | 2022-06-07 | Generally useful J verbs |
-| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 10 | MIT | 2026-12-17 | Exercism exercises in J. |
+| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 8 | MIT | 2026-12-19 | Exercism exercises in J. |
 | 27 | [vmchale/perceptual-hash](https://github.com/vmchale/perceptual-hash) | 10 | 1 | 1 | BSD-3-Clause | 2020-10-05 | Perceptual Hash in J |
 | 28 | [PlanetAPL/j-language](https://github.com/PlanetAPL/j-language) | 9 | 3 | 0 | GPL-3.0 | 2017-01-28 | The J programming language from J Software |
 | 29 | [jonghough/PermuJ](https://github.com/jonghough/PermuJ) | 9 | 0 | 0 | BSD-2-Clause | 2016-03-09 | J scripts for calculating permutation groups |
@@ -100,7 +100,7 @@ Ranked by stars. GitHub reports **592** total repositories matching `language:J`
 | 94 | [jitwit/corona](https://github.com/jitwit/corona) | 2 | 1 | 0 | — | 2021-03-19 | plotting coronavirus in canada with J |
 | 95 | [AHMADALIPARR/foundry-j](https://github.com/AHMADALIPARR/foundry-j) | 2 | 1 | 0 | AGPL-3.0 | 2026-10-07 | Pure J recreation of Foundry F1 mathematical cores (Goldilocks, PMAT, spectral, recurrence) |
 | 96 | [Termina1/aoc2022](https://github.com/Termina1/aoc2022) | 2 | 0 | 0 | — | 2023-01-01 |  |
-| 97 | [jsoftware/math_lapack2](https://github.com/jsoftware/math_lapack2) | 2 | 2 | 0 | MIT | 2026-10-16 |  |
+| 97 | [jsoftware/math_lapack2](https://github.com/jsoftware/math_lapack2) | 2 | 2 | 0 | MIT | 2026-12-19 |  |
 | 98 | [samired/jcb](https://github.com/samired/jcb) | 2 | 0 | 0 | — | 2025-11-12 | J Code Bank |
 | 99 | [ivsukin/j-multiheat](https://github.com/ivsukin/j-multiheat) | 2 | 0 | 0 | GPL-3.0 | 2023-04-19 | J implementation of finite-time thermodynamic optimization of multi-flow heat exchanger networks |
 | 100 | [gottsman63/jwikiviz](https://github.com/gottsman63/jwikiviz) | 2 | 0 | 0 | — | 2024-11-24 | Interactive visualization client for jsoftware.com. |

@@ -12,7 +12,7 @@ Ranked by stars. GitHub reports **325** total repositories matching `language:Fa
 | 6 | [Bubbler-4/factor-problem-solving](https://github.com/Bubbler-4/factor-problem-solving) | 22 | 0 | 0 | BSD-2-Clause | 2021-01-22 | Solutions to various problems written in Factor |
 | 7 | [hustlingchen/ALFM](https://github.com/hustlingchen/ALFM) | 15 | 5 | 0 | — | 2018-09-24 |  |
 | 8 | [mcandre/factcheck](https://github.com/mcandre/factcheck) | 14 | 2 | 0 | — | 2020-05-09 | A Factor port of QuickCheck unit test framework |
-| 9 | [exercism/factor](https://github.com/exercism/factor) | 14 | 18 | 3 | MIT | 2026-12-08 | Exercism exercises in Factor. |
+| 9 | [exercism/factor](https://github.com/exercism/factor) | 14 | 18 | 4 | MIT | 2026-12-08 | Exercism exercises in Factor. |
 | 10 | [selaere/boil](https://github.com/selaere/boil) | 12 | 1 | 0 | MIT | 2026-09-30 | lambda calculus if it was messed up |
 | 11 | [x6j8x/factor-machine](https://github.com/x6j8x/factor-machine) | 10 | 0 | 0 | — | 2022-03-15 | Port of the Erlang webmachine to Factor |
 | 12 | [kusumotonorio/factlog](https://github.com/kusumotonorio/factlog) | 10 | 2 | 0 | — | 2020-04-07 | subset-Prolog-like DSL running on Factor |
@@ -92,15 +92,15 @@ Ranked by stars. GitHub reports **325** total repositories matching `language:Fa
 | 86 | [cpennington/advent-of-code-2022](https://github.com/cpennington/advent-of-code-2022) | 1 | 0 | 0 | — | 2022-12-14 |  |
 | 87 | [mrjbq7/factory](https://github.com/mrjbq7/factory) | 1 | 0 | 0 | — | 2024-11-06 |  |
 | 88 | [catb0t/anticsrf.factor](https://github.com/catb0t/anticsrf.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-15 | super simple, single-file anti-cross-site request forgery (CSRF) module for server APIs |
-| 89 | [jonenst/velibwatch](https://github.com/jonenst/velibwatch) | 1 | 0 | 0 | — | 2018-02-19 | http://velibwatch.fr |
-| 90 | [tgunr/FactorWork](https://github.com/tgunr/FactorWork) | 1 | 1 | 0 | — | 2026-11-10 | Factor language projects |
-| 91 | [geoffreyd/birthday](https://github.com/geoffreyd/birthday) | 1 | 0 | 0 | — | 2011-08-04 | my first factor project |
-| 92 | [rswarbrick/giplayer](https://github.com/rswarbrick/giplayer) | 1 | 0 | 0 | — | 2011-08-15 | A factor-based GUI/frontend to get-iplayer |
-| 93 | [semperos/the-weekly-challenge](https://github.com/semperos/the-weekly-challenge) | 1 | 0 | 0 | MIT | 2026-08-28 | Solutions to https://theweeklychallenge.org/ |
-| 94 | [phred/weblog](https://github.com/phred/weblog) | 1 | 0 | 0 | — | 2011-05-10 | Source code for weblog.fredalger.net posts. |
-| 95 | [catb0t/captchacomics.factor](https://github.com/catb0t/captchacomics.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-06 | using CaptchaComics in Factor http://captchacomics.com |
-| 96 | [eipipuz/factor-work](https://github.com/eipipuz/factor-work) | 1 | 0 | 0 | — | 2012-08-07 |  |
-| 97 | [JosephOziel/Translation](https://github.com/JosephOziel/Translation) | 1 | 0 | 0 | MIT | 2024-05-14 | Esolang based on synthesis of proteins by translating mRNA. |
-| 98 | [AHMADALIPARR/RSA-Prime](https://github.com/AHMADALIPARR/RSA-Prime) | 1 | 0 | 0 | AGPL-3.0 | 2026-11-10 | Research on RSA & gradient search/ Prime Number Factorization |
-| 99 | [gifti258/factor-battlesnake](https://github.com/gifti258/factor-battlesnake) | 1 | 0 | 0 | — | 2022-11-06 | Battlesnake written in Factor |
-| 100 | [pablo-meier/advent_2018](https://github.com/pablo-meier/advent_2018) | 1 | 0 | 0 | — | 2018-12-06 | Solutions for Advent of Code, 2018 |
+| 89 | [Aneesh495/venturi](https://github.com/Aneesh495/venturi) | 1 | 0 | 0 | MIT | 2026-12-19 | Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH |
+| 90 | [jonenst/velibwatch](https://github.com/jonenst/velibwatch) | 1 | 0 | 0 | — | 2018-02-19 | http://velibwatch.fr |
+| 91 | [tgunr/FactorWork](https://github.com/tgunr/FactorWork) | 1 | 1 | 0 | — | 2026-11-10 | Factor language projects |
+| 92 | [geoffreyd/birthday](https://github.com/geoffreyd/birthday) | 1 | 0 | 0 | — | 2011-08-04 | my first factor project |
+| 93 | [rswarbrick/giplayer](https://github.com/rswarbrick/giplayer) | 1 | 0 | 0 | — | 2011-08-15 | A factor-based GUI/frontend to get-iplayer |
+| 94 | [semperos/the-weekly-challenge](https://github.com/semperos/the-weekly-challenge) | 1 | 0 | 0 | MIT | 2026-08-28 | Solutions to https://theweeklychallenge.org/ |
+| 95 | [phred/weblog](https://github.com/phred/weblog) | 1 | 0 | 0 | — | 2011-05-10 | Source code for weblog.fredalger.net posts. |
+| 96 | [catb0t/captchacomics.factor](https://github.com/catb0t/captchacomics.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-06 | using CaptchaComics in Factor http://captchacomics.com |
+| 97 | [eipipuz/factor-work](https://github.com/eipipuz/factor-work) | 1 | 0 | 0 | — | 2012-08-07 |  |
+| 98 | [JosephOziel/Translation](https://github.com/JosephOziel/Translation) | 1 | 0 | 0 | MIT | 2024-05-14 | Esolang based on synthesis of proteins by translating mRNA. |
+| 99 | [AHMADALIPARR/RSA-Prime](https://github.com/AHMADALIPARR/RSA-Prime) | 1 | 0 | 0 | AGPL-3.0 | 2026-11-10 | Research on RSA & gradient search/ Prime Number Factorization |
+| 100 | [gifti258/factor-battlesnake](https://github.com/gifti258/factor-battlesnake) | 1 | 0 | 0 | — | 2022-11-06 | Battlesnake written in Factor |

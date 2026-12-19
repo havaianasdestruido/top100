@@ -20,7 +20,7 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 14 | [abrudz/dyalog-apl-extended](https://github.com/abrudz/dyalog-apl-extended) | 31 | 5 | 0 | MIT | 2024-05-14 | Dyalog APL Extended |
 | 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 82 | MIT | 2026-12-16 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
 | 16 | [mattcunningham/naive-apl](https://github.com/mattcunningham/naive-apl) | 25 | 6 | 1 | — | 2018-01-21 | Naive Bayesian Classifier written in APL |
-| 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 34 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
+| 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 35 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
 | 18 | [Co-dfns/APL-Skeleton](https://github.com/Co-dfns/APL-Skeleton) | 25 | 5 | 0 | Unlicense | 2018-02-14 | A basic APL Skeleton to get you started writing with APL |
 | 19 | [jayfoad/aoc2022apl](https://github.com/jayfoad/aoc2022apl) | 24 | 0 | 0 | — | 2022-12-29 | Advent of Code 2022 solutions in Dyalog APL |
 | 20 | [jayfoad/aoc2020apl](https://github.com/jayfoad/aoc2020apl) | 23 | 1 | 0 | — | 2020-12-27 | Advent of Code 2020 solutions in Dyalog APL |
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 31 | [exercism/gnu-apl](https://github.com/exercism/gnu-apl) | 13 | 12 | 0 | MIT | 2022-11-26 | Exercism exercises in GNU APL. |
 | 32 | [Dyalog/HttpCommand](https://github.com/Dyalog/HttpCommand) | 13 | 4 | 0 | MIT | 2026-12-07 | A utility to manage HTTP requests from APL |
 | 33 | [rodrigogiraoserrao/APLLeetCode](https://github.com/rodrigogiraoserrao/APLLeetCode) | 12 | 7 | 18 | MIT | 2022-06-13 | Solving LeetCode problems in Dyalog APL |
-| 34 | [abrudz/dyalog-safe-exec](https://github.com/abrudz/dyalog-safe-exec) | 12 | 1 | 0 | MIT | 2026-02-24 | Drop-in for ⍎ to execute arbitrary APL code safely |
+| 34 | [abrudz/dyalog-safe-exec](https://github.com/abrudz/dyalog-safe-exec) | 12 | 1 | 0 | MIT | 2026-12-18 | Drop-in for ⍎ to execute arbitrary APL code safely |
 | 35 | [blakemcbride/APLEditor](https://github.com/blakemcbride/APLEditor) | 12 | 2 | 0 | GPL-3.0 | 2026-08-21 | APL function editor written in APL |
 | 36 | [razetime/code-golf](https://github.com/razetime/code-golf) | 12 | 4 | 0 | — | 2024-03-07 | All my code golf answers from Stack Exchange and other sites(TopAnswers, Reddit, etc.) |
 | 37 | [abrudz/dyalog_vision](https://github.com/abrudz/dyalog_vision) | 11 | 3 | 0 | MIT | 2026-07-09 | A realistic future development for the core language of Dyalog APL |
@@ -81,7 +81,7 @@ Ranked by stars. GitHub reports **651** total repositories matching `language:AP
 | 75 | [Wealthometer/curly-fortnight](https://github.com/Wealthometer/curly-fortnight) | 5 | 0 | 0 | — | 2026-10-05 |  |
 | 76 | [abrudz/agl](https://github.com/abrudz/agl) | 5 | 0 | 0 | Unlicense | 2024-05-14 | APL Golfing Library |
 | 77 | [Dyalog/nuget](https://github.com/Dyalog/nuget) | 5 | 4 | 2 | MIT | 2025-11-14 | Tools to help use NuGet packages from Dyalog APL |
-| 78 | [Dyalog/ullu](https://github.com/Dyalog/ullu) | 5 | 4 | 39 | MIT | 2026-06-03 | Testing primitives of DyalogAPL |
+| 78 | [Dyalog/ullu](https://github.com/Dyalog/ullu) | 5 | 5 | 40 | MIT | 2026-06-03 | Testing primitives of DyalogAPL |
 | 79 | [alexcweiner/APL-Image-Utilities](https://github.com/alexcweiner/APL-Image-Utilities) | 5 | 1 | 0 | NOASSERTION | 2016-09-26 | Utility functions to get images in and out of  (GNU) APL |
 | 80 | [mhaupt/mastering_dyalog_apl](https://github.com/mhaupt/mastering_dyalog_apl) | 5 | 0 | 0 | MIT | 2018-12-29 | A journey through Mastering Dyalog APL. |
 | 81 | [JoshDavid/EasyGUI](https://github.com/JoshDavid/EasyGUI) | 5 | 0 | 1 | MIT | 2021-10-31 | Utility library for creating pages on the Chromium Embedded Framework using HTMLRenderer |

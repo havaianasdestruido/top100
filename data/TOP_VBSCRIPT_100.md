@@ -4,20 +4,20 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,367 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 590 | 169 | MIT | 2026-12-11 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,369 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 590 | 169 | MIT | 2026-12-18 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,758 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,534 | 288 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,535 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
-| 8 | [bugfan/i996](https://github.com/bugfan/i996) | 336 | 31 | 2 | MIT | 2026-06-03 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
+| 8 | [bugfan/i996](https://github.com/bugfan/i996) | 336 | 31 | 2 | MIT | 2026-12-18 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
 | 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 302 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
 | 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 181 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
 | 11 | [exp-3/CloudMusic.UWP-Repacked](https://github.com/exp-3/CloudMusic.UWP-Repacked) | 164 | 6 | 0 | — | 2026-10-08 | 网易云音乐UWP  去自动更新+故障修复版 |
 | 12 | [lixk/easy-window](https://github.com/lixk/easy-window) | 158 | 45 | 7 | MIT | 2020-03-23 | HTML5桌面应用程序开发通用工具 |
 | 13 | [vaishnavucv/cybersecurity-note](https://github.com/vaishnavucv/cybersecurity-note) | 154 | 83 | 2 | — | 2026-10-07 | notes |
-| 14 | [erwan2212/tinypxeserver](https://github.com/erwan2212/tinypxeserver) | 150 | 38 | 4 | — | 2021-03-03 |  |
+| 14 | [erwan2212/tinypxeserver](https://github.com/erwan2212/tinypxeserver) | 151 | 38 | 4 | — | 2021-03-03 |  |
 | 15 | [mgeeky/RobustPentestMacro](https://github.com/mgeeky/RobustPentestMacro) | 143 | 36 | 0 | GPL-3.0 | 2021-10-24 | This is a rich-featured Visual Basic macro code for use during Penetration Testing assignments, implementing various ... |
 | 16 | [stanleyguevara/win10-bluetooth-headphones](https://github.com/stanleyguevara/win10-bluetooth-headphones) | 132 | 18 | 3 | — | 2022-01-13 | Connect / disconnect your BT headphones with one button on Win10 |
 | 17 | [NYAN-x-CAT/Bypass-Windows-Defender-VBS](https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS) | 118 | 38 | 1 | — | 2022-10-03 | Disable WD using VBS |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 26 | Apache-2.0 | 2026-12-16 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 28 | Apache-2.0 | 2026-12-16 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
@@ -74,33 +74,33 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 | 68 | [joaopauloaramuni/desenvolvimento-de-scripts-i](https://github.com/joaopauloaramuni/desenvolvimento-de-scripts-i) | 25 | 0 | 0 | MIT | 2026-11-21 | Repo VBS |
 | 69 | [Pasindunabesinghe/Automated-Dropshipping-Price-Sentiment-Analysis-Tool](https://github.com/Pasindunabesinghe/Automated-Dropshipping-Price-Sentiment-Analysis-Tool) | 25 | 1 | 0 | — | 2024-08-09 | Dropshipping Product Research Bot is an automation tool built with UiPath that simplifies the dropshipping process by... |
 | 70 | [rickstaa/todoist-global-shortcuts-WIN10](https://github.com/rickstaa/todoist-global-shortcuts-WIN10) | 25 | 0 | 0 | MIT | 2023-03-06 | Since TODOIST its Windows 10 app doesn’t support global shortcuts at the moment. I made a little workaround for the "... |
-| 71 | [keyboard-slayer/e013](https://github.com/keyboard-slayer/e013) | 25 | 8 | 0 | GPL-3.0 | 2020-11-13 | Wifi Stealer |
-| 72 | [191801737/securecrt_network](https://github.com/191801737/securecrt_network) | 24 | 13 | 0 | — | 2020-04-17 |  |
-| 73 | [abhiverse01/Project-Mirror](https://github.com/abhiverse01/Project-Mirror) | 24 | 0 | 0 | — | 2024-07-19 | This guide will help you mirror your mobile phone screen on your desktop using ADB (Android Debug Bridge) and scrcpy.... |
-| 74 | [termuxcay/astflye](https://github.com/termuxcay/astflye) | 24 | 0 | 0 | — | 2026-11-23 |  |
-| 75 | [hemanth-07-11/Fake-virus-Prank](https://github.com/hemanth-07-11/Fake-virus-Prank) | 24 | 13 | 2 | — | 2024-01-05 | This is a Fake Virus Pranker, developed by HEMANTH N. Bluescreen.dat simulates the bluescreen of death in a system. E... |
-| 76 | [koswald/VBScript](https://github.com/koswald/VBScript) | 24 | 6 | 0 | MIT | 2026-09-07 | VBScript-based testing framework, logger, auto doc generator, etc |
-| 77 | [palahsu/VCoils](https://github.com/palahsu/VCoils) | 23 | 6 | 0 | — | 2021-02-03 | Powerfull Windows Viruses by VBScript! In this file, There are many powerful viruses 💀 that can damage your PC in a m... |
-| 78 | [TheTinkerGnome/zabbix](https://github.com/TheTinkerGnome/zabbix) | 23 | 29 | 5 | MIT | 2026-10-03 | A Collection of Zabbix scripts, templates and other useful stuff |
-| 79 | [YangSirrr/YangsirRedTeamTools](https://github.com/YangSirrr/YangsirRedTeamTools) | 22 | 1 | 0 | — | 2021-11-16 | Tools developed during the personal learning process |
-| 80 | [paveleremin/cisco-anyconnect-vpn-save-password](https://github.com/paveleremin/cisco-anyconnect-vpn-save-password) | 22 | 7 | 2 | — | 2026-02-18 | Cisco AnyConnect VPN save password helper |
-| 81 | [williamlegotyler/BonziBuddy_RENEWED](https://github.com/williamlegotyler/BonziBuddy_RENEWED) | 22 | 4 | 1 | Apache-2.0 | 2026-11-08 | Welcome to BonziBuddy RENEWED! This is BonziBuddy built from the ground up, malware-free and with more features than ... |
-| 82 | [8gudbits/idm-is-not-corrupt](https://github.com/8gudbits/idm-is-not-corrupt) | 21 | 3 | 0 | — | 2026-06-28 | Fix "IDM is corrupt" - forever |
-| 83 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 21 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
-| 84 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
-| 85 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
-| 86 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
+| 71 | [191801737/securecrt_network](https://github.com/191801737/securecrt_network) | 24 | 13 | 0 | — | 2020-04-17 |  |
+| 72 | [abhiverse01/Project-Mirror](https://github.com/abhiverse01/Project-Mirror) | 24 | 0 | 0 | — | 2024-07-19 | This guide will help you mirror your mobile phone screen on your desktop using ADB (Android Debug Bridge) and scrcpy.... |
+| 73 | [termuxcay/astflye](https://github.com/termuxcay/astflye) | 24 | 0 | 0 | — | 2026-11-23 |  |
+| 74 | [hemanth-07-11/Fake-virus-Prank](https://github.com/hemanth-07-11/Fake-virus-Prank) | 24 | 13 | 2 | — | 2024-01-05 | This is a Fake Virus Pranker, developed by HEMANTH N. Bluescreen.dat simulates the bluescreen of death in a system. E... |
+| 75 | [koswald/VBScript](https://github.com/koswald/VBScript) | 24 | 6 | 0 | MIT | 2026-09-07 | VBScript-based testing framework, logger, auto doc generator, etc |
+| 76 | [palahsu/VCoils](https://github.com/palahsu/VCoils) | 23 | 6 | 0 | — | 2021-02-03 | Powerfull Windows Viruses by VBScript! In this file, There are many powerful viruses 💀 that can damage your PC in a m... |
+| 77 | [TheTinkerGnome/zabbix](https://github.com/TheTinkerGnome/zabbix) | 23 | 29 | 5 | MIT | 2026-10-03 | A Collection of Zabbix scripts, templates and other useful stuff |
+| 78 | [YangSirrr/YangsirRedTeamTools](https://github.com/YangSirrr/YangsirRedTeamTools) | 22 | 1 | 0 | — | 2021-11-16 | Tools developed during the personal learning process |
+| 79 | [paveleremin/cisco-anyconnect-vpn-save-password](https://github.com/paveleremin/cisco-anyconnect-vpn-save-password) | 22 | 7 | 2 | — | 2026-02-18 | Cisco AnyConnect VPN save password helper |
+| 80 | [williamlegotyler/BonziBuddy_RENEWED](https://github.com/williamlegotyler/BonziBuddy_RENEWED) | 22 | 4 | 1 | Apache-2.0 | 2026-11-08 | Welcome to BonziBuddy RENEWED! This is BonziBuddy built from the ground up, malware-free and with more features than ... |
+| 81 | [8gudbits/idm-is-not-corrupt](https://github.com/8gudbits/idm-is-not-corrupt) | 21 | 3 | 0 | — | 2026-06-28 | Fix "IDM is corrupt" - forever |
+| 82 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 21 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
+| 83 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
+| 84 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
+| 85 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
+| 86 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 20 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
 | 87 | [mrsilver76/itunes_playlist_exporter](https://github.com/mrsilver76/itunes_playlist_exporter) | 20 | 1 | 0 | GPL-2.0 | 2025-06-29 | A script which connects to iTunes and exports all playlists in m3u  format. It can also (optionally) adjust the paths... |
 | 88 | [ferristotle/ILOVEYOU](https://github.com/ferristotle/ILOVEYOU) | 20 | 2 | 1 | — | 2023-05-15 | Formatted and commented source code of the ILOVEYOU computer virus. |
 | 89 | [blackjack4494/MS-WinX-ProductKey-Calculator](https://github.com/blackjack4494/MS-WinX-ProductKey-Calculator) | 19 | 2 | 0 | NOASSERTION | 2021-07-28 | This Project contains information and tools to extract Windows 10 Keys from the encrypted DigitalProductId |
-| 90 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 19 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
-| 91 | [oicu/WindowsOEMKeyFinder](https://github.com/oicu/WindowsOEMKeyFinder) | 19 | 5 | 0 | GPL-2.0 | 2025-12-11 | Backup Windows Key, Windows Product Key Finder, Windows OEM Find Finder |
-| 92 | [Scatty81/zabbix-windows](https://github.com/Scatty81/zabbix-windows) | 19 | 11 | 2 | — | 2020-08-04 | Windows Zabbix scripts |
-| 93 | [AdiMarianMutu/MSHTA-VBS-download-and-execute](https://github.com/AdiMarianMutu/MSHTA-VBS-download-and-execute) | 18 | 10 | 0 | — | 2020-06-26 | Downloads, decode, decrypt and executes a VBScript using cmd and mshta |
-| 94 | [SQL-FineBuild/v3.5](https://github.com/SQL-FineBuild/v3.5) | 18 | 7 | 0 | MS-PL | 2021-12-22 | SQL FineBuild provides 1-click install and best-practice configuration on Windows of SQL Server 2019 through to SQL S... |
-| 95 | [rescenic/autossh](https://github.com/rescenic/autossh) | 18 | 1 | 0 | MIT | 2020-06-06 | Support for starting SSH services in Windows Subsystem for Linux (WSL) on Windows 10 startup. |
-| 96 | [happycola233/HardwareInfoModifier](https://github.com/happycola233/HardwareInfoModifier) | 18 | 0 | 0 | MIT | 2024-07-18 | 修改电脑硬件信息，可修改CPU型号和GPU型号。Modify computer hardware information, able to modify CPU model and GPU model. |
-| 97 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
-| 98 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
-| 99 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
-| 100 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |
+| 90 | [oicu/WindowsOEMKeyFinder](https://github.com/oicu/WindowsOEMKeyFinder) | 19 | 5 | 0 | GPL-2.0 | 2025-12-11 | Backup Windows Key, Windows Product Key Finder, Windows OEM Find Finder |
+| 91 | [Scatty81/zabbix-windows](https://github.com/Scatty81/zabbix-windows) | 19 | 11 | 2 | — | 2020-08-04 | Windows Zabbix scripts |
+| 92 | [AdiMarianMutu/MSHTA-VBS-download-and-execute](https://github.com/AdiMarianMutu/MSHTA-VBS-download-and-execute) | 18 | 10 | 0 | — | 2020-06-26 | Downloads, decode, decrypt and executes a VBScript using cmd and mshta |
+| 93 | [SQL-FineBuild/v3.5](https://github.com/SQL-FineBuild/v3.5) | 18 | 7 | 0 | MS-PL | 2021-12-22 | SQL FineBuild provides 1-click install and best-practice configuration on Windows of SQL Server 2019 through to SQL S... |
+| 94 | [rescenic/autossh](https://github.com/rescenic/autossh) | 18 | 1 | 0 | MIT | 2020-06-06 | Support for starting SSH services in Windows Subsystem for Linux (WSL) on Windows 10 startup. |
+| 95 | [happycola233/HardwareInfoModifier](https://github.com/happycola233/HardwareInfoModifier) | 18 | 0 | 0 | MIT | 2024-07-18 | 修改电脑硬件信息，可修改CPU型号和GPU型号。Modify computer hardware information, able to modify CPU model and GPU model. |
+| 96 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
+| 97 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
+| 98 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
+| 99 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |
+| 100 | [fconhkd/admin-scripts](https://github.com/fconhkd/admin-scripts) | 17 | 1 | 0 | MIT | 2024-07-06 | Scripts for windows administrator |

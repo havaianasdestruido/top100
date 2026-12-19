@@ -1,21 +1,21 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,201** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,202** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,505 | 160 | 8 | Apache-2.0 | 2026-12-15 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
-| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,710 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,505 | 160 | 9 | Apache-2.0 | 2026-12-15 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,711 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,519 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,015 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
-| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 916 | 1,026 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,016 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 916 | 1,025 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
 | 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 566 | 149 | 42 | NOASSERTION | 2026-12-06 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 529 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
-| 11 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
-| 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 388 | 51 | 63 | LGPL-2.1 | 2026-12-16 | Embeddable Lambda Prolog Interpreter |
+| 11 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 389 | 51 | 62 | LGPL-2.1 | 2026-12-18 | Embeddable Lambda Prolog Interpreter |
+| 12 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 13 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 48 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 14 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 33 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 15 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **41,201** total repositories matching `language
 | 28 | [triska/clpfd](https://github.com/triska/clpfd) | 196 | 13 | 2 | — | 2020-01-07 | Constraint Logic Programming over Finite Domains |
 | 29 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 30 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
-| 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 181 | 21 | 25 | MIT | 2026-12-17 | Euler Yet another proof Engine |
+| 31 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 181 | 21 | 0 | MIT | 2026-12-18 | Euler Yet another proof Engine |
 | 32 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 177 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
 | 33 | [needleful/c_plus_prolog](https://github.com/needleful/c_plus_prolog) | 170 | 3 | 0 | — | 2026-04-11 | C plus Prolog |
 | 34 | [gooofy/zamia-ai](https://github.com/gooofy/zamia-ai) | 169 | 26 | 0 | Apache-2.0 | 2021-05-13 | Free and open source A.I. system based on Python, TensorFlow and Prolog. |
@@ -58,8 +58,8 @@ Ranked by stars. GitHub reports **41,201** total repositories matching `language
 | 52 | [aarroyoc/postgresql-prolog](https://github.com/aarroyoc/postgresql-prolog) | 107 | 6 | 2 | Apache-2.0 | 2026-10-31 | A Prolog library to connect to PostgreSQL databases |
 | 53 | [stefanrodrigues2/Prolog-Adventure-game](https://github.com/stefanrodrigues2/Prolog-Adventure-game) | 105 | 3 | 0 | — | 2023-08-14 | Text Adventure game in SWI Prolog. |
 | 54 | [brunohorta82/BH_OnOfre](https://github.com/brunohorta82/BH_OnOfre) | 103 | 23 | 2 | MIT | 2021-02-25 | O projeto BH OnOfre, é uma solução IoT baseada em ESP8266 com o objetivo de tornar a automação domiciliar muito mais ... |
-| 55 | [HackerUniverse/Reconcobra](https://github.com/HackerUniverse/Reconcobra) | 99 | 132 | 3 | — | 2020-06-23 | Ultimate Recon Software for Information Gathering |
-| 56 | [stassa/Gleemin](https://github.com/stassa/Gleemin) | 98 | 10 | 0 | — | 2012-01-27 | A Magic: the Gathering™ expert system |
+| 55 | [stassa/Gleemin](https://github.com/stassa/Gleemin) | 98 | 10 | 0 | — | 2012-01-27 | A Magic: the Gathering™ expert system |
+| 56 | [HackerUniverse/Reconcobra](https://github.com/HackerUniverse/Reconcobra) | 98 | 132 | 3 | — | 2020-06-23 | Ultimate Recon Software for Information Gathering |
 | 57 | [ianthehenry/mixologician](https://github.com/ianthehenry/mixologician) | 98 | 1 | 0 | — | 2022-01-10 | optimize your home bar with ✨logic programming✨ |
 | 58 | [cubewise-code/bedrock](https://github.com/cubewise-code/bedrock) | 93 | 83 | 21 | NOASSERTION | 2025-11-26 | Bedrock is TM1 Best Practice assets built from years of TM1 experience |
 | 59 | [rsennrich/ParZu](https://github.com/rsennrich/ParZu) | 92 | 24 | 1 | GPL-2.0 | 2026-12-09 | The Zurich Dependency Parser for German |

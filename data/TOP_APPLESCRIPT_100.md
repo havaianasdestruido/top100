@@ -1,6 +1,6 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,567** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,570** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **4,567** total repositories matching `language:
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-18 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-19 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **4,567** total repositories matching `language:
 | 73 | [jdx/tmux-spotify-info](https://github.com/jdx/tmux-spotify-info) | 79 | 8 | 3 | ISC | 2018-03-05 | Shows current song playing on spotify in your tmux status line |
 | 74 | [alldritt/AppleScriptLibraries](https://github.com/alldritt/AppleScriptLibraries) | 79 | 5 | 0 | MIT | 2023-02-09 | A collection of AppleScript libraries. |
 | 75 | [kopurando/virga.app-youtube-dl-GUI-for-OS-X](https://github.com/kopurando/virga.app-youtube-dl-GUI-for-OS-X) | 79 | 5 | 7 | GPL-2.0 | 2017-08-29 | Simple one-button "GUI" for youtube-dl for OS X. Downloads videos and extracts audios from youtube, vimeo, mixcloud, ... |
-| 76 | [emorydunn/CaptureOneScripts](https://github.com/emorydunn/CaptureOneScripts) | 77 | 8 | 5 | MIT | 2025-04-02 | A collection of AppleScripts for use with Capture One |
+| 76 | [emorydunn/CaptureOneScripts](https://github.com/emorydunn/CaptureOneScripts) | 78 | 8 | 5 | MIT | 2025-04-02 | A collection of AppleScripts for use with Capture One |
 | 77 | [chris1111/Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) | 75 | 9 | 0 | MIT | 2021-02-17 | This tool is design for create OpenCore Themes Visit BLOG : https://com-chris1111.github.io |
 | 78 | [ChristoferK/AppleScriptive](https://github.com/ChristoferK/AppleScriptive) | 75 | 5 | 1 | MIT | 2019-11-17 | Functional AppleScripts operating out of Keyboard Maestro, Alfred and Automator to optimise productivity. |
 | 79 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 74 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |

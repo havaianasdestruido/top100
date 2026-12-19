@@ -37,8 +37,8 @@ Ranked by stars. GitHub reports **1,784** total repositories matching `language:
 | 31 | [xuchunyang/elisp-demos](https://github.com/xuchunyang/elisp-demos) | 260 | 25 | 4 | — | 2026-08-26 | Demonstrate Emacs Lisp APIs |
 | 32 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
 | 33 | [skeeto/emacs-aio](https://github.com/skeeto/emacs-aio) | 250 | 17 | 2 | Unlicense | 2026-09-30 | async/await for Emacs Lisp |
-| 34 | [alhassy/org-special-block-extras](https://github.com/alhassy/org-special-block-extras) | 241 | 17 | 4 | GPL-3.0 | 2026-12-09 | Write once in Org, export everywhere: Org markup in any block; display maths with colours & calculational proofs; Org... |
-| 35 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 237 | 10 | 3 | GPL-3.0 | 2026-12-17 | An Emacs Lisp machine. Unreasonably fast for no particular reason. |
+| 34 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 250 | 11 | 3 | GPL-3.0 | 2026-12-18 | Agent Native Emacs Lisp Workspace. |
+| 35 | [alhassy/org-special-block-extras](https://github.com/alhassy/org-special-block-extras) | 241 | 17 | 4 | GPL-3.0 | 2026-12-09 | Write once in Org, export everywhere: Org markup in any block; display maths with colours & calculational proofs; Org... |
 | 36 | [riscy/shx-for-emacs](https://github.com/riscy/shx-for-emacs) | 231 | 11 | 11 | GPL-3.0 | 2026-12-16 | An Emacs shell-mode (and comint-mode) extension that enables displaying small plots and graphics and lets users write... |
 | 37 | [promethial/paxedit](https://github.com/promethial/paxedit) | 230 | 8 | 1 | GPL-3.0 | 2020-04-18 | Structured, Context-Driven, LISP Editing and Refactoring |
 | 38 | [emacs-evil/evil-cleverparens](https://github.com/emacs-evil/evil-cleverparens) | 228 | 37 | 5 | — | 2025-05-18 | Evil normal-state minor-mode for editing lisp-like languages |
@@ -49,12 +49,12 @@ Ranked by stars. GitHub reports **1,784** total repositories matching `language:
 | 43 | [rougier/nano-modeline](https://github.com/rougier/nano-modeline) | 208 | 32 | 15 | GPL-3.0 | 2025-12-23 | GNU Emacs / N Λ N O Modeline |
 | 44 | [kiwanami/emacs-epc](https://github.com/kiwanami/emacs-epc) | 207 | 30 | 13 | — | 2021-10-11 | A RPC stack for Emacs Lisp |
 | 45 | [emacs-eask/cli](https://github.com/emacs-eask/cli) | 198 | 31 | 32 | GPL-3.0 | 2026-12-15 | CLI for building, running, testing, and managing your Emacs Lisp dependencies |
-| 46 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 196 | 12 | 10 | GPL-3.0 | 2026-12-17 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
+| 46 | [rswgnu/hyperbole](https://github.com/rswgnu/hyperbole) | 196 | 12 | 8 | GPL-3.0 | 2026-12-18 | GNU Hyperbole: The Everyday, Hypertextual Information Manager |
 | 47 | [yinwang0/ydiff](https://github.com/yinwang0/ydiff) | 193 | 80 | 1 | GPL-3.0 | 2015-02-06 | A structural comparison tool for Lisp family languages, with experimental C++, JS support |
-| 48 | [s-kostyaev/elisa](https://github.com/s-kostyaev/elisa) | 191 | 9 | 8 | GPL-3.0 | 2025-02-15 | ELISA (Emacs Lisp Information System Assistant) is a system designed to provide informative answers to user queries b... |
+| 48 | [s-kostyaev/elisa](https://github.com/s-kostyaev/elisa) | 191 | 9 | 7 | GPL-3.0 | 2026-12-18 | ELISA (Emacs Lisp Information System Assistant) is a system designed to provide informative answers to user queries b... |
 | 49 | [tarsius/paren-face](https://github.com/tarsius/paren-face) | 190 | 14 | 0 | GPL-3.0 | 2026-10-01 | A face dedicated to lisp parentheses |
-| 50 | [emacscollective/auto-compile](https://github.com/emacscollective/auto-compile) | 185 | 15 | 0 | GPL-3.0 | 2026-10-01 | Automatically compile Emacs Lisp libraries |
-| 51 | [xiongtx/eros](https://github.com/xiongtx/eros) | 185 | 15 | 3 | — | 2025-12-26 | Evaluation Result OverlayS for Emacs Lisp. |
+| 50 | [xiongtx/eros](https://github.com/xiongtx/eros) | 186 | 15 | 3 | — | 2025-12-26 | Evaluation Result OverlayS for Emacs Lisp. |
+| 51 | [emacscollective/auto-compile](https://github.com/emacscollective/auto-compile) | 185 | 15 | 0 | GPL-3.0 | 2026-10-01 | Automatically compile Emacs Lisp libraries |
 | 52 | [xenodium/acp.el](https://github.com/xenodium/acp.el) | 185 | 48 | 6 | GPL-3.0 | 2026-12-11 | An ACP (Agent Client Protocol) implementation in Emacs lisp as per https://agentclientprotocol.com |
 | 53 | [eschulte/emacs-web-server](https://github.com/eschulte/emacs-web-server) | 184 | 32 | 10 | GPL-3.0 | 2023-08-03 | web server running Emacs Lisp handlers. |
 | 54 | [rocky/elisp-bytecode](https://github.com/rocky/elisp-bytecode) | 182 | 12 | 4 | — | 2025-04-27 | Let's document Emacs Lisp Bytecode (Lisp Assembly Program) instructions |
