@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,484** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,485** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,369 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 590 | 169 | MIT | 2026-12-18 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,758 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,535 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,370 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 589 | 169 | MIT | 2026-12-18 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,758 | 403 | 22 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,536 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -30,9 +30,9 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 | 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 101 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
 | 25 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
 | 26 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 88 | 28 | 12 | — | 2026-12-10 | Table patches for VPX Standalone |
-| 27 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 88 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
-| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
-| 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
+| 27 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 87 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
+| 28 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
+| 29 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 87 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
 | 30 | [aikoncwd/win10script](https://github.com/aikoncwd/win10script) | 78 | 30 | 4 | — | 2022-07-13 | Windows 10 Script |
 | 31 | [vbousquet/flexdmd](https://github.com/vbousquet/flexdmd) | 74 | 16 | 21 | Apache-2.0 | 2024-03-10 | A DMD renderer for Visual Pinball original tables. |
 | 32 | [6skills/-](https://github.com/6skills/-) | 73 | 20 | 4 | — | 2024-04-30 | 包含：IDEA、PhpStorm激活、PyCharm激活、WebStorm激活、CLion激活、DataGrip激活、GoLand激活 |
@@ -40,12 +40,12 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 | 34 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 35 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 36 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 28 | Apache-2.0 | 2026-12-16 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 37 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 129 | 25 | Apache-2.0 | 2026-12-19 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 38 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 39 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 40 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
 | 41 | [n8felton/Firefox-ADMX](https://github.com/n8felton/Firefox-ADMX) | 54 | 25 | 16 | — | 2023-10-11 | Firefox ADMX is a way of allowing centrally managed locked and/or default settings in Firefox via Group Policy and Ad... |
-| 42 | [oracle-samples/xml-sample-demo](https://github.com/oracle-samples/xml-sample-demo) | 51 | 27 | 1 | MIT | 2021-02-19 | Oracle Database XMLDB Code samples |
+| 42 | [oracle-samples/xml-sample-demo](https://github.com/oracle-samples/xml-sample-demo) | 51 | 28 | 1 | MIT | 2021-02-19 | Oracle Database XMLDB Code samples |
 | 43 | [laoqiuqiu/DOpus-Script](https://github.com/laoqiuqiu/DOpus-Script) | 47 | 8 | 3 | BSD-3-Clause | 2025-02-14 | Directory Opus Script, Button, Theme. |
 | 44 | [unknown-user-account/Windows-11-Taskbar-Blackener](https://github.com/unknown-user-account/Windows-11-Taskbar-Blackener) | 47 | 5 | 2 | MIT | 2024-03-17 | How to make the Windows 11 taskbar black (#000000) |
 | 45 | [NDevTK/UACSpoof](https://github.com/NDevTK/UACSpoof) | 44 | 5 | 0 | MIT | 2025-05-16 | Spoofing the Windows UAC "verified" publisher :) |
@@ -82,16 +82,16 @@ Ranked by stars. GitHub reports **11,484** total repositories matching `language
 | 76 | [palahsu/VCoils](https://github.com/palahsu/VCoils) | 23 | 6 | 0 | — | 2021-02-03 | Powerfull Windows Viruses by VBScript! In this file, There are many powerful viruses 💀 that can damage your PC in a m... |
 | 77 | [TheTinkerGnome/zabbix](https://github.com/TheTinkerGnome/zabbix) | 23 | 29 | 5 | MIT | 2026-10-03 | A Collection of Zabbix scripts, templates and other useful stuff |
 | 78 | [YangSirrr/YangsirRedTeamTools](https://github.com/YangSirrr/YangsirRedTeamTools) | 22 | 1 | 0 | — | 2021-11-16 | Tools developed during the personal learning process |
-| 79 | [paveleremin/cisco-anyconnect-vpn-save-password](https://github.com/paveleremin/cisco-anyconnect-vpn-save-password) | 22 | 7 | 2 | — | 2026-02-18 | Cisco AnyConnect VPN save password helper |
-| 80 | [williamlegotyler/BonziBuddy_RENEWED](https://github.com/williamlegotyler/BonziBuddy_RENEWED) | 22 | 4 | 1 | Apache-2.0 | 2026-11-08 | Welcome to BonziBuddy RENEWED! This is BonziBuddy built from the ground up, malware-free and with more features than ... |
-| 81 | [8gudbits/idm-is-not-corrupt](https://github.com/8gudbits/idm-is-not-corrupt) | 21 | 3 | 0 | — | 2026-06-28 | Fix "IDM is corrupt" - forever |
-| 82 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 21 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
-| 83 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
-| 84 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
-| 85 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
-| 86 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 20 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
-| 87 | [mrsilver76/itunes_playlist_exporter](https://github.com/mrsilver76/itunes_playlist_exporter) | 20 | 1 | 0 | GPL-2.0 | 2025-06-29 | A script which connects to iTunes and exports all playlists in m3u  format. It can also (optionally) adjust the paths... |
-| 88 | [ferristotle/ILOVEYOU](https://github.com/ferristotle/ILOVEYOU) | 20 | 2 | 1 | — | 2023-05-15 | Formatted and commented source code of the ILOVEYOU computer virus. |
+| 79 | [JiaPai12138/vcredist](https://github.com/JiaPai12138/vcredist) | 22 | 1 | 0 | Unlicense | 2026-11-10 | VisualCppRedist AIO from abbodi1406 (now stdout12 ?) Please also go ahead and check https://gitlab.com/stdout12/vcred... |
+| 80 | [paveleremin/cisco-anyconnect-vpn-save-password](https://github.com/paveleremin/cisco-anyconnect-vpn-save-password) | 22 | 7 | 2 | — | 2026-02-18 | Cisco AnyConnect VPN save password helper |
+| 81 | [williamlegotyler/BonziBuddy_RENEWED](https://github.com/williamlegotyler/BonziBuddy_RENEWED) | 22 | 4 | 0 | Apache-2.0 | 2026-11-08 | Welcome to BonziBuddy RENEWED! This is BonziBuddy built from the ground up, malware-free and with more features than ... |
+| 82 | [8gudbits/idm-is-not-corrupt](https://github.com/8gudbits/idm-is-not-corrupt) | 21 | 3 | 0 | — | 2026-06-28 | Fix "IDM is corrupt" - forever |
+| 83 | [ferristotle/ILOVEYOU](https://github.com/ferristotle/ILOVEYOU) | 21 | 2 | 1 | — | 2023-05-15 | Formatted and commented source code of the ILOVEYOU computer virus. |
+| 84 | [roberttidey/FNISR1013DScope](https://github.com/roberttidey/FNISR1013DScope) | 20 | 9 | 3 | — | 2024-04-30 | Tool for translating waveform files from tablet scope |
+| 85 | [kurtismash/Windows10Pro_DesktopKiosk](https://github.com/kurtismash/Windows10Pro_DesktopKiosk) | 20 | 4 | 0 | — | 2024-09-18 | How to make a kiosk account in Windows 10 Pro for a desktop application. |
+| 86 | [valeriofarias/vbsunit](https://github.com/valeriofarias/vbsunit) | 20 | 3 | 0 | — | 2022-05-06 | A minimalist VBScript Unit Testing framework. Yes, it is VBScript ;) |
+| 87 | [Hudrig0/Defender-Control](https://github.com/Hudrig0/Defender-Control) | 20 | 4 | 0 | — | 2025-02-10 | A portable tool that allows you to completely disable or re-enable Windows Defender with a single click. |
+| 88 | [mrsilver76/itunes_playlist_exporter](https://github.com/mrsilver76/itunes_playlist_exporter) | 20 | 1 | 0 | GPL-2.0 | 2025-06-29 | A script which connects to iTunes and exports all playlists in m3u  format. It can also (optionally) adjust the paths... |
 | 89 | [blackjack4494/MS-WinX-ProductKey-Calculator](https://github.com/blackjack4494/MS-WinX-ProductKey-Calculator) | 19 | 2 | 0 | NOASSERTION | 2021-07-28 | This Project contains information and tools to extract Windows 10 Keys from the encrypted DigitalProductId |
 | 90 | [oicu/WindowsOEMKeyFinder](https://github.com/oicu/WindowsOEMKeyFinder) | 19 | 5 | 0 | GPL-2.0 | 2025-12-11 | Backup Windows Key, Windows Product Key Finder, Windows OEM Find Finder |
 | 91 | [Scatty81/zabbix-windows](https://github.com/Scatty81/zabbix-windows) | 19 | 11 | 2 | — | 2020-08-04 | Windows Zabbix scripts |

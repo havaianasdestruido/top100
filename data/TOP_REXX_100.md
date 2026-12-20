@@ -1,10 +1,10 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **550** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **549** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 770 | 65 | 3 | NOASSERTION | 2026-12-18 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 770 | 65 | 3 | NOASSERTION | 2026-12-19 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 471 | 220 | 17 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **550** total repositories matching `language:RE
 | 24 | [MVS-sysgen/MVP](https://github.com/MVS-sysgen/MVP) | 10 | 5 | 4 | — | 2026-12-07 | MVS/CE Software package manager |
 | 25 | [stevelord/umadapple](https://github.com/stevelord/umadapple) | 10 | 4 | 0 | BSD-3-Clause | 2020-07-02 | Bad Apple in Amiga Anim format, complete with a guide on how to make your own Sound Anims |
 | 26 | [KONEY/octamed-arexx-repo](https://github.com/KONEY/octamed-arexx-repo) | 10 | 1 | 2 | — | 2025-10-29 | my ARexx scripts for OctaMED SoundStudio |
-| 27 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 4 | MIT | 2026-12-19 | Exercism exercises in Rexx. |
+| 27 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-19 | Exercism exercises in Rexx. |
 | 28 | [roblthegreat/mainframe-misc](https://github.com/roblthegreat/mainframe-misc) | 9 | 4 | 1 | — | 2020-05-13 | Random small bits of useful things for mainframes (MVS 3.8J primarily). This repo will be moving to a new organizatio... |
 | 29 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 30 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |
@@ -56,7 +56,7 @@ Ranked by stars. GitHub reports **550** total repositories matching `language:RE
 | 50 | [beaker-project/zpxe](https://github.com/beaker-project/zpxe) | 5 | 5 | 1 | GPL-2.0 | 2022-12-15 | PXE-like network booting functionality for z/VM guests |
 | 51 | [JosepMariaBlasco/rexx-parser](https://github.com/JosepMariaBlasco/rexx-parser) | 4 | 0 | 1 | Apache-2.0 | 2026-10-18 | A parser for Rexx and ooRexx |
 | 52 | [mikebeer/pipe](https://github.com/mikebeer/pipe) | 4 | 0 | 1 | GPL-3.0 | 2026-10-30 | A REXX based pipe implementation |
-| 53 | [vinatron/zUTILS](https://github.com/vinatron/zUTILS) | 4 | 0 | 2 | NOASSERTION | 2026-09-23 | Utilities i developed for system setup |
+| 53 | [vinatron/zUTILS](https://github.com/vinatron/zUTILS) | 4 | 0 | 2 | NOASSERTION | 2026-12-20 | Utilities i developed for system setup |
 | 54 | [rvjansen/rexx-repository](https://github.com/rvjansen/rexx-repository) | 4 | 0 | 0 | — | 2019-11-05 | Source and libraries for all things Rexx |
 | 55 | [lbdyck/ftpb](https://github.com/lbdyck/ftpb) | 4 | 2 | 6 | — | 2026-07-17 | ISPF Dialog to drive FTP - both foreground and batch |
 | 56 | [moshix/rexxc](https://github.com/moshix/rexxc) | 4 | 1 | 0 | — | 2022-04-01 | REXX compiler in BREXX/Regina |

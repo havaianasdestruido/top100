@@ -1,13 +1,13 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,202** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,217** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,505 | 160 | 9 | Apache-2.0 | 2026-12-15 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
-| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,711 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
-| 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,519 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
-| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,016 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,506 | 160 | 9 | Apache-2.0 | 2026-12-15 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,709 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
+| 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
+| 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,017 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 916 | 1,025 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 625 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
@@ -26,7 +26,7 @@ Ranked by stars. GitHub reports **41,202** total repositories matching `language
 | 20 | [pebri86/esplay_micro_hardware](https://github.com/pebri86/esplay_micro_hardware) | 262 | 54 | 1 | — | 2019-11-26 | Micro version of esplay hardware, ESP32 based gaming console |
 | 21 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
 | 22 | [Attempto/APE](https://github.com/Attempto/APE) | 234 | 35 | 18 | NOASSERTION | 2024-04-21 | Parser for Attempto Controlled English (ACE) |
-| 23 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 216 | 42 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
+| 23 | [QuantumVillage/UncutGem](https://github.com/QuantumVillage/UncutGem) | 217 | 42 | 6 | AGPL-3.0 | 2026-01-20 | A prototype Full Stack fully Open Source NV Center Diamond Magnetometer |
 | 24 | [triska/clpz](https://github.com/triska/clpz) | 214 | 15 | 29 | — | 2024-02-05 | Constraint Logic Programming over Integers |
 | 25 | [metagol/metagol](https://github.com/metagol/metagol) | 212 | 28 | 3 | BSD-3-Clause | 2021-09-13 | Metagol - an inductive logic programming system |
 | 26 | [dtonhofer/prolog_notes](https://github.com/dtonhofer/prolog_notes) | 211 | 26 | 3 | NOASSERTION | 2026-01-29 | Some notes taken while working on Prolog |
@@ -65,12 +65,12 @@ Ranked by stars. GitHub reports **41,202** total repositories matching `language
 | 59 | [rsennrich/ParZu](https://github.com/rsennrich/ParZu) | 92 | 24 | 1 | GPL-2.0 | 2026-12-09 | The Zurich Dependency Parser for German |
 | 60 | [friguzzi/cplint](https://github.com/friguzzi/cplint) | 89 | 16 | 0 | NOASSERTION | 2026-12-13 | cplint is a suite of programs for reasoning with probabilistic logic programs |
 | 61 | [wouterbeek/prolog_library_collection](https://github.com/wouterbeek/prolog_library_collection) | 87 | 15 | 0 | MIT | 2024-08-31 | A collection of Prolog libraries. |
-| 62 | [QuantumVillage/EntropyLoop](https://github.com/QuantumVillage/EntropyLoop) | 83 | 14 | 8 | MPL-2.0 | 2026-09-01 | A Fully Open Source, Low Cost Phase-Diffusion Quantum Random Number Generator Using Off the Shelf Parts, Brought to y... |
+| 62 | [QuantumVillage/EntropyLoop](https://github.com/QuantumVillage/EntropyLoop) | 83 | 15 | 8 | MPL-2.0 | 2026-09-01 | A Fully Open Source, Low Cost Phase-Diffusion Quantum Random Number Generator Using Off the Shelf Parts, Brought to y... |
 | 63 | [OpenSprinkler/OpenSprinkler-Hardware](https://github.com/OpenSprinkler/OpenSprinkler-Hardware) | 80 | 47 | 0 | CERN-OHL-S-2.0 | 2026-04-25 | OpenSprinkler Hardware Design files |
 | 64 | [alhassy/PrologCheatSheet](https://github.com/alhassy/PrologCheatSheet) | 78 | 4 | 0 | — | 2020-09-16 | Basics of relational programming with Prolog —PROgramming in LOGic ^_^ |
 | 65 | [xmonader/prolog-rands](https://github.com/xmonader/prolog-rands) | 78 | 34 | 0 | — | 2018-12-26 | random stuff in prolog |
 | 66 | [spectector/spectector](https://github.com/spectector/spectector) | 76 | 9 | 1 | Apache-2.0 | 2021-07-14 | Automatic detection of speculative information flows |
-| 67 | [LHNCBC/SemRep](https://github.com/LHNCBC/SemRep) | 73 | 15 | 8 | — | 2026-09-03 |  |
+| 67 | [LHNCBC/SemRep](https://github.com/LHNCBC/SemRep) | 73 | 16 | 8 | — | 2026-09-03 |  |
 | 68 | [rachelwiles/GoT-Check](https://github.com/rachelwiles/GoT-Check) | 71 | 13 | 0 | — | 2019-04-15 | :crossed_swords: Game of Thrones character database and family trees in Prolog |
 | 69 | [YanaRGeorgieva/Logic-programming](https://github.com/YanaRGeorgieva/Logic-programming) | 66 | 4 | 1 | — | 2023-07-29 |  |
 | 70 | [CarlosGS/Open-Radiation-Detector](https://github.com/CarlosGS/Open-Radiation-Detector) | 65 | 8 | 0 | — | 2023-12-31 | Portable radiation detector based on an ionization chamber |

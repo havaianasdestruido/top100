@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [tobykurien/WebApps](https://github.com/tobykurien/WebApps) | 251 | 33 | 87 | MIT | 2024-12-09 | DEPRECATED ⛔️ Android app to provide sandboxed (private) browsing of webapps |
-| 2 | [franca/franca](https://github.com/franca/franca) | 242 | 74 | 86 | EPL-1.0 | 2026-03-27 | A framework for defining and transforming interfaces |
+| 2 | [franca/franca](https://github.com/franca/franca) | 242 | 73 | 86 | EPL-1.0 | 2026-03-27 | A framework for defining and transforming interfaces |
 | 3 | [tobykurien/Xtendroid](https://github.com/tobykurien/Xtendroid) | 240 | 22 | 19 | MIT | 2017-02-14 | Xtendroid is a DSL (domain-specific language) for Android that greatly reduces boilerplate code while providing great... |
 | 4 | [jhipster/jhipster-ide](https://github.com/jhipster/jhipster-ide) | 131 | 36 | 4 | — | 2025-12-31 | An IDE for the JHipster Domain Language |
 | 5 | [ThomDietrich/openhab-config](https://github.com/ThomDietrich/openhab-config) | 127 | 30 | 0 | — | 2018-07-17 | My complete home automation setup as configured in openHAB 🏠💡🎚🤖 |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 18 | [vorburger/opendaylight-eclipse-setup](https://github.com/vorburger/opendaylight-eclipse-setup) | 50 | 7 | 1 | EPL-1.0 | 2021-09-11 | Eclipse "Oomph" setup models for OpenDaylight |
 | 19 | [xtext/xtend-gradle-plugin](https://github.com/xtext/xtend-gradle-plugin) | 46 | 8 | 0 | EPL-1.0 | 2015-12-16 | Deprecated, please see the xtext-gradle-plugin instead |
 | 20 | [COVESA/franca_ara_tools](https://github.com/COVESA/franca_ara_tools) | 46 | 17 | 31 | EPL-2.0 | 2022-04-25 | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
-| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 12 | — | 2026-12-18 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
+| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 11 | — | 2026-12-19 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
 | 23 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
 | 24 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 9 | EPL-2.0 | 2026-12-07 | Server implementation for the Sprotty diagramming framework |

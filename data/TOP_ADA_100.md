@@ -1,17 +1,17 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,789** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,792** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [AdaCore/gnatstudio](https://github.com/AdaCore/gnatstudio) | 536 | 67 | 57 | — | 2026-12-17 | GNAT Studio is a powerful and lightweight IDE for Ada and SPARK. |
 | 2 | [tsoding/eepers](https://github.com/tsoding/eepers) | 487 | 29 | 5 | MIT | 2024-05-26 | Simple Turn-based Game |
 | 3 | [pyjarrett/septum](https://github.com/pyjarrett/septum) | 466 | 14 | 9 | Apache-2.0 | 2026-09-26 | Context-based code search tool |
-| 4 | [alire-project/alire](https://github.com/alire-project/alire) | 420 | 64 | 377 | GPL-3.0 | 2026-12-14 | Command-line tool from the Alire project and supporting library |
-| 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 343 | 82 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
+| 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 377 | GPL-3.0 | 2026-12-14 | Command-line tool from the Alire project and supporting library |
+| 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 344 | 82 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
 | 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 336 | 50 | 11 | GPL-3.0 | 2026-12-18 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
 | 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 308 | 70 | 28 | GPL-3.0 | 2026-12-18 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
-| 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 290 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
+| 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 291 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
 | 9 | [AdaCore/Ada_Drivers_Library](https://github.com/AdaCore/Ada_Drivers_Library) | 285 | 166 | 23 | BSD-3-Clause | 2026-08-19 | Ada source code and complete sample GNAT projects for selected bare-board platforms supported by GNAT. |
 | 10 | [jrmarino/synth](https://github.com/jrmarino/synth) | 275 | 20 | 8 | ISC | 2026-11-29 | Next D/Ports build tool for live systems (Alternative for Portmaster and Portupgrade tools) |
 | 11 | [AdaCore/gnat-llvm](https://github.com/AdaCore/gnat-llvm) | 239 | 33 | 5 | — | 2026-12-18 | LLVM based GNAT compiler |
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 13 | [zertovitch/hac](https://github.com/zertovitch/hac) | 181 | 22 | 7 | MIT | 2026-12-16 | HAC Ada Compiler - a small, quick Ada compiler fully in Ada |
 | 14 | [AdaCore/libadalang](https://github.com/AdaCore/libadalang) | 174 | 49 | 21 | NOASSERTION | 2026-12-15 | Ada semantic analysis library. |
 | 15 | [tofgarion/spark-by-example](https://github.com/tofgarion/spark-by-example) | 169 | 19 | 2 | — | 2022-08-16 | SPARK by Example is an adaptation of ACSL by Example for SPARK 2014, a programming language which is a formally verif... |
-| 16 | [AdaCore/aws](https://github.com/AdaCore/aws) | 164 | 49 | 41 | NOASSERTION | 2026-12-18 | AWS is a complete framework to develop Web based applications in Ada. |
+| 16 | [AdaCore/aws](https://github.com/AdaCore/aws) | 164 | 49 | 41 | NOASSERTION | 2026-12-19 | AWS is a complete framework to develop Web based applications in Ada. |
 | 17 | [rod-chapman/SPARKNaCl](https://github.com/rod-chapman/SPARKNaCl) | 141 | 16 | 5 | BSD-3-Clause | 2026-12-16 | SPARK 2014 re-implementation of the TweetNaCl crypto library |
 | 18 | [ada-game-framework/sdlada](https://github.com/ada-game-framework/sdlada) | 135 | 38 | 24 | Zlib | 2026-12-01 | Ada 2022 bindings to SDL 2 |
 | 19 | [AdaCore/RecordFlux](https://github.com/AdaCore/RecordFlux) | 132 | 10 | 186 | Apache-2.0 | 2026-10-01 | Formal specification and generation of verifiable binary parsers, message generators and protocol state machines |
@@ -32,8 +32,8 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 26 | [PatrikFehrenbach/amass-tools](https://github.com/PatrikFehrenbach/amass-tools) | 108 | 26 | 0 | — | 2020-10-18 | OWASP Amass data source scripts (assetfinder, findomain, github, subfinder) |
 | 27 | [flyx/OpenGLAda](https://github.com/flyx/OpenGLAda) | 107 | 18 | 4 | MIT | 2026-10-28 | Thick Ada binding for OpenGL and GLFW |
 | 28 | [AdaDoom3/TurboAda](https://github.com/AdaDoom3/TurboAda) | 106 | 14 | 0 | — | 2026-12-05 | An Ada ~2022 LLVM compiler |
-| 29 | [AdaCore/langkit](https://github.com/AdaCore/langkit) | 95 | 34 | 10 | NOASSERTION | 2026-12-17 | Language creation framework. |
-| 30 | [docandrew/CuBit](https://github.com/docandrew/CuBit) | 91 | 5 | 0 | GPL-3.0 | 2026-12-18 | General-purpose, formally-verified, 64-bit operating system in SPARK/Ada for x86-64 |
+| 29 | [AdaCore/langkit](https://github.com/AdaCore/langkit) | 96 | 34 | 10 | NOASSERTION | 2026-12-17 | Language creation framework. |
+| 30 | [docandrew/CuBit](https://github.com/docandrew/CuBit) | 91 | 5 | 1 | GPL-3.0 | 2026-12-19 | General-purpose, formally-verified, 64-bit operating system in SPARK/Ada for x86-64 |
 | 31 | [MayaPosch/Sarge](https://github.com/MayaPosch/Sarge) | 91 | 15 | 0 | BSD-3-Clause | 2025-08-26 | Simple command line argument parser for C++ and Ada. |
 | 32 | [Lucretia/bare_bones](https://github.com/Lucretia/bare_bones) | 88 | 12 | 0 | NOASSERTION | 2016-11-20 | Ada Bare Bones OS development tutorial source code |
 | 33 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 87 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 38 | [AdaCore/gprbuild](https://github.com/AdaCore/gprbuild) | 81 | 27 | 41 | NOASSERTION | 2026-11-09 | GPRbuild is an advanced build system designed to help automate the construction of multi-language systems. |
 | 39 | [wookey-project/ewok-kernel](https://github.com/wookey-project/ewok-kernel) | 81 | 10 | 2 | Apache-2.0 | 2021-05-27 | A secure and high performances microkernel for building secure MCU-based IoTs |
 | 40 | [simonjwright/FreeRTOS-Ada](https://github.com/simonjwright/FreeRTOS-Ada) | 80 | 18 | 7 | GPL-3.0 | 2025-03-18 | This project contains various GNAT Ada Run Time Systems (RTSs) based on FreeRTOS for MCUs: the Arduino Due, the STM32... |
-| 41 | [janverschelde/PHCpack](https://github.com/janverschelde/PHCpack) | 79 | 25 | 46 | GPL-3.0 | 2026-12-18 | The primary source code repository for PHCpack, a software package to solve polynomial systems with homotopy continua... |
+| 41 | [janverschelde/PHCpack](https://github.com/janverschelde/PHCpack) | 79 | 25 | 46 | GPL-3.0 | 2026-12-20 | The primary source code repository for PHCpack, a software package to solve polynomial systems with homotopy continua... |
 | 42 | [OpenAADL/ocarina](https://github.com/OpenAADL/ocarina) | 77 | 33 | 48 | NOASSERTION | 2022-03-23 | AADL model processor: mappings to code (C, Ada); Petri Nets; scheduling tools (MAST, Cheddar); WCET; REAL |
 | 43 | [AdaCore/bb-runtimes](https://github.com/AdaCore/bb-runtimes) | 74 | 67 | 6 | NOASSERTION | 2026-12-16 | Source repository for the GNAT Bare Metal BSPs |
 | 44 | [GeneralZDS/FPGA-DCNN-Accelerator](https://github.com/GeneralZDS/FPGA-DCNN-Accelerator) | 74 | 15 | 5 | — | 2019-06-11 | 基于HLS的高效深度卷积神经网络FPGA实现方法 |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 56 | [AdaCoreU/Courses](https://github.com/AdaCoreU/Courses) | 57 | 19 | 0 | — | 2020-03-16 | This repository contains course material published to the AdaCore University website |
 | 57 | [AdaCore/gnatcoll-core](https://github.com/AdaCore/gnatcoll-core) | 56 | 36 | 14 | NOASSERTION | 2026-12-07 | GNAT Components Collection – Core packages |
 | 58 | [parasail-lang/parasail](https://github.com/parasail-lang/parasail) | 54 | 5 | 2 | Apache-2.0 | 2026-12-15 | Parallel Specification and Implementation Language |
-| 59 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 54 | 6 | 0 | NOASSERTION | 2026-12-15 | Ada language framework |
+| 59 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 54 | 6 | 0 | NOASSERTION | 2026-12-19 | Ada language framework |
 | 60 | [lasp/adamant](https://github.com/lasp/adamant) | 53 | 13 | 9 | Apache-2.0 | 2026-12-18 | A model-based flight software framework for Ada |
 | 61 | [yaml/AdaYaml](https://github.com/yaml/AdaYaml) | 49 | 10 | 5 | MIT | 2026-03-05 | experimental YAML implementation in Ada |
 | 62 | [AdaCore/gnatcoverage](https://github.com/AdaCore/gnatcoverage) | 48 | 12 | 5 | — | 2026-12-18 | GNATcoverage: Coverage Analysis Tool |
@@ -93,7 +93,7 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 87 | [kqr/qweyboard](https://github.com/kqr/qweyboard) | 38 | 3 | 3 | ISC | 2017-03-11 | [HOLD] Qweyboard aims to be a Velotype/Veyboard like experience on a regular standard computer keyboard. I really lik... |
 | 88 | [Fabien-Chouteau/Wee-Noise-Maker](https://github.com/Fabien-Chouteau/Wee-Noise-Maker) | 37 | 3 | 0 | GPL-3.0 | 2024-04-25 | Open source pocket synthesizer |
 | 89 | [AdaCore/Certyflie](https://github.com/AdaCore/Certyflie) | 37 | 18 | 3 | GPL-3.0 | 2018-09-25 |  |
-| 90 | [stcarrez/ada-keystore](https://github.com/stcarrez/ada-keystore) | 37 | 5 | 4 | Apache-2.0 | 2026-11-29 | Ada Keystore - protect your sensitive data with secure storage |
+| 90 | [stcarrez/ada-keystore](https://github.com/stcarrez/ada-keystore) | 37 | 5 | 4 | Apache-2.0 | 2026-12-19 | Ada Keystore - protect your sensitive data with secure storage |
 | 91 | [raph-amiard/ada-synth-lib](https://github.com/raph-amiard/ada-synth-lib) | 36 | 6 | 7 | — | 2020-05-31 | Simple audio synthesis library |
 | 92 | [jrcarter/PragmARC](https://github.com/jrcarter/PragmARC) | 36 | 7 | 0 | — | 2026-10-17 | The PragmAda Reusable Components |
 | 93 | [stcarrez/sql-benchmark](https://github.com/stcarrez/sql-benchmark) | 35 | 2 | 3 | Apache-2.0 | 2022-09-08 | Tool to make SQL benchmark on different drivers, languages and databases |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **10,789** total repositories matching `language
 | 95 | [jrmarino/AdaBase](https://github.com/jrmarino/AdaBase) | 35 | 4 | 5 | ISC | 2022-10-16 | Thick database bindings to MySQL, PostgreSQL and SQLite for Ada |
 | 96 | [AdaCore/ada-traits-containers](https://github.com/AdaCore/ada-traits-containers) | 35 | 14 | 1 | NOASSERTION | 2024-11-05 | Generic Ada Library for Algorithms and Containers |
 | 97 | [Blunk-electronic/M-1](https://github.com/Blunk-electronic/M-1) | 35 | 4 | 2 | GPL-2.0 | 2025-05-05 | An OpenSource Boundary Scan Test System (JTAG / IEEE1149.x) |
-| 98 | [pmunts/muntsos](https://github.com/pmunts/muntsos) | 34 | 3 | 0 | NOASSERTION | 2026-12-12 | MuntsOS Embedded Linux |
+| 98 | [pmunts/muntsos](https://github.com/pmunts/muntsos) | 34 | 3 | 0 | NOASSERTION | 2026-12-20 | MuntsOS Embedded Linux |
 | 99 | [BrentSeidel/Ada-Lisp](https://github.com/BrentSeidel/Ada-Lisp) | 34 | 2 | 1 | GPL-3.0 | 2025-12-14 | Tiny Lisp Interpreter Written in Ada |
 | 100 | [zertovitch/lea](https://github.com/zertovitch/lea) | 33 | 7 | 1 | MIT | 2026-12-17 | LEA is a Lightweight Editor for Ada |

@@ -1,16 +1,16 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,089** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,101** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,680 | 738 | 27 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
+| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,679 | 738 | 27 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
 | 2 | [azac/cobol-on-wheelchair](https://github.com/azac/cobol-on-wheelchair) | 1,037 | 49 | 11 | MIT | 2024-08-10 | Micro web-framework for COBOL |
 | 3 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 707 | 64 | 21 | MIT | 2026-06-28 | A Minecraft server written in COBOL |
 | 4 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 401 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
-| 5 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 308 | 458 | 111 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
+| 5 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 308 | 459 | 111 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
 | 6 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 276 | 11 | 1 | MIT | 2026-12-08 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
-| 7 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 113 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
+| 7 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 112 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 8 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 9 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 169 | 35 | 62 | MIT | 2026-12-16 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
 | 10 | [IonicaBizau/node.cobol](https://github.com/IonicaBizau/node.cobol) | 165 | 12 | 0 | MIT | 2026-12-04 | 📟 Run Node.js code from COBOL. |

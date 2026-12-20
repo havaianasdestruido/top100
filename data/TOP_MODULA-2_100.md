@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **479** total repositories matching `language:Mo
 |---|---|---|---|---|---|---|---|
 | 1 | [rochus-keller/OberonSystem3Native](https://github.com/rochus-keller/OberonSystem3Native) | 168 | 8 | 0 | NOASSERTION | 2026-10-16 | This is a version based on v2.3.7 running on emulated PC i386, native Raspi Model 3b and Zero 2, and eventually Olime... |
 | 2 | [lboasso/oberonc](https://github.com/lboasso/oberonc) | 165 | 20 | 0 | MIT | 2026-04-16 | An Oberon-07 compiler for the JVM |
-| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-18 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
+| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-19 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
 | 4 | [rochus-keller/OberonSystem3](https://github.com/rochus-keller/OberonSystem3) | 121 | 7 | 0 | — | 2026-03-01 | A cross-platform version of the ETH Oberon System 3 compatible with the Oberon+ compiler and IDE |
 | 5 | [Spirit-of-Oberon/ProjectOberon2013](https://github.com/Spirit-of-Oberon/ProjectOberon2013) | 120 | 18 | 1 | NOASSERTION | 2016-04-09 | Project Oberon (New Edition 2013) Unofficial Mirror |
 | 6 | [btreut/a2](https://github.com/btreut/a2) | 96 | 12 | 0 | — | 2024-04-03 | Active Oberon System (AOS), aka A2, and Bluebottle OS |
@@ -23,19 +23,19 @@ Ranked by stars. GitHub reports **479** total repositories matching `language:Mo
 | 17 | [Spirit-of-Oberon/oo2c](https://github.com/Spirit-of-Oberon/oo2c) | 36 | 9 | 1 | GPL-2.0 | 2016-04-05 | Optimizing Oberon-2 Compiler |
 | 18 | [GunterMueller/N.Wirth_Compiler_Construction_Archived](https://github.com/GunterMueller/N.Wirth_Compiler_Construction_Archived) | 36 | 15 | 1 | — | 2023-05-18 | Source in Pascal, Modula-2 and Oberon for PL/0 and Oberon-0 from N. Wirth's books about Compiler Contruction. |
 | 19 | [andreaspirklbauer/Oberon-building-tools](https://github.com/andreaspirklbauer/Oberon-building-tools) | 29 | 2 | 0 | — | 2026-11-10 | System building tools for the Project Oberon 2013 and Extended Oberon operating systems |
-| 20 | [trijezdci/MOCKA](https://github.com/trijezdci/MOCKA) | 27 | 3 | 6 | — | 2026-12-18 | MOCKA Modula-2 Compiler System, originally by GMD |
+| 20 | [trijezdci/MOCKA](https://github.com/trijezdci/MOCKA) | 28 | 3 | 6 | — | 2026-12-19 | MOCKA Modula-2 Compiler System, originally by GMD |
 | 21 | [kekcleader/oberon](https://github.com/kekcleader/oberon) | 22 | 1 | 0 | GPL-3.0 | 2020-04-27 | An Oberon compiler written from scratch and a book to aid its understanding. |
 | 22 | [lboasso/oberon0](https://github.com/lboasso/oberon0) | 22 | 1 | 0 | MIT | 2023-05-11 | Adapted source code of Niklaus Wirth's "Compiler Construction" book |
 | 23 | [GunterMueller/Modula-2_Libraries](https://github.com/GunterMueller/Modula-2_Libraries) | 21 | 1 | 0 | — | 2018-09-11 | Collection of Modula-2 Libraries |
-| 24 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 20 | 1 | 1 | BSD-2-Clause | 2026-12-08 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
+| 24 | [tuna4ll/mosaic](https://github.com/tuna4ll/mosaic) | 20 | 1 | 1 | BSD-2-Clause | 2026-12-19 | A lightweight, retro UNIX desktop environment for X11, written in Modula-2. |
 | 25 | [pkclsoft/ORCA-Modula-2](https://github.com/pkclsoft/ORCA-Modula-2) | 19 | 2 | 0 | NOASSERTION | 2022-01-04 | Source code for ORCA/Modula-2 |
 | 26 | [k-john-gough/gpmclr](https://github.com/k-john-gough/gpmclr) | 18 | 4 | 0 | NOASSERTION | 2017-05-11 | GPM/CLR is an implementation of the historical Gardens-Point Modula-2 compiler for the .NET runtime. It provides an e... |
 | 27 | [hansklav/Oberon-07](https://github.com/hansklav/Oberon-07) | 18 | 1 | 0 | — | 2024-10-02 | My favourite programming language. |
 | 28 | [m2sf/m2bsk](https://github.com/m2sf/m2bsk) | 17 | 2 | 2 | — | 2026-08-24 | Modula-2 R10 Compiler supporting the M2 R10 Bootstrap Kernel subset (BSK). |
-| 29 | [DosWorld/toc](https://github.com/DosWorld/toc) | 16 | 0 | 4 | Unlicense | 2026-09-09 | Self-hosted Trubo Oberon Compiler for DOS, produces pure 8086/87 code. |
+| 29 | [DosWorld/toc](https://github.com/DosWorld/toc) | 17 | 0 | 4 | Unlicense | 2026-09-09 | Self-hosted Trubo Oberon Compiler for DOS, produces pure 8086/87 code. |
 | 30 | [sergundo/A2Community](https://github.com/sergundo/A2Community) | 15 | 13 | 0 | — | 2019-12-20 | Unofficial mirror of the Oberon Community Repository |
 | 31 | [illuria/manush](https://github.com/illuria/manush) | 14 | 1 | 1 | BSD-2-Clause | 2025-08-08 | Simple, efficient, and highly customisable menu shell. |
-| 32 | [andreaspirklbauer/Oberon-retro-compiler](https://github.com/andreaspirklbauer/Oberon-retro-compiler) | 13 | 2 | 0 | — | 2026-12-18 | Oberon compiler which supports LOOP, EXIT, WITH, multiple RETURNs and forward declarations of procedures |
+| 32 | [andreaspirklbauer/Oberon-retro-compiler](https://github.com/andreaspirklbauer/Oberon-retro-compiler) | 13 | 2 | 0 | — | 2026-12-19 | Oberon compiler which supports LOOP, EXIT, WITH, multiple RETURNs and forward declarations of procedures |
 | 33 | [GunterMueller/DEC-Modula-2](https://github.com/GunterMueller/DEC-Modula-2) | 13 | 2 | 0 | — | 2026-03-14 | A Modula-2 compiler for VAX BSD + ULTRIX and for MIPS/ULTRIX is available with sources. In comp.lang.modula2 this one... |
 | 34 | [gh055/m2emul](https://github.com/gh055/m2emul) | 13 | 6 | 0 | GPL-3.0 | 2022-05-09 | Modula-2 M-Code Interpreter |
 | 35 | [trijezdci/m2cc](https://github.com/trijezdci/m2cc) | 13 | 1 | 0 | — | 2017-06-08 | Modula-2 Core Compiler |
@@ -61,13 +61,13 @@ Ranked by stars. GitHub reports **479** total repositories matching `language:Mo
 | 55 | [abougouffa/m2hpf](https://github.com/abougouffa/m2hpf) | 7 | 0 | 0 | LGPL-3.0 | 2023-04-08 | HPF - DT High Performance File Format high speed decoding library, aka. a library to read Delsys EMGworks *.hpf files |
 | 56 | [Oric4ever/Reversing-Turbo-Modula2](https://github.com/Oric4ever/Reversing-Turbo-Modula2) | 7 | 0 | 2 | — | 2021-11-12 |  |
 | 57 | [bobbl/oberon-riscv](https://github.com/bobbl/oberon-riscv) | 7 | 2 | 0 | ISC | 2019-12-18 | Oberon compiler for RISC-V |
-| 58 | [andreaspirklbauer/Oberon-module-contexts](https://github.com/andreaspirklbauer/Oberon-module-contexts) | 7 | 0 | 0 | — | 2026-12-18 | Module contexts for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operating systems |
+| 58 | [andreaspirklbauer/Oberon-module-contexts](https://github.com/andreaspirklbauer/Oberon-module-contexts) | 7 | 0 | 0 | — | 2026-12-19 | Module contexts for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operating systems |
 | 59 | [lboasso/oberon0vm](https://github.com/lboasso/oberon0vm) | 7 | 1 | 0 | MIT | 2021-05-06 | Oberon-0 compiler for a bytecode VM |
 | 60 | [norayr/o7c](https://github.com/norayr/o7c) | 7 | 2 | 0 | — | 2019-06-10 | oberon-07 compiler |
 | 61 | [schierlm/Oberon-Linux-Revival](https://github.com/schierlm/Oberon-Linux-Revival) | 7 | 2 | 0 | NOASSERTION | 2020-06-27 | Files from Oberon Linux Revival extracted and converted to be readable on a modern OS |
 | 62 | [ygrayne/oberon-rtk](https://github.com/ygrayne/oberon-rtk) | 7 | 0 | 0 | — | 2026-11-03 |  |
 | 63 | [sam-falvo/OberonSystem2013-srcs](https://github.com/sam-falvo/OberonSystem2013-srcs) | 7 | 1 | 0 | — | 2016-02-19 | Sources for 2013 Oberon System. |
-| 64 | [andreaspirklbauer/Oberon-forward-references-of-procedures](https://github.com/andreaspirklbauer/Oberon-forward-references-of-procedures) | 7 | 0 | 0 | — | 2026-12-18 | Modified Oberon-07 compiler for the Project Oberon 2013 and Extended Oberon operating systems that generates and fixe... |
+| 64 | [andreaspirklbauer/Oberon-forward-references-of-procedures](https://github.com/andreaspirklbauer/Oberon-forward-references-of-procedures) | 7 | 0 | 0 | — | 2026-12-19 | Modified Oberon-07 compiler for the Project Oberon 2013 and Extended Oberon operating systems that generates and fixe... |
 | 65 | [zlaski/sb1d](https://github.com/zlaski/sb1d) | 6 | 0 | 0 | NOASSERTION | 2023-10-18 | The Slim Binary™ Decoder |
 | 66 | [wgottwalt/gnu_modula2_playground](https://github.com/wgottwalt/gnu_modula2_playground) | 6 | 0 | 0 | GPL-3.0 | 2026-05-13 | Just a playground for the GCC GNU Modula-2 frontend |
 | 67 | [charlesap/projectsilicon](https://github.com/charlesap/projectsilicon) | 6 | 2 | 0 | MIT | 2024-03-21 | Project Oberon ported to 64-bit Arm |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **479** total repositories matching `language:Mo
 | 73 | [norayr/diaspora2hugo](https://github.com/norayr/diaspora2hugo) | 6 | 2 | 0 | — | 2023-02-07 | diaspora to hugo migration tool. |
 | 74 | [norayr/armdicto-hack](https://github.com/norayr/armdicto-hack) | 6 | 0 | 0 | — | 2022-09-08 |  |
 | 75 | [valexey/bigbench](https://github.com/valexey/bigbench) | 6 | 6 | 0 | — | 2016-12-28 | Big file sorting benchmark. Size of file is greater then size of available RAM. |
-| 76 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-18 | Improved import/export for the Project Oberon system |
+| 76 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-19 | Improved import/export for the Project Oberon system |
 | 77 | [tmartiro/voc-snake](https://github.com/tmartiro/voc-snake) | 6 | 0 | 0 | MIT | 2024-10-23 | Snake written in VOC using Raylib. |
 | 78 | [trijezdci/m2ccpim](https://github.com/trijezdci/m2ccpim) | 5 | 0 | 0 | — | 2017-06-08 | Modula-2 Core Compiler (PIM compliant sources) |
 | 79 | [andreaspirklbauer/Oberon-numeric-case-statement](https://github.com/andreaspirklbauer/Oberon-numeric-case-statement) | 5 | 1 | 0 | — | 2025-01-05 | Numeric case statement for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operatin... |

@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,484** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,478** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ Ranked by stars. GitHub reports **2,484** total repositories matching `language:
 | 5 | [robhagemans/hoard-of-gwbasic](https://github.com/robhagemans/hoard-of-gwbasic) | 140 | 26 | 0 | — | 2022-07-04 | A collection of GW-BASIC code by various authors |
 | 6 | [HudsonGTV/STILLALI](https://github.com/HudsonGTV/STILLALI) | 136 | 4 | 2 | — | 2024-08-31 | A program designed to run on an 8088 based computer (preferrably with an amber monochrome CRT). Mimicks the end credi... |
 | 7 | [spiroharvey/c64](https://github.com/spiroharvey/c64) | 125 | 5 | 2 | — | 2023-01-19 | my c=64 files and code |
-| 8 | [guidol70/RunCPM_RPi_Pico](https://github.com/guidol70/RunCPM_RPi_Pico) | 125 | 17 | 2 | — | 2026-07-06 | RunCPM for the Raspberry Pico |
-| 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 110 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
+| 8 | [guidol70/RunCPM_RPi_Pico](https://github.com/guidol70/RunCPM_RPi_Pico) | 124 | 17 | 2 | — | 2026-07-06 | RunCPM for the Raspberry Pico |
+| 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 109 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
 | 11 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 62 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 12 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |

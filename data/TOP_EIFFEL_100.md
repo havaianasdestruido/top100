@@ -18,16 +18,16 @@ Ranked by stars. GitHub reports **1,173** total repositories matching `language:
 | 12 | [tioui/Eiffel_Game2](https://github.com/tioui/Eiffel_Game2) | 21 | 7 | 10 | NOASSERTION | 2026-03-13 | A game library for EiffelStudio. |
 | 13 | [arnobl/structural-typing-examples](https://github.com/arnobl/structural-typing-examples) | 20 | 8 | 0 | GPL-3.0 | 2018-11-16 | Examples in various programming languages about how structural typing is supported |
 | 14 | [eiffelhub/json](https://github.com/eiffelhub/json) | 18 | 13 | 4 | NOASSERTION | 2020-08-26 | Eiffel JSON library |
-| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-18 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
+| 15 | [finnianr/Eiffel-Loop](https://github.com/finnianr/Eiffel-Loop) | 18 | 3 | 2 | NOASSERTION | 2026-12-19 | Collection of more than 4100 classes for the Eiffel language including libraries, example programs and development to... |
 | 16 | [eiffelhub/Traffic3](https://github.com/eiffelhub/Traffic3) | 14 | 7 | 0 | — | 2020-07-20 | City modeling library and applications |
 | 17 | [peberlein/WEE](https://github.com/peberlein/WEE) | 13 | 5 | 2 | MIT | 2018-11-16 | A small editor for Euphoria programming |
 | 18 | [EiffelSoftware/libraries](https://github.com/EiffelSoftware/libraries) | 12 | 5 | 0 | — | 2025-09-19 | Please use the new mirrror https://github.com/EiffelSoftware/es-libraries |
 | 19 | [emartisoft/amiget](https://github.com/emartisoft/amiget) | 12 | 0 | 0 | MIT | 2024-05-01 | A console application to search for and download packages from aminet on AmigaOS 3.X |
 | 20 | [tioui/eiffel_game_lib](https://github.com/tioui/eiffel_game_lib) | 12 | 2 | 0 | NOASSERTION | 2016-04-25 | A Game library for ISE Eiffel |
-| 21 | [jvelilla/EiffelWebNino](https://github.com/jvelilla/EiffelWebNino) | 11 | 8 | 0 | NOASSERTION | 2013-10-16 | HTTPD server in Eiffel |
-| 22 | [oligot/epm](https://github.com/oligot/epm) | 11 | 3 | 2 | MIT | 2013-12-20 | Eiffel Package Manager based on npm |
-| 23 | [jocelyn/bricabrac](https://github.com/jocelyn/bricabrac) | 11 | 10 | 0 | — | 2026-02-26 | Eiffel XMPP, Eiffel Twitter, and a bunch of Eiffel classes, Eiffel libraries, and tools. |
-| 24 | [imustafin/brie_doom](https://github.com/imustafin/brie_doom) | 11 | 0 | 3 | GPL-2.0 | 2025-09-09 | DOOM source port in Eiffel with SDL2 |
+| 21 | [imustafin/brie_doom](https://github.com/imustafin/brie_doom) | 12 | 0 | 3 | GPL-2.0 | 2025-09-09 | DOOM source port in Eiffel with SDL2 |
+| 22 | [jvelilla/EiffelWebNino](https://github.com/jvelilla/EiffelWebNino) | 11 | 8 | 0 | NOASSERTION | 2013-10-16 | HTTPD server in Eiffel |
+| 23 | [oligot/epm](https://github.com/oligot/epm) | 11 | 3 | 2 | MIT | 2013-12-20 | Eiffel Package Manager based on npm |
+| 24 | [jocelyn/bricabrac](https://github.com/jocelyn/bricabrac) | 11 | 10 | 0 | — | 2026-02-26 | Eiffel XMPP, Eiffel Twitter, and a bunch of Eiffel classes, Eiffel libraries, and tools. |
 | 25 | [jvelilla/RosettaCode](https://github.com/jvelilla/RosettaCode) | 10 | 8 | 0 | — | 2020-07-16 | Examples in Eiffel |
 | 26 | [ZXDunny/Docky](https://github.com/ZXDunny/Docky) | 10 | 0 | 2 | MIT | 2026-07-27 | Amiga OS3.2+ Icon dock with plugin API - PiStorm recommended |
 | 27 | [berenddeboer/xplain2sql](https://github.com/berenddeboer/xplain2sql) | 10 | 2 | 0 | NOASSERTION | 2021-02-01 | Translate semantic database language Xplain to SQL |
@@ -96,11 +96,11 @@ Ranked by stars. GitHub reports **1,173** total repositories matching `language:
 | 90 | [ImageGuidedTherapyLab/KalmanLocalization](https://github.com/ImageGuidedTherapyLab/KalmanLocalization) | 3 | 1 | 0 | — | 2012-04-09 |  |
 | 91 | [jvelilla/ewss](https://github.com/jvelilla/ewss) | 3 | 0 | 0 | — | 2013-11-04 | Eiffel WebSocket Server |
 | 92 | [bitplanpl/GoSnap](https://github.com/bitplanpl/GoSnap) | 3 | 0 | 0 | MIT | 2026-01-17 | Snaps windows to screen edges for Amiga |
-| 93 | [Eiffel-Workshop/shablon](https://github.com/Eiffel-Workshop/shablon) | 3 | 0 | 0 | Apache-2.0 | 2026-10-02 | A small and friendly string formatter for Eiffel |
-| 94 | [jvelilla/eTokyoCabinet](https://github.com/jvelilla/eTokyoCabinet) | 3 | 1 | 0 | — | 2010-07-13 | Eiffel Binding of Tokyo Cabinet |
-| 95 | [volpatto/finel](https://github.com/volpatto/finel) | 3 | 3 | 0 | — | 2018-06-01 | A general purpose FINite ELement code |
-| 96 | [EiffelWebFramework/Redwood](https://github.com/EiffelWebFramework/Redwood) | 3 | 2 | 1 | NOASSERTION | 2016-02-05 | Eiffel Firebase REST API client |
-| 97 | [ghaberek/raylibshim](https://github.com/ghaberek/raylibshim) | 3 | 0 | 0 | — | 2019-07-20 | A shim library for Euphoria and Raylib |
-| 98 | [nadia-polikarpova/eiffelbase2](https://github.com/nadia-polikarpova/eiffelbase2) | 3 | 3 | 0 | — | 2016-01-20 | Fully specified and verified container library for Eiffel |
-| 99 | [CANewbould/OOP-and-Euphoria](https://github.com/CANewbould/OOP-and-Euphoria) | 3 | 0 | 0 | MIT | 2022-01-15 | A set of OOP libraries for use with the OOEU version of the Euphoria programming language |
-| 100 | [nmaguirre/eiffel-subtitle-converter](https://github.com/nmaguirre/eiffel-subtitle-converter) | 3 | 2 | 46 | MIT | 2015-10-25 | A Subtitle Converter developed in Eiffel using Design by Contract |
+| 93 | [jvelilla/MicroGPT](https://github.com/jvelilla/MicroGPT) | 3 | 1 | 0 | — | 2026-02-26 | A pure Eiffel port of Andrej Karpathy's microgpt.py |
+| 94 | [Eiffel-Workshop/shablon](https://github.com/Eiffel-Workshop/shablon) | 3 | 0 | 0 | Apache-2.0 | 2026-10-02 | A small and friendly string formatter for Eiffel |
+| 95 | [jvelilla/eTokyoCabinet](https://github.com/jvelilla/eTokyoCabinet) | 3 | 1 | 0 | — | 2010-07-13 | Eiffel Binding of Tokyo Cabinet |
+| 96 | [volpatto/finel](https://github.com/volpatto/finel) | 3 | 3 | 0 | — | 2018-06-01 | A general purpose FINite ELement code |
+| 97 | [EiffelWebFramework/Redwood](https://github.com/EiffelWebFramework/Redwood) | 3 | 2 | 1 | NOASSERTION | 2016-02-05 | Eiffel Firebase REST API client |
+| 98 | [ghaberek/raylibshim](https://github.com/ghaberek/raylibshim) | 3 | 0 | 0 | — | 2019-07-20 | A shim library for Euphoria and Raylib |
+| 99 | [nadia-polikarpova/eiffelbase2](https://github.com/nadia-polikarpova/eiffelbase2) | 3 | 3 | 0 | — | 2016-01-20 | Fully specified and verified container library for Eiffel |
+| 100 | [CANewbould/OOP-and-Euphoria](https://github.com/CANewbould/OOP-and-Euphoria) | 3 | 0 | 0 | MIT | 2022-01-15 | A set of OOP libraries for use with the OOEU version of the Euphoria programming language |

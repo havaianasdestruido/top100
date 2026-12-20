@@ -1,19 +1,19 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,570** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,569** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,792 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
+| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,791 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,818 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,088 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,089 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
-| 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 638 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
+| 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 0 | MIT | 2026-12-19 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 440 | 29 | 1 | MIT | 2026-12-20 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -47,13 +47,13 @@ Ranked by stars. GitHub reports **4,570** total repositories matching `language:
 | 41 | [svg/svgo-osx-folder-action](https://github.com/svg/svgo-osx-folder-action) | 156 | 16 | 0 | — | 2016-01-31 | OS X Folder Action for SVGO |
 | 42 | [davepwsmith/zotpick-applescript](https://github.com/davepwsmith/zotpick-applescript) | 141 | 19 | 10 | — | 2021-03-13 | Leverage Better-BibTeX's citation picker in Scrivener |
 | 43 | [rkanter/Open-iTerm-or-Terminal-Here...](https://github.com/rkanter/Open-iTerm-or-Terminal-Here...) | 135 | 16 | 5 | MIT | 2020-01-16 | Generates an Applescript app that you can put in your Finder toolbar which will open an iTerm or Terminal tab at the ... |
-| 44 | [abbeycode/AppleScripts](https://github.com/abbeycode/AppleScripts) | 127 | 24 | 3 | — | 2019-03-24 | My collection of scripts I've written over the years |
+| 44 | [abbeycode/AppleScripts](https://github.com/abbeycode/AppleScripts) | 128 | 24 | 3 | — | 2019-03-24 | My collection of scripts I've written over the years |
 | 45 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
 | 46 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 116 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
 | 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 11 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
 | 48 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 112 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
-| 49 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
-| 50 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 110 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
+| 49 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
+| 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
 | 51 | [pjv/open-in-sublime](https://github.com/pjv/open-in-sublime) | 107 | 11 | 0 | WTFPL | 2016-05-12 | (OS X only) Open the current finder window in Sublime Text 2 with a button click |
 | 52 | [briangonzalez/awesome-applescripts](https://github.com/briangonzalez/awesome-applescripts) | 105 | 12 | 2 | — | 2017-12-11 | A collection of awesome, useful, not-so-obvious applescripts. |
 | 53 | [Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value](https://github.com/Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value) | 104 | 13 | 9 | NOASSERTION | 2021-08-08 | A useful script to simultaneously pair a bluetooth device to your Mac in OS X and Boot Camp Windows |
@@ -76,12 +76,12 @@ Ranked by stars. GitHub reports **4,570** total repositories matching `language:
 | 70 | [alexwlchan/notes-export](https://github.com/alexwlchan/notes-export) | 84 | 11 | 0 | MIT | 2015-09-26 | Export HTML copies of Apple Notes |
 | 71 | [macmule/AutoCasperNBI](https://github.com/macmule/AutoCasperNBI) | 81 | 8 | 0 | — | 2019-05-04 | AutoCasperNBI is an app that automates the creation of NetBoot Images (read: NBI’s) for use with Casper Imaging. |
 | 72 | [jneug/osx-script-stuff](https://github.com/jneug/osx-script-stuff) | 80 | 15 | 3 | — | 2018-02-16 | Various scripts I use to automate my mac |
-| 73 | [jdx/tmux-spotify-info](https://github.com/jdx/tmux-spotify-info) | 79 | 8 | 3 | ISC | 2018-03-05 | Shows current song playing on spotify in your tmux status line |
-| 74 | [alldritt/AppleScriptLibraries](https://github.com/alldritt/AppleScriptLibraries) | 79 | 5 | 0 | MIT | 2023-02-09 | A collection of AppleScript libraries. |
+| 73 | [alldritt/AppleScriptLibraries](https://github.com/alldritt/AppleScriptLibraries) | 80 | 5 | 0 | MIT | 2023-02-09 | A collection of AppleScript libraries. |
+| 74 | [jdx/tmux-spotify-info](https://github.com/jdx/tmux-spotify-info) | 79 | 8 | 3 | ISC | 2018-03-05 | Shows current song playing on spotify in your tmux status line |
 | 75 | [kopurando/virga.app-youtube-dl-GUI-for-OS-X](https://github.com/kopurando/virga.app-youtube-dl-GUI-for-OS-X) | 79 | 5 | 7 | GPL-2.0 | 2017-08-29 | Simple one-button "GUI" for youtube-dl for OS X. Downloads videos and extracts audios from youtube, vimeo, mixcloud, ... |
 | 76 | [emorydunn/CaptureOneScripts](https://github.com/emorydunn/CaptureOneScripts) | 78 | 8 | 5 | MIT | 2025-04-02 | A collection of AppleScripts for use with Capture One |
-| 77 | [chris1111/Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) | 75 | 9 | 0 | MIT | 2021-02-17 | This tool is design for create OpenCore Themes Visit BLOG : https://com-chris1111.github.io |
-| 78 | [ChristoferK/AppleScriptive](https://github.com/ChristoferK/AppleScriptive) | 75 | 5 | 1 | MIT | 2019-11-17 | Functional AppleScripts operating out of Keyboard Maestro, Alfred and Automator to optimise productivity. |
+| 77 | [ChristoferK/AppleScriptive](https://github.com/ChristoferK/AppleScriptive) | 76 | 5 | 1 | MIT | 2019-11-17 | Functional AppleScripts operating out of Keyboard Maestro, Alfred and Automator to optimise productivity. |
+| 78 | [chris1111/Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) | 75 | 9 | 0 | MIT | 2021-02-17 | This tool is design for create OpenCore Themes Visit BLOG : https://com-chris1111.github.io |
 | 79 | [Gaelan/WordGit](https://github.com/Gaelan/WordGit) | 74 | 2 | 2 | MIT | 2020-04-10 | Git diff and merge on Word docs, using Word's native support. |
 | 80 | [erfnzdeh/too-lazy-to-refresh](https://github.com/erfnzdeh/too-lazy-to-refresh) | 73 | 0 | 0 | — | 2026-08-08 | A tiny AppleScript that refreshes my Sharif University course-registration page and blasts an alarm the moment it opens. |
 | 81 | [markokaestner/of-task-actions](https://github.com/markokaestner/of-task-actions) | 73 | 9 | 8 | NOASSERTION | 2013-12-27 | Alfred 2 OmniFocus Task Actions Workflow |

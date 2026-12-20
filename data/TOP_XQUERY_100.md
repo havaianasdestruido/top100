@@ -1,13 +1,13 @@
 # Top 100 XQuery repositories on GitHub
 
-Ranked by stars. GitHub reports **2,231** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,230** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 15 | Apache-2.0 | 2026-12-17 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-11-18 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 76 | 113 | CC-BY-SA-4.0 | 2026-12-18 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 78 | 113 | CC-BY-SA-4.0 | 2026-12-18 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
@@ -38,14 +38,14 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 32 | [evanlenz/Carrot](https://github.com/evanlenz/Carrot) | 20 | 1 | 1 | — | 2013-04-18 | An appetizing hybrid of XQuery and XSLT |
 | 33 | [marklogic-community/marklogicworkflow](https://github.com/marklogic-community/marklogicworkflow) | 19 | 12 | 65 | NOASSERTION | 2019-09-18 | Content and Human Centric Workflow for MarkLogic NoSQL systems |
 | 34 | [jpcs/functional.xq](https://github.com/jpcs/functional.xq) | 18 | 1 | 0 | Apache-2.0 | 2012-03-02 | XQuery 3.0 higher order functions helper library |
-| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 8 | 12 | — | 2026-12-18 | Manuscripts descriptions |
+| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 8 | 12 | — | 2026-12-19 | Manuscripts descriptions |
 | 36 | [garyvidal/xquerrail](https://github.com/garyvidal/xquerrail) | 18 | 6 | 8 | — | 2012-08-28 | Pronounced "Squirrel" - An XQuery based rails framework for rapid application development |
 | 37 | [xquery/xquery_functional_catalog](https://github.com/xquery/xquery_functional_catalog) | 17 | 2 | 0 | — | 2016-08-04 | Catalog of functional programming idioms (in XQuery 3.0) |
 | 38 | [srophe/srophe](https://github.com/srophe/srophe) | 17 | 17 | 20 | NOASSERTION | 2026-07-21 | Srophé Application. A TEI publishing application. |
 | 39 | [jpcs/data.xq](https://github.com/jpcs/data.xq) | 17 | 0 | 0 | Apache-2.0 | 2012-06-30 | An XQuery 3.0 library for defining algebraic data types, and performing structural pattern matching on them. |
 | 40 | [eXist-db/demo-apps](https://github.com/eXist-db/demo-apps) | 17 | 44 | 7 | — | 2025-05-29 | Demo Applications for eXist |
 | 41 | [Edirom/SMuFL-Browser](https://github.com/Edirom/SMuFL-Browser) | 16 | 0 | 1 | NOASSERTION | 2026-12-01 | A web based browser for the Standard Music Font Layout |
-| 42 | [synopsx/synopsx](https://github.com/synopsx/synopsx) | 16 | 9 | 13 | NOASSERTION | 2026-11-24 | SynopsX is a lightweight XML publishing framework |
+| 42 | [synopsx/synopsx](https://github.com/synopsx/synopsx) | 16 | 8 | 13 | NOASSERTION | 2026-11-24 | SynopsX is a lightweight XML publishing framework |
 | 43 | [msDesc/consolidated-tei-schema](https://github.com/msDesc/consolidated-tei-schema) | 16 | 7 | 16 | BSD-2-Clause | 2026-05-08 | TEI Manuscript Description ODD Customisation |
 | 44 | [srophe/syriac-corpus](https://github.com/srophe/syriac-corpus) | 16 | 5 | 9 | — | 2026-03-10 | This is the development repository for The Oxford-BYU Syriac Corpus project. |
 | 45 | [line-o/xbow](https://github.com/line-o/xbow) | 15 | 1 | 12 | MIT | 2025-09-03 | Shooting arrows fast and accurately |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 81 | [expkg-zone58/ex-xparse](https://github.com/expkg-zone58/ex-xparse) | 10 | 0 | 3 | Apache-2.0 | 2022-10-06 | Parse expressions in XPath or XQuery into XML trees using REx generated parsers |
 | 82 | [HistoryAtState/hsg-shell](https://github.com/HistoryAtState/hsg-shell) | 10 | 10 | 81 | NOASSERTION | 2026-12-11 | Source code for the history.state.gov website |
 | 83 | [eeditiones/tuttle](https://github.com/eeditiones/tuttle) | 10 | 3 | 15 | — | 2026-12-07 |  |
-| 84 | [BetaMasaheft/Works](https://github.com/BetaMasaheft/Works) | 10 | 3 | 5 | — | 2026-12-18 | Ethiopian Literature edited in TEI |
+| 84 | [BetaMasaheft/Works](https://github.com/BetaMasaheft/Works) | 10 | 3 | 6 | — | 2026-12-19 | Ethiopian Literature edited in TEI |
 | 85 | [marklogic-community/atompub-server](https://github.com/marklogic-community/atompub-server) | 10 | 0 | 0 | — | 2013-05-28 | An AtomPub Server on MarkLogic |
 | 86 | [nevenjovanovic/croatiae-auctores-latini-textus](https://github.com/nevenjovanovic/croatiae-auctores-latini-textus) | 10 | 4 | 0 | CC-BY-4.0 | 2026-04-11 | XML texts of Croatian Latin authors (published as CroALa digital collection) |
 | 87 | [pulcams/catalogers-workbench](https://github.com/pulcams/catalogers-workbench) | 10 | 0 | 0 | — | 2015-05-25 | Prototype productivity tool and BIBFRAME editor for library catalogers |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **2,231** total repositories matching `language:
 | 95 | [chartes/dico-topo](https://github.com/chartes/dico-topo) | 9 | 0 | 6 | — | 2026-11-18 | Volumes des Dictionnaires topographiques de la France en XML |
 | 96 | [joemfb/group-by](https://github.com/joemfb/group-by) | 9 | 5 | 4 | NOASSERTION | 2016-12-14 | an XQuery library for computing aggregates over tuples in MarkLogic Server |
 | 97 | [Quodatum/xqdoca](https://github.com/Quodatum/xqdoca) | 9 | 0 | 3 | Apache-2.0 | 2026-12-16 | Document XQuery source code, with a focus on annotations |
-| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 241 | MIT | 2026-12-05 | WDB-eXist |
+| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 242 | MIT | 2026-12-05 | WDB-eXist |
 | 99 | [xokomola/origami](https://github.com/xokomola/origami) | 9 | 2 | 0 | EPL-1.0 | 2016-03-13 | Templating library for XQuery |
 | 100 | [fgeorges/xproject](https://github.com/fgeorges/xproject) | 8 | 1 | 0 | — | 2018-11-09 | XProject, a project handling framework for XML technologies |
