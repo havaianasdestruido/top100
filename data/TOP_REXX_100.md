@@ -4,12 +4,12 @@ Ranked by stars. GitHub reports **549** total repositories matching `language:RE
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 770 | 65 | 3 | NOASSERTION | 2026-12-19 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 770 | 65 | 3 | NOASSERTION | 2026-12-20 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 471 | 220 | 17 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
 | 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 96 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
-| 6 | [zigi/zigi](https://github.com/zigi/zigi) | 76 | 23 | 35 | GPL-3.0 | 2026-12-18 | zigi: The git interface for the rest of us! |
+| 6 | [zigi/zigi](https://github.com/zigi/zigi) | 76 | 23 | 36 | GPL-3.0 | 2026-12-18 | zigi: The git interface for the rest of us! |
 | 7 | [openmainframeproject/zorow](https://github.com/openmainframeproject/zorow) | 43 | 24 | 6 | Apache-2.0 | 2024-06-03 | z/OS Open Repository of Workflows (zorow), is an open source community dedicated to contributing and collaborating on... |
 | 8 | [lnlyssg/zos](https://github.com/lnlyssg/zos) | 34 | 11 | 1 | GPL-3.0 | 2025-08-05 | RACF and z/OS tools and info |
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **549** total repositories matching `language:RE
 | 24 | [MVS-sysgen/MVP](https://github.com/MVS-sysgen/MVP) | 10 | 5 | 4 | — | 2026-12-07 | MVS/CE Software package manager |
 | 25 | [stevelord/umadapple](https://github.com/stevelord/umadapple) | 10 | 4 | 0 | BSD-3-Clause | 2020-07-02 | Bad Apple in Amiga Anim format, complete with a guide on how to make your own Sound Anims |
 | 26 | [KONEY/octamed-arexx-repo](https://github.com/KONEY/octamed-arexx-repo) | 10 | 1 | 2 | — | 2025-10-29 | my ARexx scripts for OctaMED SoundStudio |
-| 27 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-19 | Exercism exercises in Rexx. |
+| 27 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-20 | Exercism exercises in Rexx. |
 | 28 | [roblthegreat/mainframe-misc](https://github.com/roblthegreat/mainframe-misc) | 9 | 4 | 1 | — | 2020-05-13 | Random small bits of useful things for mainframes (MVS 3.8J primarily). This repo will be moving to a new organizatio... |
 | 29 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 30 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |

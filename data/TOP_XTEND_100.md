@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 7 | [szabta89/IncA](https://github.com/szabta89/IncA) | 94 | 6 | 0 | EPL-2.0 | 2021-05-07 | Incremental Program Analysis Framework |
 | 8 | [COVESA/capicxx-someip-tools](https://github.com/COVESA/capicxx-someip-tools) | 94 | 53 | 16 | MPL-2.0 | 2024-10-09 | Common API C++ SOMEIP tooling |
 | 9 | [prof7bit/wallet-key-tool](https://github.com/prof7bit/wallet-key-tool) | 85 | 47 | 8 | — | 2017-01-01 | edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between dif... |
-| 10 | [eclipse-cbi/targetplatform-dsl](https://github.com/eclipse-cbi/targetplatform-dsl) | 78 | 39 | 24 | EPL-2.0 | 2026-09-12 | Target Platform Definition DSL and Generator |
+| 10 | [eclipse-cbi/targetplatform-dsl](https://github.com/eclipse-cbi/targetplatform-dsl) | 78 | 38 | 24 | EPL-2.0 | 2026-09-12 | Target Platform Definition DSL and Generator |
 | 11 | [LorenzoBettini/packtpub-xtext-book-2nd-examples](https://github.com/LorenzoBettini/packtpub-xtext-book-2nd-examples) | 74 | 26 | 1 | EPL-1.0 | 2020-04-02 | This contains the examples for the book "Implementing Domain-Specific Languages with Xtext and Xtend, 2nd edition" |
 | 12 | [tobykurien/WebMediaShare](https://github.com/tobykurien/WebMediaShare) | 70 | 11 | 9 | MIT | 2021-12-19 | DEPRECATED ⛔️ A fork of WebApps to allow sharing media from websites for the purpose of casting/sharing/downloading |
 | 13 | [eclipse-mita/mita](https://github.com/eclipse-mita/mita) | 59 | 18 | 70 | EPL-2.0 | 2021-08-25 | mita |
@@ -48,15 +48,15 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 42 | [yarel-di/yarel](https://github.com/yarel-di/yarel) | 16 | 0 | 3 | GPL-3.0 | 2021-11-10 | Develop here a programming language of reversible combinators |
 | 43 | [modal-dsl/modal](https://github.com/modal-dsl/modal) | 15 | 4 | 4 | Apache-2.0 | 2022-08-03 | A Domain Specific Language for AL Extension Development |
 | 44 | [TypeFox/vscode-xtext-sprotty-example](https://github.com/TypeFox/vscode-xtext-sprotty-example) | 15 | 8 | 3 | EPL-2.0 | 2021-01-12 | A VS Code extension for a DSL implemented in Xtext with Sprotty diagrams |
-| 45 | [Namek/TheConsole](https://github.com/Namek/TheConsole) | 15 | 1 | 1 | MIT | 2016-10-15 | :wrench: JavaScriptable shell |
-| 46 | [blueneogeo/xtend-async](https://github.com/blueneogeo/xtend-async) | 15 | 1 | 0 | — | 2018-02-16 | Promises and Java8 / RXJava like streaming for Xtend |
+| 45 | [blueneogeo/xtend-async](https://github.com/blueneogeo/xtend-async) | 15 | 1 | 0 | — | 2018-02-16 | Promises and Java8 / RXJava like streaming for Xtend |
+| 46 | [Namek/TheConsole](https://github.com/Namek/TheConsole) | 15 | 1 | 1 | MIT | 2026-12-20 | :wrench: JavaScriptable shell |
 | 47 | [OpenNTF/CommandLineEmailClient](https://github.com/OpenNTF/CommandLineEmailClient) | 15 | 1 | 1 | Apache-2.0 | 2017-11-21 | Command Line Email Client |
 | 48 | [Bitub/step](https://github.com/Bitub/step) | 15 | 1 | 6 | EPL-1.0 | 2016-11-13 | EXPRESS / IFC M2M Ecore Generator |
 | 49 | [xtext/xtext-external-editors](https://github.com/xtext/xtext-external-editors) | 14 | 0 | 0 | EPL-1.0 | 2020-10-30 |  |
 | 50 | [wwu-pi/md2-framework](https://github.com/wwu-pi/md2-framework) | 14 | 10 | 7 | Apache-2.0 | 2022-10-05 | MD2 – Model-driven Mobile Development |
 | 51 | [PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend](https://github.com/PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend) | 14 | 6 | 0 | MIT | 2023-01-30 | Implementing Domain-Specific Languages with Xtext and Xtend, published by Packt |
 | 52 | [Xpitfire/xtext-dnn](https://github.com/Xpitfire/xtext-dnn) | 14 | 5 | 2 | EPL-1.0 | 2017-04-18 | Deep Learning DSL |
-| 53 | [fuinorg/org.fuin.dsl.ddd](https://github.com/fuinorg/org.fuin.dsl.ddd) | 12 | 2 | 0 | — | 2018-12-30 | Xtext based DSL supporting Domain-driven design (DDD) |
+| 53 | [fuinorg/org.fuin.dsl.ddd](https://github.com/fuinorg/org.fuin.dsl.ddd) | 12 | 1 | 0 | — | 2018-12-30 | Xtext based DSL supporting Domain-driven design (DDD) |
 | 54 | [svenefftinge/jsonized](https://github.com/svenefftinge/jsonized) | 12 | 9 | 2 | EPL-1.0 | 2023-07-15 | A simple statically-typed way to access JSON Data from Java |
 | 55 | [spagnuolocarmine/FLY-language](https://github.com/spagnuolocarmine/FLY-language) | 12 | 3 | 6 | MIT | 2023-04-11 | FLY a Domain Specific Language for scientific computing on the Multi Cloud |
 | 56 | [danieldietrich/xtext-protected-regions](https://github.com/danieldietrich/xtext-protected-regions) | 12 | 6 | 7 | — | 2016-09-15 | Xtext Protected Regions |

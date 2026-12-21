@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **325** total repositories matching `language:Fa
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [factor/factor](https://github.com/factor/factor) | 1,875 | 225 | 628 | BSD-2-Clause | 2026-12-20 | Factor programming language |
+| 1 | [factor/factor](https://github.com/factor/factor) | 1,876 | 225 | 628 | BSD-2-Clause | 2026-12-21 | Factor programming language |
 | 2 | [mrjbq7/re-factor](https://github.com/mrjbq7/re-factor) | 154 | 16 | 0 | NOASSERTION | 2026-12-06 | Small utilities and vocabularies implemented in the Factor programming language. |
 | 3 | [nicolas-p/skov](https://github.com/nicolas-p/skov) | 104 | 10 | 4 | NOASSERTION | 2019-08-31 | A visual programming environment. |
 | 4 | [forthnutter/USB](https://github.com/forthnutter/USB) | 67 | 24 | 0 | — | 2020-06-21 | Look at interfacing to Embeded USB Devices using Factor |
@@ -92,7 +92,7 @@ Ranked by stars. GitHub reports **325** total repositories matching `language:Fa
 | 86 | [cpennington/advent-of-code-2022](https://github.com/cpennington/advent-of-code-2022) | 1 | 0 | 0 | — | 2022-12-14 |  |
 | 87 | [mrjbq7/factory](https://github.com/mrjbq7/factory) | 1 | 0 | 0 | — | 2024-11-06 |  |
 | 88 | [catb0t/anticsrf.factor](https://github.com/catb0t/anticsrf.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-15 | super simple, single-file anti-cross-site request forgery (CSRF) module for server APIs |
-| 89 | [Aneesh495/venturi](https://github.com/Aneesh495/venturi) | 1 | 0 | 0 | MIT | 2026-12-19 | Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH |
+| 89 | [Aneesh495/venturi](https://github.com/Aneesh495/venturi) | 1 | 0 | 0 | MIT | 2026-12-20 | Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH |
 | 90 | [jonenst/velibwatch](https://github.com/jonenst/velibwatch) | 1 | 0 | 0 | — | 2018-02-19 | http://velibwatch.fr |
 | 91 | [tgunr/FactorWork](https://github.com/tgunr/FactorWork) | 1 | 1 | 0 | — | 2026-11-10 | Factor language projects |
 | 92 | [geoffreyd/birthday](https://github.com/geoffreyd/birthday) | 1 | 0 | 0 | — | 2011-08-04 | my first factor project |

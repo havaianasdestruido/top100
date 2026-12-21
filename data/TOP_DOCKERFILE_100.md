@@ -1,67 +1,67 @@
 # Top 100 Dockerfile repositories on GitHub
 
-Ranked by stars. GitHub reports **714,052** total repositories matching `language:Dockerfile`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **714,181** total repositories matching `language:Dockerfile`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,817 | 10,695 | 142 | CC-BY-SA-4.0 | 2026-06-15 | ✅ The Node.js best practices list (July 2026) |
-| 2 | [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | 66,287 | 4,824 | 4,736 | Apache-2.0 | 2024-08-07 | The best way to write secure and reliable applications. Write nothing; deploy nowhere. |
-| 3 | [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23,847 | 1,179 | 76 | — | 2025-06-27 | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applic... |
-| 4 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | 21,618 | 4,825 | 58 | MIT | 2026-12-16 | Pre-Built Vulnerable Environments Based on Docker-Compose |
-| 5 | [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) | 15,385 | 1,143 | 18 | NOASSERTION | 2026-09-07 | Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖 |
+| 1 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,818 | 10,695 | 144 | CC-BY-SA-4.0 | 2026-06-15 | ✅ The Node.js best practices list (July 2026) |
+| 2 | [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | 66,294 | 4,822 | 4,733 | Apache-2.0 | 2024-08-07 | The best way to write secure and reliable applications. Write nothing; deploy nowhere. |
+| 3 | [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23,847 | 1,181 | 77 | — | 2025-06-27 | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applic... |
+| 4 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | 21,629 | 4,828 | 58 | MIT | 2026-12-16 | Pre-Built Vulnerable Environments Based on Docker-Compose |
+| 5 | [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) | 15,386 | 1,143 | 18 | NOASSERTION | 2026-09-07 | Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖 |
 | 6 | [jaywcjlove/reference](https://github.com/jaywcjlove/reference) | 15,249 | 2,213 | 201 | MIT | 2026-12-17 | 面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。 |
-| 7 | [jessfraz/dockerfiles](https://github.com/jessfraz/dockerfiles) | 13,943 | 2,482 | 76 | MIT | 2024-07-06 | Various Dockerfiles I use on the desktop and on servers. |
-| 8 | [laradock/laradock](https://github.com/laradock/laradock) | 12,669 | 4,283 | 9 | MIT | 2026-12-17 | Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, ... |
-| 9 | [autowarefoundation/autoware](https://github.com/autowarefoundation/autoware) | 12,327 | 3,756 | 82 | Apache-2.0 | 2026-12-17 | Autoware - the world's leading open-source software project for autonomous driving |
+| 7 | [jessfraz/dockerfiles](https://github.com/jessfraz/dockerfiles) | 13,941 | 2,481 | 76 | MIT | 2024-07-06 | Various Dockerfiles I use on the desktop and on servers. |
+| 8 | [laradock/laradock](https://github.com/laradock/laradock) | 12,671 | 4,283 | 9 | MIT | 2026-12-17 | Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, ... |
+| 9 | [autowarefoundation/autoware](https://github.com/autowarefoundation/autoware) | 12,329 | 3,757 | 82 | Apache-2.0 | 2026-12-17 | Autoware - the world's leading open-source software project for autonomous driving |
 | 10 | [nodejs/docker-node](https://github.com/nodejs/docker-node) | 8,603 | 1,980 | 39 | MIT | 2026-12-18 | Official Docker Images for Node.js :whale: :turtle: :rocket: |
-| 11 | [datawhalechina/vibe-vibe](https://github.com/datawhalechina/vibe-vibe) | 6,327 | 505 | 16 | — | 2026-04-30 | AI for All: The First Systematic Vibe Coding Tutorial \| From Zero to Full-Stack, Bring Your Ideas to Life \| Live at... |
-| 12 | [linuxserver/docker-webtop](https://github.com/linuxserver/docker-webtop) | 4,561 | 396 | 3 | GPL-3.0 | 2026-12-19 | Ubuntu, Alpine, Arch, Debian, and Fedora based Webtop images, Linux in a web browser supporting popular desktop envir... |
+| 11 | [datawhalechina/vibe-vibe](https://github.com/datawhalechina/vibe-vibe) | 6,329 | 506 | 17 | — | 2026-04-30 | AI for All: The First Systematic Vibe Coding Tutorial \| From Zero to Full-Stack, Bring Your Ideas to Life \| Live at... |
+| 12 | [linuxserver/docker-webtop](https://github.com/linuxserver/docker-webtop) | 4,566 | 396 | 3 | GPL-3.0 | 2026-12-19 | Ubuntu, Alpine, Arch, Debian, and Fedora based Webtop images, Linux in a web browser supporting popular desktop envir... |
 | 13 | [microsoft/vscode-remote-release](https://github.com/microsoft/vscode-remote-release) | 4,225 | 495 | 1,367 | NOASSERTION | 2026-09-04 | Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SS... |
 | 14 | [docker-library/php](https://github.com/docker-library/php) | 4,146 | 2,051 | 32 | MIT | 2026-12-17 | Docker Official Image packaging for PHP |
-| 15 | [hexops-graveyard/dockerfile](https://github.com/hexops-graveyard/dockerfile) | 4,077 | 153 | 3 | NOASSERTION | 2021-08-08 | Dockerfile best-practices for writing production-worthy Docker images. |
-| 16 | [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) | 3,772 | 277 | 14 | GPL-3.0 | 2026-12-19 | Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fa... |
-| 17 | [P3TERX/Aria2-Pro-Docker](https://github.com/P3TERX/Aria2-Pro-Docker) | 3,742 | 404 | 64 | MIT | 2024-06-17 | Aria2 Pro \| A perfect Aria2 Docker image \| 更好用的 Aria2 Docker 容器镜像 |
+| 15 | [hexops-graveyard/dockerfile](https://github.com/hexops-graveyard/dockerfile) | 4,076 | 153 | 3 | NOASSERTION | 2021-08-08 | Dockerfile best-practices for writing production-worthy Docker images. |
+| 16 | [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) | 3,771 | 277 | 14 | GPL-3.0 | 2026-12-19 | Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fa... |
+| 17 | [P3TERX/Aria2-Pro-Docker](https://github.com/P3TERX/Aria2-Pro-Docker) | 3,742 | 403 | 64 | MIT | 2024-06-17 | Aria2 Pro \| A perfect Aria2 Docker image \| 更好用的 Aria2 Docker 容器镜像 |
 | 18 | [linuxserver/docker-wireguard](https://github.com/linuxserver/docker-wireguard) | 3,670 | 438 | 0 | GPL-3.0 | 2026-12-17 |  |
-| 19 | [Y1ran/Free-VPN-for-Coursera](https://github.com/Y1ran/Free-VPN-for-Coursera) | 3,593 | 841 | 43 | — | 2019-04-06 | :key: :unlock:免费开源的科学上网工具 |
+| 19 | [Y1ran/Free-VPN-for-Coursera](https://github.com/Y1ran/Free-VPN-for-Coursera) | 3,594 | 841 | 43 | — | 2019-04-06 | :key: :unlock:免费开源的科学上网工具 |
 | 20 | [ThinkDevelop/Free-SS-SSR](https://github.com/ThinkDevelop/Free-SS-SSR) | 3,513 | 434 | 0 | — | 2025-03-04 | 每日分享免费的ss、vmess、vless、trojan、hysteria2等各类节点 |
 | 21 | [vimagick/dockerfiles](https://github.com/vimagick/dockerfiles) | 3,204 | 769 | 58 | — | 2026-12-11 | :whale: A curated list of delicious docker recipes |
 | 22 | [dunglas/symfony-docker](https://github.com/dunglas/symfony-docker) | 3,189 | 866 | 29 | — | 2026-12-18 | A Docker-based installer and runtime for Symfony. Install: download and `docker compose up`. |
-| 23 | [Dark-Xploit/CypherX](https://github.com/Dark-Xploit/CypherX) | 2,979 | 7,841 | 6 | — | 2026-10-12 | 𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔. |
+| 23 | [Dark-Xploit/CypherX](https://github.com/Dark-Xploit/CypherX) | 2,979 | 7,839 | 6 | — | 2026-10-12 | 𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔. |
 | 24 | [zabbix/zabbix-docker](https://github.com/zabbix/zabbix-docker) | 2,879 | 1,424 | 3 | AGPL-3.0 | 2026-12-18 | Official Zabbix Dockerfiles |
 | 25 | [sprintcube/docker-compose-lamp](https://github.com/sprintcube/docker-compose-lamp) | 2,843 | 1,452 | 41 | MIT | 2026-04-03 | A basic LAMP stack environment built using Docker Compose. |
-| 26 | [Hacking-the-Cloud/hackingthe.cloud](https://github.com/Hacking-the-Cloud/hackingthe.cloud) | 2,822 | 504 | 41 | NOASSERTION | 2026-12-08 | An encyclopedia for offensive and defensive security knowledge in cloud native technologies. |
+| 26 | [Hacking-the-Cloud/hackingthe.cloud](https://github.com/Hacking-the-Cloud/hackingthe.cloud) | 2,823 | 504 | 41 | NOASSERTION | 2026-12-08 | An encyclopedia for offensive and defensive security knowledge in cloud native technologies. |
 | 27 | [docker-library/python](https://github.com/docker-library/python) | 2,802 | 1,111 | 27 | MIT | 2026-12-15 | Docker Official Image packaging for Python |
 | 28 | [microsoft/code-with-engineering-playbook](https://github.com/microsoft/code-with-engineering-playbook) | 2,767 | 692 | 68 | CC-BY-4.0 | 2026-12-19 | This is the playbook for "code-with" customer or partner engagements |
-| 29 | [compose-spec/compose-spec](https://github.com/compose-spec/compose-spec) | 2,748 | 785 | 19 | Apache-2.0 | 2026-12-15 | The Compose specification |
+| 29 | [compose-spec/compose-spec](https://github.com/compose-spec/compose-spec) | 2,749 | 785 | 19 | Apache-2.0 | 2026-12-15 | The Compose specification |
 | 30 | [sytone/obsidian-remote](https://github.com/sytone/obsidian-remote) | 2,670 | 220 | 59 | MIT | 2026-10-16 | Run Obsidian.md in a browser via a docker container. |
 | 31 | [aschmelyun/docker-compose-laravel](https://github.com/aschmelyun/docker-compose-laravel) | 2,643 | 1,123 | 12 | MIT | 2024-04-29 | A docker-compose workflow for local Laravel development |
 | 32 | [mhart/alpine-node](https://github.com/mhart/alpine-node) | 2,437 | 286 | 10 | MIT | 2023-01-15 | Minimal Node.js Docker Images built on Alpine Linux |
-| 33 | [OWASP/API-Security](https://github.com/OWASP/API-Security) | 2,434 | 433 | 21 | NOASSERTION | 2026-09-22 | OWASP API Security Project |
+| 33 | [OWASP/API-Security](https://github.com/OWASP/API-Security) | 2,435 | 433 | 21 | NOASSERTION | 2026-09-22 | OWASP API Security Project |
 | 34 | [nginx-boilerplate/nginx-boilerplate](https://github.com/nginx-boilerplate/nginx-boilerplate) | 2,428 | 187 | 1 | MIT | 2018-07-26 | Awesome Nginx configuration template |
 | 35 | [Urigo/angular-meteor](https://github.com/Urigo/angular-meteor) | 2,328 | 599 | 25 | MIT | 2023-05-02 | Angular and Meteor - The perfect stack |
-| 36 | [11notes/docker-kms](https://github.com/11notes/docker-kms) | 2,295 | 203 | 2 | MIT | 2026-12-10 | Activate any version of Windows and Office, forever |
-| 37 | [AndreRH/hangover](https://github.com/AndreRH/hangover) | 2,088 | 139 | 25 | LGPL-2.1 | 2026-12-19 | Hangover runs Win64 and Win32 applications on arm64 Linux |
+| 36 | [11notes/docker-kms](https://github.com/11notes/docker-kms) | 2,296 | 203 | 2 | MIT | 2026-12-10 | Activate any version of Windows and Office, forever |
+| 37 | [AndreRH/hangover](https://github.com/AndreRH/hangover) | 2,088 | 140 | 24 | LGPL-2.1 | 2026-12-20 | Hangover runs Win64 and Win32 applications on arm64 Linux |
 | 38 | [sherifabdlnaby/elastdocker](https://github.com/sherifabdlnaby/elastdocker) | 2,066 | 338 | 4 | MIT | 2026-12-20 | 🐳  Elastic Stack (ELK) v9+ on Docker with Compose. Pre-configured out of the box to enable Logging, Metrics, APM, Ale... |
 | 39 | [lukechilds/dockerpi](https://github.com/lukechilds/dockerpi) | 2,045 | 215 | 47 | MIT | 2023-12-21 | A Virtualised Raspberry Pi inside a Docker image |
 | 40 | [nakanomikuorg/arch-guide](https://github.com/nakanomikuorg/arch-guide) | 2,026 | 189 | 67 | CC-BY-SA-4.0 | 2026-12-13 | ✨ archlinux 简明指南 \| 本指南包含从 archlinux 安装、显卡驱动、日常软件配置、多媒体制作、编程等你可能需要的全部内容 \| 提供在线文档 ✨ |
-| 41 | [linuxserver/docker-code-server](https://github.com/linuxserver/docker-code-server) | 2,011 | 365 | 1 | GPL-3.0 | 2026-12-19 |  |
-| 42 | [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) | 2,004 | 1,371 | 99 | Apache-2.0 | 2026-12-19 |  |
-| 43 | [p0dalirius/Awesome-RCE-techniques](https://github.com/p0dalirius/Awesome-RCE-techniques) | 1,949 | 213 | 12 | — | 2023-10-07 | Awesome list of step by step techniques  to achieve Remote Code Execution on various apps! |
+| 41 | [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) | 2,023 | 1,379 | 109 | Apache-2.0 | 2026-12-20 |  |
+| 42 | [linuxserver/docker-code-server](https://github.com/linuxserver/docker-code-server) | 2,011 | 365 | 1 | GPL-3.0 | 2026-12-19 |  |
+| 43 | [p0dalirius/Awesome-RCE-techniques](https://github.com/p0dalirius/Awesome-RCE-techniques) | 1,948 | 213 | 12 | — | 2023-10-07 | Awesome list of step by step techniques  to achieve Remote Code Execution on various apps! |
 | 44 | [laravel/sail](https://github.com/laravel/sail) | 1,927 | 522 | 14 | MIT | 2026-12-08 | Docker files for running a basic Laravel application. |
 | 45 | [microsoft/mssql-docker](https://github.com/microsoft/mssql-docker) | 1,895 | 766 | 529 | MIT | 2026-10-14 | Official Microsoft repository for SQL Server in Docker resources |
 | 46 | [cnych/kubernetes-learning](https://github.com/cnych/kubernetes-learning) | 1,859 | 573 | 9 | Apache-2.0 | 2023-09-03 | 《从Docker到Kubernetes进阶课程》在线文档 |
-| 47 | [hysnsec/awesome-threat-modelling](https://github.com/hysnsec/awesome-threat-modelling) | 1,846 | 313 | 26 | CC0-1.0 | 2024-08-02 | A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops t... |
-| 48 | [linuxserver/docker-qbittorrent](https://github.com/linuxserver/docker-qbittorrent) | 1,810 | 206 | 3 | GPL-3.0 | 2026-12-13 |  |
+| 47 | [hysnsec/awesome-threat-modelling](https://github.com/hysnsec/awesome-threat-modelling) | 1,846 | 311 | 26 | CC0-1.0 | 2024-08-02 | A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops t... |
+| 48 | [linuxserver/docker-qbittorrent](https://github.com/linuxserver/docker-qbittorrent) | 1,812 | 206 | 2 | GPL-3.0 | 2026-12-20 |  |
 | 49 | [timothystewart6/launchpad](https://github.com/timothystewart6/launchpad) | 1,747 | 483 | 11 | — | 2026-10-12 | A collection of quick starters for ansible, kubernetes, docker, linux, windows, and more.  Great for HomeLabs! |
-| 50 | [YanWenKun/ComfyUI-Docker](https://github.com/YanWenKun/ComfyUI-Docker) | 1,716 | 239 | 31 | NOASSERTION | 2026-12-15 | 🐳Dockerfile for 🎨ComfyUI. \| 容器镜像与启动脚本 |
+| 50 | [YanWenKun/ComfyUI-Docker](https://github.com/YanWenKun/ComfyUI-Docker) | 1,717 | 239 | 30 | NOASSERTION | 2026-12-21 | 🐳Dockerfile for 🎨ComfyUI. \| 容器镜像与启动脚本 |
 | 51 | [crazy-max/docker-jetbrains-license-server](https://github.com/crazy-max/docker-jetbrains-license-server) | 1,705 | 374 | 0 | MIT | 2025-06-20 | JetBrains License Server Docker image |
-| 52 | [jaywcjlove/awesome-uikit](https://github.com/jaywcjlove/awesome-uikit) | 1,631 | 215 | 4 | MIT | 2026-12-18 | Collect JS Frameworks, Web components library and Admin Template. |
+| 52 | [jaywcjlove/awesome-uikit](https://github.com/jaywcjlove/awesome-uikit) | 1,632 | 215 | 4 | MIT | 2026-12-18 | Collect JS Frameworks, Web components library and Admin Template. |
 | 53 | [postgis/docker-postgis](https://github.com/postgis/docker-postgis) | 1,605 | 483 | 20 | MIT | 2026-12-04 | Docker image for PostGIS |
-| 54 | [emk/rust-musl-builder](https://github.com/emk/rust-musl-builder) | 1,589 | 191 | 18 | Apache-2.0 | 2024-05-04 | Docker images for compiling static Rust binaries using musl-libc and musl-gcc, with static versions of useful C libra... |
-| 55 | [TrafeX/docker-php-nginx](https://github.com/TrafeX/docker-php-nginx) | 1,533 | 758 | 3 | MIT | 2026-12-14 | Docker image with PHP-FPM 8.5 & Nginx 1.30 on Alpine Linux |
-| 56 | [fossasia/pslab-documentation](https://github.com/fossasia/pslab-documentation) | 1,495 | 75 | 15 | Apache-2.0 | 2026-12-09 | PSLab Documentation and Experiments https://docs.pslab.io |
+| 54 | [emk/rust-musl-builder](https://github.com/emk/rust-musl-builder) | 1,590 | 191 | 18 | Apache-2.0 | 2024-05-04 | Docker images for compiling static Rust binaries using musl-libc and musl-gcc, with static versions of useful C libra... |
+| 55 | [TrafeX/docker-php-nginx](https://github.com/TrafeX/docker-php-nginx) | 1,533 | 759 | 2 | MIT | 2026-12-20 | Docker image with PHP-FPM 8.5 & Nginx 1.30 on Alpine Linux |
+| 56 | [fossasia/pslab-documentation](https://github.com/fossasia/pslab-documentation) | 1,496 | 75 | 15 | Apache-2.0 | 2026-12-09 | PSLab Documentation and Experiments https://docs.pslab.io |
 | 57 | [linuxserver/docker-plex](https://github.com/linuxserver/docker-plex) | 1,450 | 222 | 4 | GPL-3.0 | 2026-12-15 |  |
-| 58 | [linuxserver/docker-calibre-web](https://github.com/linuxserver/docker-calibre-web) | 1,437 | 170 | 1 | GPL-3.0 | 2026-12-15 |  |
+| 58 | [linuxserver/docker-calibre-web](https://github.com/linuxserver/docker-calibre-web) | 1,437 | 170 | 1 | GPL-3.0 | 2026-12-20 |  |
 | 59 | [swiftlang/swift-docker](https://github.com/swiftlang/swift-docker) | 1,434 | 237 | 73 | Apache-2.0 | 2026-12-15 | Docker Official Image packaging for Swift |
 | 60 | [thyrlian/AndroidSDK](https://github.com/thyrlian/AndroidSDK) | 1,393 | 218 | 2 | Apache-2.0 | 2026-10-20 | 🐳 Full-fledged Android SDK Docker Image |
 | 61 | [sickcodes/dock-droid](https://github.com/sickcodes/dock-droid) | 1,391 | 113 | 22 | GPL-3.0 | 2022-04-22 | Docker Android - Run QEMU Android in a Docker! X11 Forwarding! CI/CD for Android! |
@@ -73,24 +73,24 @@ Ranked by stars. GitHub reports **714,052** total repositories matching `languag
 | 67 | [rails/docked](https://github.com/rails/docked) | 1,304 | 61 | 1 | MIT | 2025-05-28 | Running Rails from Docker for easy start to development |
 | 68 | [maxpou/docker-symfony](https://github.com/maxpou/docker-symfony) | 1,285 | 443 | 34 | MIT | 2021-08-15 | :whale: A docker multicontainer with NGINX, PHP7-FPM, MySQL and ELK (Elasticsearch Logstash and Kibana) |
 | 69 | [eko/docker-symfony](https://github.com/eko/docker-symfony) | 1,275 | 439 | 9 | 0BSD | 2022-11-20 | Run a Symfony application using Docker & docker-compose |
-| 70 | [piyushsachdeva/CKA-2024](https://github.com/piyushsachdeva/CKA-2024) | 1,242 | 2,053 | 12 | — | 2026-11-14 | This repository contains the notes and code snippets of the CKA 2025 YouTube Playlist. The content is based on the la... |
+| 70 | [piyushsachdeva/CKA-2024](https://github.com/piyushsachdeva/CKA-2024) | 1,242 | 2,052 | 12 | — | 2026-11-14 | This repository contains the notes and code snippets of the CKA 2025 YouTube Playlist. The content is based on the la... |
 | 71 | [4q4r/telemt-docker](https://github.com/4q4r/telemt-docker) | 1,230 | 55 | 1 | GPL-3.0 | 2026-03-31 | Secure multi-arch (amd64/arm64) Docker image for Telemt — a fast Rust-based MTProxy (MTProto) server, shipped as a st... |
 | 72 | [odoo/docker](https://github.com/odoo/docker) | 1,227 | 1,695 | 167 | NOASSERTION | 2026-12-15 |  |
 | 73 | [ghoullier/awesome-template-literal-types](https://github.com/ghoullier/awesome-template-literal-types) | 1,222 | 27 | 1 | — | 2025-03-05 | Curated list of awesome Template Literal Types examples |
-| 74 | [linuxserver/docker-unifi-network-application](https://github.com/linuxserver/docker-unifi-network-application) | 1,199 | 94 | 3 | GPL-3.0 | 2026-12-16 |  |
-| 75 | [sequenceiq/hadoop-docker](https://github.com/sequenceiq/hadoop-docker) | 1,196 | 544 | 37 | Apache-2.0 | 2020-06-25 | Hadoop docker image |
+| 74 | [linuxserver/docker-unifi-network-application](https://github.com/linuxserver/docker-unifi-network-application) | 1,200 | 94 | 3 | GPL-3.0 | 2026-12-16 |  |
+| 75 | [sequenceiq/hadoop-docker](https://github.com/sequenceiq/hadoop-docker) | 1,196 | 543 | 37 | Apache-2.0 | 2020-06-25 | Hadoop docker image |
 | 76 | [AlexisAhmed/BugBountyToolkit](https://github.com/AlexisAhmed/BugBountyToolkit) | 1,196 | 278 | 6 | — | 2023-08-16 | A multi-platform bug bounty toolkit that can be installed on Debian/Ubuntu or set up with Docker. |
-| 77 | [abarichello/godot-ci](https://github.com/abarichello/godot-ci) | 1,169 | 172 | 44 | MIT | 2026-12-13 | Docker image to export Godot Engine games. Templates for Gitlab CI and GitHub Actions to deploy to GitLab Pages/GitHu... |
-| 78 | [docker-library/openjdk](https://github.com/docker-library/openjdk) | 1,169 | 465 | 0 | MIT | 2026-12-18 | Docker Official Image packaging for EA builds of OpenJDK from Oracle |
+| 77 | [docker-library/openjdk](https://github.com/docker-library/openjdk) | 1,170 | 465 | 0 | MIT | 2026-12-18 | Docker Official Image packaging for EA builds of OpenJDK from Oracle |
+| 78 | [abarichello/godot-ci](https://github.com/abarichello/godot-ci) | 1,169 | 172 | 44 | MIT | 2026-12-13 | Docker image to export Godot Engine games. Templates for Gitlab CI and GitHub Actions to deploy to GitLab Pages/GitHu... |
 | 79 | [aws/aws-codebuild-docker-images](https://github.com/aws/aws-codebuild-docker-images) | 1,165 | 974 | 84 | NOASSERTION | 2026-12-17 | Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/bui... |
-| 80 | [linuxserver/docker-sonarr](https://github.com/linuxserver/docker-sonarr) | 1,158 | 146 | 2 | GPL-3.0 | 2026-12-19 |  |
+| 80 | [linuxserver/docker-sonarr](https://github.com/linuxserver/docker-sonarr) | 1,158 | 146 | 2 | GPL-3.0 | 2026-12-20 |  |
 | 81 | [kamon-io/docker-grafana-graphite](https://github.com/kamon-io/docker-grafana-graphite) | 1,134 | 479 | 46 | Apache-2.0 | 2022-02-27 | Docker image with StatsD, Graphite, Grafana 2 and a Kamon Dashboard |
-| 82 | [imagegenius/docker-immich](https://github.com/imagegenius/docker-immich) | 1,124 | 65 | 9 | GPL-3.0 | 2026-12-19 | Monolithic (Single) Docker Container for Immich |
+| 82 | [imagegenius/docker-immich](https://github.com/imagegenius/docker-immich) | 1,124 | 65 | 5 | GPL-3.0 | 2026-12-20 | Monolithic (Single) Docker Container for Immich |
 | 83 | [paunin/PostDock](https://github.com/paunin/PostDock) | 1,124 | 329 | 53 | MIT | 2020-11-02 | PostDock - Postgres & Docker - Postgres streaming replication cluster for any docker environment |
 | 84 | [tianon/dockerfiles](https://github.com/tianon/dockerfiles) | 1,120 | 224 | 7 | NOASSERTION | 2026-12-20 | A semi-random collection of odds and ends. |
-| 85 | [openai/codex-universal](https://github.com/openai/codex-universal) | 1,111 | 279 | 10 | — | 2026-05-02 | Base docker image used in Codex environments |
-| 86 | [clux/muslrust](https://github.com/clux/muslrust) | 1,101 | 92 | 12 | MIT | 2026-12-19 | Docker environment for building musl based static rust binaries |
-| 87 | [cypress-io/cypress-docker-images](https://github.com/cypress-io/cypress-docker-images) | 1,057 | 390 | 17 | MIT | 2026-12-19 | Docker images with Cypress dependencies and browsers |
+| 85 | [openai/codex-universal](https://github.com/openai/codex-universal) | 1,112 | 279 | 10 | — | 2026-05-02 | Base docker image used in Codex environments |
+| 86 | [clux/muslrust](https://github.com/clux/muslrust) | 1,101 | 92 | 11 | MIT | 2026-12-20 | Docker environment for building musl based static rust binaries |
+| 87 | [cypress-io/cypress-docker-images](https://github.com/cypress-io/cypress-docker-images) | 1,057 | 390 | 18 | MIT | 2026-12-21 | Docker images with Cypress dependencies and browsers |
 | 88 | [teamssix/twiki](https://github.com/teamssix/twiki) | 1,057 | 143 | 1 | NOASSERTION | 2024-12-21 | T Wiki 云安全知识文库，可能是国内首个云安全知识文库？ |
 | 89 | [PagerDuty/incident-response-docs](https://github.com/PagerDuty/incident-response-docs) | 1,054 | 216 | 3 | Apache-2.0 | 2026-10-30 | PagerDuty's Incident Response Documentation. |
 | 90 | [iam-veeramalla/kubernetes-troubleshooting-zero-to-hero](https://github.com/iam-veeramalla/kubernetes-troubleshooting-zero-to-hero) | 1,052 | 1,943 | 4 | Apache-2.0 | 2024-08-08 | Learn how to troubleshoot the most common Kubernetes Issues |

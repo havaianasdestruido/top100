@@ -1,11 +1,11 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **5,129** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,138** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [ben-nour/SQL-tips-and-tricks](https://github.com/ben-nour/SQL-tips-and-tricks) | 2,314 | 110 | 2 | MIT | 2025-11-23 | SQL tips and tricks |
-| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,369 | 434 | 1 | MIT | 2026-12-18 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
+| 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,370 | 433 | 1 | MIT | 2026-12-18 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
 | 3 | [Thomas-George-T/HackerRank-SQL-Challenges-Solutions](https://github.com/Thomas-George-T/HackerRank-SQL-Challenges-Solutions) | 817 | 241 | 6 | MIT | 2024-04-30 | The solutions of all SQL hackerrank challenges using MySQL environment |
 | 4 | [basedosdados/sdk](https://github.com/basedosdados/sdk) | 437 | 91 | 36 | MIT | 2026-12-16 | ⚙️ Código de manutenção do datalake (metadados e pacotes de acesso) \| 📖 Docs: https://basedosdados.org/docs/home |
 | 5 | [brunocampos01/banco-de-dados](https://github.com/brunocampos01/banco-de-dados) | 426 | 62 | 0 | MIT | 2026-12-12 | Aulas, exercícios e resumos sobre banco de dados |
@@ -69,8 +69,8 @@ Ranked by stars. GitHub reports **5,129** total repositories matching `language:
 | 63 | [grahamwetzler/advent-of-code-dbt-2022](https://github.com/grahamwetzler/advent-of-code-dbt-2022) | 13 | 0 | 0 | — | 2023-02-05 | Advent of Code solutions using dbt, duckdb, dbt-duckdb |
 | 64 | [fhoffa/AdventOfCodeSQL](https://github.com/fhoffa/AdventOfCodeSQL) | 12 | 4 | 0 | Apache-2.0 | 2020-12-16 | advent of code with SQL |
 | 65 | [piotrsobecki/jSQLtuner](https://github.com/piotrsobecki/jSQLtuner) | 12 | 4 | 2 | — | 2014-05-28 | SQL tuner for  improving Java applications ORM performance using NoSQL technologies. |
-| 66 | [remotehiro/remotehiro](https://github.com/remotehiro/remotehiro) | 12 | 0 | 0 | EUPL-1.2 | 2026-12-08 | find work, anywhere |
-| 67 | [Emon-ProCoder7/sql-Command-Repository](https://github.com/Emon-ProCoder7/sql-Command-Repository) | 11 | 1 | 0 | — | 2021-05-24 | Some of my sql projects with sqlite. |
+| 66 | [Emon-ProCoder7/sql-Command-Repository](https://github.com/Emon-ProCoder7/sql-Command-Repository) | 12 | 1 | 0 | — | 2021-05-24 | Some of my sql projects with sqlite. |
+| 67 | [remotehiro/remotehiro](https://github.com/remotehiro/remotehiro) | 12 | 0 | 0 | EUPL-1.2 | 2026-12-08 | find work, anywhere |
 | 68 | [vipul-shinde/marketing-analytics-cs](https://github.com/vipul-shinde/marketing-analytics-cs) | 11 | 9 | 0 | MIT | 2021-09-25 | DVD Rental Co Marketing Analytics Case Study - Serious SQL ✨ |
 | 69 | [simandebvu/SQL-Zoo](https://github.com/simandebvu/SQL-Zoo) | 11 | 0 | 0 | MIT | 2020-07-08 | My Solution Set for the SQL Zoo Challenges and quizzes. Written in SQL. |
 | 70 | [tschf/pl-gapi](https://github.com/tschf/pl-gapi) | 10 | 5 | 1 | GPL-2.0 | 2014-07-14 |  |
@@ -86,18 +86,18 @@ Ranked by stars. GitHub reports **5,129** total repositories matching `language:
 | 80 | [qanhnn12/SQL-Leetcode-Challenge-Solutions](https://github.com/qanhnn12/SQL-Leetcode-Challenge-Solutions) | 9 | 7 | 0 | MIT | 2022-11-05 | Solutions for all free SQL questions on Leetcode executed on MySQL and MS SQL Server. |
 | 81 | [theammarngp-makes/ecommerce-rfm-customer-segmentation](https://github.com/theammarngp-makes/ecommerce-rfm-customer-segmentation) | 9 | 1 | 0 | MIT | 2026-10-06 | RFM (Recency, Frequency, Monetary) analysis using SQL to segment customers and identify high-value, loyal, and at-ris... |
 | 82 | [electronics4fun/PartDb-Altium-Connector](https://github.com/electronics4fun/PartDb-Altium-Connector) | 9 | 2 | 1 | MIT | 2025-10-07 | Connects PartDb with Altium using mySQL views |
-| 83 | [cistoner/Lstore](https://github.com/cistoner/Lstore) | 9 | 5 | 6 | — | 2014-05-20 | This tool allows you to anonymously or publicly share contents in LAN. Clients can download contents directly from you |
-| 84 | [hacker9/Donor9](https://github.com/hacker9/Donor9) | 9 | 2 | 0 | BSD-3-Clause | 2014-06-02 |  |
-| 85 | [j-b-ferguson/relational-database-design-and-test](https://github.com/j-b-ferguson/relational-database-design-and-test) | 8 | 0 | 0 | — | 2021-02-04 | Designing and testing a relational database for The Happy Phone Company. |
-| 86 | [AlysterF/8week-SQL-challenge](https://github.com/AlysterF/8week-SQL-challenge) | 8 | 2 | 0 | — | 2021-10-31 | 8 case studies to apply SQL query solutions! |
-| 87 | [GiuseppeBellamacina/DentistBase](https://github.com/GiuseppeBellamacina/DentistBase) | 8 | 0 | 0 | — | 2024-11-05 |  |
-| 88 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
-| 89 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 8 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
-| 90 | [ndleah/dvd-rental-marketing-analytics](https://github.com/ndleah/dvd-rental-marketing-analytics) | 8 | 4 | 0 | — | 2021-09-14 | 🎥 Email marketing campaign analysis |
-| 91 | [Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers](https://github.com/Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers) | 8 | 2 | 0 | MIT | 2022-11-18 | This repository contains practice questions and solutions and is solely dedicated to mastering SQL |
-| 92 | [sondosaabed/TNB-MySQL](https://github.com/sondosaabed/TNB-MySQL) | 8 | 0 | 0 | — | 2024-07-08 | The MySQL code queries for The National Bank of Palestine |
-| 93 | [zikwall/clickhouse-docs](https://github.com/zikwall/clickhouse-docs) | 8 | 1 | 0 | — | 2020-02-25 | 🐾 ClickHouse Database + Apache Kafka + Zookeeper + Configure Cluster (Shards, Replicated) |
-| 94 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 8 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
+| 83 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 9 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
+| 84 | [cistoner/Lstore](https://github.com/cistoner/Lstore) | 9 | 5 | 6 | — | 2014-05-20 | This tool allows you to anonymously or publicly share contents in LAN. Clients can download contents directly from you |
+| 85 | [hacker9/Donor9](https://github.com/hacker9/Donor9) | 9 | 2 | 0 | BSD-3-Clause | 2014-06-02 |  |
+| 86 | [j-b-ferguson/relational-database-design-and-test](https://github.com/j-b-ferguson/relational-database-design-and-test) | 8 | 0 | 0 | — | 2021-02-04 | Designing and testing a relational database for The Happy Phone Company. |
+| 87 | [AlysterF/8week-SQL-challenge](https://github.com/AlysterF/8week-SQL-challenge) | 8 | 2 | 0 | — | 2021-10-31 | 8 case studies to apply SQL query solutions! |
+| 88 | [GiuseppeBellamacina/DentistBase](https://github.com/GiuseppeBellamacina/DentistBase) | 8 | 0 | 0 | — | 2024-11-05 |  |
+| 89 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
+| 90 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 8 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
+| 91 | [ndleah/dvd-rental-marketing-analytics](https://github.com/ndleah/dvd-rental-marketing-analytics) | 8 | 4 | 0 | — | 2021-09-14 | 🎥 Email marketing campaign analysis |
+| 92 | [Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers](https://github.com/Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers) | 8 | 2 | 0 | MIT | 2022-11-18 | This repository contains practice questions and solutions and is solely dedicated to mastering SQL |
+| 93 | [sondosaabed/TNB-MySQL](https://github.com/sondosaabed/TNB-MySQL) | 8 | 0 | 0 | — | 2024-07-08 | The MySQL code queries for The National Bank of Palestine |
+| 94 | [zikwall/clickhouse-docs](https://github.com/zikwall/clickhouse-docs) | 8 | 1 | 0 | — | 2020-02-25 | 🐾 ClickHouse Database + Apache Kafka + Zookeeper + Configure Cluster (Shards, Replicated) |
 | 95 | [SANKALP1011/LibraryDatabase](https://github.com/SANKALP1011/LibraryDatabase) | 8 | 0 | 0 | MIT | 2022-02-08 | This is an library database build using sql . |
 | 96 | [synthesized-io/pagila-data-generation](https://github.com/synthesized-io/pagila-data-generation) | 8 | 0 | 0 | BSD-3-Clause | 2023-03-15 | A set of SQL scripts for random data generation for the Pagila database |
 | 97 | [shukkkur/International-Debt-Statistics](https://github.com/shukkkur/International-Debt-Statistics) | 8 | 0 | 0 | Unlicense | 2021-06-19 | SQL queries to answer interesting questions about international debt using data from The World Bank. |

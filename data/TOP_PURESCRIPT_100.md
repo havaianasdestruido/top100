@@ -1,18 +1,18 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,841** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,842** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 212 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
-| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,059 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
+| 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
-| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 138 | 43 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
+| 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 138 | 43 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 806 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |
 | 8 | [ozanvos/wring](https://github.com/ozanvos/wring) | 452 | 14 | 0 | MIT | 2016-02-28 | Extract content from webpages using CSS Selectors, XPath, and JS expressions |
-| 9 | [paf31/purescript-book](https://github.com/paf31/purescript-book) | 451 | 363 | 39 | — | 2018-10-16 | Sources for the PureScript book |
+| 9 | [paf31/purescript-book](https://github.com/paf31/purescript-book) | 448 | 363 | 39 | — | 2018-10-16 | Sources for the PureScript book |
 | 10 | [purescript-contrib/pulp](https://github.com/purescript-contrib/pulp) | 444 | 82 | 39 | LGPL-3.0 | 2022-06-18 | A build tool for PureScript projects |
 | 11 | [purescript-contrib/purescript-react](https://github.com/purescript-contrib/purescript-react) | 410 | 65 | 14 | MIT | 2026-10-11 | React Bindings for PureScript |
 | 12 | [paf31/purescript-thermite](https://github.com/paf31/purescript-thermite) | 350 | 51 | 14 | MIT | 2022-12-02 | A simple PureScript wrapper for React |
@@ -21,7 +21,7 @@ Ranked by stars. GitHub reports **6,841** total repositories matching `language:
 | 15 | [purescript-contrib/purescript-aff](https://github.com/purescript-contrib/purescript-aff) | 289 | 68 | 22 | Apache-2.0 | 2026-10-11 | An asynchronous effect monad for PureScript |
 | 16 | [purescript-react/purescript-react-basic](https://github.com/purescript-react/purescript-react-basic) | 287 | 38 | 11 | Apache-2.0 | 2025-04-27 | An opinionated set of bindings to the React library, optimizing for the most basic use cases |
 | 17 | [sharkdp/purescript-flare](https://github.com/sharkdp/purescript-flare) | 286 | 15 | 6 | — | 2020-07-22 | A special-purpose UI library for Purescript |
-| 18 | [purescript-hyper/hyper](https://github.com/purescript-hyper/hyper) | 279 | 27 | 20 | MPL-2.0 | 2021-03-09 | Type-safe, statically checked composition of HTTP servers |
+| 18 | [purescript-hyper/hyper](https://github.com/purescript-hyper/hyper) | 277 | 27 | 20 | MPL-2.0 | 2021-03-09 | Type-safe, statically checked composition of HTTP servers |
 | 19 | [purescript-concur/purescript-concur-react](https://github.com/purescript-concur/purescript-concur-react) | 272 | 15 | 16 | MIT | 2024-12-09 | Concur UI Framework for Purescript |
 | 20 | [bodil/purescript-signal](https://github.com/bodil/purescript-signal) | 260 | 43 | 10 | Apache-2.0 | 2022-04-30 | Elm style FRP library for PureScript |
 | 21 | [juspay/purescript-presto](https://github.com/juspay/purescript-presto) | 243 | 46 | 11 | NOASSERTION | 2024-08-07 | Write Apps like Mathematical Equations! |
@@ -41,12 +41,12 @@ Ranked by stars. GitHub reports **6,841** total repositories matching `language:
 | 35 | [lettier/lambda-lantern](https://github.com/lettier/lambda-lantern) | 167 | 9 | 3 | BSD-3-Clause | 2019-06-13 | 🧙 ‎‎ A 3D game about functional programming patterns. Uses PureScript Native, C++, and Panda3D. |
 | 36 | [paf31/purescript-sdom](https://github.com/paf31/purescript-sdom) | 162 | 13 | 7 | MIT | 2018-06-24 | An experiment in replacing the virtual DOM and avoiding diffing |
 | 37 | [natefaubion/purescript-run](https://github.com/natefaubion/purescript-run) | 162 | 17 | 8 | MIT | 2022-05-02 | An extensible-effects implementation |
-| 38 | [mikesol/purescript-deku](https://github.com/mikesol/purescript-deku) | 157 | 12 | 6 | Apache-2.0 | 2026-11-05 | A PureScript web UI framework |
+| 38 | [mikesol/purescript-deku](https://github.com/mikesol/purescript-deku) | 158 | 12 | 6 | Apache-2.0 | 2026-11-05 | A PureScript web UI framework |
 | 39 | [purescript-contrib/purescript-parsing](https://github.com/purescript-contrib/purescript-parsing) | 157 | 52 | 20 | BSD-2-Clause | 2026-10-11 | A parser combinator library based on Parsec |
 | 40 | [natefaubion/purescript-spork](https://github.com/natefaubion/purescript-spork) | 155 | 8 | 6 | MIT | 2021-08-12 | Elm-like for PureScript |
 | 41 | [purescript-contrib/purescript-profunctor-lenses](https://github.com/purescript-contrib/purescript-profunctor-lenses) | 148 | 52 | 20 | MIT | 2026-10-11 | Pure profunctor lenses |
 | 42 | [jonasbuntinx/purescript-react-realworld](https://github.com/jonasbuntinx/purescript-react-realworld) | 147 | 17 | 3 | MIT | 2023-02-04 | A real-world application demonstrating PureScript and React |
-| 43 | [purescript-spec/purescript-spec](https://github.com/purescript-spec/purescript-spec) | 142 | 46 | 13 | MIT | 2026-03-29 | Testing framework for Purescript |
+| 43 | [purescript-spec/purescript-spec](https://github.com/purescript-spec/purescript-spec) | 141 | 46 | 13 | MIT | 2026-03-29 | Testing framework for Purescript |
 | 44 | [KSF-Media/gitlab-dashboard](https://github.com/KSF-Media/gitlab-dashboard) | 139 | 28 | 10 | MIT | 2023-07-14 | 📺 TV dashboard for a global view on Gitlab Pipelines |
 | 45 | [thomashoneyman/purescript-halogen-formless](https://github.com/thomashoneyman/purescript-halogen-formless) | 138 | 31 | 1 | MIT | 2026-12-06 | Forms for Halogen |
 | 46 | [kritzcreek/pscid](https://github.com/kritzcreek/pscid) | 138 | 16 | 2 | LGPL-3.0 | 2024-02-20 | A lightweight, fast and unintrusive PureScript file-watcher |
@@ -70,8 +70,8 @@ Ranked by stars. GitHub reports **6,841** total repositories matching `language:
 | 64 | [paf31/purescript-purview](https://github.com/paf31/purescript-purview) | 113 | 10 | 3 | MIT | 2018-07-11 | A UI library based on the incremental lambda calculus |
 | 65 | [purescript-contrib/purescript-css](https://github.com/purescript-contrib/purescript-css) | 109 | 42 | 45 | Apache-2.0 | 2026-11-10 | A clean, type-safe library for describing, manipulating and rendering CSS |
 | 66 | [purescript/purescript-quickcheck](https://github.com/purescript/purescript-quickcheck) | 109 | 42 | 14 | BSD-3-Clause | 2026-10-18 | An implementation of QuickCheck in PureScript |
-| 67 | [purescript-contrib/purescript-routing](https://github.com/purescript-contrib/purescript-routing) | 107 | 36 | 9 | Apache-2.0 | 2026-10-11 | A clean, type-safe routing library for PureScript. |
-| 68 | [lettier/lda-topic-modeling](https://github.com/lettier/lda-topic-modeling) | 107 | 17 | 2 | — | 2018-03-02 | A PureScript, browser-based implementation of LDA topic modeling. |
+| 67 | [lettier/lda-topic-modeling](https://github.com/lettier/lda-topic-modeling) | 107 | 17 | 2 | — | 2018-03-02 | A PureScript, browser-based implementation of LDA topic modeling. |
+| 68 | [purescript-contrib/purescript-routing](https://github.com/purescript-contrib/purescript-routing) | 106 | 36 | 9 | Apache-2.0 | 2026-10-11 | A clean, type-safe routing library for PureScript. |
 | 69 | [purescript-react/purescript-lumi-components](https://github.com/purescript-react/purescript-lumi-components) | 105 | 4 | 49 | Apache-2.0 | 2024-03-11 | Library of our UI components |
 | 70 | [natefaubion/purescript-tidy](https://github.com/natefaubion/purescript-tidy) | 103 | 13 | 5 | MIT | 2025-10-13 | A syntax tidy-upper for PureScript. |
 | 71 | [davezuch/purescript-ocelot](https://github.com/davezuch/purescript-ocelot) | 102 | 15 | 25 | Apache-2.0 | 2026-07-30 | An opinionated component library for Halogen apps |

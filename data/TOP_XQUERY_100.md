@@ -38,7 +38,7 @@ Ranked by stars. GitHub reports **2,230** total repositories matching `language:
 | 32 | [evanlenz/Carrot](https://github.com/evanlenz/Carrot) | 20 | 1 | 1 | — | 2013-04-18 | An appetizing hybrid of XQuery and XSLT |
 | 33 | [marklogic-community/marklogicworkflow](https://github.com/marklogic-community/marklogicworkflow) | 19 | 12 | 65 | NOASSERTION | 2019-09-18 | Content and Human Centric Workflow for MarkLogic NoSQL systems |
 | 34 | [jpcs/functional.xq](https://github.com/jpcs/functional.xq) | 18 | 1 | 0 | Apache-2.0 | 2012-03-02 | XQuery 3.0 higher order functions helper library |
-| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 8 | 12 | — | 2026-12-19 | Manuscripts descriptions |
+| 35 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 18 | 8 | 12 | — | 2026-12-20 | Manuscripts descriptions |
 | 36 | [garyvidal/xquerrail](https://github.com/garyvidal/xquerrail) | 18 | 6 | 8 | — | 2012-08-28 | Pronounced "Squirrel" - An XQuery based rails framework for rapid application development |
 | 37 | [xquery/xquery_functional_catalog](https://github.com/xquery/xquery_functional_catalog) | 17 | 2 | 0 | — | 2016-08-04 | Catalog of functional programming idioms (in XQuery 3.0) |
 | 38 | [srophe/srophe](https://github.com/srophe/srophe) | 17 | 17 | 20 | NOASSERTION | 2026-07-21 | Srophé Application. A TEI publishing application. |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **2,230** total repositories matching `language:
 | 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 13 | NOASSERTION | 2026-12-16 | Automated testing for MarkLogic |
 | 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 99 | MIT | 2026-12-19 | eXistdb application for dracor.org |
 | 58 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
-| 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-14 | A new application generator for TEI Publisher |
+| 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 77 | GPL-3.0 | 2026-12-20 | A new application generator for TEI Publisher |
 | 60 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |
 | 61 | [xproc/1.0-specification](https://github.com/xproc/1.0-specification) | 12 | 4 | 54 | — | 2016-12-17 | The 1.0 XProc specification and now abandoned drafts of a 2.0 XML specification |
 | 62 | [PersDigUMD/PDL](https://github.com/PersDigUMD/PDL) | 12 | 11 | 2 | — | 2016-08-29 |  |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **2,230** total repositories matching `language:
 | 95 | [chartes/dico-topo](https://github.com/chartes/dico-topo) | 9 | 0 | 6 | — | 2026-11-18 | Volumes des Dictionnaires topographiques de la France en XML |
 | 96 | [joemfb/group-by](https://github.com/joemfb/group-by) | 9 | 5 | 4 | NOASSERTION | 2016-12-14 | an XQuery library for computing aggregates over tuples in MarkLogic Server |
 | 97 | [Quodatum/xqdoca](https://github.com/Quodatum/xqdoca) | 9 | 0 | 3 | Apache-2.0 | 2026-12-16 | Document XQuery source code, with a focus on annotations |
-| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 242 | MIT | 2026-12-05 | WDB-eXist |
+| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 242 | MIT | 2026-12-20 | WDB-eXist |
 | 99 | [xokomola/origami](https://github.com/xokomola/origami) | 9 | 2 | 0 | EPL-1.0 | 2016-03-13 | Templating library for XQuery |
 | 100 | [fgeorges/xproject](https://github.com/fgeorges/xproject) | 8 | 1 | 0 | — | 2018-11-09 | XProject, a project handling framework for XML technologies |

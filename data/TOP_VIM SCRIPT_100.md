@@ -1,6 +1,6 @@
 # Top 100 Vim script repositories on GitHub
 
-Ranked by stars. GitHub reports **3,460** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,461** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **3,460** total repositories matching `language:
 | 7 | [lambdalisue/vim-fern](https://github.com/lambdalisue/vim-fern) | 1,356 | 54 | 25 | MIT | 2026-10-05 | 🌿 General purpose asynchronous tree viewer written in Pure Vim script |
 | 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 981 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
-| 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 886 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
+| 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 887 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
 | 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 77 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
 | 12 | [michaeljsmith/vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | 788 | 57 | 14 | MIT | 2024-01-21 | Vim plugin that defines a new text object representing lines of code at the same indent level. Useful for python/vim ... |
 | 13 | [jamessan/vim-gnupg](https://github.com/jamessan/vim-gnupg) | 749 | 73 | 22 | — | 2026-10-21 | This script implements transparent editing of gpg encrypted files. |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **3,460** total repositories matching `language:
 | 21 | [qpkorr/vim-bufkill](https://github.com/qpkorr/vim-bufkill) | 301 | 21 | 7 | — | 2022-04-19 | Git repo for http://www.vim.org/scripts/script.php?script_id=1147 |
 | 22 | [thinca/vim-themis](https://github.com/thinca/vim-themis) | 243 | 28 | 14 | Zlib | 2026-02-13 | A testing framework for Vim script. |
 | 23 | [mattjmorrison/jarrod-taylor-made-dotfiles](https://github.com/mattjmorrison/jarrod-taylor-made-dotfiles) | 236 | 35 | 8 | — | 2024-03-20 | Dotfiles and an install script for easy set up |
-| 24 | [vivien/vim-linux-coding-style](https://github.com/vivien/vim-linux-coding-style) | 234 | 94 | 9 | — | 2022-08-26 | Vim plugin to respect the Linux kernel coding style http://www.vim.org/scripts/script.php?script_id=4369 |
+| 24 | [vivien/vim-linux-coding-style](https://github.com/vivien/vim-linux-coding-style) | 235 | 94 | 9 | — | 2022-08-26 | Vim plugin to respect the Linux kernel coding style http://www.vim.org/scripts/script.php?script_id=4369 |
 | 25 | [kana/vim-vspec](https://github.com/kana/vim-vspec) | 226 | 13 | 12 | — | 2026-08-14 | Vim plugin: Testing framework for Vim script |
 | 26 | [ZSaberLv0/ZFVimIM](https://github.com/ZSaberLv0/ZFVimIM) | 219 | 20 | 0 | — | 2026-11-16 | vim输入法 / Vim Input Method by pure vim script, support: user word, dynamic word priority, cloud db files |
 | 27 | [jamis/fuzzyfinder_textmate](https://github.com/jamis/fuzzyfinder_textmate) | 209 | 27 | 0 | — | 2008-12-31 | A vim script that extends the fuzzyfinder plugin to support TextMate style file searches (e.g. cmd-T) (Unmaintained n... |

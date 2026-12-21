@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **2,478** total repositories matching `language:
 | 24 | [DoNOF/DoNOFsw](https://github.com/DoNOF/DoNOFsw) | 31 | 7 | 3 | GPL-3.0 | 2026-05-18 | Donostia Natural Orbital Functional Software |
 | 25 | [philspil66/Hamurabi](https://github.com/philspil66/Hamurabi) | 30 | 2 | 0 | — | 2021-11-02 | Hamurabi is a text-based strategy video game of land and resource management. This is the BASIC source code as printe... |
 | 26 | [chaosotter/basic-games](https://github.com/chaosotter/basic-games) | 30 | 3 | 0 | CC0-1.0 | 2023-02-04 | Vintage BASIC Games for 70s and 80s-era microcomputers. |
-| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 26 | 5 | 0 | — | 2026-12-15 | Code related to the Zilog Z80 microprocessor. |
+| 27 | [jefftranter/Z80](https://github.com/jefftranter/Z80) | 27 | 5 | 0 | — | 2026-12-15 | Code related to the Zilog Z80 microprocessor. |
 | 28 | [FellippeHeitor/QB64interpreter](https://github.com/FellippeHeitor/QB64interpreter) | 25 | 11 | 1 | MIT | 2026-11-11 | Run QB64 commands on the fly or load a file and run it, no compilation required. |
 | 29 | [retro-software/B5500-software](https://github.com/retro-software/B5500-software) | 25 | 4 | 0 | MIT | 2023-01-11 | Common source code repository for emulators of the Burroughs B5500 computer system. |
 | 30 | [nzduck/hartnell-exploring-ai-book](https://github.com/nzduck/hartnell-exploring-ai-book) | 25 | 2 | 0 | — | 2025-10-10 | Archive of BASIC listings from Tim Hartnell's book 'Exploring Artificial Intelligence on Your IBM PC'. |

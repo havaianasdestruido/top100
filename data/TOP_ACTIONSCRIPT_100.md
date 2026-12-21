@@ -1,10 +1,10 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,655** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,658** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,070 | 612 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
+| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,070 | 614 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
 | 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,142 | 814 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,507 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
@@ -67,7 +67,7 @@ Ranked by stars. GitHub reports **25,655** total repositories matching `language
 | 61 | [adobe-flash/avmplus](https://github.com/adobe-flash/avmplus) | 216 | 93 | 1 | MPL-2.0 | 2013-12-03 | Source code for the Actionscript virtual machine |
 | 62 | [noio/kingdom](https://github.com/noio/kingdom) | 214 | 53 | 2 | NOASSERTION | 2021-01-20 | A minimal game. |
 | 63 | [tinyspeck/glitch-avatars](https://github.com/tinyspeck/glitch-avatars) | 213 | 98 | 1 | — | 2013-12-03 | Art and source for Glitch's customizable avatars |
-| 64 | [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO) | 208 | 70 | 13 | — | 2016-09-22 | Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers. |
+| 64 | [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO) | 209 | 70 | 13 | — | 2016-09-22 | Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers. |
 | 65 | [kutu/GrindPlayer](https://github.com/kutu/GrindPlayer) | 207 | 59 | 7 | MIT | 2014-10-02 | OSMF + Flex based flash video player, which provides most needed functionality in nowadays |
 | 66 | [devon-o/Starling-Filters](https://github.com/devon-o/Starling-Filters) | 206 | 48 | 0 | — | 2017-12-12 | A collection of filters for use with the Starling AS3 framework. |
 | 67 | [cure53/Flashbang](https://github.com/cure53/Flashbang) | 205 | 46 | 14 | MPL-2.0 | 2015-04-19 | Project "Flashbang" - An open-source Flash-security helper |

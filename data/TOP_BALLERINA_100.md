@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **5,627** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,883 | 846 | 1,764 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 3 | Apache-2.0 | 2026-12-19 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 3 | Apache-2.0 | 2026-12-20 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
 | 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,521 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
 | 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 34 | 4 | Apache-2.0 | 2026-12-18 | Ballerina JWT module. |
@@ -18,12 +18,12 @@ Ranked by stars. GitHub reports **5,627** total repositories matching `language:
 | 12 | [ballerina-platform/module-ballerina-io](https://github.com/ballerina-platform/module-ballerina-io) | 122 | 57 | 4 | Apache-2.0 | 2026-12-18 | Ballerina io Module |
 | 13 | [ballerina-platform/module-ballerina-websub](https://github.com/ballerina-platform/module-ballerina-websub) | 119 | 42 | 3 | Apache-2.0 | 2026-10-22 | Ballerina Websub module. |
 | 14 | [ballerina-platform/openapi-connectors](https://github.com/ballerina-platform/openapi-connectors) | 119 | 64 | 4 | Apache-2.0 | 2026-11-26 | Generate Ballerina connector with OpenAPI definition |
-| 15 | [ballerina-platform/module-ballerina-crypto](https://github.com/ballerina-platform/module-ballerina-crypto) | 118 | 43 | 2 | Apache-2.0 | 2026-12-18 | Ballerina crypto Module |
+| 15 | [ballerina-platform/module-ballerina-crypto](https://github.com/ballerina-platform/module-ballerina-crypto) | 118 | 43 | 2 | Apache-2.0 | 2026-12-21 | Ballerina crypto Module |
 | 16 | [ballerina-platform/module-ballerinax-twilio](https://github.com/ballerina-platform/module-ballerinax-twilio) | 116 | 50 | 2 | Apache-2.0 | 2026-12-07 |  |
 | 17 | [ballerina-platform/module-ballerina-soap](https://github.com/ballerina-platform/module-ballerina-soap) | 116 | 35 | 1 | Apache-2.0 | 2026-10-22 |  |
 | 18 | [ballerina-platform/module-ballerinax-mysql](https://github.com/ballerina-platform/module-ballerinax-mysql) | 116 | 50 | 5 | Apache-2.0 | 2026-12-18 | Ballerina mysql Module |
 | 19 | [ballerina-platform/module-ballerinax-salesforce](https://github.com/ballerina-platform/module-ballerinax-salesforce) | 116 | 56 | 2 | Apache-2.0 | 2026-12-18 |  |
-| 20 | [ballerina-platform/module-ballerina-log](https://github.com/ballerina-platform/module-ballerina-log) | 116 | 47 | 2 | Apache-2.0 | 2026-12-18 | Ballerina log Module |
+| 20 | [ballerina-platform/module-ballerina-log](https://github.com/ballerina-platform/module-ballerina-log) | 116 | 47 | 1 | Apache-2.0 | 2026-12-20 | Ballerina log Module |
 | 21 | [ballerina-platform/module-ballerinax-java.jdbc](https://github.com/ballerina-platform/module-ballerinax-java.jdbc) | 115 | 41 | 2 | Apache-2.0 | 2026-12-09 | Ballerina JDBC Module |
 | 22 | [ballerina-platform/ballerina-action](https://github.com/ballerina-platform/ballerina-action) | 115 | 18 | 6 | Apache-2.0 | 2026-11-19 |  |
 | 23 | [ballerina-platform/module-ballerina-cache](https://github.com/ballerina-platform/module-ballerina-cache) | 115 | 32 | 2 | Apache-2.0 | 2026-10-20 | Ballerina cache Module |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **5,627** total repositories matching `language:
 | 33 | [ballerina-platform/module-ballerinai-transaction](https://github.com/ballerina-platform/module-ballerinai-transaction) | 113 | 39 | 0 | Apache-2.0 | 2026-10-20 | Ballerina internal module of transaction implementation |
 | 34 | [ballerina-platform/module-ballerina-uuid](https://github.com/ballerina-platform/module-ballerina-uuid) | 112 | 23 | 0 | Apache-2.0 | 2026-11-27 | Ballerina UUID Module |
 | 35 | [ballerina-platform/module-ballerinax-gcalendar](https://github.com/ballerina-platform/module-ballerinax-gcalendar) | 112 | 21 | 1 | Apache-2.0 | 2026-10-08 | Connector repository for Google Calendar API. |
-| 36 | [ballerina-platform/module-ballerinax-netsuite](https://github.com/ballerina-platform/module-ballerinax-netsuite) | 112 | 19 | 0 | Apache-2.0 | 2026-12-18 | The Ballerina connector to perform operations on Netsuite integrate cloud system. |
+| 36 | [ballerina-platform/module-ballerinax-netsuite](https://github.com/ballerina-platform/module-ballerinax-netsuite) | 112 | 19 | 1 | Apache-2.0 | 2026-12-18 | The Ballerina connector to perform operations on Netsuite integrate cloud system. |
 | 37 | [ballerina-platform/module-ballerina-xmldata](https://github.com/ballerina-platform/module-ballerina-xmldata) | 111 | 34 | 2 | Apache-2.0 | 2026-10-20 | Ballerina xml utils Module |
 | 38 | [ballerina-platform/module-ballerinax-postgresql](https://github.com/ballerina-platform/module-ballerinax-postgresql) | 111 | 32 | 6 | Apache-2.0 | 2026-12-17 | Ballerina PostgreSQL DB module |
 | 39 | [ballerina-platform/module-ballerina-jballerina.java.arrays](https://github.com/ballerina-platform/module-ballerina-jballerina.java.arrays) | 111 | 24 | 2 | Apache-2.0 | 2026-12-16 | Ballerina Java Array Module |
@@ -85,7 +85,7 @@ Ranked by stars. GitHub reports **5,627** total repositories matching `language:
 | 79 | [ballerina-platform/module-ballerinax-microsoft.teams](https://github.com/ballerina-platform/module-ballerinax-microsoft.teams) | 101 | 16 | 0 | Apache-2.0 | 2026-11-06 | The Ballerina Microsoft Teams Connector for teamwork and intelligent communications. |
 | 80 | [ballerina-platform/asyncapi-triggers](https://github.com/ballerina-platform/asyncapi-triggers) | 101 | 32 | 1 | Apache-2.0 | 2026-11-29 | This repo will contain the trigger source code generated through ballerina async api tool |
 | 81 | [ballerina-platform/protoc-tools](https://github.com/ballerina-platform/protoc-tools) | 101 | 17 | 0 | Apache-2.0 | 2026-10-16 | Ballerina Protoc-Tools |
-| 82 | [ballerina-platform/module-ballerinax-health.hl7v2](https://github.com/ballerina-platform/module-ballerinax-health.hl7v2) | 100 | 16 | 1 | Apache-2.0 | 2026-11-26 | HL7v2 Ballerina Modules |
+| 82 | [ballerina-platform/module-ballerinax-health.hl7v2](https://github.com/ballerina-platform/module-ballerinax-health.hl7v2) | 101 | 16 | 1 | Apache-2.0 | 2026-11-26 | HL7v2 Ballerina Modules |
 | 83 | [ballerina-platform/module-ballerinax-aws.simpledb](https://github.com/ballerina-platform/module-ballerinax-aws.simpledb) | 100 | 12 | 1 | Apache-2.0 | 2026-11-04 | This is to keep the Amazon SimpleDB connector for Ballerina. |
 | 84 | [ballerina-platform/module-ballerinax-microsoft.outlook.calendar](https://github.com/ballerina-platform/module-ballerinax-microsoft.outlook.calendar) | 99 | 13 | 1 | Apache-2.0 | 2026-11-08 | Connects to Microsoft Calendar using Ballerina. |
 | 85 | [ballerina-platform/module-ballerinax-microsoft.outlook.mail](https://github.com/ballerina-platform/module-ballerinax-microsoft.outlook.mail) | 99 | 16 | 0 | Apache-2.0 | 2026-11-06 | Ballerina Connector for Microsoft Outlook Mail Service |
@@ -99,7 +99,7 @@ Ranked by stars. GitHub reports **5,627** total repositories matching `language:
 | 93 | [ballerina-guides/enterprise-integration-patterns](https://github.com/ballerina-guides/enterprise-integration-patterns) | 34 | 8 | 10 | Apache-2.0 | 2024-10-03 | Enterprise Integration Pattern samples in Ballerina |
 | 94 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 24 | 21 | 9 | Apache-2.0 | 2026-12-07 | The Ballerina AI Library |
 | 95 | [ballerina-platform/module-ballerina-data.xmldata](https://github.com/ballerina-platform/module-ballerina-data.xmldata) | 21 | 21 | 7 | Apache-2.0 | 2026-12-16 | The Ballerina XML Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of XML... |
-| 96 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 19 | 4 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
+| 96 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 20 | 4 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
 | 97 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 6 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |
 | 98 | [prabath/ballerina-security](https://github.com/prabath/ballerina-security) | 18 | 10 | 0 | Apache-2.0 | 2020-01-08 | Ballerina is a cloud native programming language, which makes it easy to write microservices that integrate APIs. Her... |
 | 99 | [ballerina-guides/gcp-microservices-demo](https://github.com/ballerina-guides/gcp-microservices-demo) | 18 | 44 | 1 | Apache-2.0 | 2026-08-06 | Ballerina Implementation of GCP Online Boutique Sample |
