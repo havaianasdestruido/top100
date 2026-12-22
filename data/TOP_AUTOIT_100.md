@@ -4,13 +4,13 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,368 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,366 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
 | 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 126 | 110 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,310 | 325 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,516 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,263 | 810 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,503 | 93 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
-| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,349 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,322 | 325 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,515 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,265 | 810 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,501 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,350 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 917 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 816 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 778 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
@@ -27,8 +27,8 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 21 | [jschicht/RawCopy](https://github.com/jschicht/RawCopy) | 329 | 43 | 10 | NOASSERTION | 2019-07-30 | Commandline low level file extractor for NTFS |
 | 22 | [igromanru/Dark-Souls-III-Cheat-Engine-Guide](https://github.com/igromanru/Dark-Souls-III-Cheat-Engine-Guide) | 316 | 92 | 1 | — | 2024-03-20 | CE table and guide for Dark Souls 3 |
 | 23 | [jschicht/Mft2Csv](https://github.com/jschicht/Mft2Csv) | 290 | 29 | 3 | MIT | 2024-10-07 | Extract $MFT record info and log it to a csv file. |
-| 24 | [ixjb94/ForceBindIP-Gui](https://github.com/ixjb94/ForceBindIP-Gui) | 276 | 23 | 0 | — | 2026-04-19 | A GUI For ForceBindIP |
-| 25 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 275 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
+| 24 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 276 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
+| 25 | [ixjb94/ForceBindIP-Gui](https://github.com/ixjb94/ForceBindIP-Gui) | 276 | 23 | 0 | — | 2026-04-19 | A GUI For ForceBindIP |
 | 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 219 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
 | 27 | [Universal-Rom-Tools/Universal-XML-Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) | 198 | 43 | 86 | — | 2019-02-27 | Scraper de Rom |
 | 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 189 | 64 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
@@ -56,13 +56,13 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 50 | [naver/guitar](https://github.com/naver/guitar) | 76 | 18 | 446 | — | 2020-05-07 |  |
 | 51 | [nurupo/chrome-mouse-wheel-tab-scroller](https://github.com/nurupo/chrome-mouse-wheel-tab-scroller) | 76 | 6 | 0 | GPL-3.0 | 2024-04-14 | Scroll Google Chrome tabs using mouse wheel |
 | 52 | [igromanru/HD2-Farming-Guide](https://github.com/igromanru/HD2-Farming-Guide) | 75 | 3 | 0 | — | 2026-05-27 | Helldivers 2 Super Credits, Samples, Medals and Experience Farming Guide |
-| 53 | [philpw99/Stash_Helper](https://github.com/philpw99/Stash_Helper) | 73 | 2 | 0 | MIT | 2026-02-08 | This is a little helper program for the excellent StashApp in Windows. |
-| 54 | [codebroken/BrokenBot](https://github.com/codebroken/BrokenBot) | 73 | 53 | 25 | GPL-3.0 | 2020-10-01 | Best Free Clash of Clans Bot - Brokenbot |
+| 53 | [codebroken/BrokenBot](https://github.com/codebroken/BrokenBot) | 74 | 53 | 25 | GPL-3.0 | 2020-10-01 | Best Free Clash of Clans Bot - Brokenbot |
+| 54 | [philpw99/Stash_Helper](https://github.com/philpw99/Stash_Helper) | 73 | 2 | 0 | MIT | 2026-02-08 | This is a little helper program for the excellent StashApp in Windows. |
 | 55 | [dragana-r/autoit-winhttp](https://github.com/dragana-r/autoit-winhttp) | 72 | 21 | 5 | — | 2021-12-08 | Automatically exported from code.google.com/p/autoit-winhttp |
 | 56 | [angel333/infinimouse](https://github.com/angel333/infinimouse) | 71 | 8 | 2 | MIT | 2016-12-09 | If you move mouse to one border, it'll come from the other. |
 | 57 | [SteamCustomizer/Manager](https://github.com/SteamCustomizer/Manager) | 70 | 10 | 7 | GPL-3.0 | 2019-10-12 |  |
 | 58 | [Devil4ngle/Idle_Slayer_Script](https://github.com/Devil4ngle/Idle_Slayer_Script) | 68 | 28 | 1 | MIT | 2026-12-11 | This project automates gameplay in the game Idle Slayer. |
-| 59 | [caustic-kronos/BotsHub](https://github.com/caustic-kronos/BotsHub) | 62 | 36 | 20 | NOASSERTION | 2026-09-03 | Hub for GW Bots |
+| 59 | [caustic-kronos/BotsHub](https://github.com/caustic-kronos/BotsHub) | 62 | 37 | 20 | NOASSERTION | 2026-09-03 | Hub for GW Bots |
 | 60 | [maxkingmax/OnekeyUnlock163music](https://github.com/maxkingmax/OnekeyUnlock163music) | 62 | 5 | 3 | — | 2023-07-03 | Win10系统下一键部署nondanee 的“解锁网易云音乐客户端变灰歌曲” |
 | 61 | [nonymoosee/CydiaImpactorLoader](https://github.com/nonymoosee/CydiaImpactorLoader) | 61 | 14 | 3 | — | 2022-10-22 |  |
 | 62 | [whiteasphodel/universalromsorter](https://github.com/whiteasphodel/universalromsorter) | 60 | 2 | 0 | GPL-3.0 | 2026-10-31 | A simple tool to sort No-Intro and Redump sets into organized folders. |
@@ -77,15 +77,15 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 71 | [xLinkOut/telegram-udf-autoit](https://github.com/xLinkOut/telegram-udf-autoit) | 52 | 15 | 6 | MIT | 2024-05-17 | 🚀 Telegram Bot UDFs for AutoIt. |
 | 72 | [sdoddler/D-D-Software-Suite](https://github.com/sdoddler/D-D-Software-Suite) | 51 | 11 | 1 | — | 2018-08-27 | Doddler's D&D Software Suite |
 | 73 | [ptrumpis/snap-camera-server-auto-config](https://github.com/ptrumpis/snap-camera-server-auto-config) | 49 | 14 | 0 | MIT | 2025-05-08 | Snap Camera Server Auto Configuration Tool for Windows and macOS. |
-| 74 | [KeshHere/POE-Timeless-Jewel-Finder](https://github.com/KeshHere/POE-Timeless-Jewel-Finder) | 46 | 13 | 2 | MIT | 2024-07-19 | Find the best timeless Jewel seed for your needs in POE |
-| 75 | [CroodSolutions/BypassIT](https://github.com/CroodSolutions/BypassIT) | 45 | 13 | 0 | GPL-3.0 | 2025-07-06 | BypassIT is a framework for covert malware delivery and post-exploitation using AutoIT for red / blue team self asses... |
-| 76 | [mlibre2/myLogin](https://github.com/mlibre2/myLogin) | 45 | 18 | 1 | MIT | 2026-07-02 | 🛡️ Secure lock screen Windows 🖥️ |
+| 74 | [mlibre2/myLogin](https://github.com/mlibre2/myLogin) | 46 | 18 | 1 | MIT | 2026-07-02 | 🛡️ Secure lock screen Windows 🖥️ |
+| 75 | [KeshHere/POE-Timeless-Jewel-Finder](https://github.com/KeshHere/POE-Timeless-Jewel-Finder) | 46 | 13 | 2 | MIT | 2024-07-19 | Find the best timeless Jewel seed for your needs in POE |
+| 76 | [CroodSolutions/BypassIT](https://github.com/CroodSolutions/BypassIT) | 45 | 13 | 0 | GPL-3.0 | 2025-07-06 | BypassIT is a framework for covert malware delivery and post-exploitation using AutoIT for red / blue team self asses... |
 | 77 | [Mojszli/GenP](https://github.com/Mojszli/GenP) | 44 | 6 | 2 | — | 2026-10-12 | GenP for Adobe Apps |
 | 78 | [kost/rdpcmd](https://github.com/kost/rdpcmd) | 44 | 13 | 0 | MIT | 2018-11-18 | script/execute commands over RDP connection (elevated cmd.exe) |
 | 79 | [J2TEAM/AutoIt-UDF-Collection](https://github.com/J2TEAM/AutoIt-UDF-Collection) | 43 | 31 | 0 | — | 2015-07-21 | A collection of useful AutoIt User-Defined Functions (UDF) and Example Scripts |
 | 80 | [WildByDesign/WDACTrayTool](https://github.com/WildByDesign/WDACTrayTool) | 43 | 1 | 0 | GPL-3.0 | 2026-03-28 | System Tray Tool for WDAC |
 | 81 | [crnlc/PlayHide](https://github.com/crnlc/PlayHide) | 43 | 7 | 0 | MIT | 2021-03-27 | A private & anonymous VPN Client |
-| 82 | [ellysh/l2bot](https://github.com/ellysh/l2bot) | 43 | 25 | 3 | GPL-3.0 | 2015-11-20 | Simple and easy configurable Lineage 2 bot on AutoIt scripting language |
+| 82 | [ellysh/l2bot](https://github.com/ellysh/l2bot) | 43 | 24 | 3 | GPL-3.0 | 2015-11-20 | Simple and easy configurable Lineage 2 bot on AutoIt scripting language |
 | 83 | [gquito/msl-bot](https://github.com/gquito/msl-bot) | 43 | 22 | 5 | GPL-3.0 | 2022-09-01 | An open-sourced bot for Monster Super League |
 | 84 | [mosse-security/tactical-lab](https://github.com/mosse-security/tactical-lab) | 42 | 6 | 0 | — | 2016-04-10 | A curated list of tools, papers and techniques for Windows exploitation and incident response. |
 | 85 | [whatk233/tis](https://github.com/whatk233/tis) | 41 | 1 | 0 | GPL-3.0 | 2024-03-30 | Tweak windows In Sysprep |
@@ -99,8 +99,8 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 93 | [kgns/cgb-modded](https://github.com/kgns/cgb-modded) | 36 | 57 | 3 | GPL-3.0 | 2019-01-11 | Unofficial Clash Game Bot integrated with user modifications |
 | 94 | [3gstudent/AutoIt-Keylogger](https://github.com/3gstudent/AutoIt-Keylogger) | 35 | 32 | 0 | — | 2017-07-18 |  |
 | 95 | [lwcorp/lwmenu](https://github.com/lwcorp/lwmenu) | 34 | 2 | 0 | GPL-3.0 | 2026-10-26 | A control menu, application launcher and portabilizer - all in one application! |
-| 96 | [NYAN-x-CAT/AutoIt-PowerShell-Loader](https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader) | 33 | 17 | 0 | — | 2019-10-08 | Download and loader .NET payload |
-| 97 | [fortinet/ips-bph-framework](https://github.com/fortinet/ips-bph-framework) | 32 | 11 | 1 | Apache-2.0 | 2023-05-22 | BLACKPHENIX is an open source malware analysis automation framework composed of services, scripts, plug-ins, and tool... |
-| 98 | [mcmilk/USB-Backup](https://github.com/mcmilk/USB-Backup) | 32 | 6 | 1 | — | 2022-03-26 | Encrypted Backup on external Storage - Open Source GPL |
-| 99 | [Bob74/TheHitchhikersHack](https://github.com/Bob74/TheHitchhikersHack) | 31 | 26 | 0 | — | 2018-08-09 | World of Warcraft cheating program 3.3.2 - 3.3.5 |
-| 100 | [Lasse-B/Sx2vJoy](https://github.com/Lasse-B/Sx2vJoy) | 31 | 8 | 2 | — | 2019-04-29 | vJoy feeder for 3DConnexion controllers |
+| 96 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 33 | 2 | 5 | — | 2026-12-20 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 97 | [NYAN-x-CAT/AutoIt-PowerShell-Loader](https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader) | 33 | 17 | 0 | — | 2019-10-08 | Download and loader .NET payload |
+| 98 | [fortinet/ips-bph-framework](https://github.com/fortinet/ips-bph-framework) | 32 | 11 | 1 | Apache-2.0 | 2023-05-22 | BLACKPHENIX is an open source malware analysis automation framework composed of services, scripts, plug-ins, and tool... |
+| 99 | [mcmilk/USB-Backup](https://github.com/mcmilk/USB-Backup) | 32 | 6 | 1 | — | 2022-03-26 | Encrypted Backup on external Storage - Open Source GPL |
+| 100 | [Bob74/TheHitchhikersHack](https://github.com/Bob74/TheHitchhikersHack) | 31 | 26 | 0 | — | 2018-08-09 | World of Warcraft cheating program 3.3.2 - 3.3.5 |

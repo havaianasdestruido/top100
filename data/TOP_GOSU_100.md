@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **774** total repositories matching `language:Go
 |---|---|---|---|---|---|---|---|
 | 1 | [gosu-lang/gosu-lang](https://github.com/gosu-lang/gosu-lang) | 482 | 88 | 70 | Apache-2.0 | 2026-12-16 | The Gosu programming language |
 | 2 | [entaq/GoogleAppsScript](https://github.com/entaq/GoogleAppsScript) | 264 | 124 | 5 | — | 2014-06-16 | Sample code for Google Apps Script. |
-| 3 | [gsxhq/gsxui](https://github.com/gsxhq/gsxui) | 75 | 2 | 1 | NOASSERTION | 2026-12-14 | shadcn-style components for gsx — copy-in, type-checked, server-rendered |
+| 3 | [gsxhq/gsxui](https://github.com/gsxhq/gsxui) | 75 | 2 | 2 | NOASSERTION | 2026-12-21 | shadcn-style components for gsx — copy-in, type-checked, server-rendered |
 | 4 | [kazunori279/Fluent-Dashboard](https://github.com/kazunori279/Fluent-Dashboard) | 72 | 2 | 0 | Apache-2.0 | 2014-04-14 | A Google Spreadsheet designed to receive Fluentd event logs and display charts from them. |
 | 5 | [google/forcefield](https://github.com/google/forcefield) | 48 | 8 | 0 | Apache-2.0 | 2014-08-19 | Keep email out of your inbox when you're not at work. |
 | 6 | [melissaguyre/mixpanel-segmentation-google-spreadsheets](https://github.com/melissaguyre/mixpanel-segmentation-google-spreadsheets) | 46 | 30 | 7 | — | 2018-01-31 | Mixpanel Segmentation Data Export script for report automation into Google Spreadsheets |

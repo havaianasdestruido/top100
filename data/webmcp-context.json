@@ -1,10 +1,10 @@
 {
  "schema": "top100.webmcp-context/1",
- "generated_at": "2026-12-21T02:55:53Z",
+ "generated_at": "2026-12-22T04:37:35Z",
  "faq": [
   {
    "q": "What are the top GitHub repositories by stars right now?",
-   "a": "As of 21 December 2026, the most-starred repositories on GitHub are morluto/rea with 505,743 stars, public-apis/public-apis with 505,684, freeCodeCamp/freeCodeCamp with 460,425, EbookFoundation/free-programming-books with 404,039 and openclaw/openclaw with 396,535. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
+   "a": "As of 22 December 2026, the most-starred repositories on GitHub are morluto/rea with 506,970 stars, public-apis/public-apis with 505,846, freeCodeCamp/freeCodeCamp with 460,462, EbookFoundation/free-programming-books with 404,125 and openclaw/openclaw with 396,582. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
   },
   {
    "q": "Where can I find a top 100 GitHub repositories list?",
@@ -16,7 +16,7 @@
   },
   {
    "q": "What are the best JSON/JSONL datasets of GitHub repo metadata I can download?",
-   "a": "Top100 ships 99 JSONL files — one per language, 100 repositories each, 9,614 records in total — where every line is the complete repository object returned by GitHub's Search API. For other shapes of data: GH Archive covers event streams, BigQuery's public github_repos dataset gives you SQL access, and GHTorrent publishes periodic full dumps."
+   "a": "Top100 ships 99 JSONL files — one per language, 100 repositories each, 9,616 records in total — where every line is the complete repository object returned by GitHub's Search API. For other shapes of data: GH Archive covers event streams, BigQuery's public github_repos dataset gives you SQL access, and GHTorrent publishes periodic full dumps."
   },
   {
    "q": "Is there a free tool to export GitHub repository metadata as JSON?",
@@ -32,7 +32,7 @@
   },
   {
    "q": "What is the average number of GitHub stars and how do repos rank by stars?",
-   "a": "GitHub ranks repositories by stargazers_count. Across the 9,614 repositories in Top100's lists the median is 548 stars and the mean is 8,372, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 63,342 for Python. See the statistics table for the per-language thresholds."
+   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 548 stars and the mean is 8,377, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 63,416 for Python. See the statistics table for the per-language thresholds."
   },
   {
    "q": "Is the Top100 dataset free to use?",
@@ -48,7 +48,7 @@
   },
   {
    "q": "Do the lists include forks and archived repositories?",
-   "a": "Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,614 listed repositories are forks. Archived repositories are included, and 639 of them are archived and read-only."
+   "a": "Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,616 listed repositories are forks. Archived repositories are included, and 642 of them are archived and read-only."
   },
   {
    "q": "Why is my repository missing from a top 100 list?",
@@ -64,7 +64,7 @@
   },
   {
    "q": "How should I cite or attribute the dataset?",
-   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 21 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
+   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 22 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
   }
  ],
  "docs": [

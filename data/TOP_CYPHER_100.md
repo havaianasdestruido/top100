@@ -1,11 +1,11 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,690** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,694** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 170 | 72 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 35 | Apache-2.0 | 2026-12-17 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 37 | Apache-2.0 | 2026-12-22 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |

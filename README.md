@@ -35,18 +35,18 @@ Refreshed daily; these numbers are generated from the live dataset on every buil
 <!-- LEADERS:START -->
 | # | Repository | Language | Stars |
 | --- | --- | --- | --- |
-| 1 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 505,743 |
-| 2 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python | 505,684 |
-| 3 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460,425 |
-| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Python | 404,039 |
-| 5 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 396,535 |
-| 6 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Python | 380,901 |
-| 7 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | TypeScript | 374,197 |
-| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 353,920 |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 341,367 |
-| 10 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 341,359 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 506,970 |
+| 2 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python | 505,846 |
+| 3 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460,462 |
+| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Python | 404,125 |
+| 5 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 396,582 |
+| 6 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Python | 381,030 |
+| 7 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | TypeScript | 374,270 |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 354,796 |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 341,934 |
+| 10 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 341,619 |
 
-Refreshed 21 December 2026, 02:55 UTC — these ten are the most-starred repositories across every language Top100 tracks.
+Refreshed 22 December 2026, 04:37 UTC — these ten are the most-starred repositories across every language Top100 tracks.
 <!-- LEADERS:END -->
 
 See the [statistics table](https://havaianasdestruido.github.io/top100/#statistics) for

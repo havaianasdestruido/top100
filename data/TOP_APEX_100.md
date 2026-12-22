@@ -1,23 +1,23 @@
 # Top 100 Apex repositories on GitHub
 
-Ranked by stars. GitHub reports **46,081** total repositories matching `language:Apex`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **46,092** total repositories matching `language:Apex`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [trailheadapps/apex-recipes](https://github.com/trailheadapps/apex-recipes) | 1,118 | 562 | 3 | CC0-1.0 | 2026-12-16 | A library of concise, meaningful examples of Apex code for common use cases following best practices. |
 | 2 | [kevinohara80/sfdc-trigger-framework](https://github.com/kevinohara80/sfdc-trigger-framework) | 1,052 | 548 | 24 | MIT | 2024-03-27 | A minimal trigger framework for your Salesforce Apex Triggers |
 | 3 | [apex-enterprise-patterns/fflib-apex-common](https://github.com/apex-enterprise-patterns/fflib-apex-common) | 1,019 | 572 | 39 | BSD-3-Clause | 2026-12-17 | Common Apex Library supporting Apex Enterprise Patterns and much more! |
-| 4 | [jongpie/NebulaLogger](https://github.com/jongpie/NebulaLogger) | 980 | 253 | 108 | MIT | 2026-12-21 | The most robust observability solution for Salesforce experts. Built 100% natively on the platform, and designed to w... |
+| 4 | [jongpie/NebulaLogger](https://github.com/jongpie/NebulaLogger) | 980 | 253 | 108 | MIT | 2026-12-22 | The most robust observability solution for Salesforce experts. Built 100% natively on the platform, and designed to w... |
 | 5 | [SFDO-Community/declarative-lookup-rollup-summaries](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries) | 720 | 238 | 135 | BSD-3-Clause | 2026-12-21 | Declarative Lookup Rollup Summaries (DLRS) is a community built and maintained Salesforce application that allows you... |
 | 6 | [certinia/apex-mdapi](https://github.com/certinia/apex-mdapi) | 718 | 981 | 94 | BSD-3-Clause | 2025-08-19 | Apex Wrapper for the Salesforce Metadata API |
-| 7 | [mitchspano/trigger-actions-framework](https://github.com/mitchspano/trigger-actions-framework) | 652 | 204 | 24 | Apache-2.0 | 2026-12-17 | A framework for partitioning, ordering, and bypassing trigger logic for applications built on Salesforce. |
+| 7 | [mitchspano/trigger-actions-framework](https://github.com/mitchspano/trigger-actions-framework) | 652 | 205 | 26 | Apache-2.0 | 2026-12-17 | A framework for partitioning, ordering, and bypassing trigger logic for applications built on Salesforce. |
 | 8 | [UnofficialSF/LightningFlowComponents](https://github.com/UnofficialSF/LightningFlowComponents) | 647 | 620 | 389 | NOASSERTION | 2026-05-15 | A collection of unofficial Flow extensions that can be used to enhance Salesforce Flow and Orchestrator. |
 | 9 | [apex-enterprise-patterns/fflib-apex-mocks](https://github.com/apex-enterprise-patterns/fflib-apex-mocks) | 464 | 232 | 11 | BSD-3-Clause | 2026-12-12 | An Apex mocking framework for true unit testing in Salesforce, with Stub API support |
 | 10 | [trailheadapps/automation-components](https://github.com/trailheadapps/automation-components) | 389 | 95 | 10 | CC0-1.0 | 2026-07-27 | Automation Components are a collection of reusable and production-ready extensions that include invocable actions, fl... |
 | 11 | [choudharymanish8585/Apex-Development-Course](https://github.com/choudharymanish8585/Apex-Development-Course) | 323 | 200 | 2 | — | 2024-09-06 |  |
 | 12 | [ipavlic/apex-fp](https://github.com/ipavlic/apex-fp) | 318 | 75 | 0 | MIT | 2026-12-13 | Functional programming for Salesforce Apex |
-| 13 | [sfdx-mass-action-scheduler/sfdx-mass-action-scheduler](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler) | 286 | 61 | 53 | BSD-3-Clause | 2023-03-15 | 🚀 Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex to process reco... |
-| 14 | [dangmai/prettier-plugin-apex](https://github.com/dangmai/prettier-plugin-apex) | 272 | 49 | 3 | MIT | 2026-12-20 | Code formatter for the Apex Programming Language |
+| 13 | [sfdx-mass-action-scheduler/sfdx-mass-action-scheduler](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler) | 286 | 60 | 53 | BSD-3-Clause | 2023-03-15 | 🚀 Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex to process reco... |
+| 14 | [dangmai/prettier-plugin-apex](https://github.com/dangmai/prettier-plugin-apex) | 272 | 49 | 3 | MIT | 2026-12-21 | Code formatter for the Apex Programming Language |
 | 15 | [jamessimone/apex-rollup](https://github.com/jamessimone/apex-rollup) | 265 | 41 | 8 | MIT | 2026-12-17 | Fast, configurable, elastically scaling custom rollup solution. Apex Invocable action, one-liner Apex trigger/CMDT-dr... |
 | 16 | [benahm/TestDataFactory](https://github.com/benahm/TestDataFactory) | 263 | 101 | 13 | Apache-2.0 | 2026-03-03 | The ultimate Apex Test Data Factory 🏭 |
 | 17 | [mbotos/SmartFactory-for-Force.com](https://github.com/mbotos/SmartFactory-for-Force.com) | 255 | 126 | 5 | Apache-2.0 | 2017-06-12 | Salesforce test data generator fills lookups, master-detail relationships, and required fields. Native Force.com Apex... |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **46,081** total repositories matching `language
 | 21 | [apex-enterprise-patterns/fflib-apex-common-samplecode](https://github.com/apex-enterprise-patterns/fflib-apex-common-samplecode) | 220 | 103 | 10 | BSD-3-Clause | 2026-12-10 | Samples application illustrating the Apex Enterprise Patterns library |
 | 22 | [j-fischer/rflib](https://github.com/j-fischer/rflib) | 215 | 31 | 1 | BSD-3-Clause | 2026-12-18 | Salesforce open source library with logging framework, trigger framework, feature switches, and advanced monitoring c... |
 | 23 | [SalesforceLabs/Milestones-PM](https://github.com/SalesforceLabs/Milestones-PM) | 212 | 514 | 94 | — | 2025-11-19 | Lightweight Project and Task Management for Force.com #forcedotcom |
-| 24 | [trailheadapps/dreamhouse-sfdx](https://github.com/trailheadapps/dreamhouse-sfdx) | 198 | 496 | 0 | CC0-1.0 | 2025-12-17 | Salesforce Sample App part of the sample gallery. Real estate use case. Get inspired and learn best practices. |
+| 24 | [trailheadapps/dreamhouse-sfdx](https://github.com/trailheadapps/dreamhouse-sfdx) | 196 | 496 | 0 | CC0-1.0 | 2025-12-17 | Salesforce Sample App part of the sample gallery. Real estate use case. Get inspired and learn best practices. |
 | 25 | [twilio/twilio-salesforce](https://github.com/twilio/twilio-salesforce) | 193 | 137 | 24 | MIT | 2019-02-21 | A Salesforce/Force.com library for communicating with the Twilio REST API and generating TwiML. Need help? Post your ... |
 | 26 | [rsoesemann/apex-unified-logging](https://github.com/rsoesemann/apex-unified-logging) | 180 | 64 | 0 | MIT | 2022-04-28 | Platform-Event-based Apex logger for unified logging over transaction boundaries |
 | 27 | [google/evolve-forms](https://github.com/google/evolve-forms) | 180 | 48 | 5 | Apache-2.0 | 2026-02-25 | A forms engine for Salesforce which allows record pages to be much more dynamic than is possible with out of the box ... |
@@ -38,9 +38,9 @@ Ranked by stars. GitHub reports **46,081** total repositories matching `language
 | 32 | [pkozuchowski/Apex-Opensource-Library](https://github.com/pkozuchowski/Apex-Opensource-Library) | 158 | 42 | 7 | MIT | 2026-11-19 | Salesforce Open Source Library |
 | 33 | [pdalcol/Zippex](https://github.com/pdalcol/Zippex) | 158 | 107 | 14 | MIT | 2017-03-31 | Native Apex Zip library for Salesforce.com |
 | 34 | [PropicSignifi/Query.apex](https://github.com/PropicSignifi/Query.apex) | 157 | 70 | 34 | MIT | 2023-12-26 | A dynamic SOQL and SOSL query builder on Salesforce.com platform |
-| 35 | [beyond-the-cloud-dev/soql-lib](https://github.com/beyond-the-cloud-dev/soql-lib) | 156 | 33 | 6 | MIT | 2026-12-17 | The SOQL Lib provides functional constructs for SOQL queries in Apex. |
+| 35 | [beyond-the-cloud-dev/soql-lib](https://github.com/beyond-the-cloud-dev/soql-lib) | 156 | 33 | 6 | MIT | 2026-12-21 | The SOQL Lib provides functional constructs for SOQL queries in Apex. |
 | 36 | [open-force/jsonparse](https://github.com/open-force/jsonparse) | 151 | 31 | 2 | MIT | 2023-03-17 | Apex JSON parser to make it easier to extract information from nested JSON structures |
-| 37 | [Portwood-Global-Solutions/Portwood](https://github.com/Portwood-Global-Solutions/Portwood) | 149 | 51 | 94 | Apache-2.0 | 2026-12-19 | Native document generation for Salesforce. PDF, DOCX, XLSX, PPTX — merge tags, images, barcodes, QR codes, bulk gener... |
+| 37 | [Portwood-Global-Solutions/Portwood](https://github.com/Portwood-Global-Solutions/Portwood) | 149 | 51 | 111 | Apache-2.0 | 2026-12-21 | Native document generation for Salesforce. PDF, DOCX, XLSX, PPTX — merge tags, images, barcodes, QR codes, bulk gener... |
 | 38 | [trailheadapps/agent-script-recipes](https://github.com/trailheadapps/agent-script-recipes) | 145 | 86 | 8 | Apache-2.0 | 2026-12-01 | A collection of easy-to-digest Agent Script examples. |
 | 39 | [SalesforceLabs/EnhancedLightningGrid](https://github.com/SalesforceLabs/EnhancedLightningGrid) | 140 | 95 | 80 | BSD-3-Clause | 2023-12-04 | Component that allows you to sort and filter data within the Lightning Experience. Use as a replacement for a Related... |
 | 40 | [afawcett/apex-toolingapi](https://github.com/afawcett/apex-toolingapi) | 136 | 96 | 17 | BSD-3-Clause | 2017-11-26 | Apex wrapper for the Salesforce Tooling API |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **46,081** total repositories matching `language
 | 88 | [amitastreait/Salesforce-Short-Hands](https://github.com/amitastreait/Salesforce-Short-Hands) | 64 | 84 | 4 | — | 2024-12-07 | The main purpose of this repository is to put all the utilities in one place so that other developers can get help an... |
 | 89 | [IlyaMatsuev/Apex-GraphQL-Client](https://github.com/IlyaMatsuev/Apex-GraphQL-Client) | 63 | 16 | 0 | MIT | 2024-12-23 | The package for Salesforce that provides a convenient way to communicate with a GraphQL server via Apex. |
 | 90 | [Nebula-Consulting/nebula-core](https://github.com/Nebula-Consulting/nebula-core) | 63 | 8 | 22 | MIT | 2026-10-02 | Nebula Package - The base set of Salesforce Apex classes used by Nebula Consulting. Covers many functional areas |
-| 91 | [jongpie/ApexUUID](https://github.com/jongpie/ApexUUID) | 63 | 23 | 3 | MIT | 2026-12-21 | A small library to provide UUID generation and validation in Apex |
+| 91 | [jongpie/ApexUUID](https://github.com/jongpie/ApexUUID) | 63 | 23 | 3 | MIT | 2026-12-22 | A small library to provide UUID generation and validation in Apex |
 | 92 | [sandriiy/salesforce-google-drive-library](https://github.com/sandriiy/salesforce-google-drive-library) | 63 | 7 | 0 | MIT | 2026-08-30 | Salesforce's Apex Google Drive library enables API-based interactions with Google Drive from Salesforce. It supports ... |
 | 93 | [LawrenceLoz/FormulaShare-DX](https://github.com/LawrenceLoz/FormulaShare-DX) | 62 | 18 | 7 | MIT | 2026-12-18 | A native app to support complex Salesforce sharing with quick and easy configuration |
 | 94 | [box/box-salesforce-sdk](https://github.com/box/box-salesforce-sdk) | 61 | 52 | 27 | Apache-2.0 | 2026-05-17 | This is the Salesforce SDK for integrating with the Box Platform. |

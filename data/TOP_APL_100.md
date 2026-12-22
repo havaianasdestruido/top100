@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **652** total repositories matching `language:AP
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-18 | High-performance, Reliable, and Parallel APL |
+| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-22 | High-performance, Reliable, and Parallel APL |
 | 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 159 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
 | 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 110 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
 | 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 95 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |
@@ -49,13 +49,13 @@ Ranked by stars. GitHub reports **652** total repositories matching `language:AP
 | 43 | [abrudz/Stencil](https://github.com/abrudz/Stencil) | 9 | 0 | 0 | MIT | 2018-06-20 | Thin cover for Dyalog APL's ⌺ |
 | 44 | [Gianfrancoalongi/APLUnit](https://github.com/Gianfrancoalongi/APLUnit) | 9 | 5 | 7 | — | 2017-08-04 | APLUnit - a library to facilitate Unit Testing and Test Driven Development of code written  in Dyalog APL, developed ... |
 | 45 | [abrudz/QuadRS](https://github.com/abrudz/QuadRS) | 9 | 0 | 0 | MIT | 2020-07-06 | Thin covers for Dyalog APL's ⎕R and ⎕S |
-| 46 | [rak1507/Advent-Of-Code-APL](https://github.com/rak1507/Advent-Of-Code-APL) | 9 | 0 | 0 | — | 2021-12-20 | APL solutions to Advent of Code |
-| 47 | [blakemcbride/APLUtils](https://github.com/blakemcbride/APLUtils) | 9 | 0 | 0 | GPL-3.0 | 2026-08-21 | APL utilities for business applications |
-| 48 | [dennislee928/APL_Demo](https://github.com/dennislee928/APL_Demo) | 9 | 0 | 0 | — | 2025-03-07 | 這個專案包含用於分析 Cloudflare Spectrum 流量的 Axiom APL (Axiom 查詢語言) 檔案。 |
-| 49 | [voidhawk42/aoc2019apl](https://github.com/voidhawk42/aoc2019apl) | 8 | 0 | 0 | — | 2020-02-29 | Advent of Code 2019 solutions in Dyalog APL |
-| 50 | [steveman7/TamStatCore](https://github.com/steveman7/TamStatCore) | 8 | 2 | 1 | — | 2026-10-03 |  |
-| 51 | [Dyalog/DCL](https://github.com/Dyalog/DCL) | 8 | 3 | 5 | NOASSERTION | 2024-04-10 | Dyalog Cryptographic Library |
-| 52 | [abrudz/SBCS](https://github.com/abrudz/SBCS) | 8 | 1 | 0 | Unlicense | 2020-01-15 | .dyalog files using a single byte charater set |
+| 46 | [blakemcbride/APLUtils](https://github.com/blakemcbride/APLUtils) | 9 | 0 | 0 | GPL-3.0 | 2026-08-21 | APL utilities for business applications |
+| 47 | [dennislee928/APL_Demo](https://github.com/dennislee928/APL_Demo) | 9 | 0 | 0 | — | 2025-03-07 | 這個專案包含用於分析 Cloudflare Spectrum 流量的 Axiom APL (Axiom 查詢語言) 檔案。 |
+| 48 | [voidhawk42/aoc2019apl](https://github.com/voidhawk42/aoc2019apl) | 8 | 0 | 0 | — | 2020-02-29 | Advent of Code 2019 solutions in Dyalog APL |
+| 49 | [steveman7/TamStatCore](https://github.com/steveman7/TamStatCore) | 8 | 2 | 1 | — | 2026-10-03 |  |
+| 50 | [Dyalog/DCL](https://github.com/Dyalog/DCL) | 8 | 3 | 5 | NOASSERTION | 2024-04-10 | Dyalog Cryptographic Library |
+| 51 | [abrudz/SBCS](https://github.com/abrudz/SBCS) | 8 | 1 | 0 | Unlicense | 2020-01-15 | .dyalog files using a single byte charater set |
+| 52 | [rak1507/Advent-Of-Code-APL](https://github.com/rak1507/Advent-Of-Code-APL) | 8 | 0 | 0 | — | 2021-12-20 | APL solutions to Advent of Code |
 | 53 | [kimmolinna/rsconnect](https://github.com/kimmolinna/rsconnect) | 7 | 1 | 4 | MIT | 2026-04-12 | R connection for Dyalog APL with Rserve. |
 | 54 | [amakukha/apl-contest-2020](https://github.com/amakukha/apl-contest-2020) | 7 | 1 | 0 | — | 2022-02-14 | Winning solution for the APL Problem Solving Competition 2020 |
 | 55 | [Bombardier-C-Kram/DAPL](https://github.com/Bombardier-C-Kram/DAPL) | 7 | 0 | 0 | — | 2023-03-20 | Discord Bot Library Written in Dyalog APL |

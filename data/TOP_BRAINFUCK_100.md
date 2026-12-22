@@ -1,6 +1,6 @@
 # Top 100 Brainfuck repositories on GitHub
 
-Ranked by stars. GitHub reports **2,738** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,739** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **2,738** total repositories matching `language:
 | 2 | [matslina/awib](https://github.com/matslina/awib) | 607 | 21 | 3 | GPL-3.0 | 2025-02-16 | a brainfuck compiler written in brainfuck |
 | 3 | [eser/hayalet-sevgilim-sarki-sozleri](https://github.com/eser/hayalet-sevgilim-sarki-sozleri) | 551 | 68 | 31 | Apache-2.0 | 2023-08-07 |  |
 | 4 | [kosimst/FiraFlott](https://github.com/kosimst/FiraFlott) | 396 | 26 | 5 | — | 2018-09-03 | Free Operator Mono Alternative based on FiraCode and FlottFlott |
-| 5 | [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside) | 256 | 18 | 0 | MIT | 2026-12-15 | ** hardware-accelerated brainfuck ** |
+| 5 | [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside) | 260 | 17 | 0 | MIT | 2026-12-15 | ** hardware-accelerated brainfuck ** |
 | 6 | [howistart/howistart](https://github.com/howistart/howistart) | 245 | 38 | 2 | — | 2019-06-25 | Articles for How I Start |
 | 7 | [zenware/FizzBuzz](https://github.com/zenware/FizzBuzz) | 205 | 68 | 3 | — | 2026-02-12 | FizzBuzz in every programming language, inspired by https://github.com/leachim6/hello-world |
 | 8 | [mitxela/bf-tic-tac-toe](https://github.com/mitxela/bf-tic-tac-toe) | 172 | 13 | 0 | — | 2018-05-26 |  |
@@ -28,11 +28,11 @@ Ranked by stars. GitHub reports **2,738** total repositories matching `language:
 | 22 | [soirihiroka/bf-jit-rs](https://github.com/soirihiroka/bf-jit-rs) | 59 | 2 | 1 | MIT | 2026-01-26 | A Brainfuck JIT compiler written in Rust. |
 | 23 | [SuperSodaSea/BfBf](https://github.com/SuperSodaSea/BfBf) | 59 | 7 | 0 | MIT | 2018-08-26 | A Brainfuck interpreter written by Brainfuck. |
 | 24 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 58 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
-| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 51 | 1 | 0 | — | 2026-12-20 | Profile Config |
+| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 51 | 1 | 0 | — | 2026-12-21 | Profile Config |
 | 26 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 50 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 27 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
-| 28 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 45 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
-| 29 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 43 | 2 | 2 | GPL-3.0 | 2026-12-16 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 28 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 46 | 2 | 2 | GPL-3.0 | 2026-12-16 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 29 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 45 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
 | 30 | [mohanson/brainfuck](https://github.com/mohanson/brainfuck) | 41 | 17 | 1 | MIT | 2026-01-28 | Brainfuck is an esoteric programming language. |
 | 31 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 41 | 9 | 1 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
 | 32 | [abhisek247767/Hello-World](https://github.com/abhisek247767/Hello-World) | 38 | 85 | 2 | MIT | 2025-10-31 | Happy Hacktober! :octocat: This is a beginner friendly repository made specifically for Hacktoberfest that helps you ... |
@@ -40,8 +40,8 @@ Ranked by stars. GitHub reports **2,738** total repositories matching `language:
 | 34 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
 | 35 | [clarkzjw/one-two-three...infinity](https://github.com/clarkzjw/one-two-three...infinity) | 33 | 16 | 0 | Unlicense | 2025-10-23 | :straight_ruler: Calculating the sum from one to a billion in different programming languages, inspired by https://gi... |
 | 36 | [Truttle1/bf-compiler](https://github.com/Truttle1/bf-compiler) | 33 | 2 | 1 | — | 2025-03-22 | A brainf--k compiler, written in brainf--k itself |
-| 37 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
-| 38 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 30 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
+| 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 31 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
+| 38 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
 | 39 | [howistart/howistart.org](https://github.com/howistart/howistart.org) | 29 | 4 | 2 | — | 2024-06-15 | HowIStart.org Hugo Site |
 | 40 | [IDouble/Brainfuck-Code-Samples](https://github.com/IDouble/Brainfuck-Code-Samples) | 28 | 3 | 2 | MIT | 2024-02-29 | 🗄 Some Brainfuck Code Samples for my Brainfuck Interpreter ⚙️ |
 | 41 | [nicuveo/advent-of-code](https://github.com/nicuveo/advent-of-code) | 26 | 0 | 0 | — | 2026-12-09 |  |
@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **2,738** total repositories matching `language:
 | 57 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
 | 58 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
 | 59 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
-| 60 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-20 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 60 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-22 | OpenWrt firmware compile scripts with kernel 7.3.y |
 | 61 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
 | 62 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 17 | 1 | 8 | MIT | 2026-12-15 | Unlimited Original Backup with Video Boost and Library Management. |
 | 63 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **2,738** total repositories matching `language:
 | 73 | [yilbegan/telefuck](https://github.com/yilbegan/telefuck) | 14 | 0 | 0 | — | 2021-08-27 | Telegram bot written in brainfuck and python |
 | 74 | [bf-enterprise-solutions/bf.style](https://github.com/bf-enterprise-solutions/bf.style) | 13 | 0 | 0 | — | 2026-08-06 | State-of-art style guide for medium-to-huge repositories and diverse teams of engineers. |
 | 75 | [ulughann/atOnrir](https://github.com/ulughann/atOnrir) | 13 | 0 | 0 | — | 2023-10-22 | Onrir youtube kanalının videolarının kaynakça ve kod örnekleri. |
-| 76 | [chumer/bf](https://github.com/chumer/bf) | 13 | 3 | 3 | UPL-1.0 | 2018-03-07 | Brainf*ck interpreter |
+| 76 | [chumer/bf](https://github.com/chumer/bf) | 13 | 3 | 2 | UPL-1.0 | 2018-03-07 | Brainf*ck interpreter |
 | 77 | [bf-enterprise-solutions/str.bf](https://github.com/bf-enterprise-solutions/str.bf) | 13 | 0 | 0 | WTFPL | 2024-04-10 | High efficiency string manipulation in Brainfuck, re-imagined. |
 | 78 | [EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery](https://github.com/EhsanShahbazii/Udemy-NodeJS-Zero-To-Mastery) | 13 | 0 | 0 | — | 2026-10-07 | 💻NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno). Node.js course from zero to mastery from Udemy site. |
 | 79 | [Lalit-Kumar-Badhotiya/BrainFuck](https://github.com/Lalit-Kumar-Badhotiya/BrainFuck) | 13 | 0 | 0 | GPL-3.0 | 2026-09-30 | Brainfuck is an esoteric programming language created in 1993 by Swiss physics student Urban Müller. |

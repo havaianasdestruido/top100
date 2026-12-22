@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,478** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,480** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **2,478** total repositories matching `language:
 | 8 | [guidol70/RunCPM_RPi_Pico](https://github.com/guidol70/RunCPM_RPi_Pico) | 124 | 17 | 2 | — | 2026-07-06 | RunCPM for the Raspberry Pico |
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 109 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
-| 11 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 62 | 9 | 0 | — | 2026-12-10 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
+| 11 | [mmcgraw74/Tektronix-4051-4052-4054-Program-Files](https://github.com/mmcgraw74/Tektronix-4051-4052-4054-Program-Files) | 62 | 9 | 0 | — | 2026-12-22 | Archive of Tektronix 4051 4052 4054 and A series computer programs |
 | 12 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |

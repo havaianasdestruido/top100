@@ -6,21 +6,21 @@ Ranked by stars. GitHub reports **2,840** total repositories matching `language:
 |---|---|---|---|---|---|---|---|
 | 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,800 | 133 | 53 | — | 2026-12-19 | Northstar mono repo |
 | 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 658 | 12 | 20 | GPL-3.0 | 2026-12-11 | Battle Brothers(战场兄弟)中文翻译项目 |
-| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 521 | 72 | 2 | — | 2026-12-18 | Frequently updated War Thunder Datamine repository |
+| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 522 | 72 | 2 | — | 2026-12-21 | Frequently updated War Thunder Datamine repository |
 | 4 | [p2r3/HTTPortal](https://github.com/p2r3/HTTPortal) | 433 | 10 | 0 | GPL-3.0 | 2025-05-26 | HTTP/1.1 implementation in Portal 2 |
 | 5 | [CafeFPS/r5_flowstate](https://github.com/CafeFPS/r5_flowstate) | 399 | 56 | 2 | — | 2025-05-05 | Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED) |
 | 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 383 | 36 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
 | 7 | [Purple-CSGO/CSGO-Config-Presets](https://github.com/Purple-CSGO/CSGO-Config-Presets) | 214 | 32 | 0 | GPL-3.0 | 2023-10-31 | :tada:​ Presets of Config files for many scenarios in CS:GO and CS2 (Limited Test) |
 | 8 | [Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod) | 186 | 24 | 7 | NOASSERTION | 2026-10-07 | The official GitHub repository for the Portal 2: Multiplayer Mod. |
-| 9 | [R2Northstar/NorthstarMods](https://github.com/R2Northstar/NorthstarMods) | 167 | 125 | 47 | MIT | 2026-12-15 | Squirrel scripts used to recreate server-side gamelogic and add custom content to the game. |
+| 9 | [R2Northstar/NorthstarMods](https://github.com/R2Northstar/NorthstarMods) | 168 | 125 | 47 | MIT | 2026-12-15 | Squirrel scripts used to recreate server-side gamelogic and add custom content to the game. |
 | 10 | [Mauler125/scripts_r5](https://github.com/Mauler125/scripts_r5) | 152 | 86 | 0 | — | 2023-09-14 |  |
 | 11 | [BEEmod/BEE2-items](https://github.com/BEEmod/BEE2-items) | 145 | 48 | 732 | — | 2026-11-28 | Standard Items for the BEE2.4 |
 | 12 | [samisalreadytaken/csgo-benchmark](https://github.com/samisalreadytaken/csgo-benchmark) | 115 | 10 | 3 | GPL-2.0 | 2022-09-16 | Benchmark CS:GO on any map |
 | 13 | [KelvinShadewing/supertux-advance](https://github.com/KelvinShadewing/supertux-advance) | 95 | 20 | 12 | AGPL-3.0 | 2026-08-09 | A SuperTux game made in Brux GDK with 16bit-style graphics. |
 | 14 | [electricimp/reference](https://github.com/electricimp/reference) | 92 | 66 | 8 | MIT | 2020-12-26 | Electric Imp Reference Code |
 | 15 | [samisalreadytaken/vs_library](https://github.com/samisalreadytaken/vs_library) | 87 | 14 | 0 | MIT | 2025-02-15 | vscript library |
-| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 4 | — | 2026-12-21 |  |
-| 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 23 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
+| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 4 | — | 2026-12-22 |  |
+| 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 22 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
 | 18 | [smilz0/Left4Bots](https://github.com/smilz0/Left4Bots) | 81 | 22 | 27 | — | 2026-02-28 | Improvements for the L4D2 survivor bots |
 | 19 | [Tsuey/L4D2-Community-Update](https://github.com/Tsuey/L4D2-Community-Update) | 80 | 23 | 294 | — | 2025-05-19 | Help us shape the potential future of L4D2 vanilla. |
 | 20 | [p2r3/p2minimap](https://github.com/p2r3/p2minimap) | 64 | 0 | 0 | GPL-3.0 | 2025-05-26 | Browser-based Portal 2 minimap experiment |
@@ -44,32 +44,32 @@ Ranked by stars. GitHub reports **2,840** total repositories matching `language:
 | 38 | [LaVashikk/MultiPortals](https://github.com/LaVashikk/MultiPortals) | 28 | 0 | 1 | MIT | 2026-09-23 | MultiPortals is a collection of instances for Portal 2 Workshop maps, providing customizable colored portals, custom ... |
 | 39 | [zpaolo11x/Arcadeflow](https://github.com/zpaolo11x/Arcadeflow) | 28 | 3 | 5 | — | 2026-05-19 | Arcadeflow Layout for Attract Mode |
 | 40 | [MSUTeam/MSU](https://github.com/MSUTeam/MSU) | 28 | 7 | 110 | — | 2026-11-30 | Modding Standards and Utilities for Battle Brothers |
-| 41 | [LaVashikk/PCore-vscript](https://github.com/LaVashikk/PCore-vscript) | 27 | 1 | 0 | BSD-3-Clause | 2026-11-04 | The ultimate VScripts library for Portal 2, offering unparalleled features and tools to empower modders in creating a... |
-| 42 | [Syampuuh/TitanfallApexLegends](https://github.com/Syampuuh/TitanfallApexLegends) | 27 | 4 | 2 | — | 2022-08-10 | Apex Legends client tracking |
-| 43 | [Blick1337/apex-legends-scripts](https://github.com/Blick1337/apex-legends-scripts) | 26 | 3 | 1 | — | 2024-07-01 | Dump clientside scripts from apex legends |
+| 41 | [Blick1337/apex-legends-scripts](https://github.com/Blick1337/apex-legends-scripts) | 27 | 3 | 1 | — | 2024-07-01 | Dump clientside scripts from apex legends |
+| 42 | [LaVashikk/PCore-vscript](https://github.com/LaVashikk/PCore-vscript) | 27 | 1 | 0 | BSD-3-Clause | 2026-11-04 | The ultimate VScripts library for Portal 2, offering unparalleled features and tools to empower modders in creating a... |
+| 43 | [Syampuuh/TitanfallApexLegends](https://github.com/Syampuuh/TitanfallApexLegends) | 27 | 4 | 2 | — | 2022-08-10 | Apex Legends client tracking |
 | 44 | [p2r3/sinswap](https://github.com/p2r3/sinswap) | 26 | 1 | 0 | GPL-3.0 | 2025-02-16 | https://youtu.be/mSAMITDO4jQ |
 | 45 | [taskinoz/Enhanced-Menu-Mod](https://github.com/taskinoz/Enhanced-Menu-Mod) | 25 | 8 | 1 | — | 2026-10-08 | Adds more options to the settings menu, such as extra keybinds, cheats, hud enhancements and cleaner interface |
 | 46 | [mikangogo/JRTrainPack](https://github.com/mikangogo/JRTrainPack) | 24 | 9 | 7 | — | 2022-10-18 | Bve trainsim用アドオンの「JR線車両パック」です。 |
 | 47 | [etsmit/sp_levels](https://github.com/etsmit/sp_levels) | 24 | 2 | 0 | — | 2023-09-17 | Unpacked level scripts and map data for Titanfall 2's single player campaign |
 | 48 | [s-ol/csgo-vscripts](https://github.com/s-ol/csgo-vscripts) | 24 | 11 | 0 | — | 2018-02-19 | Collection of (squirrel) vScripts for CS:GO |
-| 49 | [NiDE-gg/ZE-Configs](https://github.com/NiDE-gg/ZE-Configs) | 24 | 9 | 1 | — | 2026-12-20 | CSS ZE Configs |
+| 49 | [NiDE-gg/ZE-Configs](https://github.com/NiDE-gg/ZE-Configs) | 24 | 9 | 1 | — | 2026-12-21 | CSS ZE Configs |
 | 50 | [newrelic/futurestack14_badge](https://github.com/newrelic/futurestack14_badge) | 24 | 20 | 1 | MIT | 2020-04-02 | Source code for the badges from New Relic's FutureStack 2014 conference |
 | 51 | [deinferno/CSGO-Vscript-collection](https://github.com/deinferno/CSGO-Vscript-collection) | 23 | 1 | 0 | — | 2016-07-07 | Some little collection of scripts that allow to do little more with vscript |
 | 52 | [luizluca/nut-snmpagent](https://github.com/luizluca/nut-snmpagent) | 23 | 3 | 0 | — | 2014-10-22 | SNMP wrapper in order to expose the upsc output into Net-SNMP |
 | 53 | [JayTheYggdrasil/ApexParkour](https://github.com/JayTheYggdrasil/ApexParkour) | 22 | 2 | 1 | GPL-3.0 | 2022-12-19 | A collection of R5Reloaded custom parkour maps. |
 | 54 | [notkoen/ze-configs](https://github.com/notkoen/ze-configs) | 21 | 9 | 0 | — | 2026-11-28 | Collection of ZE Configs I have made or received |
-| 55 | [lcvb1997/R1Delta-PilotBots-Mod](https://github.com/lcvb1997/R1Delta-PilotBots-Mod) | 20 | 4 | 8 | GPL-3.0 | 2026-12-17 | Adds Player inspired Pilot Bots into Titanfall 1 matches |
+| 55 | [lcvb1997/R1Delta-PilotBots-Mod](https://github.com/lcvb1997/R1Delta-PilotBots-Mod) | 20 | 4 | 8 | GPL-3.0 | 2026-12-21 | Adds Player inspired Pilot Bots into Titanfall 1 matches |
 | 56 | [fbef0102/L4D2-Unlimited-Map](https://github.com/fbef0102/L4D2-Unlimited-Map) | 20 | 7 | 0 | — | 2026-10-24 | Original L4D2 maps are modified in this config. Create the Unlimited Map. |
 | 57 | [GlassToadstool/Portal2ArchipelagoMod](https://github.com/GlassToadstool/Portal2ArchipelagoMod) | 19 | 3 | 6 | MIT | 2026-09-17 | Portal 2 Mod for use with Archipelago |
-| 58 | [OtherMythos/ProceduralExplorationGame](https://github.com/OtherMythos/ProceduralExplorationGame) | 18 | 3 | 2 | MIT | 2026-09-02 | A work in progress procedurally generated game |
-| 59 | [ficool2/vscript_gamemovement](https://github.com/ficool2/vscript_gamemovement) | 18 | 1 | 0 | — | 2023-08-30 | Source gamemovement ported to VScript |
-| 60 | [ersatzavian/ei-fw-tom](https://github.com/ersatzavian/ei-fw-tom) | 18 | 4 | 1 | — | 2018-02-02 | Electric Imp Firmware by Tom. EI firmware is written in squirrel. |
-| 61 | [F1rrel/RenewedVillageGrowth](https://github.com/F1rrel/RenewedVillageGrowth) | 17 | 36 | 14 | GPL-2.0 | 2025-07-12 | RVG is a Game Script that manages towns growth in a new and balanced way, making growth depend on varied cargo delive... |
+| 58 | [F1rrel/RenewedVillageGrowth](https://github.com/F1rrel/RenewedVillageGrowth) | 18 | 36 | 14 | GPL-2.0 | 2025-07-12 | RVG is a Game Script that manages towns growth in a new and balanced way, making growth depend on varied cargo delive... |
+| 59 | [OtherMythos/ProceduralExplorationGame](https://github.com/OtherMythos/ProceduralExplorationGame) | 18 | 3 | 2 | MIT | 2026-09-02 | A work in progress procedurally generated game |
+| 60 | [ficool2/vscript_gamemovement](https://github.com/ficool2/vscript_gamemovement) | 18 | 1 | 0 | — | 2023-08-30 | Source gamemovement ported to VScript |
+| 61 | [ersatzavian/ei-fw-tom](https://github.com/ersatzavian/ei-fw-tom) | 18 | 4 | 1 | — | 2018-02-02 | Electric Imp Firmware by Tom. EI firmware is written in squirrel. |
 | 62 | [RogoShum/l4d2-Advanced-Bot-AI](https://github.com/RogoShum/l4d2-Advanced-Bot-AI) | 17 | 1 | 0 | MIT | 2026-12-11 |  |
 | 63 | [electricimp/LIS3DH](https://github.com/electricimp/LIS3DH) | 16 | 8 | 0 | NOASSERTION | 2019-10-08 | Driver library for the LIS3DH MEMS Accelerometer |
 | 64 | [heihuo000/86nut](https://github.com/heihuo000/86nut) | 16 | 5 | 0 | MIT | 2025-10-10 |  |
 | 65 | [smilz0/Left4Lib](https://github.com/smilz0/Left4Lib) | 16 | 1 | 1 | — | 2026-02-25 | VScript library used by my addons |
-| 66 | [EmoUsedHM01/Sellswords-Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) | 15 | 7 | 0 | — | 2026-12-20 | SSU repo |
+| 66 | [EmoUsedHM01/Sellswords-Updated](https://github.com/EmoUsedHM01/Sellswords-Updated) | 15 | 7 | 0 | — | 2026-12-21 | SSU repo |
 | 67 | [jcsato/of_flesh_and_faith_plus](https://github.com/jcsato/of_flesh_and_faith_plus) | 15 | 1 | 2 | — | 2026-12-02 | A content expansion for the Battle Brothers "Of Flesh and Faith" DLC |
 | 68 | [inlife/squirrel-require](https://github.com/inlife/squirrel-require) | 15 | 1 | 0 | MIT | 2019-02-01 | 📦  Create and manage your squirrel modules |
 | 69 | [sarvalabs/cocolang-examples](https://github.com/sarvalabs/cocolang-examples) | 15 | 4 | 1 | MIT | 2025-10-01 | A collection of example modules for the Coco Programming Language |
@@ -84,7 +84,7 @@ Ranked by stars. GitHub reports **2,840** total repositories matching `language:
 | 78 | [x3Karma/Admin-Abuse-Mod](https://github.com/x3Karma/Admin-Abuse-Mod) | 13 | 4 | 0 | GPL-3.0 | 2025-12-02 | Admin Abuse Mod for Northstar Client in Titanfall 2 |
 | 79 | [newk5/decui](https://github.com/newk5/decui) | 12 | 6 | 3 | — | 2021-11-10 | A library to create VCMP GUI's in a declarative manner. Also provides many lower level abstractions and some new comp... |
 | 80 | [ScureX/Takyon.PlayerVote](https://github.com/ScureX/Takyon.PlayerVote) | 12 | 9 | 4 | GPL-3.0 | 2022-09-24 | Enables players to vote on different things like skipping a map or kicking a player, to add a true community feeling ... |
-| 81 | [Suor/battle-brothers-mods](https://github.com/Suor/battle-brothers-mods) | 12 | 2 | 2 | BSD-2-Clause | 2026-12-20 | Mods for Battle Brothers |
+| 81 | [Suor/battle-brothers-mods](https://github.com/Suor/battle-brothers-mods) | 12 | 2 | 2 | BSD-2-Clause | 2026-12-21 | Mods for Battle Brothers |
 | 82 | [MasterHellish/OpenTTDMods](https://github.com/MasterHellish/OpenTTDMods) | 12 | 7 | 5 | — | 2026-09-04 |  |
 | 83 | [mickelson/attract-extra](https://github.com/mickelson/attract-extra) | 12 | 30 | 0 | — | 2023-02-14 | Attract-Mode Extras |
 | 84 | [EladNLG/Roguelike](https://github.com/EladNLG/Roguelike) | 12 | 2 | 10 | — | 2023-09-15 | [IN DEVELOPMENT] a roguelike mod for Titanfall 2's campaign. You're welcome to contribute & playtest - however this m... |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **2,840** total repositories matching `language:
 | 96 | [electricimp/MCP2515](https://github.com/electricimp/MCP2515) | 10 | 5 | 0 | NOASSERTION | 2019-06-04 | Driver code for the MCP2515, a stand-alone Controller Area Network (CAN) controller. |
 | 97 | [ficool2/vscript_vehicle](https://github.com/ficool2/vscript_vehicle) | 10 | 2 | 0 | — | 2024-12-06 | Adds Source vehicles in VScript |
 | 98 | [electricimp/WS2812](https://github.com/electricimp/WS2812) | 10 | 9 | 0 | MIT | 2024-01-29 | A driver class for WS2812 RGB LEDs |
-| 99 | [hasseily/GridCartographer-Mapping](https://github.com/hasseily/GridCartographer-Mapping) | 10 | 1 | 0 | MIT | 2024-05-05 | GridCartographer Mapping work |
-| 100 | [R2Spyglass/IMC.Spyglass](https://github.com/R2Spyglass/IMC.Spyglass) | 10 | 1 | 4 | — | 2025-05-03 | A curated, global player reports database with configurable automated sanctions. |
+| 99 | [ficool2/vscript_trace_filter](https://github.com/ficool2/vscript_trace_filter) | 10 | 1 | 0 | — | 2023-08-12 | Extended VScript Traces |
+| 100 | [hasseily/GridCartographer-Mapping](https://github.com/hasseily/GridCartographer-Mapping) | 10 | 1 | 0 | MIT | 2024-05-05 | GridCartographer Mapping work |
