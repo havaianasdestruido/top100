@@ -1,12 +1,12 @@
 # Top 100 J repositories on GitHub
 
-Ranked by stars. GitHub reports **592** total repositories matching `language:J`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **593** total repositories matching `language:J`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [openj/core](https://github.com/openj/core) | 117 | 26 | 10 | — | 2016-01-20 | abandoned, please check out https://github.com/jsoftware/jsource |
 | 2 | [bugsbugsbux/understanding-j](https://github.com/bugsbugsbux/understanding-j) | 79 | 1 | 0 | — | 2025-12-06 | An introduction to the J programming language that gets to the point. |
-| 3 | [jonghough/jlearn](https://github.com/jonghough/jlearn) | 60 | 13 | 0 | MIT | 2023-11-29 | Machine Learning Library, written in J |
+| 3 | [jonghough/jlearn](https://github.com/jonghough/jlearn) | 59 | 13 | 0 | MIT | 2023-11-29 | Machine Learning Library, written in J |
 | 4 | [wyc/snippets](https://github.com/wyc/snippets) | 52 | 8 | 0 | — | 2017-04-06 |  |
 | 5 | [jsoftware/base9](https://github.com/jsoftware/base9) | 30 | 12 | 1 | — | 2026-10-14 | J9 base library |
 | 6 | [dankilman/j-cheat-sheet](https://github.com/dankilman/j-cheat-sheet) | 26 | 3 | 0 | — | 2019-11-28 |  |

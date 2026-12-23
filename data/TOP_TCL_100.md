@@ -1,25 +1,25 @@
 # Top 100 Tcl repositories on GitHub
 
-Ranked by stars. GitHub reports **32,311** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **32,323** total repositories matching `language:Tcl`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rdbende/Sun-Valley-ttk-theme](https://github.com/rdbende/Sun-Valley-ttk-theme) | 2,580 | 128 | 38 | MIT | 2025-06-08 | A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨ |
-| 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,084 | 1,709 | 110 | NOASSERTION | 2026-12-21 | HDL libraries and projects |
-| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,666 | 223 | NOASSERTION | 2026-12-22 | The MacPorts ports tree |
+| 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,086 | 1,709 | 109 | NOASSERTION | 2026-12-22 | HDL libraries and projects |
+| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,668 | 239 | NOASSERTION | 2026-12-23 | The MacPorts ports tree |
 | 4 | [eloqdata/eloqkv](https://github.com/eloqdata/eloqkv) | 1,509 | 59 | 47 | NOASSERTION | 2026-12-19 | High Performance Redis-API Compatible Distributed Database with Persistency, Scalability, Full ACID Transactions, and... |
 | 5 | [blobject/agave](https://github.com/blobject/agave) | 1,132 | 17 | 19 | OFL-1.1 | 2026-09-15 | succulent monospace programming font |
-| 6 | [macports/macports-base](https://github.com/macports/macports-base) | 1,105 | 291 | 36 | BSD-3-Clause | 2026-12-19 | The MacPorts command-line client |
+| 6 | [macports/macports-base](https://github.com/macports/macports-base) | 1,105 | 292 | 37 | BSD-3-Clause | 2026-12-19 | The MacPorts command-line client |
 | 7 | [eugene-tarassov/vivado-risc-v](https://github.com/eugene-tarassov/vivado-risc-v) | 1,104 | 259 | 58 | NOASSERTION | 2026-11-09 | Xilinx Vivado block designs for FPGA RISC-V SoC running Debian Linux distro |
-| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,096 | 192 | 3 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
-| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,059 | 254 | 94 | NOASSERTION | 2026-12-22 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
+| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,099 | 192 | 3 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
+| 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,060 | 256 | 96 | NOASSERTION | 2026-12-23 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
 | 10 | [envmodules/modules](https://github.com/envmodules/modules) | 872 | 126 | 38 | GPL-2.0 | 2026-12-17 | Environment Modules: provides dynamic modification of a user's environment |
 | 11 | [rdbende/Azure-ttk-theme](https://github.com/rdbende/Azure-ttk-theme) | 852 | 141 | 11 | MIT | 2023-10-30 | A stunning modern theme for ttk inspired by Fluent Design 💠 |
 | 12 | [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205) | 826 | 207 | 8 | MIT | 2026-10-22 | A 5$ Xilinx ZYNQ development board. |
 | 13 | [TPC-Council/HammerDB](https://github.com/TPC-Council/HammerDB) | 804 | 163 | 25 | GPL-3.0 | 2026-12-15 | HammerDB: The industry standard open-source database benchmark |
-| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 767 | 277 | 2 | — | 2026-12-22 | Registry index for crates.io |
-| 15 | [Digilent/digilent-xdc](https://github.com/Digilent/digilent-xdc) | 738 | 583 | 11 | MIT | 2026-10-13 | A collection of Master XDC files for Digilent FPGA and Zynq boards. |
-| 16 | [texmacs/texmacs](https://github.com/texmacs/texmacs) | 660 | 86 | 27 | GPL-3.0 | 2026-12-20 | Mirror of the GNU TeXmacs SVN |
+| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 768 | 277 | 2 | — | 2026-12-23 | Registry index for crates.io |
+| 15 | [Digilent/digilent-xdc](https://github.com/Digilent/digilent-xdc) | 739 | 583 | 11 | MIT | 2026-10-13 | A collection of Master XDC files for Digilent FPGA and Zynq boards. |
+| 16 | [texmacs/texmacs](https://github.com/texmacs/texmacs) | 660 | 86 | 27 | GPL-3.0 | 2026-12-22 | Mirror of the GNU TeXmacs SVN |
 | 17 | [flightaware/piaware](https://github.com/flightaware/piaware) | 585 | 83 | 56 | BSD-2-Clause | 2026-08-07 | Client-side package and programs for forwarding ADS-B data to FlightAware |
 | 18 | [Digilent/vivado-boards](https://github.com/Digilent/vivado-boards) | 538 | 241 | 26 | MIT | 2026-10-13 |  |
 | 19 | [tokenrove/build-your-own-shell](https://github.com/tokenrove/build-your-own-shell) | 526 | 34 | 8 | — | 2024-02-28 | Guidance for mollusks (WIP) |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **32,311** total repositories matching `language
 | 21 | [SamirPaulb/real-time-voice-translator](https://github.com/SamirPaulb/real-time-voice-translator) | 448 | 100 | 4 | GPL-2.0 | 2026-05-04 | A desktop application that uses AI to translate voice between languages in real time, while preserving the speaker's ... |
 | 22 | [zdia/gorilla](https://github.com/zdia/gorilla) | 427 | 67 | 66 | — | 2026-03-07 | Password Gorilla manages passwords |
 | 23 | [ucb-bar/fpga-zynq](https://github.com/ucb-bar/fpga-zynq) | 426 | 194 | 23 | NOASSERTION | 2019-01-29 | Support for Rocket Chip on Zynq FPGAs |
-| 24 | [pavel-demin/red-pitaya-notes](https://github.com/pavel-demin/red-pitaya-notes) | 417 | 243 | 20 | MIT | 2026-12-19 | Notes on the Red Pitaya Open Source Instrument |
+| 24 | [pavel-demin/red-pitaya-notes](https://github.com/pavel-demin/red-pitaya-notes) | 417 | 243 | 20 | MIT | 2026-12-22 | Notes on the Red Pitaya Open Source Instrument |
 | 25 | [TkinterEP/ttkthemes](https://github.com/TkinterEP/ttkthemes) | 413 | 55 | 7 | GPL-3.0 | 2025-11-09 | A group of themes for the ttk extenstions for Tkinter |
 | 26 | [lenosisnickerboa/csgosl](https://github.com/lenosisnickerboa/csgosl) | 395 | 45 | 42 | GPL-3.0 | 2026-09-05 | A CSGO server launcher, one-click install & run |
 | 27 | [stepan-mitkin/drakon_editor](https://github.com/stepan-mitkin/drakon_editor) | 381 | 69 | 44 | — | 2026-04-21 | DRAKON Editor |
@@ -35,9 +35,9 @@ Ranked by stars. GitHub reports **32,311** total repositories matching `language
 | 29 | [MikeMorenoDSP/pd-mkmr](https://github.com/MikeMorenoDSP/pd-mkmr) | 328 | 31 | 2 | BSD-3-Clause | 2024-04-19 | A compilation of abstractions and instruments compatible with Pure Data vanilla. |
 | 30 | [dbohdan/sqawk](https://github.com/dbohdan/sqawk) | 317 | 14 | 3 | MIT | 2024-11-25 | Like awk, but with SQL and table joins |
 | 31 | [fpgadeveloper/fpga-drive-aximm-pcie](https://github.com/fpgadeveloper/fpga-drive-aximm-pcie) | 313 | 118 | 1 | MIT | 2026-10-26 | Example designs for FPGA Drive FMC |
-| 32 | [ianka/xfs_undelete](https://github.com/ianka/xfs_undelete) | 313 | 51 | 3 | GPL-3.0 | 2024-07-20 | An undelete tool for the XFS filesystem. |
-| 33 | [lgmgeo/AnnotSV](https://github.com/lgmgeo/AnnotSV) | 313 | 45 | 29 | GPL-3.0 | 2026-12-17 | Annotation and Ranking of Structural Variation |
-| 34 | [Xilinx/Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials) | 303 | 106 | 5 | MIT | 2026-10-26 |  |
+| 32 | [ianka/xfs_undelete](https://github.com/ianka/xfs_undelete) | 313 | 50 | 3 | GPL-3.0 | 2024-07-20 | An undelete tool for the XFS filesystem. |
+| 33 | [lgmgeo/AnnotSV](https://github.com/lgmgeo/AnnotSV) | 313 | 45 | 28 | GPL-3.0 | 2026-12-17 | Annotation and Ranking of Structural Variation |
+| 34 | [Xilinx/Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials) | 305 | 107 | 5 | MIT | 2026-10-26 |  |
 | 35 | [imunes/imunes](https://github.com/imunes/imunes) | 297 | 65 | 7 | NOASSERTION | 2026-12-01 | Integrated Multiprotocol Network Emulator/Simulator |
 | 36 | [schoeberl/chisel-examples](https://github.com/schoeberl/chisel-examples) | 287 | 86 | 0 | BSD-2-Clause | 2022-08-01 | Chisel examples and code snippets |
 | 37 | [Xilinx/DPU-PYNQ](https://github.com/Xilinx/DPU-PYNQ) | 250 | 81 | 13 | Apache-2.0 | 2025-08-12 | DPU on PYNQ |
@@ -81,8 +81,8 @@ Ranked by stars. GitHub reports **32,311** total repositories matching `language
 | 75 | [YILING0013/NaiGenIMG](https://github.com/YILING0013/NaiGenIMG) | 118 | 7 | 3 | — | 2025-06-10 | 这是一个基于Flask编写的NovelAI图像生成脚本 |
 | 76 | [lizhui20/rtl2gds](https://github.com/lizhui20/rtl2gds) | 118 | 0 | 0 | NOASSERTION | 2026-11-15 | 芯片设计虚拟机环境及 RTL2GDS |
 | 77 | [AriPath/MHRWindowsApp](https://github.com/AriPath/MHRWindowsApp) | 113 | 34 | 3 | — | 2026-05-07 | 🛡️ MasterHttpRelayVPN (Windows App) \| 🚀 ابزاری قدرتمند برای عبور از فیلترینگ و سیستم‌های DPI (Deep Packet Inspection... |
-| 78 | [ApacheFriends/xampp-build](https://github.com/ApacheFriends/xampp-build) | 112 | 33 | 57 | Apache-2.0 | 2026-12-18 | XAMPP Build system |
-| 79 | [rclab-auth/gidopensees](https://github.com/rclab-auth/gidopensees) | 107 | 45 | 18 | GPL-3.0 | 2026-02-08 | GiD+OpenSees Interface |
+| 78 | [ApacheFriends/xampp-build](https://github.com/ApacheFriends/xampp-build) | 112 | 33 | 59 | Apache-2.0 | 2026-12-18 | XAMPP Build system |
+| 79 | [rclab-auth/gidopensees](https://github.com/rclab-auth/gidopensees) | 108 | 45 | 18 | GPL-3.0 | 2026-02-08 | GiD+OpenSees Interface |
 | 80 | [landro/TesTcl](https://github.com/landro/TesTcl) | 106 | 31 | 17 | BSD-3-Clause | 2023-11-01 | when you don't have the balls to test your F5 BIG-IP iRules directly in production |
 | 81 | [digistump/DigisparkExamplePrograms](https://github.com/digistump/DigisparkExamplePrograms) | 106 | 72 | 2 | — | 2019-05-12 | Example programs for the DigiUSB library - superseded by DigiCDC VUSB Serial Emulation |
 | 82 | [sorear/metamath-turing-machines](https://github.com/sorear/metamath-turing-machines) | 103 | 15 | 2 | MIT | 2025-11-16 | metamath proof enumerators and other things |

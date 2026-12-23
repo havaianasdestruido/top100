@@ -1,11 +1,11 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,787** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,791** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,967 | 198 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
-| 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,944 | 202 | 255 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
+| 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,943 | 202 | 255 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
 | 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 72 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **1,787** total repositories matching `language:
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-12-09 | ✨ Future-proof your Emacs Lisp customizations! |
 | 30 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
 | 31 | [xuchunyang/elisp-demos](https://github.com/xuchunyang/elisp-demos) | 260 | 25 | 4 | — | 2026-08-26 | Demonstrate Emacs Lisp APIs |
-| 32 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 259 | 12 | 2 | GPL-3.0 | 2026-12-22 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 32 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 260 | 13 | 2 | GPL-3.0 | 2026-12-23 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
 | 33 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
 | 34 | [skeeto/emacs-aio](https://github.com/skeeto/emacs-aio) | 250 | 17 | 2 | Unlicense | 2026-09-30 | async/await for Emacs Lisp |
 | 35 | [alhassy/org-special-block-extras](https://github.com/alhassy/org-special-block-extras) | 241 | 17 | 4 | GPL-3.0 | 2026-12-19 | Write once in Org, export everywhere: Org markup in any block; display maths with colours & calculational proofs; Org... |
@@ -84,10 +84,10 @@ Ranked by stars. GitHub reports **1,787** total repositories matching `language:
 | 78 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
 | 79 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
 | 80 | [Wilfred/refine](https://github.com/Wilfred/refine) | 85 | 7 | 8 | — | 2024-09-14 | interactive value editing in emacs lisp |
-| 81 | [andreasjansson/language-detection.el](https://github.com/andreasjansson/language-detection.el) | 81 | 8 | 3 | — | 2016-11-23 | Automatic programming language detection of code snippets, in Emacs Lisp |
-| 82 | [redraiment/wechat.el](https://github.com/redraiment/wechat.el) | 80 | 24 | 3 | — | 2013-10-24 | 用Emacs Lisp开发的微信小游戏； Wechat game in Email Lisp |
-| 83 | [Wilfred/tco.el](https://github.com/Wilfred/tco.el) | 80 | 7 | 1 | — | 2019-11-29 | Tail call optimisation in Emacs lisp |
-| 84 | [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) | 79 | 11 | 3 | AGPL-3.0 | 2026-12-21 | LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp ... |
+| 81 | [LispMachineLab/lispm-agent](https://github.com/LispMachineLab/lispm-agent) | 83 | 11 | 3 | AGPL-3.0 | 2026-12-22 | LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp ... |
+| 82 | [andreasjansson/language-detection.el](https://github.com/andreasjansson/language-detection.el) | 81 | 8 | 3 | — | 2016-11-23 | Automatic programming language detection of code snippets, in Emacs Lisp |
+| 83 | [redraiment/wechat.el](https://github.com/redraiment/wechat.el) | 80 | 24 | 3 | — | 2013-10-24 | 用Emacs Lisp开发的微信小游戏； Wechat game in Email Lisp |
+| 84 | [Wilfred/tco.el](https://github.com/Wilfred/tco.el) | 80 | 7 | 1 | — | 2019-11-29 | Tail call optimisation in Emacs lisp |
 | 85 | [leotaku/elisp-check](https://github.com/leotaku/elisp-check) | 79 | 5 | 0 | GPL-3.0 | 2026-09-10 | A GitHub Action for Emacs Lisp CI |
 | 86 | [mishoo/elisp-reader.el](https://github.com/mishoo/elisp-reader.el) | 78 | 7 | 5 | — | 2024-08-01 | Customizable reader for Emacs Lisp |
 | 87 | [RenWenshan/emacs-lisp-intro-solutions](https://github.com/RenWenshan/emacs-lisp-intro-solutions) | 77 | 10 | 0 | — | 2014-04-19 | Solutions to the exercises in the `An Introduction to Programming in Emacs Lisp' |

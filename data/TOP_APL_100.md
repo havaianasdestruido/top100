@@ -5,8 +5,8 @@ Ranked by stars. GitHub reports **652** total repositories matching `language:AP
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-22 | High-performance, Reliable, and Parallel APL |
-| 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 159 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
-| 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 110 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
+| 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 160 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
+| 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 111 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
 | 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 95 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |
 | 5 | [vendethiel/trying.apl](https://github.com/vendethiel/trying.apl) | 72 | 6 | 8 | — | 2024-12-18 | APL is the greatest language ever |
 | 6 | [ValeryAnisimovsky/GameAudioPlayer](https://github.com/ValeryAnisimovsky/GameAudioPlayer) | 51 | 6 | 1 | GPL-2.0 | 2016-03-13 | Game Audio Player |
@@ -26,7 +26,7 @@ Ranked by stars. GitHub reports **652** total repositories matching `language:AP
 | 20 | [jayfoad/aoc2020apl](https://github.com/jayfoad/aoc2020apl) | 23 | 1 | 0 | — | 2020-12-27 | Advent of Code 2020 solutions in Dyalog APL |
 | 21 | [ashinkarov/cnn-in-apl](https://github.com/ashinkarov/cnn-in-apl) | 23 | 3 | 0 | ISC | 2022-08-19 | CNN in APL |
 | 22 | [jayfoad/aoc2018apl](https://github.com/jayfoad/aoc2018apl) | 22 | 1 | 0 | — | 2020-12-27 | Advent of Code 2018 solutions in Dyalog APL |
-| 23 | [Dyalog/apl.quest](https://github.com/Dyalog/apl.quest) | 21 | 5 | 0 | NOASSERTION | 2026-12-18 | Source for the apl.quest site |
+| 23 | [Dyalog/apl.quest](https://github.com/Dyalog/apl.quest) | 21 | 5 | 0 | NOASSERTION | 2026-12-22 | Source for the apl.quest site |
 | 24 | [nunezco2/quAPL](https://github.com/nunezco2/quAPL) | 21 | 5 | 26 | Apache-2.0 | 2025-05-02 | Implementation of a quantum simulator using APL |
 | 25 | [BobMcDear/aplearn](https://github.com/BobMcDear/aplearn) | 20 | 3 | 0 | MIT | 2025-09-01 | APL machine learning library |
 | 26 | [the-carlisle-group/Dado](https://github.com/the-carlisle-group/Dado) | 18 | 2 | 34 | MIT | 2024-12-27 | DevOps for Dyalog APL |

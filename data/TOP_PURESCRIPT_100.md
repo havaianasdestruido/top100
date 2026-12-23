@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **6,844** total repositories matching `language:
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 138 | 43 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
-| 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 806 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
+| 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |
 | 8 | [ozanvos/wring](https://github.com/ozanvos/wring) | 452 | 14 | 0 | MIT | 2016-02-28 | Extract content from webpages using CSS Selectors, XPath, and JS expressions |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **6,844** total repositories matching `language:
 | 73 | [alexmingoia/pux-starter-app](https://github.com/alexmingoia/pux-starter-app) | 99 | 38 | 8 | BSD-3-Clause | 2019-03-31 | Starter Pux app w/ hot-reloading and isomorphic routing and rendering |
 | 74 | [hoodunit/purescript-payload](https://github.com/hoodunit/purescript-payload) | 97 | 12 | 14 | Apache-2.0 | 2026-11-19 | An HTTP server and client library for PureScript |
 | 75 | [purescript/purescript-free](https://github.com/purescript/purescript-free) | 97 | 26 | 3 | BSD-3-Clause | 2026-10-22 | Free monads, Cofree comonads, Yoneda and Coyoneda functors, and the Trampoline monad. |
-| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 20 | — | 2026-12-14 | Development work related to the PureScript Registry |
+| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 20 | — | 2026-12-23 | Development work related to the PureScript Registry |
 | 77 | [natefaubion/purescript-routing-duplex](https://github.com/natefaubion/purescript-routing-duplex) | 94 | 21 | 12 | MIT | 2023-06-15 | Unified parsing and printing for routes in PureScript |
 | 78 | [bodil/purescript-smolder](https://github.com/bodil/purescript-smolder) | 93 | 37 | 15 | LGPL-3.0 | 2021-08-29 | A combinator library for generating markup |
 | 79 | [Plutonomicon/cardano-transaction-lib](https://github.com/Plutonomicon/cardano-transaction-lib) | 92 | 51 | 75 | MIT | 2026-10-28 | A Purescript library for building smart contract transactions on Cardano |

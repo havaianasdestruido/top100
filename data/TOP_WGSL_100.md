@@ -1,13 +1,13 @@
 # Top 100 WGSL repositories on GitHub
 
-Ranked by stars. GitHub reports **584** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **591** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [alphastrata/shadplay](https://github.com/alphastrata/shadplay) | 735 | 30 | 8 | MIT | 2026-10-10 | Real-time wgsl visualisation tooling for educating oneself in the art of shader programming |
 | 2 | [PistonDevelopers/piston-examples](https://github.com/PistonDevelopers/piston-examples) | 355 | 84 | 26 | MIT | 2026-10-11 | A collection of examples using the Piston game engine |
 | 3 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 262 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
-| 4 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 164 | 22 | 0 | MIT | 2026-12-20 | 러스트기반 구동 AI 잡다한 연구 |
+| 4 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 168 | 22 | 0 | MIT | 2026-12-20 | 러스트기반 구동 AI 잡다한 연구 |
 | 5 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 139 | 10 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
 | 6 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 9 | NOASSERTION | 2026-12-21 | Real-Time GPU Texture Codecs for the Web |
 | 7 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **584** total repositories matching `language:WG
 | 68 | [weijiekoh/wgsl-experiments](https://github.com/weijiekoh/wgsl-experiments) | 3 | 1 | 0 | — | 2023-09-07 |  |
 | 69 | [aresbit/game-dev-skill](https://github.com/aresbit/game-dev-skill) | 3 | 1 | 0 | MIT | 2026-10-15 | Claude Code skill: 用 AI 从零制作可玩 3D 游戏的流水线——PRD → 多视角参考图 → text-to-3D 资产 → 引擎 MCP 搭场景写代码 → 独立 agent 多机位盲审。Five-stage pi... |
 | 70 | [AngkasaMuhammad/Silsilatayn-tanam-apokat](https://github.com/AngkasaMuhammad/Silsilatayn-tanam-apokat) | 3 | 0 | 0 | CC0-1.0 | 2025-09-06 | Animasi seorang petarung disuruh tanam biji apokat yang dislepet pake rantai bunga |
-| 71 | [mokugen/dnam](https://github.com/mokugen/dnam) | 3 | 0 | 6 | NOASSERTION | 2026-12-22 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
+| 71 | [mokugen/dnam](https://github.com/mokugen/dnam) | 3 | 0 | 6 | NOASSERTION | 2026-12-23 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
 | 72 | [cristiano-s-r-filho/hashcracker](https://github.com/cristiano-s-r-filho/hashcracker) | 3 | 0 | 0 | MIT | 2026-06-28 | Cracking hashes with WGPU |
 | 73 | [webgpu-tools/wesl-testsuite](https://github.com/webgpu-tools/wesl-testsuite) | 2 | 1 | 1 | Apache-2.0 | 2026-08-06 | Shared tests for WESL |
 | 74 | [Mrmayman/rustracer](https://github.com/Mrmayman/rustracer) | 2 | 0 | 0 | GPL-3.0 | 2025-10-29 | A real time raytracer in Rust |

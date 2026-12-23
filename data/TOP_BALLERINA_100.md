@@ -1,12 +1,12 @@
 # Top 100 Ballerina repositories on GitHub
 
-Ranked by stars. GitHub reports **5,628** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,629** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,883 | 847 | 1,763 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 3 | Apache-2.0 | 2026-12-21 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
-| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,518 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,884 | 847 | 1,775 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 3 | Apache-2.0 | 2026-12-22 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,506 | Apache-2.0 | 2026-12-14 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
 | 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 34 | 4 | Apache-2.0 | 2026-12-18 | Ballerina JWT module. |
 | 6 | [ballerina-platform/module-ballerina-grpc](https://github.com/ballerina-platform/module-ballerina-grpc) | 130 | 50 | 3 | Apache-2.0 | 2026-10-22 | Ballerina gRPC Module |
@@ -54,8 +54,8 @@ Ranked by stars. GitHub reports **5,628** total repositories matching `language:
 | 48 | [ballerina-platform/module-ballerinax-azure-cosmosdb](https://github.com/ballerina-platform/module-ballerinax-azure-cosmosdb) | 108 | 23 | 2 | Apache-2.0 | 2026-11-10 |  |
 | 49 | [ballerina-platform/persist-tools](https://github.com/ballerina-platform/persist-tools) | 108 | 34 | 3 | Apache-2.0 | 2026-12-08 | Ballerina persist tools |
 | 50 | [ballerina-platform/module-ballerinax-aws.sns](https://github.com/ballerina-platform/module-ballerinax-aws.sns) | 107 | 23 | 2 | Apache-2.0 | 2026-10-15 | This repo is to keep the newly written Amazon SNS connector for Ballerina. |
-| 51 | [ballerina-platform/module-ballerinax-persist.sql](https://github.com/ballerina-platform/module-ballerinax-persist.sql) | 107 | 23 | 5 | Apache-2.0 | 2026-12-15 | SQL database support of Ballerina Persist |
-| 52 | [ballerina-platform/module-ballerinax-aws.s3](https://github.com/ballerina-platform/module-ballerinax-aws.s3) | 107 | 42 | 1 | Apache-2.0 | 2026-12-16 |  |
+| 51 | [ballerina-platform/module-ballerinax-aws.s3](https://github.com/ballerina-platform/module-ballerinax-aws.s3) | 107 | 42 | 1 | Apache-2.0 | 2026-12-16 |  |
+| 52 | [ballerina-platform/module-ballerinax-persist.sql](https://github.com/ballerina-platform/module-ballerinax-persist.sql) | 107 | 23 | 5 | Apache-2.0 | 2026-12-15 | SQL database support of Ballerina Persist |
 | 53 | [ballerina-platform/module-ballerinax-ai.agent](https://github.com/ballerina-platform/module-ballerinax-ai.agent) | 106 | 22 | 1 | Apache-2.0 | 2026-09-25 | Ballerina ReAct type Agent module using Large language models (LLMs) |
 | 54 | [ballerina-platform/module-ballerinax-postgresql.driver](https://github.com/ballerina-platform/module-ballerinax-postgresql.driver) | 106 | 9 | 2 | Apache-2.0 | 2026-12-07 | Ballerina PostgreSQL DB Driver |
 | 55 | [ballerina-platform/module-ballerinax-oracledb.driver](https://github.com/ballerina-platform/module-ballerinax-oracledb.driver) | 106 | 8 | 0 | Apache-2.0 | 2026-12-21 | OracleDB driver package for Ballerina |
@@ -82,7 +82,7 @@ Ranked by stars. GitHub reports **5,628** total repositories matching `language:
 | 76 | [ballerina-platform/module-ballerinax-activemq.driver](https://github.com/ballerina-platform/module-ballerinax-activemq.driver) | 101 | 6 | 3 | Apache-2.0 | 2026-11-27 | Ballerina ActiveMQ driver |
 | 77 | [ballerina-platform/module-ballerinax-health.fhir.templates](https://github.com/ballerina-platform/module-ballerinax-health.fhir.templates) | 101 | 13 | 0 | Apache-2.0 | 2025-03-24 | FHIR Ballerina templates |
 | 78 | [ballerina-platform/module-ballerinax-microsoft.teams](https://github.com/ballerina-platform/module-ballerinax-microsoft.teams) | 101 | 16 | 0 | Apache-2.0 | 2026-11-06 | The Ballerina Microsoft Teams Connector for teamwork and intelligent communications. |
-| 79 | [ballerina-platform/asyncapi-triggers](https://github.com/ballerina-platform/asyncapi-triggers) | 101 | 32 | 1 | Apache-2.0 | 2026-11-29 | This repo will contain the trigger source code generated through ballerina async api tool |
+| 79 | [ballerina-platform/asyncapi-triggers](https://github.com/ballerina-platform/asyncapi-triggers) | 101 | 32 | 1 | Apache-2.0 | 2026-12-22 | This repo will contain the trigger source code generated through ballerina async api tool |
 | 80 | [ballerina-platform/protoc-tools](https://github.com/ballerina-platform/protoc-tools) | 101 | 17 | 0 | Apache-2.0 | 2026-10-16 | Ballerina Protoc-Tools |
 | 81 | [ballerina-platform/module-ballerinax-health.hl7v2](https://github.com/ballerina-platform/module-ballerinax-health.hl7v2) | 101 | 16 | 1 | Apache-2.0 | 2026-11-26 | HL7v2 Ballerina Modules |
 | 82 | [ballerina-platform/module-ballerinax-aws.simpledb](https://github.com/ballerina-platform/module-ballerinax-aws.simpledb) | 100 | 12 | 1 | Apache-2.0 | 2026-11-04 | This is to keep the Amazon SimpleDB connector for Ballerina. |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **5,628** total repositories matching `language:
 | 96 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 6 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |
 | 97 | [prabath/ballerina-security](https://github.com/prabath/ballerina-security) | 18 | 10 | 0 | Apache-2.0 | 2020-01-08 | Ballerina is a cloud native programming language, which makes it easy to write microservices that integrate APIs. Her... |
 | 98 | [ballerina-guides/gcp-microservices-demo](https://github.com/ballerina-guides/gcp-microservices-demo) | 18 | 44 | 1 | Apache-2.0 | 2026-08-06 | Ballerina Implementation of GCP Online Boutique Sample |
-| 99 | [ballerina-platform/module-ballerina-mcp](https://github.com/ballerina-platform/module-ballerina-mcp) | 18 | 16 | 5 | Apache-2.0 | 2026-12-14 | The Model Context Protocol (MCP) is an open standard that enables AI models to securely access external data and tools. |
+| 99 | [ballerina-platform/module-ballerina-mcp](https://github.com/ballerina-platform/module-ballerina-mcp) | 18 | 16 | 6 | Apache-2.0 | 2026-12-14 | The Model Context Protocol (MCP) is an open standard that enables AI models to securely access external data and tools. |
 | 100 | [ballerina-platform/module-ballerinax-aws.dynamodbstreams](https://github.com/ballerina-platform/module-ballerinax-aws.dynamodbstreams) | 17 | 8 | 2 | Apache-2.0 | 2026-10-15 | This Ballerina module facilitates to interact with the AWS DynamoDB Streams. |

@@ -1,6 +1,6 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,204** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,202** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -8,21 +8,21 @@ Ranked by stars. GitHub reports **41,204** total repositories matching `language
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,710 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
 | 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,518 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,017 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
-| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 916 | 1,023 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
+| 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 917 | 1,023 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 626 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
 | 7 | [ccurtsinger/stabilizer](https://github.com/ccurtsinger/stabilizer) | 594 | 49 | 8 | Apache-2.0 | 2021-09-29 | Stabilizer: Rigorous Performance Evaluation |
 | 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 567 | 149 | 42 | NOASSERTION | 2026-12-21 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 529 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
-| 11 | [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) | 397 | 35 | 3 | NOASSERTION | 2026-12-22 | A compact, efficient Prolog interpreter written in plain old C. |
-| 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 389 | 51 | 65 | LGPL-2.1 | 2026-12-18 | Embeddable Lambda Prolog Interpreter |
+| 11 | [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) | 397 | 35 | 2 | NOASSERTION | 2026-12-23 | A compact, efficient Prolog interpreter written in plain old C. |
+| 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 389 | 51 | 66 | LGPL-2.1 | 2026-12-22 | Embeddable Lambda Prolog Interpreter |
 | 13 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 14 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 48 | LGPL-3.0 | 2026-12-01 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 15 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 32 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
-| 16 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 295 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
+| 16 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 294 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 17 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |
 | 18 | [c-cube/datalog](https://github.com/c-cube/datalog) | 289 | 27 | 2 | BSD-2-Clause | 2026-11-02 | An in-memory datalog implementation for OCaml. |
-| 19 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 274 | 88 | 12 | LGPL-3.0 | 2026-12-21 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
+| 19 | [andrealani/COOLFluiD](https://github.com/andrealani/COOLFluiD) | 274 | 88 | 12 | LGPL-3.0 | 2026-12-22 | The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at t... |
 | 20 | [SuperDisk/tar.pl](https://github.com/SuperDisk/tar.pl) | 262 | 7 | 0 | — | 2023-01-22 | tar creator+extractor in ~100 lines of prolog |
 | 21 | [pebri86/esplay_micro_hardware](https://github.com/pebri86/esplay_micro_hardware) | 262 | 54 | 1 | — | 2019-11-26 | Micro version of esplay hardware, ESP32 based gaming console |
 | 22 | [sebschub/FontPro](https://github.com/sebschub/FontPro) | 250 | 43 | 19 | — | 2017-08-25 | LaTeX support for Adobe's Pro opentype fonts: Minion Pro, Myriad Pro, Cronos Pro and possibly more |
@@ -36,7 +36,7 @@ Ranked by stars. GitHub reports **41,204** total repositories matching `language
 | 30 | [strangeloop/StrangeLoop2014](https://github.com/strangeloop/StrangeLoop2014) | 188 | 59 | 1 | — | 2014-10-25 | Strange Loop 2014 archives |
 | 31 | [simply-logical/simply-logical](https://github.com/simply-logical/simply-logical) | 187 | 26 | 3 | NOASSERTION | 2024-12-17 | Online, interactive edition of the "Simply Logical" Prolog textbook |
 | 32 | [eyereasoner/eye](https://github.com/eyereasoner/eye) | 180 | 21 | 0 | MIT | 2026-12-18 | Euler Yet another proof Engine |
-| 33 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 177 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
+| 33 | [mcsoto/cosmos](https://github.com/mcsoto/cosmos) | 178 | 9 | 2 | — | 2026-11-26 | A new logic programming language. |
 | 34 | [needleful/c_plus_prolog](https://github.com/needleful/c_plus_prolog) | 170 | 3 | 0 | — | 2026-04-11 | C plus Prolog |
 | 35 | [gooofy/zamia-ai](https://github.com/gooofy/zamia-ai) | 169 | 26 | 0 | Apache-2.0 | 2021-05-13 | Free and open source A.I. system based on Python, TensorFlow and Prolog. |
 | 36 | [fnogatz/xsd2json](https://github.com/fnogatz/xsd2json) | 159 | 28 | 23 | MIT | 2026-01-21 | Translate XML Schema into equivalent JSON Schema |
@@ -91,9 +91,9 @@ Ranked by stars. GitHub reports **41,204** total repositories matching `language
 | 85 | [Ttreintaysiete/chaves](https://github.com/Ttreintaysiete/chaves) | 52 | 4 | 1 | — | 2019-10-31 | Cheap Hacky Audio/Video - Glitch VGA synth based on jonasbers.com/chav/ |
 | 86 | [ChrisChrisLoLo/pusheenz40](https://github.com/ChrisChrisLoLo/pusheenz40) | 51 | 4 | 0 | GPL-3.0 | 2024-02-05 | A pocket keyboard that uses SMD mouse switches. Low profile and easy to assemble |
 | 87 | [triska/clpb](https://github.com/triska/clpb) | 50 | 6 | 1 | — | 2024-12-08 | Boolean Constraint Solving in Prolog |
-| 88 | [sdbtools/void-pi](https://github.com/sdbtools/void-pi) | 50 | 5 | 4 | GPL-2.0 | 2024-07-17 | Void Linux installer implemented in GNU Prolog. |
-| 89 | [hairykiwi/OTM-02](https://github.com/hairykiwi/OTM-02) | 49 | 7 | 1 | — | 2013-09-27 | Open source Time Machine #2 |
-| 90 | [SWI-Prolog/sCASP](https://github.com/SWI-Prolog/sCASP) | 49 | 8 | 10 | Apache-2.0 | 2026-12-02 | Top-down interpreter for ASP programs with Constraints |
+| 88 | [SWI-Prolog/sCASP](https://github.com/SWI-Prolog/sCASP) | 50 | 9 | 10 | Apache-2.0 | 2026-12-02 | Top-down interpreter for ASP programs with Constraints |
+| 89 | [sdbtools/void-pi](https://github.com/sdbtools/void-pi) | 50 | 5 | 4 | GPL-2.0 | 2024-07-17 | Void Linux installer implemented in GNU Prolog. |
+| 90 | [hairykiwi/OTM-02](https://github.com/hairykiwi/OTM-02) | 49 | 7 | 1 | — | 2013-09-27 | Open source Time Machine #2 |
 | 91 | [ridgeworks/clpBNR](https://github.com/ridgeworks/clpBNR) | 49 | 8 | 4 | MIT | 2026-08-25 | CLP(BNR) module for SWI-Prolog |
 | 92 | [khueue/prolongo](https://github.com/khueue/prolongo) | 47 | 9 | 2 | MIT | 2018-04-04 | MongoDB Driver for Prolog |
 | 93 | [KevenJAntenor/MagicWords](https://github.com/KevenJAntenor/MagicWords) | 47 | 0 | 0 | — | 2025-09-13 |  |

@@ -1,11 +1,11 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,694** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,699** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 170 | 72 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 37 | Apache-2.0 | 2026-12-22 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 171 | 73 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 35 | Apache-2.0 | 2026-12-22 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
@@ -26,7 +26,7 @@ Ranked by stars. GitHub reports **2,694** total repositories matching `language:
 | 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
 | 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
 | 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 28 | 9 | 0 | — | 2026-03-02 |  |
-| 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 26 | 7 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
+| 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 26 | 8 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
 | 24 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 22 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
 | 25 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
 | 26 | [ntthanh2603/Big-Data](https://github.com/ntthanh2603/Big-Data) | 21 | 1 | 0 | — | 2024-12-18 | Using Neo4J to analyst Chat Data |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **2,694** total repositories matching `language:
 | 44 | [dleerdefi/epstein-network-data](https://github.com/dleerdefi/epstein-network-data) | 9 | 2 | 0 | MIT | 2025-11-17 | Making Epstein network documents searchable through data science. Extracts and structures data from the 50th Birthday... |
 | 45 | [petras5/skygraph_graph_database](https://github.com/petras5/skygraph_graph_database) | 9 | 0 | 0 | — | 2025-06-07 | Implementation of a Google Flights-like application using Memgraph graph database and Cypher queries. Explore optimal... |
 | 46 | [JMHReif/graph-demo-datasets](https://github.com/JMHReif/graph-demo-datasets) | 9 | 4 | 0 | — | 2026-02-19 | Various data set imports for demos and other projects |
-| 47 | [CBIIT/bento-meta](https://github.com/CBIIT/bento-meta) | 9 | 2 | 6 | — | 2026-11-23 | Bento Metamodel |
+| 47 | [CBIIT/bento-meta](https://github.com/CBIIT/bento-meta) | 9 | 2 | 6 | — | 2026-12-22 | Bento Metamodel |
 | 48 | [neo4j-examples/movies-php-client](https://github.com/neo4j-examples/movies-php-client) | 9 | 6 | 1 | Apache-2.0 | 2026-12-03 |  |
 | 49 | [neo4j-graph-examples/fincen](https://github.com/neo4j-graph-examples/fincen) | 8 | 2 | 37 | — | 2024-10-08 | Exploring the FinCEN Files Investigation in Neo4j |
 | 50 | [microsoft/security-graph-schemas](https://github.com/microsoft/security-graph-schemas) | 8 | 3 | 0 | MIT | 2025-04-25 | Example schemas and ontologies for use in security graphs |

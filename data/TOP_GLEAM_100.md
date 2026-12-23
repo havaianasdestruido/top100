@@ -1,24 +1,24 @@
 # Top 100 Gleam repositories on GitHub
 
-Ranked by stars. GitHub reports **5,602** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,608** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,525 | 159 | 16 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
-| 2 | [gleam-lang/awesome-gleam](https://github.com/gleam-lang/awesome-gleam) | 2,072 | 113 | 29 | — | 2026-11-23 | 💯 A collection of Gleam libraries, projects, and resources |
+| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,528 | 159 | 16 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
+| 2 | [gleam-lang/awesome-gleam](https://github.com/gleam-lang/awesome-gleam) | 2,073 | 113 | 27 | — | 2026-11-23 | 💯 A collection of Gleam libraries, projects, and resources |
 | 3 | [gleam-wisp/wisp](https://github.com/gleam-wisp/wisp) | 1,509 | 75 | 21 | Apache-2.0 | 2026-12-06 | 🧚 A practical web framework for Gleam |
 | 4 | [gleam-lang/otp](https://github.com/gleam-lang/otp) | 887 | 80 | 14 | Apache-2.0 | 2026-10-15 | 📫 Fault tolerant multicore programs with actors |
 | 5 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 717 | 227 | 32 | Apache-2.0 | 2026-12-12 | 🎁  Gleam's standard library |
 | 6 | [giacomocavalieri/squirrel](https://github.com/giacomocavalieri/squirrel) | 698 | 38 | 13 | Apache-2.0 | 2026-09-10 | 🐿️ Type safe SQL in Gleam |
 | 7 | [rawhat/mist](https://github.com/rawhat/mist) | 532 | 46 | 21 | Apache-2.0 | 2026-04-18 | gleam HTTP server. because it glistens on a web |
 | 8 | [bcpeinhardt/learn_otp_with_gleam](https://github.com/bcpeinhardt/learn_otp_with_gleam) | 426 | 10 | 1 | — | 2025-03-14 | A resource for learning the OTP framework with the Gleam programming language |
-| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 389 | 15 | 7 | Apache-2.0 | 2026-12-21 | Building better languages and tools; for some measure of better. |
+| 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 390 | 15 | 7 | Apache-2.0 | 2026-12-23 | Building better languages and tools; for some measure of better. |
 | 10 | [gleam-lang/http](https://github.com/gleam-lang/http) | 286 | 39 | 4 | Apache-2.0 | 2026-12-17 | 🕸️ Types and functions for HTTP clients and servers! |
 | 11 | [lpil/pog](https://github.com/lpil/pog) | 269 | 36 | 21 | Apache-2.0 | 2026-03-09 | 🐘 A PostgreSQL database client for Gleam, based on PGO |
 | 12 | [gleam-lang/cookbook](https://github.com/gleam-lang/cookbook) | 241 | 7 | 0 | — | 2024-12-08 | 👩🏾‍🍳 How to do many things in Gleam |
 | 13 | [alii/arc](https://github.com/alii/arc) | 237 | 8 | 0 | MPL-2.0 | 2026-11-15 | ⌒ JavaScript on the BEAM |
 | 14 | [glimr-org/glimr](https://github.com/glimr-org/glimr) | 231 | 3 | 6 | — | 2026-10-27 | ✨ A batteries-included web framework for Gleam. |
-| 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 218 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
+| 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 219 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
 | 16 | [daniellionel01/parrot](https://github.com/daniellionel01/parrot) | 218 | 11 | 10 | Apache-2.0 | 2026-11-13 | 🦜 type-safe SQL in gleam |
 | 17 | [giacomocavalieri/birdie](https://github.com/giacomocavalieri/birdie) | 211 | 15 | 1 | Apache-2.0 | 2026-12-02 | 🐦‍⬛ Snapshot testing in Gleam |
 | 18 | [lustre-labs/ui](https://github.com/lustre-labs/ui) | 178 | 19 | 7 | MIT | 2026-11-25 | A collection of components and design tokens for building Lustre apps. |
@@ -61,8 +61,8 @@ Ranked by stars. GitHub reports **5,602** total repositories matching `language:
 | 55 | [TanklesXL/glint](https://github.com/TanklesXL/glint) | 83 | 14 | 22 | Apache-2.0 | 2026-12-02 | Gleam command-line argument parsing with flags and automated help text generation. |
 | 56 | [gleam-lang/example-echo-server](https://github.com/gleam-lang/example-echo-server) | 81 | 12 | 2 | Apache-2.0 | 2025-04-13 | 🔗 An example Gleam web application |
 | 57 | [gleam-lang/javascript](https://github.com/gleam-lang/javascript) | 80 | 16 | 3 | — | 2026-07-09 | 🌼 Extra code for when running on JavaScript |
-| 58 | [TanklesXL/gladvent](https://github.com/TanklesXL/gladvent) | 77 | 8 | 8 | Apache-2.0 | 2026-11-27 | A Gleam framework for running Advent of Code solutions |
-| 59 | [tynanbe/shellout](https://github.com/tynanbe/shellout) | 77 | 3 | 6 | Apache-2.0 | 2026-02-19 | 🐢 A Gleam library for cross-platform shell operations |
+| 58 | [tynanbe/shellout](https://github.com/tynanbe/shellout) | 78 | 3 | 6 | Apache-2.0 | 2026-02-19 | 🐢 A Gleam library for cross-platform shell operations |
+| 59 | [TanklesXL/gladvent](https://github.com/TanklesXL/gladvent) | 77 | 8 | 8 | Apache-2.0 | 2026-11-27 | A Gleam framework for running Advent of Code solutions |
 | 60 | [ghivert/redraw](https://github.com/ghivert/redraw) | 77 | 4 | 1 | — | 2026-11-25 | React bindings for Gleam! Supports everything modern React provides, with full Gleam Type-Checking system! |
 | 61 | [gleam-lang/cowboy](https://github.com/gleam-lang/cowboy) | 76 | 15 | 1 | Apache-2.0 | 2025-11-01 | 🤠 A Gleam HTTP service adapter for the Cowboy web server |
 | 62 | [giacomocavalieri/glam](https://github.com/giacomocavalieri/glam) | 75 | 11 | 0 | Apache-2.0 | 2026-04-20 | ✨ A package to help you easily pretty print structured data |
@@ -70,8 +70,8 @@ Ranked by stars. GitHub reports **5,602** total repositories matching `language:
 | 64 | [gleam-lang/elli](https://github.com/gleam-lang/elli) | 74 | 14 | 1 | Apache-2.0 | 2025-06-02 | 🍛 A Gleam HTTP service adapter for the Elli web server |
 | 65 | [lpil/decode](https://github.com/lpil/decode) | 74 | 10 | 0 | — | 2024-12-19 | The result of this experiment has been merged into the Gleam stdlib |
 | 66 | [tynanbe/rad](https://github.com/tynanbe/rad) | 73 | 3 | 1 | Apache-2.0 | 2024-06-14 | ✨ Run tasks in Gleam! |
-| 67 | [pta2002/gleam-radiate](https://github.com/pta2002/gleam-radiate) | 72 | 6 | 3 | Apache-2.0 | 2025-09-18 | Hot code reloading for Gleam |
-| 68 | [adelhult/paint](https://github.com/adelhult/paint) | 72 | 6 | 10 | MIT | 2026-05-18 | Make drawings, animations, and games with Gleam! ⭐🖌️ |
+| 67 | [adelhult/paint](https://github.com/adelhult/paint) | 73 | 7 | 11 | MIT | 2026-05-18 | Make drawings, animations, and games with Gleam! ⭐🖌️ |
+| 68 | [pta2002/gleam-radiate](https://github.com/pta2002/gleam-radiate) | 72 | 6 | 3 | Apache-2.0 | 2025-09-18 | Hot code reloading for Gleam |
 | 69 | [gleam-lang/time](https://github.com/gleam-lang/time) | 71 | 17 | 4 | — | 2026-12-06 | 🕰️ Work with time in Gleam! |
 | 70 | [brettkolodny/react-gleam](https://github.com/brettkolodny/react-gleam) | 70 | 1 | 3 | — | 2025-09-24 | React bindings for Gleam |
 | 71 | [hayleigh-dot-dev/modem](https://github.com/hayleigh-dot-dev/modem) | 66 | 13 | 6 | — | 2026-10-28 | A friendly Lustre package to help you build a router, handle links, and manage URLs. |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **5,602** total repositories matching `language:
 | 97 | [okkdev/glailglind](https://github.com/okkdev/glailglind) | 50 | 3 | 1 | — | 2026-11-10 | 🌬️ tailwindcss for gleam |
 | 98 | [lpil/json-typedef](https://github.com/lpil/json-typedef) | 50 | 10 | 4 | — | 2026-12-07 | Work with JSON using a schema! RFC8927 |
 | 99 | [howdy-gleam/howdy](https://github.com/howdy-gleam/howdy) | 49 | 1 | 0 | Apache-2.0 | 2026-12-12 |  |
-| 100 | [TrustBound/dream](https://github.com/TrustBound/dream) | 49 | 6 | 10 | MIT | 2026-12-19 | Clean, composable web development for Gleam. No magic. |
+| 100 | [TrustBound/dream](https://github.com/TrustBound/dream) | 49 | 6 | 3 | MIT | 2026-12-23 | Clean, composable web development for Gleam. No magic. |

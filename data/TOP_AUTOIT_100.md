@@ -1,15 +1,15 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,773** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,775** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,366 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,960 | 126 | 110 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,322 | 325 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,515 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,265 | 810 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,501 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,964 | 126 | 110 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,334 | 327 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,514 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,266 | 811 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,506 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,350 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 917 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 816 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
@@ -66,7 +66,7 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 60 | [maxkingmax/OnekeyUnlock163music](https://github.com/maxkingmax/OnekeyUnlock163music) | 62 | 5 | 3 | — | 2023-07-03 | Win10系统下一键部署nondanee 的“解锁网易云音乐客户端变灰歌曲” |
 | 61 | [nonymoosee/CydiaImpactorLoader](https://github.com/nonymoosee/CydiaImpactorLoader) | 61 | 14 | 3 | — | 2022-10-22 |  |
 | 62 | [whiteasphodel/universalromsorter](https://github.com/whiteasphodel/universalromsorter) | 60 | 2 | 0 | GPL-3.0 | 2026-10-31 | A simple tool to sort No-Intro and Redump sets into organized folders. |
-| 63 | [Kyromyr/D2Stats](https://github.com/Kyromyr/D2Stats) | 59 | 34 | 14 | — | 2023-07-27 |  |
+| 63 | [Kyromyr/D2Stats](https://github.com/Kyromyr/D2Stats) | 59 | 33 | 14 | — | 2023-07-27 |  |
 | 64 | [Lasse-B/Sx2vJoy-test](https://github.com/Lasse-B/Sx2vJoy-test) | 57 | 11 | 11 | — | 2022-07-30 | Sx2vJoy test build |
 | 65 | [EsportToys/RawInputViewer](https://github.com/EsportToys/RawInputViewer) | 57 | 4 | 0 | GPL-3.0 | 2025-02-24 | Examine RawInput API content in realtime. |
 | 66 | [DcodingTheWeb/ProxAllium](https://github.com/DcodingTheWeb/ProxAllium) | 57 | 7 | 0 | MIT | 2022-05-26 | Tor Proxy Bundle |
@@ -80,26 +80,26 @@ Ranked by stars. GitHub reports **5,773** total repositories matching `language:
 | 74 | [mlibre2/myLogin](https://github.com/mlibre2/myLogin) | 46 | 18 | 1 | MIT | 2026-07-02 | 🛡️ Secure lock screen Windows 🖥️ |
 | 75 | [KeshHere/POE-Timeless-Jewel-Finder](https://github.com/KeshHere/POE-Timeless-Jewel-Finder) | 46 | 13 | 2 | MIT | 2024-07-19 | Find the best timeless Jewel seed for your needs in POE |
 | 76 | [CroodSolutions/BypassIT](https://github.com/CroodSolutions/BypassIT) | 45 | 13 | 0 | GPL-3.0 | 2025-07-06 | BypassIT is a framework for covert malware delivery and post-exploitation using AutoIT for red / blue team self asses... |
-| 77 | [Mojszli/GenP](https://github.com/Mojszli/GenP) | 44 | 6 | 2 | — | 2026-10-12 | GenP for Adobe Apps |
-| 78 | [kost/rdpcmd](https://github.com/kost/rdpcmd) | 44 | 13 | 0 | MIT | 2018-11-18 | script/execute commands over RDP connection (elevated cmd.exe) |
-| 79 | [J2TEAM/AutoIt-UDF-Collection](https://github.com/J2TEAM/AutoIt-UDF-Collection) | 43 | 31 | 0 | — | 2015-07-21 | A collection of useful AutoIt User-Defined Functions (UDF) and Example Scripts |
-| 80 | [WildByDesign/WDACTrayTool](https://github.com/WildByDesign/WDACTrayTool) | 43 | 1 | 0 | GPL-3.0 | 2026-03-28 | System Tray Tool for WDAC |
-| 81 | [crnlc/PlayHide](https://github.com/crnlc/PlayHide) | 43 | 7 | 0 | MIT | 2021-03-27 | A private & anonymous VPN Client |
+| 77 | [J2TEAM/AutoIt-UDF-Collection](https://github.com/J2TEAM/AutoIt-UDF-Collection) | 44 | 31 | 0 | — | 2015-07-21 | A collection of useful AutoIt User-Defined Functions (UDF) and Example Scripts |
+| 78 | [crnlc/PlayHide](https://github.com/crnlc/PlayHide) | 44 | 7 | 0 | MIT | 2021-03-27 | A private & anonymous VPN Client |
+| 79 | [Mojszli/GenP](https://github.com/Mojszli/GenP) | 44 | 6 | 2 | — | 2026-10-12 | GenP for Adobe Apps |
+| 80 | [kost/rdpcmd](https://github.com/kost/rdpcmd) | 44 | 13 | 0 | MIT | 2018-11-18 | script/execute commands over RDP connection (elevated cmd.exe) |
+| 81 | [WildByDesign/WDACTrayTool](https://github.com/WildByDesign/WDACTrayTool) | 43 | 1 | 0 | GPL-3.0 | 2026-03-28 | System Tray Tool for WDAC |
 | 82 | [ellysh/l2bot](https://github.com/ellysh/l2bot) | 43 | 24 | 3 | GPL-3.0 | 2015-11-20 | Simple and easy configurable Lineage 2 bot on AutoIt scripting language |
 | 83 | [gquito/msl-bot](https://github.com/gquito/msl-bot) | 43 | 22 | 5 | GPL-3.0 | 2022-09-01 | An open-sourced bot for Monster Super League |
-| 84 | [mosse-security/tactical-lab](https://github.com/mosse-security/tactical-lab) | 42 | 6 | 0 | — | 2016-04-10 | A curated list of tools, papers and techniques for Windows exploitation and incident response. |
-| 85 | [whatk233/tis](https://github.com/whatk233/tis) | 41 | 1 | 0 | GPL-3.0 | 2024-03-30 | Tweak windows In Sysprep |
-| 86 | [WildByDesign/win32-appcontainer-tools](https://github.com/WildByDesign/win32-appcontainer-tools) | 41 | 5 | 0 | GPL-3.0 | 2026-05-24 | AppContainer tools for launching sandboxed win32 apps, changing ACL permissions and learning from ETW traces. |
+| 84 | [WildByDesign/win32-appcontainer-tools](https://github.com/WildByDesign/win32-appcontainer-tools) | 42 | 5 | 0 | GPL-3.0 | 2026-05-24 | AppContainer tools for launching sandboxed win32 apps, changing ACL permissions and learning from ETW traces. |
+| 85 | [mosse-security/tactical-lab](https://github.com/mosse-security/tactical-lab) | 42 | 6 | 0 | — | 2016-04-10 | A curated list of tools, papers and techniques for Windows exploitation and incident response. |
+| 86 | [whatk233/tis](https://github.com/whatk233/tis) | 41 | 1 | 0 | GPL-3.0 | 2024-03-30 | Tweak windows In Sysprep |
 | 87 | [KurtisLiggett/GuiBuilderPlus](https://github.com/KurtisLiggett/GuiBuilderPlus) | 41 | 6 | 2 | GPL-3.0 | 2024-04-02 | A small, easy to use GUI designer for AutoIt |
 | 88 | [yaseralnajjar/IDA-MSDN-helper](https://github.com/yaseralnajjar/IDA-MSDN-helper) | 39 | 5 | 0 | — | 2016-09-05 | IDA Pro MSDN Helper |
 | 89 | [jschicht/EaTools](https://github.com/jschicht/EaTools) | 38 | 13 | 3 | NOASSERTION | 2015-07-27 | Analysis and manipulation of extended attribute ($EA) on NTFS |
 | 90 | [WildByDesign/ImmersiveUX](https://github.com/WildByDesign/ImmersiveUX) | 38 | 2 | 2 | — | 2026-03-31 | Immersive UX is for Windows 11 and allows enabling DWM features on Win32 apps and much more. |
 | 91 | [cnjackchen/my-firefox](https://github.com/cnjackchen/my-firefox) | 38 | 26 | 1 | — | 2018-04-11 |  |
-| 92 | [Unknown6656/AutoIt-Interpreter](https://github.com/Unknown6656/AutoIt-Interpreter) | 37 | 9 | 27 | AGPL-3.0 | 2024-05-04 | A C# AutoIt interpreter designed to be platform-independent |
-| 93 | [kgns/cgb-modded](https://github.com/kgns/cgb-modded) | 36 | 57 | 3 | GPL-3.0 | 2019-01-11 | Unofficial Clash Game Bot integrated with user modifications |
-| 94 | [3gstudent/AutoIt-Keylogger](https://github.com/3gstudent/AutoIt-Keylogger) | 35 | 32 | 0 | — | 2017-07-18 |  |
-| 95 | [lwcorp/lwmenu](https://github.com/lwcorp/lwmenu) | 34 | 2 | 0 | GPL-3.0 | 2026-10-26 | A control menu, application launcher and portabilizer - all in one application! |
-| 96 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 33 | 2 | 5 | — | 2026-12-20 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 92 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 38 | 2 | 4 | — | 2026-12-22 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 93 | [Unknown6656/AutoIt-Interpreter](https://github.com/Unknown6656/AutoIt-Interpreter) | 37 | 9 | 27 | AGPL-3.0 | 2024-05-04 | A C# AutoIt interpreter designed to be platform-independent |
+| 94 | [kgns/cgb-modded](https://github.com/kgns/cgb-modded) | 36 | 57 | 3 | GPL-3.0 | 2019-01-11 | Unofficial Clash Game Bot integrated with user modifications |
+| 95 | [3gstudent/AutoIt-Keylogger](https://github.com/3gstudent/AutoIt-Keylogger) | 35 | 32 | 0 | — | 2017-07-18 |  |
+| 96 | [lwcorp/lwmenu](https://github.com/lwcorp/lwmenu) | 34 | 2 | 0 | GPL-3.0 | 2026-10-26 | A control menu, application launcher and portabilizer - all in one application! |
 | 97 | [NYAN-x-CAT/AutoIt-PowerShell-Loader](https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader) | 33 | 17 | 0 | — | 2019-10-08 | Download and loader .NET payload |
 | 98 | [fortinet/ips-bph-framework](https://github.com/fortinet/ips-bph-framework) | 32 | 11 | 1 | Apache-2.0 | 2023-05-22 | BLACKPHENIX is an open source malware analysis automation framework composed of services, scripts, plug-ins, and tool... |
 | 99 | [mcmilk/USB-Backup](https://github.com/mcmilk/USB-Backup) | 32 | 6 | 1 | — | 2022-03-26 | Encrypted Backup on external Storage - Open Source GPL |
