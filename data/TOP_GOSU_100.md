@@ -25,8 +25,8 @@ Ranked by stars. GitHub reports **774** total repositories matching `language:Go
 | 19 | [pelo-tech/peloton-google-sheet](https://github.com/pelo-tech/peloton-google-sheet) | 12 | 0 | 0 | — | 2021-08-25 | Google App Script for synchronizing Peloton Data |
 | 20 | [Ghost173/CoD4-New-Experience-with-duffman-menu](https://github.com/Ghost173/CoD4-New-Experience-with-duffman-menu) | 11 | 4 | 3 | MIT | 2019-06-18 | mod by @leiizko |
 | 21 | [rachelslurs/magic-ticket](https://github.com/rachelslurs/magic-ticket) | 11 | 1 | 0 | MIT | 2013-12-08 | Magic Ticket is a Google Apps Script that connects a Google Spreadsheet with a Zendesk instance. This aims to help ma... |
-| 22 | [yaph/sitemonitor](https://github.com/yaph/sitemonitor) | 10 | 7 | 0 | MIT | 2013-05-23 | Web Site Monitoring with Google Apps Script |
-| 23 | [HuaiLeiTang/Digital-Twin-for-CNC-machine-tools](https://github.com/HuaiLeiTang/Digital-Twin-for-CNC-machine-tools) | 9 | 3 | 0 | GPL-3.0 | 2019-10-19 | Research project of Digital Twin for CNC machine tools |
+| 22 | [HuaiLeiTang/Digital-Twin-for-CNC-machine-tools](https://github.com/HuaiLeiTang/Digital-Twin-for-CNC-machine-tools) | 10 | 4 | 0 | GPL-3.0 | 2019-10-19 | Research project of Digital Twin for CNC machine tools |
+| 23 | [yaph/sitemonitor](https://github.com/yaph/sitemonitor) | 10 | 7 | 0 | MIT | 2013-05-23 | Web Site Monitoring with Google Apps Script |
 | 24 | [ccarterc/simple_google_drive_blogger](https://github.com/ccarterc/simple_google_drive_blogger) | 9 | 4 | 1 | — | 2013-06-17 | Simple Apps Script Code which allows you to publish html/javascript as a web site hosted on google drive |
 | 25 | [whitmer/gsheet_canvas_api](https://github.com/whitmer/gsheet_canvas_api) | 9 | 4 | 3 | — | 2023-06-27 | Canvas API access within Google Spreadsheets |
 | 26 | [jalmeroth/jira-status-board](https://github.com/jalmeroth/jira-status-board) | 8 | 3 | 0 | — | 2013-04-29 | Google #appsscript to serve @JIRA-stats to @panic Status Board |

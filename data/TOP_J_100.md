@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **593** total repositories matching `language:J`
 | 2 | [bugsbugsbux/understanding-j](https://github.com/bugsbugsbux/understanding-j) | 79 | 1 | 0 | — | 2025-12-06 | An introduction to the J programming language that gets to the point. |
 | 3 | [jonghough/jlearn](https://github.com/jonghough/jlearn) | 59 | 13 | 0 | MIT | 2023-11-29 | Machine Learning Library, written in J |
 | 4 | [wyc/snippets](https://github.com/wyc/snippets) | 52 | 8 | 0 | — | 2017-04-06 |  |
-| 5 | [jsoftware/base9](https://github.com/jsoftware/base9) | 30 | 12 | 1 | — | 2026-10-14 | J9 base library |
+| 5 | [jsoftware/base9](https://github.com/jsoftware/base9) | 30 | 12 | 1 | — | 2026-12-23 | J9 base library |
 | 6 | [dankilman/j-cheat-sheet](https://github.com/dankilman/j-cheat-sheet) | 26 | 3 | 0 | — | 2019-11-28 |  |
 | 7 | [tangentstorm/jprez](https://github.com/tangentstorm/jprez) | 21 | 1 | 0 | MIT | 2024-04-02 | A presentation tool written in J |
 | 8 | [Pascal-J/type-system-j](https://github.com/Pascal-J/type-system-j) | 21 | 1 | 0 | GPL-3.0 | 2016-02-07 | adds an optional type system to J language |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **593** total repositories matching `language:J`
 | 33 | [Rscho314/mk](https://github.com/Rscho314/mk) | 8 | 2 | 0 | NOASSERTION | 2020-08-13 | microkanren DLS 16 a la J |
 | 34 | [jsoftware/math_calculus](https://github.com/jsoftware/math_calculus) | 8 | 7 | 3 | MIT | 2024-08-27 | symbolic differentiation and integration |
 | 35 | [jsoftware/stats_base](https://github.com/jsoftware/stats_base) | 8 | 4 | 0 | MIT | 2024-02-12 | Basic statistics package |
-| 36 | [mlliarm/apl-in-bcn](https://github.com/mlliarm/apl-in-bcn) | 8 | 1 | 0 | MIT | 2022-11-22 | APL ∊ BCN group's materials. |
+| 36 | [mlliarm/apl-in-bcn](https://github.com/mlliarm/apl-in-bcn) | 8 | 1 | 0 | MIT | 2026-12-23 | APL ∊ BCN group's materials. |
 | 37 | [Pascal-J/jpp](https://github.com/Pascal-J/jpp) | 7 | 2 | 0 | — | 2017-09-18 | J Plus Plus |
 | 38 | [ajcr/doomsday](https://github.com/ajcr/doomsday) | 7 | 1 | 0 | MIT | 2019-01-05 | Algorithms to compute the day of the week from a given date (Conway's Doomsday Rule, Sakamoto's method, Zeller's cong... |
 | 39 | [NPN/picoGPT-in-j](https://github.com/NPN/picoGPT-in-j) | 7 | 1 | 0 | MIT | 2025-07-26 | J port of "An unnecessarily tiny implementation of GPT-2 in NumPy." |

@@ -1,6 +1,6 @@
 # Top 100 Vim script repositories on GitHub
 
-Ranked by stars. GitHub reports **3,462** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,463** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Ranked by stars. GitHub reports **3,462** total repositories matching `language:
 | 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 77 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
 | 12 | [michaeljsmith/vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | 788 | 57 | 14 | MIT | 2024-01-21 | Vim plugin that defines a new text object representing lines of code at the same indent level. Useful for python/vim ... |
 | 13 | [jamessan/vim-gnupg](https://github.com/jamessan/vim-gnupg) | 749 | 73 | 22 | — | 2026-10-21 | This script implements transparent editing of gpg encrypted files. |
-| 14 | [tpope/vim-scriptease](https://github.com/tpope/vim-scriptease) | 688 | 38 | 5 | — | 2025-11-21 | scriptease.vim: A Vim plugin for Vim plugins |
+| 14 | [tpope/vim-scriptease](https://github.com/tpope/vim-scriptease) | 687 | 38 | 5 | — | 2025-11-21 | scriptease.vim: A Vim plugin for Vim plugins |
 | 15 | [bkad/CamelCaseMotion](https://github.com/bkad/CamelCaseMotion) | 616 | 47 | 11 | — | 2025-08-19 | A vim script to provide CamelCase motion through words (fork of inkarkat's camelcasemotion script) |
 | 16 | [rhysd/8cc.vim](https://github.com/rhysd/8cc.vim) | 445 | 8 | 0 | — | 2016-10-22 | C Compiler written in Vim script |
 | 17 | [dag/vim-fish](https://github.com/dag/vim-fish) | 424 | 59 | 25 | MIT | 2022-03-17 | Vim support for editing fish scripts |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **3,462** total repositories matching `language:
 | 59 | [nachumk/systemverilog.vim](https://github.com/nachumk/systemverilog.vim) | 69 | 22 | 4 | GPL-2.0 | 2023-01-25 | SystemVerilog vim scripts |
 | 60 | [taq/vim-git-branch-info](https://github.com/taq/vim-git-branch-info) | 69 | 11 | 0 | — | 2015-07-31 | A Vim script to return info about the Git branches. |
 | 61 | [vim-scripts/JavaScript-Indent](https://github.com/vim-scripts/JavaScript-Indent) | 68 | 23 | 1 | — | 2017-08-12 | Javascript indenter (HTML indent is included) |
-| 62 | [dmitmel/dotfiles](https://github.com/dmitmel/dotfiles) | 66 | 6 | 0 | CC0-1.0 | 2026-12-21 | My dotfiles (configurations and settings) for shells, text editors and other terminal programs, plus a collection of ... |
+| 62 | [dmitmel/dotfiles](https://github.com/dmitmel/dotfiles) | 66 | 6 | 0 | CC0-1.0 | 2026-12-23 | My dotfiles (configurations and settings) for shells, text editors and other terminal programs, plus a collection of ... |
 | 63 | [ghewgill/vim-scmdiff](https://github.com/ghewgill/vim-scmdiff) | 65 | 12 | 5 | — | 2016-03-23 | Vim script to highlight lines changed from a base version in SCM |
 | 64 | [cocopon/pgmnt.vim](https://github.com/cocopon/pgmnt.vim) | 64 | 7 | 0 | MIT | 2020-12-25 | :art: Template engine for Vim color schemes, in pure Vim script |
 | 65 | [jayflo/vim-skip](https://github.com/jayflo/vim-skip) | 56 | 3 | 1 | — | 2014-03-17 | simple movement script for vim |

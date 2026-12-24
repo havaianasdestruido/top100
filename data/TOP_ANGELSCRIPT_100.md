@@ -1,10 +1,10 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,550** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,552** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,476 | 95 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,475 | 95 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
 | 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,471 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
 | 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,099 | 74 | 3 | GPL-3.0 | 2026-12-14 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
 | 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 540 | 61 | 3 | MIT | 2026-03-12 |  |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **2,550** total repositories matching `language:
 | 26 | [gnh1201/potplayer-lingva](https://github.com/gnh1201/potplayer-lingva) | 56 | 3 | 0 | MIT | 2025-07-28 | Lingva Translate integration for PotPlayer subtitles realtime translation |
 | 27 | [PhantomAppDevelopment/firebase-as3](https://github.com/PhantomAppDevelopment/firebase-as3) | 54 | 10 | 13 | MIT | 2019-05-25 | Integrate Firebase Auth, Realtime Database and Storage in your Adobe AIR projects. |
 | 28 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 54 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
-| 29 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 53 | 22 | 2 | MIT | 2026-12-15 | FOnline: The Life After |
+| 29 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 53 | 22 | 2 | MIT | 2026-12-23 | FOnline: The Life After |
 | 30 | [cenfun/cmp](https://github.com/cenfun/cmp) | 52 | 88 | 0 | — | 2018-10-06 | cenfun music player |
 | 31 | [donaldturinglee/potplayer-subtitle-translate-deepl](https://github.com/donaldturinglee/potplayer-subtitle-translate-deepl) | 51 | 6 | 1 | MIT | 2026-01-26 | Integrate DeepL for real-time translation of PotPlayer subtitles |
 | 32 | [KernCore91/-SC-Insurgency-Weapons-Project](https://github.com/KernCore91/-SC-Insurgency-Weapons-Project) | 47 | 7 | 5 | NOASSERTION | 2026-04-30 | Custom weapons pack for Sven Co-op. |

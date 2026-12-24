@@ -1,24 +1,24 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,498** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,499** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,375 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,380 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
 | 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,454 | 589 | 169 | MIT | 2026-12-18 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,761 | 402 | 22 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,536 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,761 | 402 | 23 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,537 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
 | 8 | [bugfan/i996](https://github.com/bugfan/i996) | 336 | 31 | 2 | MIT | 2026-12-18 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
 | 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 302 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
 | 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 182 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
-| 11 | [exp-3/CloudMusic.UWP-Repacked](https://github.com/exp-3/CloudMusic.UWP-Repacked) | 164 | 6 | 0 | — | 2026-10-08 | 网易云音乐UWP  去自动更新+故障修复版 |
+| 11 | [exp-3/CloudMusic.UWP-Repacked](https://github.com/exp-3/CloudMusic.UWP-Repacked) | 163 | 6 | 0 | — | 2026-10-08 | 网易云音乐UWP  去自动更新+故障修复版 |
 | 12 | [lixk/easy-window](https://github.com/lixk/easy-window) | 158 | 45 | 7 | MIT | 2020-03-23 | HTML5桌面应用程序开发通用工具 |
 | 13 | [vaishnavucv/cybersecurity-note](https://github.com/vaishnavucv/cybersecurity-note) | 154 | 83 | 2 | — | 2026-10-07 | notes |
 | 14 | [erwan2212/tinypxeserver](https://github.com/erwan2212/tinypxeserver) | 151 | 38 | 4 | — | 2021-03-03 |  |
-| 15 | [mgeeky/RobustPentestMacro](https://github.com/mgeeky/RobustPentestMacro) | 144 | 36 | 0 | GPL-3.0 | 2021-10-24 | This is a rich-featured Visual Basic macro code for use during Penetration Testing assignments, implementing various ... |
+| 15 | [mgeeky/RobustPentestMacro](https://github.com/mgeeky/RobustPentestMacro) | 145 | 36 | 0 | GPL-3.0 | 2021-10-24 | This is a rich-featured Visual Basic macro code for use during Penetration Testing assignments, implementing various ... |
 | 16 | [stanleyguevara/win10-bluetooth-headphones](https://github.com/stanleyguevara/win10-bluetooth-headphones) | 132 | 18 | 3 | — | 2022-01-13 | Connect / disconnect your BT headphones with one button on Win10 |
 | 17 | [NYAN-x-CAT/Bypass-Windows-Defender-VBS](https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS) | 118 | 38 | 1 | — | 2022-10-03 | Disable WD using VBS |
 | 18 | [DoctorLai/VBScript_Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) | 117 | 34 | 0 | MIT | 2026-12-22 | The VBScript Obfuscator written in VBScript |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **11,498** total repositories matching `language
 | 24 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
 | 25 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 101 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
 | 26 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 90 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
-| 27 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 89 | 27 | 13 | — | 2026-12-10 | Table patches for VPX Standalone |
+| 27 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 90 | 27 | 13 | — | 2026-12-10 | Table patches for VPX Standalone |
 | 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 88 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
 | 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
 | 30 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 87 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **11,498** total repositories matching `language
 | 35 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 36 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 37 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 38 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 128 | 26 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 38 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 128 | 27 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 39 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 40 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 41 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
@@ -61,7 +61,7 @@ Ranked by stars. GitHub reports **11,498** total repositories matching `language
 | 55 | [N-able/InstallAgent](https://github.com/N-able/InstallAgent) | 34 | 12 | 2 | — | 2020-09-03 |  |
 | 56 | [Digressive/MDT-Files](https://github.com/Digressive/MDT-Files) | 34 | 5 | 1 | MIT | 2024-08-27 | Files for Microsoft Deployment Toolkit |
 | 57 | [KhaledMostafaME/RPA-Visual-Basic-Scripts-VBS](https://github.com/KhaledMostafaME/RPA-Visual-Basic-Scripts-VBS) | 32 | 15 | 1 | MIT | 2022-05-18 | VBS Scripts for RPA |
-| 58 | [gbuktenica/PsRun](https://github.com/gbuktenica/PsRun) | 32 | 4 | 0 | MIT | 2021-07-19 | Run a PowerShell script in the user context without a script window |
+| 58 | [gbuktenica/PsRun](https://github.com/gbuktenica/PsRun) | 32 | 3 | 0 | MIT | 2021-07-19 | Run a PowerShell script in the user context without a script window |
 | 59 | [keydet89/LNK](https://github.com/keydet89/LNK) | 31 | 6 | 0 | — | 2022-08-31 | Repository for LNK stuff |
 | 60 | [RandomRhythm/Vendor-Threat-Triage-Lookup](https://github.com/RandomRhythm/Vendor-Threat-Triage-Lookup) | 30 | 3 | 1 | GPL-3.0 | 2026-11-15 | Lookup file hashes, domain names and IP addresses using various vendors to assist with triaging potential threats. |
 | 61 | [CertainLach/SongAPI](https://github.com/CertainLach/SongAPI) | 30 | 11 | 1 | — | 2021-08-25 | Downloading from various guitar tab sites using VBS |

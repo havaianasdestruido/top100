@@ -27,10 +27,10 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 11 | — | 2026-12-23 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
 | 23 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
-| 24 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 9 | EPL-2.0 | 2026-12-07 | Server implementation for the Sprotty diagramming framework |
+| 24 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 10 | EPL-2.0 | 2026-12-23 | Server implementation for the Sprotty diagramming framework |
 | 25 | [svenefftinge/xtext-lsp-workshop](https://github.com/svenefftinge/xtext-lsp-workshop) | 27 | 11 | 3 | — | 2023-07-15 | Tutorial: Building a language server for your DSL with Xtext |
 | 26 | [UBC-Stat-ML/blangSDK](https://github.com/UBC-Stat-ML/blangSDK) | 26 | 6 | 47 | BSD-2-Clause | 2025-11-26 | Blang's software development kit |
-| 27 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 16 | Apache-2.0 | 2026-12-17 | Write code generators for any language, based on the rosetta DSL |
+| 27 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 16 | Apache-2.0 | 2026-12-23 | Write code generators for any language, based on the rosetta DSL |
 | 28 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 29 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
 | 30 | [oddgen/oddgen](https://github.com/oddgen/oddgen) | 24 | 7 | 8 | Apache-2.0 | 2024-12-02 | SQL Developer extension to invoke dictionary driven code generators |

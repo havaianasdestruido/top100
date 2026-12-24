@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,628** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,630** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,545 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,786 | 175 | 129 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,546 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,786 | 175 | 131 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -29,14 +29,14 @@ Ranked by stars. GitHub reports **3,628** total repositories matching `language:
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 32 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-23 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-24 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
 | 30 | [aaronNGi/jj](https://github.com/aaronNGi/jj) | 102 | 2 | 1 | MIT | 2022-01-18 | An evolution of the suckless ii(1) file-based IRC client |
 | 31 | [bell-tower/zelta](https://github.com/bell-tower/zelta) | 101 | 15 | 1 | NOASSERTION | 2026-12-16 | ZFS tools used for data migration and backup management |
 | 32 | [wernsey/d.awk](https://github.com/wernsey/d.awk) | 101 | 4 | 0 | MIT-0 | 2026-12-20 | An Awk script to generate documentation from Markdown comments in C/C++/Java/JavaScript/C# source code. |
-| 33 | [cheriangeorge/System-Commands-course](https://github.com/cheriangeorge/System-Commands-course) | 100 | 62 | 0 | — | 2024-02-22 |  |
+| 33 | [cheriangeorge/System-Commands-course](https://github.com/cheriangeorge/System-Commands-course) | 99 | 62 | 0 | — | 2024-02-22 |  |
 | 34 | [jroimartin/sw](https://github.com/jroimartin/sw) | 98 | 12 | 0 | — | 2018-12-20 | sw is a minimal and sane web framework |
 | 35 | [mrmanc/log-ninja](https://github.com/mrmanc/log-ninja) | 98 | 12 | 1 | — | 2017-10-02 | A set of scripts I find useful when analysing log files |
 | 36 | [it3xl/git-repo-sync](https://github.com/it3xl/git-repo-sync) | 85 | 26 | 2 | BSD-3-Clause | 2024-05-28 | Auto synchronization of remote Git repositories. Auto conflict solving. Network fail resilience. Linux & Windows supp... |

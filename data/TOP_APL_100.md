@@ -1,6 +1,6 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **652** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **654** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

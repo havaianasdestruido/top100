@@ -7,7 +7,7 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 11 | Apache-2.0 | 2026-12-21 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-12-22 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 78 | 97 | CC-BY-SA-4.0 | 2026-12-23 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 97 | CC-BY-SA-4.0 | 2026-12-23 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 13 | NOASSERTION | 2026-12-16 | Automated testing for MarkLogic |
 | 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 99 | MIT | 2026-12-21 | eXistdb application for dracor.org |
 | 58 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
-| 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 64 | GPL-3.0 | 2026-12-22 | A new application generator for TEI Publisher |
+| 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 64 | GPL-3.0 | 2026-12-23 | A new application generator for TEI Publisher |
 | 60 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |
 | 61 | [xproc/1.0-specification](https://github.com/xproc/1.0-specification) | 12 | 4 | 54 | — | 2016-12-17 | The 1.0 XProc specification and now abandoned drafts of a 2.0 XML specification |
 | 62 | [PersDigUMD/PDL](https://github.com/PersDigUMD/PDL) | 12 | 11 | 2 | — | 2016-08-29 |  |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 95 | [chartes/dico-topo](https://github.com/chartes/dico-topo) | 9 | 0 | 6 | — | 2026-11-18 | Volumes des Dictionnaires topographiques de la France en XML |
 | 96 | [joemfb/group-by](https://github.com/joemfb/group-by) | 9 | 5 | 4 | NOASSERTION | 2016-12-14 | an XQuery library for computing aggregates over tuples in MarkLogic Server |
 | 97 | [Quodatum/xqdoca](https://github.com/Quodatum/xqdoca) | 9 | 0 | 3 | Apache-2.0 | 2026-12-16 | Document XQuery source code, with a focus on annotations |
-| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 243 | MIT | 2026-12-21 | WDB-eXist |
+| 98 | [dariok/wdbplus](https://github.com/dariok/wdbplus) | 9 | 7 | 243 | MIT | 2026-12-23 | WDB-eXist |
 | 99 | [xokomola/origami](https://github.com/xokomola/origami) | 9 | 2 | 0 | EPL-1.0 | 2016-03-13 | Templating library for XQuery |
 | 100 | [fgeorges/xproject](https://github.com/fgeorges/xproject) | 8 | 1 | 0 | — | 2018-11-09 | XProject, a project handling framework for XML technologies |

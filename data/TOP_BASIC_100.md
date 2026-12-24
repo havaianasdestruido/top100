@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **2,482** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [maurymarkowitz/101-BASIC-Computer-Games](https://github.com/maurymarkowitz/101-BASIC-Computer-Games) | 371 | 27 | 0 | — | 2026-12-11 | Type-in programs from the original 101 BASIC Computer Games, in their original DEC and Dartmouth dialects. No, this i... |
-| 2 | [coding-horror/donkey.bas](https://github.com/coding-horror/donkey.bas) | 328 | 43 | 2 | — | 2023-05-25 | It's freaking donkey.bas |
+| 2 | [coding-horror/donkey.bas](https://github.com/coding-horror/donkey.bas) | 327 | 43 | 2 | — | 2023-05-25 | It's freaking donkey.bas |
 | 3 | [dakk/qc64](https://github.com/dakk/qc64) | 156 | 15 | 10 | MIT | 2023-10-08 | Quantum Computing on the Commodore64 |
 | 4 | [tilleul/apple2](https://github.com/tilleul/apple2) | 145 | 4 | 0 | NOASSERTION | 2022-11-21 | Apple ][ stuff |
 | 5 | [robhagemans/hoard-of-gwbasic](https://github.com/robhagemans/hoard-of-gwbasic) | 140 | 26 | 0 | — | 2022-07-04 | A collection of GW-BASIC code by various authors |
@@ -93,7 +93,7 @@ Ranked by stars. GitHub reports **2,482** total repositories matching `language:
 | 87 | [Retrotink/CHIP](https://github.com/Retrotink/CHIP) | 10 | 2 | 1 | — | 2024-06-12 | Complete Homebrew Integrated Processor - The Single board Color Computer |
 | 88 | [8BitVino/draegerman](https://github.com/8BitVino/draegerman) | 10 | 0 | 0 | GPL-3.0 | 2023-12-27 | Draegerman for Agon Light and Console8 |
 | 89 | [psychotimmy/RC2014](https://github.com/psychotimmy/RC2014) | 10 | 1 | 0 | MIT | 2026-01-18 | RC2014 programs |
-| 90 | [Grimakis/TextSweeper](https://github.com/Grimakis/TextSweeper) | 9 | 0 | 0 | NOASSERTION | 2025-12-28 | An implementation of Minesweeper for the Tandy M100 Computer in BASIC and Assembly |
+| 90 | [Grimakis/TextSweeper](https://github.com/Grimakis/TextSweeper) | 9 | 0 | 0 | NOASSERTION | 2026-12-23 | An implementation of Minesweeper for the Tandy M100 Computer in BASIC and Assembly |
 | 91 | [mauroxavierneto/mstudio_cmm](https://github.com/mauroxavierneto/mstudio_cmm) | 9 | 2 | 0 | Unlicense | 2021-06-28 | Software Studio for the Colour Maximite 1 and 2 |
 | 92 | [Robert-van-Engelen/Enigma](https://github.com/Robert-van-Engelen/Enigma) | 9 | 2 | 0 | BSD-3-Clause | 2023-07-11 | A historically accurate Enigma machine in your pocket to encode and decode secret messages |
 | 93 | [learnagon/bbc-basic-by-example](https://github.com/learnagon/bbc-basic-by-example) | 9 | 3 | 0 | CC0-1.0 | 2025-06-28 | Simple repository to learn BBC BASIC BY EXAMPLE on the Agon Light Microcomputer series! |
