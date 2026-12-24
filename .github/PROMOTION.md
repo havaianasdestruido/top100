@@ -30,7 +30,7 @@ hand (two minutes):
 - [ ] **Description** → `Top 100 GitHub repositories by stars for 30 programming
       languages, with a free JSONL dataset of raw GitHub Search API objects, refreshed
       hourly.`
-- [ ] **Website** → `https://havaianasdestruido.github.io/top100/`
+- [ ] **Website** → `https://pato.is-a.dev/top100/`
 - [ ] **Discussions** → enable, and pin a "what should I add next?" thread
 - [ ] **Social preview image** (Settings → Social preview) — a 1280×640 image reading
       "Top 100 GitHub repositories by stars · 30 languages · free JSONL" — this is what
@@ -128,7 +128,7 @@ anything. The collection script and generated site are MIT licensed; see
 https://github.com/havaianasdestruido/top100/blob/main/LICENSE.
 
 Full tables, statistics, methodology and field reference:
-**https://havaianasdestruido.github.io/top100/**
+**https://pato.is-a.dev/top100/**
 
 Source: https://github.com/havaianasdestruido/top100
 ```
@@ -177,7 +177,7 @@ records, raw Search API JSON*)
 >
 > Refreshed hourly by a GitHub Actions workflow; no API key or rate limit to download.
 > Field reference and per-language tables:
-> https://havaianasdestruido.github.io/top100/
+> https://pato.is-a.dev/top100/
 >
 > My project, posting it here because r/datasets seemed like the right place to ask:
 > what would make this more useful for you — more languages, historical snapshots, or
@@ -191,7 +191,7 @@ hourly*)
 > language plus stats like "stars needed to reach 100th place" (7 for SQL, 57,558 for
 > Python — the spread is wild).
 >
-> https://havaianasdestruido.github.io/top100/
+> https://pato.is-a.dev/top100/
 >
 > Limitations are documented on the methodology page: no history, single primary
 > language per repo, forks not filtered. What would you want fixed first?
@@ -205,7 +205,7 @@ data collection with GitHub Actions*)
 > which is why the Pages deploy listens for the data workflow's completion instead of
 > for pushes.
 >
-> Write-up: https://havaianasdestruido.github.io/top100/methodology.html
+> Write-up: https://pato.is-a.dev/top100/methodology.html
 
 ---
 
@@ -252,7 +252,7 @@ Submission snippet that works everywhere:
 > **Top100** — top 100 GitHub repositories by stars for 30 programming languages,
 > published as raw JSONL (3,000 records, one Search API object per line) and as
 > per-language web pages, refreshed hourly by a GitHub Actions workflow.
-> https://havaianasdestruido.github.io/top100/ · https://github.com/havaianasdestruido/top100
+> https://pato.is-a.dev/top100/ · https://github.com/havaianasdestruido/top100
 
 ---
 

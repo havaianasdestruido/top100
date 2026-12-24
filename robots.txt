@@ -1,4 +1,4 @@
-# Top100 — https://havaianasdestruido.github.io/top100/
+# Top100 — https://pato.is-a.dev/top100/
 # Everything here is public, static and meant to be read by humans and agents alike.
 
 User-agent: *
@@ -41,4 +41,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://havaianasdestruido.github.io/top100/sitemap.xml
+Sitemap: https://pato.is-a.dev/top100/sitemap.xml

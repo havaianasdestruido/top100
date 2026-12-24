@@ -13,7 +13,11 @@ dictionary built by build_site.py.
 
 SITE_TITLE = "Top100 — Top 100 GitHub repositories by stars"
 SITE_NAME = "Top100"
-BASE_URL = "https://havaianasdestruido.github.io/top100"
+# Canonical site URL on every generated page (canonical tag, og:url, JSON-LD,
+# sitemap, robots, feed, llms.txt). This is a GitHub Pages *project* site
+# served from a custom domain, so the repository name stays as the path:
+# https://pato.is-a.dev/top100/ (see the CNAME file at the repo root).
+BASE_URL = "https://pato.is-a.dev/top100"
 REPO_FULL_NAME = "havaianasdestruido/top100"
 REPO_URL = "https://github.com/havaianasdestruido/top100"
 BLOB_URL = REPO_URL + "/blob/main"
