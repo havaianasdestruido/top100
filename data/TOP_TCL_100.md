@@ -6,18 +6,18 @@ Ranked by stars. GitHub reports **32,336** total repositories matching `language
 |---|---|---|---|---|---|---|---|
 | 1 | [rdbende/Sun-Valley-ttk-theme](https://github.com/rdbende/Sun-Valley-ttk-theme) | 2,578 | 127 | 38 | MIT | 2025-06-08 | A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨ |
 | 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,085 | 1,709 | 100 | NOASSERTION | 2026-12-23 | HDL libraries and projects |
-| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,669 | 235 | NOASSERTION | 2026-12-24 | The MacPorts ports tree |
+| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,669 | 226 | NOASSERTION | 2026-12-24 | The MacPorts ports tree |
 | 4 | [eloqdata/eloqkv](https://github.com/eloqdata/eloqkv) | 1,509 | 59 | 47 | NOASSERTION | 2026-12-19 | High Performance Redis-API Compatible Distributed Database with Persistency, Scalability, Full ACID Transactions, and... |
 | 5 | [blobject/agave](https://github.com/blobject/agave) | 1,132 | 17 | 19 | OFL-1.1 | 2026-09-15 | succulent monospace programming font |
-| 6 | [macports/macports-base](https://github.com/macports/macports-base) | 1,105 | 292 | 37 | BSD-3-Clause | 2026-12-24 | The MacPorts command-line client |
-| 7 | [eugene-tarassov/vivado-risc-v](https://github.com/eugene-tarassov/vivado-risc-v) | 1,105 | 259 | 58 | NOASSERTION | 2026-11-09 | Xilinx Vivado block designs for FPGA RISC-V SoC running Debian Linux distro |
-| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,099 | 192 | 3 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
+| 6 | [eugene-tarassov/vivado-risc-v](https://github.com/eugene-tarassov/vivado-risc-v) | 1,105 | 259 | 58 | NOASSERTION | 2026-11-09 | Xilinx Vivado block designs for FPGA RISC-V SoC running Debian Linux distro |
+| 7 | [macports/macports-base](https://github.com/macports/macports-base) | 1,104 | 292 | 37 | BSD-3-Clause | 2026-12-24 | The MacPorts command-line client |
+| 8 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,101 | 192 | 3 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |
 | 9 | [BRL-CAD/brlcad](https://github.com/BRL-CAD/brlcad) | 1,061 | 257 | 98 | NOASSERTION | 2026-12-24 | BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system |
-| 10 | [envmodules/modules](https://github.com/envmodules/modules) | 872 | 126 | 39 | GPL-2.0 | 2026-12-17 | Environment Modules: provides dynamic modification of a user's environment |
+| 10 | [envmodules/modules](https://github.com/envmodules/modules) | 872 | 126 | 36 | GPL-2.0 | 2026-12-24 | Environment Modules: provides dynamic modification of a user's environment |
 | 11 | [rdbende/Azure-ttk-theme](https://github.com/rdbende/Azure-ttk-theme) | 851 | 140 | 11 | MIT | 2023-10-30 | A stunning modern theme for ttk inspired by Fluent Design 💠 |
 | 12 | [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205) | 826 | 207 | 8 | MIT | 2026-10-22 | A 5$ Xilinx ZYNQ development board. |
-| 13 | [TPC-Council/HammerDB](https://github.com/TPC-Council/HammerDB) | 804 | 163 | 26 | GPL-3.0 | 2026-12-15 | HammerDB: The industry standard open-source database benchmark |
-| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 768 | 277 | 2 | — | 2026-12-24 | Registry index for crates.io |
+| 13 | [TPC-Council/HammerDB](https://github.com/TPC-Council/HammerDB) | 804 | 163 | 27 | GPL-3.0 | 2026-12-15 | HammerDB: The industry standard open-source database benchmark |
+| 14 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | 769 | 277 | 2 | — | 2026-12-24 | Registry index for crates.io |
 | 15 | [Digilent/digilent-xdc](https://github.com/Digilent/digilent-xdc) | 740 | 583 | 11 | MIT | 2026-10-13 | A collection of Master XDC files for Digilent FPGA and Zynq boards. |
 | 16 | [texmacs/texmacs](https://github.com/texmacs/texmacs) | 660 | 86 | 27 | GPL-3.0 | 2026-12-23 | Mirror of the GNU TeXmacs SVN |
 | 17 | [flightaware/piaware](https://github.com/flightaware/piaware) | 585 | 83 | 56 | BSD-2-Clause | 2026-08-07 | Client-side package and programs for forwarding ADS-B data to FlightAware |
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **32,336** total repositories matching `language
 | 31 | [lgmgeo/AnnotSV](https://github.com/lgmgeo/AnnotSV) | 314 | 45 | 28 | GPL-3.0 | 2026-12-17 | Annotation and Ranking of Structural Variation |
 | 32 | [fpgadeveloper/fpga-drive-aximm-pcie](https://github.com/fpgadeveloper/fpga-drive-aximm-pcie) | 313 | 118 | 1 | MIT | 2026-10-26 | Example designs for FPGA Drive FMC |
 | 33 | [ianka/xfs_undelete](https://github.com/ianka/xfs_undelete) | 313 | 50 | 3 | GPL-3.0 | 2024-07-20 | An undelete tool for the XFS filesystem. |
-| 34 | [Xilinx/Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials) | 305 | 107 | 5 | MIT | 2026-10-26 |  |
+| 34 | [Xilinx/Vivado-Design-Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials) | 306 | 107 | 5 | MIT | 2026-10-26 |  |
 | 35 | [imunes/imunes](https://github.com/imunes/imunes) | 297 | 65 | 7 | NOASSERTION | 2026-12-01 | Integrated Multiprotocol Network Emulator/Simulator |
 | 36 | [schoeberl/chisel-examples](https://github.com/schoeberl/chisel-examples) | 287 | 86 | 0 | BSD-2-Clause | 2022-08-01 | Chisel examples and code snippets |
 | 37 | [Xilinx/DPU-PYNQ](https://github.com/Xilinx/DPU-PYNQ) | 250 | 81 | 13 | Apache-2.0 | 2025-08-12 | DPU on PYNQ |
@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **32,336** total repositories matching `language
 | 57 | [pure-data/deken](https://github.com/pure-data/deken) | 159 | 18 | 14 | NOASSERTION | 2026-11-12 | Externals wrangler for Pure Data |
 | 58 | [wuxx/openocd-toolbox](https://github.com/wuxx/openocd-toolbox) | 152 | 33 | 16 | GPL-3.0 | 2026-06-25 | OpenOCD工具箱 （温馨提示：请点击本页面右侧绿色按钮处下载zip压缩包） |
 | 59 | [Avnet/bdf](https://github.com/Avnet/bdf) | 151 | 75 | 4 | — | 2026-01-12 | Avnet Board Definition Files |
-| 60 | [TiferKing/ypcb_00338_1p1_hack](https://github.com/TiferKing/ypcb_00338_1p1_hack) | 144 | 46 | 4 | MIT | 2025-01-01 | YPCB-00338-1P1 Hack |
+| 60 | [TiferKing/ypcb_00338_1p1_hack](https://github.com/TiferKing/ypcb_00338_1p1_hack) | 145 | 46 | 4 | MIT | 2025-01-01 | YPCB-00338-1P1 Hack |
 | 61 | [Xilinx/Vitis_Embedded_Platform_Source](https://github.com/Xilinx/Vitis_Embedded_Platform_Source) | 141 | 79 | 12 | — | 2026-12-24 |  |
 | 62 | [hpcn-uam/Limago](https://github.com/hpcn-uam/Limago) | 137 | 45 | 5 | BSD-3-Clause | 2021-09-11 | Limago: an FPGA-based Open-source 100 GbE TCP/IP Stack |
 | 63 | [nvcuong1312/bltMuos](https://github.com/nvcuong1312/bltMuos) | 135 | 12 | 12 | — | 2026-11-15 | Bluetooth Settings for MUOS |
@@ -89,7 +89,7 @@ Ranked by stars. GitHub reports **32,336** total repositories matching `language
 | 83 | [jiangwx/SkrSkr](https://github.com/jiangwx/SkrSkr) | 101 | 25 | 5 | NOASSERTION | 2022-04-23 | The second place winner for DAC-SDC 2020 |
 | 84 | [cambridgehackers/fpgamake](https://github.com/cambridgehackers/fpgamake) | 100 | 23 | 2 | — | 2022-05-24 | Generates Makefiles to synthesize, place, and route verilog using Vivado |
 | 85 | [hossein1387/BARVINN](https://github.com/hossein1387/BARVINN) | 99 | 16 | 4 | MIT | 2025-01-05 | BARVINN: A Barrel RISC-V Neural Network Accelerator: https://barvinn.readthedocs.io/en/latest/ |
-| 86 | [mwrnd/innova2_flex_xcku15p_notes](https://github.com/mwrnd/innova2_flex_xcku15p_notes) | 97 | 13 | 8 | BSD-2-Clause | 2026-07-23 | Nvidia/Mellanox Innova-2 Flex Open Programmable SmartNIC Setup and Usage Notes for XCKU15P FPGA Development |
+| 86 | [mwrnd/innova2_flex_xcku15p_notes](https://github.com/mwrnd/innova2_flex_xcku15p_notes) | 98 | 13 | 8 | BSD-2-Clause | 2026-07-23 | Nvidia/Mellanox Innova-2 Flex Open Programmable SmartNIC Setup and Usage Notes for XCKU15P FPGA Development |
 | 87 | [yangjl-cs/stereo-vision-fpga](https://github.com/yangjl-cs/stereo-vision-fpga) | 94 | 22 | 3 | — | 2022-07-21 | Real-time binocular stereo vision FPGA system with OV5640 cameras |
 | 88 | [Polkadot-Blockchain-Academy/pba-content](https://github.com/Polkadot-Blockchain-Academy/pba-content) | 93 | 52 | 94 | MIT | 2026-09-17 | An intensive academic program teaching Blockchain, Substrate, and Polkadot. |
 | 89 | [KonohaVio/aLittleEpub](https://github.com/KonohaVio/aLittleEpub) | 92 | 8 | 2 | — | 2022-05-20 | ePubMaker for pictures |

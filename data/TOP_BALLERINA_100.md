@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **5,630** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,884 | 847 | 1,775 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,884 | 847 | 1,777 | Apache-2.0 | 2026-12-15 | The Ballerina Programming Language |
 | 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 3 | Apache-2.0 | 2026-12-23 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
 | 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,506 | Apache-2.0 | 2026-12-23 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
@@ -96,7 +96,7 @@ Ranked by stars. GitHub reports **5,630** total repositories matching `language:
 | 90 | [wso2/banking-demo](https://github.com/wso2/banking-demo) | 35 | 4 | 0 | Apache-2.0 | 2023-01-23 | This repo contains |
 | 91 | [wso2/choreo-apim-mediation-policies](https://github.com/wso2/choreo-apim-mediation-policies) | 34 | 27 | 0 | Apache-2.0 | 2026-05-26 | A set of mediation policies provided out of the box in Choreo |
 | 92 | [ballerina-guides/enterprise-integration-patterns](https://github.com/ballerina-guides/enterprise-integration-patterns) | 34 | 8 | 10 | Apache-2.0 | 2024-10-03 | Enterprise Integration Pattern samples in Ballerina |
-| 93 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 25 | 21 | 7 | Apache-2.0 | 2026-12-21 | The Ballerina AI Library |
+| 93 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 25 | 21 | 8 | Apache-2.0 | 2026-12-21 | The Ballerina AI Library |
 | 94 | [ballerina-platform/module-ballerina-data.xmldata](https://github.com/ballerina-platform/module-ballerina-data.xmldata) | 21 | 21 | 7 | Apache-2.0 | 2026-12-16 | The Ballerina XML Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of XML... |
 | 95 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 20 | 5 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
 | 96 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 6 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |

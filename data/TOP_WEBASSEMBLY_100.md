@@ -4,12 +4,12 @@ Ranked by stars. GitHub reports **2,895** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [AssemblyScript/assemblyscript](https://github.com/AssemblyScript/assemblyscript) | 18,055 | 700 | 224 | Apache-2.0 | 2026-12-12 | A TypeScript-like language for WebAssembly. |
+| 1 | [AssemblyScript/assemblyscript](https://github.com/AssemblyScript/assemblyscript) | 18,057 | 700 | 224 | Apache-2.0 | 2026-12-12 | A TypeScript-like language for WebAssembly. |
 | 2 | [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) | 8,729 | 928 | 606 | Apache-2.0 | 2026-12-23 | Optimizer and compiler/toolchain library for WebAssembly |
 | 3 | [WebAssembly/spec](https://github.com/WebAssembly/spec) | 3,484 | 558 | 116 | NOASSERTION | 2026-12-21 | WebAssembly specification, reference interpreter, and test suite. |
-| 4 | [iden3/circom](https://github.com/iden3/circom) | 1,709 | 377 | 156 | GPL-3.0 | 2026-12-16 | zkSnark circuit compiler |
+| 4 | [iden3/circom](https://github.com/iden3/circom) | 1,710 | 377 | 149 | GPL-3.0 | 2026-12-24 | zkSnark circuit compiler |
 | 5 | [torch2424/wasmboy](https://github.com/torch2424/wasmboy) | 1,510 | 73 | 88 | GPL-3.0 | 2023-03-04 | Game Boy / Game Boy Color Emulator Library, 🎮written for WebAssembly using AssemblyScript. 🚀Demos built with Preact a... |
-| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,407 | 136 | 156 | NOASSERTION | 2026-12-22 | Repository for design and specification of the Component Model |
+| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,409 | 136 | 156 | NOASSERTION | 2026-12-22 | Repository for design and specification of the Component Model |
 | 7 | [mdn/webassembly-examples](https://github.com/mdn/webassembly-examples) | 1,215 | 265 | 2 | CC0-1.0 | 2026-09-18 | Code examples that accompany the MDN WebAssembly documentation — see https://developer.mozilla.org/en-US/docs/WebAsse... |
 | 8 | [WebAssembly/gc](https://github.com/WebAssembly/gc) | 1,055 | 84 | 22 | NOASSERTION | 2025-04-22 | Branch of the spec repo scoped to discussion of GC integration in WebAssembly |
 | 9 | [wasmlang/awesome-wasm-zh](https://github.com/wasmlang/awesome-wasm-zh) | 1,032 | 69 | 2 | BSD-3-Clause | 2024-10-12 | WebAssembly(wasm)资源精选 |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **2,895** total repositories matching `language:
 | 24 | [mbebenita/WasmExplorer](https://github.com/mbebenita/WasmExplorer) | 338 | 50 | 8 | — | 2018-03-02 |  |
 | 25 | [FastVM/Web49](https://github.com/FastVM/Web49) | 331 | 18 | 8 | MIT | 2025-11-10 | Web49: WebAssembly Interpeter |
 | 26 | [AssemblyScript/examples](https://github.com/AssemblyScript/examples) | 312 | 51 | 13 | MIT | 2022-08-22 | A collection of AssemblyScript examples. |
-| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 43 | NOASSERTION | 2026-12-23 | WebAssembly AoT compiler for your favorite Operating System |
+| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 45 | NOASSERTION | 2026-12-24 | WebAssembly AoT compiler for your favorite Operating System |
 | 28 | [iRath96/webNBT](https://github.com/iRath96/webNBT) | 285 | 52 | 24 | — | 2022-04-29 | An HTML5 NBT-editor based on emscripten |
 | 29 | [WebAssembly/memory64](https://github.com/WebAssembly/memory64) | 271 | 20 | 0 | NOASSERTION | 2025-01-15 | Memory with 64-bit indexes |
 | 30 | [athre0z/wasm](https://github.com/athre0z/wasm) | 267 | 44 | 2 | MIT | 2021-07-20 | WebAssembly decoder & disassembler library |
@@ -77,7 +77,7 @@ Ranked by stars. GitHub reports **2,895** total repositories matching `language:
 | 71 | [austintheriot/hand-crafted-wasm](https://github.com/austintheriot/hand-crafted-wasm) | 95 | 3 | 0 | — | 2023-04-11 | Creative coding and other mischief in handwritten WebAssembly, using the WebAssembly .wat text format. |
 | 72 | [bytecodealliance/sightglass](https://github.com/bytecodealliance/sightglass) | 94 | 40 | 18 | Apache-2.0 | 2026-10-26 | A benchmarking suite and tooling for Wasmtime and Cranelift |
 | 73 | [LingDong-/wasm-fun](https://github.com/LingDong-/wasm-fun) | 84 | 5 | 0 | Unlicense | 2020-08-26 | Non-trivial programs in hand-written WebAssembly |
-| 74 | [Samsung/walrus](https://github.com/Samsung/walrus) | 83 | 24 | 16 | Apache-2.0 | 2026-12-24 | WebAssembly Lightweight RUntime |
+| 74 | [Samsung/walrus](https://github.com/Samsung/walrus) | 83 | 24 | 15 | Apache-2.0 | 2026-12-24 | WebAssembly Lightweight RUntime |
 | 75 | [WebAssembly/bulk-memory-operations](https://github.com/WebAssembly/bulk-memory-operations) | 82 | 21 | 5 | NOASSERTION | 2021-03-31 | Bulk memory operations |
 | 76 | [as2d/as2d](https://github.com/as2d/as2d) | 81 | 8 | 20 | MIT | 2023-01-04 | Bring the power of the CanvasRenderingContext2D prototype to AssemblyScript |
 | 77 | [rollup/rollup-plugin-wasm](https://github.com/rollup/rollup-plugin-wasm) | 79 | 8 | 3 | — | 2019-10-30 | This module has moved and is now available at @rollup/plugin-wasm / https://github.com/rollup/plugins/blob/master/pac... |

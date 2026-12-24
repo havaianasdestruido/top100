@@ -1,10 +1,10 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **549** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **551** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 774 | 66 | 3 | NOASSERTION | 2026-12-24 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 773 | 66 | 3 | NOASSERTION | 2026-12-24 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 471 | 220 | 17 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -80,27 +80,27 @@ Ranked by stars. GitHub reports **549** total repositories matching `language:RE
 | 74 | [BlueM/Pashua-Binding-Rexx](https://github.com/BlueM/Pashua-Binding-Rexx) | 3 | 1 | 1 | NOASSERTION | 2018-03-30 | Rexx binding for Pashua |
 | 75 | [JosepMariaBlasco/TUTOR](https://github.com/JosepMariaBlasco/TUTOR) | 3 | 0 | 8 | Apache-2.0 | 2026-10-24 | The Unicode Tools Of Rexx |
 | 76 | [KevinJDurant/master_the_mainframe_2018_final_challenge](https://github.com/KevinJDurant/master_the_mainframe_2018_final_challenge) | 3 | 4 | 0 | — | 2018-12-07 | Repository with all REXX and JCL code of part 3 challenge 15, reviewed. |
-| 77 | [abend0c1/piv](https://github.com/abend0c1/piv) | 3 | 0 | 0 | GPL-3.0 | 2021-03-14 | PIV is a REXX procedure that you can run in batch to verify that a z/OS system is in the state you expect it to be af... |
-| 78 | [kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950](https://github.com/kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950) | 2 | 0 | 0 | — | 2019-02-24 | Amiga Arexx scripts integrating Art Department Pro, Video Toaster, and Sanyo GVRS-950 SVHS single-frame video recorder. |
-| 79 | [lbdyck/showz](https://github.com/lbdyck/showz) | 2 | 0 | 0 | Unlicense | 2024-09-13 | SHOWZOS Tabular Selection Dialog |
-| 80 | [RexxLA/TextTools](https://github.com/RexxLA/TextTools) | 2 | 0 | 0 | — | 2026-08-09 | Set of Text Tools supporting different RexxLA implementations |
-| 81 | [zhuiber/electromagnetic](https://github.com/zhuiber/electromagnetic) | 2 | 0 | 0 | — | 2024-06-11 |  |
-| 82 | [colinpaicemq/MigratingzPDT](https://github.com/colinpaicemq/MigratingzPDT) | 2 | 1 | 0 | — | 2024-01-25 | Files used to migrate to a new level of z/OS on zPDT and ADCD |
-| 83 | [lbdyck/sdsfxdd](https://github.com/lbdyck/sdsfxdd) | 2 | 1 | 0 | — | 2026-11-24 | Extract Spool Files to Datasets using SDSF - Generalized |
-| 84 | [HDJAHEDI/CRISP-R](https://github.com/HDJAHEDI/CRISP-R) | 2 | 1 | 0 | — | 2022-07-17 | REXX, zOS, REPLACE, JSON TO STEM |
-| 85 | [R1i2/GPRUsingHornAntenna](https://github.com/R1i2/GPRUsingHornAntenna) | 2 | 2 | 0 | GPL-3.0 | 2021-10-21 | Ground Penetration Radar Using Horn Antenna |
-| 86 | [RexxLA/net-oo-rexx](https://github.com/RexxLA/net-oo-rexx) | 2 | 0 | 0 | — | 2026-07-25 | The repository for the net-oo-rexx package |
-| 87 | [lbdyck/githelp](https://github.com/lbdyck/githelp) | 2 | 1 | 0 | — | 2020-05-17 | ISPF application to display git help information |
-| 88 | [trothr/cmstar](https://github.com/trothr/cmstar) | 2 | 0 | 0 | GPL-2.0 | 2026-10-06 | CMS TAR |
-| 89 | [HDJAHEDI/REXX](https://github.com/HDJAHEDI/REXX) | 2 | 0 | 0 | — | 2024-12-20 |  |
-| 90 | [lbdyck/zsync](https://github.com/lbdyck/zsync) | 2 | 3 | 0 | — | 2024-07-19 | ISPF application to sync two partitioned dataset |
-| 91 | [lbdyck/lstproc](https://github.com/lbdyck/lstproc) | 2 | 1 | 0 | NOASSERTION | 2026-10-02 | Dynamically Determine System Proclibs and Display using ISRDDN |
-| 92 | [EMu-SIG/Admin-Anonymous](https://github.com/EMu-SIG/Admin-Anonymous) | 2 | 0 | 0 | — | 2026-11-20 | Repository for all things system and database administration |
-| 93 | [kmilne40/VIEW](https://github.com/kmilne40/VIEW) | 2 | 0 | 0 | — | 2024-12-17 | VIEW is a very simple REXX script for TSO in z/OS and MVS on Hercules.  I wrote it as, being an MS-DOS and Linux pers... |
-| 94 | [lbdyck/ckamnt](https://github.com/lbdyck/ckamnt) | 2 | 1 | 0 | — | 2024-10-07 | Check (report) on all automounted filesystems under z/OS |
-| 95 | [lbdyck/savelab](https://github.com/lbdyck/savelab) | 2 | 1 | 0 | — | 2025-01-30 | SAVELAB - Save, Restore, and Manage saved ISPF Edit Labels |
-| 96 | [edutilos6666/RexxProject](https://github.com/edutilos6666/RexxProject) | 2 | 0 | 0 | — | 2018-02-03 |  |
-| 97 | [viccross/zCS-SMF](https://github.com/viccross/zCS-SMF) | 2 | 1 | 3 | Apache-2.0 | 2023-11-21 | A little tool for analysing SMF 119 records from z/OS Communications Server IP Services |
-| 98 | [vinatron/VTE-CAD-CAM-System](https://github.com/vinatron/VTE-CAD-CAM-System) | 2 | 0 | 0 | NOASSERTION | 2023-02-16 | A CAD/CAM soloution for GDDM on mainframes |
-| 99 | [frank-e/KEXX](https://github.com/frank-e/KEXX) | 2 | 2 | 0 | NOASSERTION | 2020-04-17 | KEDIT macro collection |
-| 100 | [RHVoice/dicts](https://github.com/RHVoice/dicts) | 2 | 3 | 2 | — | 2021-01-18 | dicts for RHVoice |
+| 77 | [RSachdeva29/zos-netlook](https://github.com/RSachdeva29/zos-netlook) | 3 | 0 | 1 | Apache-2.0 | 2026-10-16 | No network team? NETLOOK helps z/OS system programmers, with or without network experience, find the cause when users... |
+| 78 | [abend0c1/piv](https://github.com/abend0c1/piv) | 3 | 0 | 0 | GPL-3.0 | 2021-03-14 | PIV is a REXX procedure that you can run in batch to verify that a z/OS system is in the state you expect it to be af... |
+| 79 | [kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950](https://github.com/kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950) | 2 | 0 | 0 | — | 2019-02-24 | Amiga Arexx scripts integrating Art Department Pro, Video Toaster, and Sanyo GVRS-950 SVHS single-frame video recorder. |
+| 80 | [lbdyck/showz](https://github.com/lbdyck/showz) | 2 | 0 | 0 | Unlicense | 2024-09-13 | SHOWZOS Tabular Selection Dialog |
+| 81 | [RexxLA/TextTools](https://github.com/RexxLA/TextTools) | 2 | 0 | 0 | — | 2026-08-09 | Set of Text Tools supporting different RexxLA implementations |
+| 82 | [zhuiber/electromagnetic](https://github.com/zhuiber/electromagnetic) | 2 | 0 | 0 | — | 2024-06-11 |  |
+| 83 | [colinpaicemq/MigratingzPDT](https://github.com/colinpaicemq/MigratingzPDT) | 2 | 1 | 0 | — | 2024-01-25 | Files used to migrate to a new level of z/OS on zPDT and ADCD |
+| 84 | [lbdyck/sdsfxdd](https://github.com/lbdyck/sdsfxdd) | 2 | 1 | 0 | — | 2026-11-24 | Extract Spool Files to Datasets using SDSF - Generalized |
+| 85 | [HDJAHEDI/CRISP-R](https://github.com/HDJAHEDI/CRISP-R) | 2 | 1 | 0 | — | 2022-07-17 | REXX, zOS, REPLACE, JSON TO STEM |
+| 86 | [R1i2/GPRUsingHornAntenna](https://github.com/R1i2/GPRUsingHornAntenna) | 2 | 2 | 0 | GPL-3.0 | 2021-10-21 | Ground Penetration Radar Using Horn Antenna |
+| 87 | [RexxLA/net-oo-rexx](https://github.com/RexxLA/net-oo-rexx) | 2 | 0 | 0 | — | 2026-07-25 | The repository for the net-oo-rexx package |
+| 88 | [lbdyck/githelp](https://github.com/lbdyck/githelp) | 2 | 1 | 0 | — | 2020-05-17 | ISPF application to display git help information |
+| 89 | [trothr/cmstar](https://github.com/trothr/cmstar) | 2 | 0 | 0 | GPL-2.0 | 2026-10-06 | CMS TAR |
+| 90 | [HDJAHEDI/REXX](https://github.com/HDJAHEDI/REXX) | 2 | 0 | 0 | — | 2024-12-20 |  |
+| 91 | [lbdyck/zsync](https://github.com/lbdyck/zsync) | 2 | 3 | 0 | — | 2024-07-19 | ISPF application to sync two partitioned dataset |
+| 92 | [lbdyck/lstproc](https://github.com/lbdyck/lstproc) | 2 | 1 | 0 | NOASSERTION | 2026-10-02 | Dynamically Determine System Proclibs and Display using ISRDDN |
+| 93 | [EMu-SIG/Admin-Anonymous](https://github.com/EMu-SIG/Admin-Anonymous) | 2 | 0 | 0 | — | 2026-11-20 | Repository for all things system and database administration |
+| 94 | [kmilne40/VIEW](https://github.com/kmilne40/VIEW) | 2 | 0 | 0 | — | 2024-12-17 | VIEW is a very simple REXX script for TSO in z/OS and MVS on Hercules.  I wrote it as, being an MS-DOS and Linux pers... |
+| 95 | [lbdyck/ckamnt](https://github.com/lbdyck/ckamnt) | 2 | 1 | 0 | — | 2024-10-07 | Check (report) on all automounted filesystems under z/OS |
+| 96 | [lbdyck/savelab](https://github.com/lbdyck/savelab) | 2 | 1 | 0 | — | 2025-01-30 | SAVELAB - Save, Restore, and Manage saved ISPF Edit Labels |
+| 97 | [edutilos6666/RexxProject](https://github.com/edutilos6666/RexxProject) | 2 | 0 | 0 | — | 2018-02-03 |  |
+| 98 | [viccross/zCS-SMF](https://github.com/viccross/zCS-SMF) | 2 | 1 | 3 | Apache-2.0 | 2023-11-21 | A little tool for analysing SMF 119 records from z/OS Communications Server IP Services |
+| 99 | [vinatron/VTE-CAD-CAM-System](https://github.com/vinatron/VTE-CAD-CAM-System) | 2 | 0 | 0 | NOASSERTION | 2023-02-16 | A CAD/CAM soloution for GDDM on mainframes |
+| 100 | [frank-e/KEXX](https://github.com/frank-e/KEXX) | 2 | 2 | 0 | NOASSERTION | 2020-04-17 | KEDIT macro collection |

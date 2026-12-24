@@ -1,25 +1,25 @@
 # Top 100 SystemVerilog repositories on GitHub
 
-Ranked by stars. GitHub reports **58,973** total repositories matching `language:SystemVerilog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **59,007** total repositories matching `language:SystemVerilog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [adam-maj/tiny-gpu](https://github.com/adam-maj/tiny-gpu) | 14,006 | 1,377 | 43 | — | 2024-08-18 | A minimal GPU design in Verilog to learn how GPUs work from the ground up |
-| 2 | [verilator/verilator](https://github.com/verilator/verilator) | 4,212 | 1,039 | 296 | NOASSERTION | 2026-12-23 | Verilator open-source SystemVerilog simulator and lint system |
-| 3 | [lowRISC/opentitan](https://github.com/lowRISC/opentitan) | 3,872 | 1,198 | 2,610 | Apache-2.0 | 2026-12-23 | OpenTitan: Open source silicon root of trust |
-| 4 | [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,238 | 860 | 325 | Apache-2.0 | 2026-12-23 | Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy) |
+| 2 | [verilator/verilator](https://github.com/verilator/verilator) | 4,213 | 1,039 | 297 | NOASSERTION | 2026-12-23 | Verilator open-source SystemVerilog simulator and lint system |
+| 3 | [lowRISC/opentitan](https://github.com/lowRISC/opentitan) | 3,875 | 1,198 | 2,612 | Apache-2.0 | 2026-12-23 | OpenTitan: Open source silicon root of trust |
+| 4 | [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,238 | 860 | 327 | Apache-2.0 | 2026-12-23 | Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy) |
 | 5 | [pulp-platform/axi](https://github.com/pulp-platform/axi) | 1,782 | 391 | 78 | NOASSERTION | 2026-12-09 | AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication |
 | 6 | [aws/aws-fpga](https://github.com/aws/aws-fpga) | 1,700 | 536 | 54 | NOASSERTION | 2026-12-22 | Official repository of the AWS EC2 FPGA Hardware and Software Development Kit |
 | 7 | [itsfrank/MinecraftHDL](https://github.com/itsfrank/MinecraftHDL) | 1,599 | 34 | 9 | — | 2020-11-25 | A Verilog synthesis flow for Minecraft redstone circuits |
 | 8 | [hughperkins/VeriGPU](https://github.com/hughperkins/VeriGPU) | 1,490 | 154 | 11 | MIT | 2024-11-22 | OpenSource GPU, in Verilog, loosely based on RISC-V ISA |
 | 9 | [openhwfoundation/cv32e40p](https://github.com/openhwfoundation/cv32e40p) | 1,347 | 564 | 93 | NOASSERTION | 2026-11-16 | CV32E40P is an in-order 4-stage RISC-V RV32IMFCXpulp CPU based on RI5CY from PULP-Platform |
-| 10 | [hdl-util/hdmi](https://github.com/hdl-util/hdmi) | 1,321 | 152 | 21 | NOASSERTION | 2026-11-10 | Send video/audio over HDMI on an FPGA |
+| 10 | [hdl-util/hdmi](https://github.com/hdl-util/hdmi) | 1,322 | 152 | 21 | NOASSERTION | 2026-11-10 | Send video/audio over HDMI on an FPGA |
 | 11 | [rsd-devel/rsd](https://github.com/rsd-devel/rsd) | 1,228 | 121 | 7 | Apache-2.0 | 2026-12-10 | RSD: RISC-V Out-of-Order Superscalar Processor |
 | 12 | [fpganinja/taxi](https://github.com/fpganinja/taxi) | 1,056 | 176 | 50 | CERN-OHL-S-2.0 | 2026-08-28 | AXI, AXI stream, Ethernet, and PCIe components in System Verilog |
-| 13 | [syntacore/scr1](https://github.com/syntacore/scr1) | 1,020 | 374 | 26 | NOASSERTION | 2026-11-26 | SCR1 is a high-quality open-source RISC-V MCU core in Verilog |
+| 13 | [syntacore/scr1](https://github.com/syntacore/scr1) | 1,021 | 374 | 26 | NOASSERTION | 2026-11-26 | SCR1 is a high-quality open-source RISC-V MCU core in Verilog |
 | 14 | [chipsalliance/Cores-VeeR-EH1](https://github.com/chipsalliance/Cores-VeeR-EH1) | 987 | 249 | 33 | Apache-2.0 | 2026-07-16 | VeeR EH1 core |
 | 15 | [westerndigitalcorporation/swerv_eh1](https://github.com/westerndigitalcorporation/swerv_eh1) | 882 | 135 | 11 | Apache-2.0 | 2020-03-26 | A directory of Western Digital’s RISC-V SweRV Cores |
-| 16 | [black-parrot/black-parrot](https://github.com/black-parrot/black-parrot) | 860 | 245 | 68 | BSD-3-Clause | 2026-12-23 | A Linux-capable RISC-V multicore for and by the world |
+| 16 | [black-parrot/black-parrot](https://github.com/black-parrot/black-parrot) | 860 | 245 | 68 | BSD-3-Clause | 2026-12-24 | A Linux-capable RISC-V multicore for and by the world |
 | 17 | [pulp-platform/common_cells](https://github.com/pulp-platform/common_cells) | 827 | 215 | 14 | NOASSERTION | 2026-12-22 | Common SystemVerilog components |
 | 18 | [projf/projf-explore](https://github.com/projf/projf-explore) | 808 | 73 | 10 | MIT | 2026-01-28 | Project F brings FPGAs to life with exciting open-source designs you can build on. |
 | 19 | [hwayne/lets-prove-leftpad](https://github.com/hwayne/lets-prove-leftpad) | 767 | 70 | 4 | NOASSERTION | 2026-11-30 | Proving leftpad correct two-dozen different ways |
@@ -28,10 +28,10 @@ Ranked by stars. GitHub reports **58,973** total repositories matching `language
 | 22 | [openhwfoundation/cvfpu](https://github.com/openhwfoundation/cvfpu) | 667 | 192 | 34 | Apache-2.0 | 2026-12-17 | Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision form... |
 | 23 | [raysalemi/uvmprimer](https://github.com/raysalemi/uvmprimer) | 662 | 243 | 0 | — | 2021-12-24 | Contains the code examples from The UVM Primer Book sorted by chapters. |
 | 24 | [trivialmips/nontrivial-mips](https://github.com/trivialmips/nontrivial-mips) | 609 | 101 | 0 | NOASSERTION | 2020-07-07 | NonTrivial-MIPS is a synthesizable superscalar MIPS processor with branch prediction and FPU support, and it is capab... |
-| 25 | [lowRISC/lowrisc-chip](https://github.com/lowRISC/lowrisc-chip) | 601 | 147 | 49 | NOASSERTION | 2023-08-03 | The root repo for lowRISC project and FPGA demos. |
-| 26 | [pulp-platform/pulp](https://github.com/pulp-platform/pulp) | 577 | 131 | 39 | NOASSERTION | 2026-12-22 | This is the top-level project for the PULP Platform. It instantiates a PULP open-source system with a PULP SoC (micro... |
+| 25 | [lowRISC/lowrisc-chip](https://github.com/lowRISC/lowrisc-chip) | 602 | 147 | 49 | NOASSERTION | 2023-08-03 | The root repo for lowRISC project and FPGA demos. |
+| 26 | [pulp-platform/pulp](https://github.com/pulp-platform/pulp) | 578 | 132 | 39 | NOASSERTION | 2026-12-22 | This is the top-level project for the PULP Platform. It instantiates a PULP open-source system with a PULP SoC (micro... |
 | 27 | [baochip/baochip-1x](https://github.com/baochip/baochip-1x) | 514 | 48 | 9 | CERN-OHL-W-2.0 | 2026-12-22 | Baochip 1x Silicon |
-| 28 | [dpretet/async_fifo](https://github.com/dpretet/async_fifo) | 511 | 103 | 0 | NOASSERTION | 2026-10-17 | A dual clock asynchronous FIFO written in verilog, tested with Icarus Verilog |
+| 28 | [dpretet/async_fifo](https://github.com/dpretet/async_fifo) | 510 | 103 | 0 | NOASSERTION | 2026-10-17 | A dual clock asynchronous FIFO written in verilog, tested with Icarus Verilog |
 | 29 | [pulp-platform/pulpissimo](https://github.com/pulp-platform/pulpissimo) | 507 | 215 | 140 | NOASSERTION | 2026-05-08 | This is the top-level project for the PULPissimo Platform. It instantiates a PULPissimo open-source system with a PUL... |
 | 30 | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 505 | 105 | 27 | NOASSERTION | 2025-07-14 | Verilog evaluation benchmark for large language model |
 | 31 | [taichi-ishitani/tvip-axi](https://github.com/taichi-ishitani/tvip-axi) | 489 | 129 | 8 | Apache-2.0 | 2026-10-01 | AMBA AXI VIP |
@@ -45,14 +45,14 @@ Ranked by stars. GitHub reports **58,973** total repositories matching `language
 | 39 | [gtaylormb/opl3_fpga](https://github.com/gtaylormb/opl3_fpga) | 414 | 48 | 16 | LGPL-3.0 | 2026-12-16 | Reverse engineered SystemVerilog RTL version of the Yamaha OPL3 (YMF262) FM Synthesizer |
 | 40 | [facebookresearch/deepfloat](https://github.com/facebookresearch/deepfloat) | 401 | 40 | 6 | NOASSERTION | 2023-03-11 | An exploration of log domain "alternative floating point" for hardware ML/AI accelerators. |
 | 41 | [pulp-platform/FlooNoC](https://github.com/pulp-platform/FlooNoC) | 397 | 90 | 42 | Apache-2.0 | 2026-12-01 | A Fast, Low-Overhead On-chip Network |
-| 42 | [harishsg993010/tiny-NPU](https://github.com/harishsg993010/tiny-NPU) | 374 | 82 | 4 | — | 2026-11-08 | opensource NPU for LLM inference (this run gpt2) |
+| 42 | [harishsg993010/tiny-NPU](https://github.com/harishsg993010/tiny-NPU) | 375 | 82 | 4 | — | 2026-11-08 | opensource NPU for LLM inference (this run gpt2) |
 | 43 | [MPSU/APS](https://github.com/MPSU/APS) | 372 | 90 | 2 | CC-BY-SA-4.0 | 2026-12-20 | Laboratory course on RISC-V Processor Development |
-| 44 | [chipsalliance/Cores-VeeR-EL2](https://github.com/chipsalliance/Cores-VeeR-EL2) | 360 | 124 | 81 | Apache-2.0 | 2026-12-24 | VeeR EL2 Core |
+| 44 | [chipsalliance/Cores-VeeR-EL2](https://github.com/chipsalliance/Cores-VeeR-EL2) | 360 | 124 | 82 | Apache-2.0 | 2026-12-24 | VeeR EL2 Core |
 | 45 | [RHSResearchLLC/NiteFury-and-LiteFury](https://github.com/RHSResearchLLC/NiteFury-and-LiteFury) | 340 | 87 | 17 | — | 2024-06-21 | Public repository for Litefury & Nitefury |
 | 46 | [pulp-platform/riscv-dbg](https://github.com/pulp-platform/riscv-dbg) | 331 | 106 | 13 | NOASSERTION | 2026-12-22 | RISC-V Debug Support for our PULP RISC-V Cores |
 | 47 | [VerificationExcellence/UVMReference](https://github.com/VerificationExcellence/UVMReference) | 310 | 160 | 2 | — | 2022-05-18 | Reference examples and short projects using UVM Methodology |
 | 48 | [bespoke-silicon-group/bsg_manycore](https://github.com/bespoke-silicon-group/bsg_manycore) | 309 | 80 | 89 | NOASSERTION | 2026-12-16 | Tile based architecture designed for computing efficiency, scalability and generality |
-| 49 | [pulp-platform/croc](https://github.com/pulp-platform/croc) | 302 | 147 | 10 | NOASSERTION | 2026-12-17 | A PULP SoC for education, easy to understand and extend with a full flow for a physical design. |
+| 49 | [pulp-platform/croc](https://github.com/pulp-platform/croc) | 303 | 147 | 10 | NOASSERTION | 2026-12-17 | A PULP SoC for education, easy to understand and extend with a full flow for a physical design. |
 | 50 | [openhwfoundation/cv32e40x](https://github.com/openhwfoundation/cv32e40x) | 293 | 80 | 46 | NOASSERTION | 2024-11-06 | 4 stage, in-order, compute RISC-V core based on the CV32E40P |
 | 51 | [veripool/verilog-mode](https://github.com/veripool/verilog-mode) | 293 | 100 | 50 | GPL-3.0 | 2026-12-06 | Verilog-Mode for Emacs with Indentation, Hightlighting and AUTOs. Master repository for pushing to GNU, verilog.com a... |
 | 52 | [tymonx/logic](https://github.com/tymonx/logic) | 291 | 62 | 0 | Apache-2.0 | 2019-11-25 | CMake, SystemVerilog and SystemC utilities for creating, building and testing RTL projects for FPGAs and ASICs. |
@@ -78,10 +78,10 @@ Ranked by stars. GitHub reports **58,973** total repositories matching `language
 | 72 | [yuri-panchul/systemverilog-homework](https://github.com/yuri-panchul/systemverilog-homework) | 211 | 209 | 7 | MIT | 2026-11-19 | SystemVerilog language-oriented exercises |
 | 73 | [MiSTer-devel/NES_MiSTer](https://github.com/MiSTer-devel/NES_MiSTer) | 209 | 108 | 48 | GPL-3.0 | 2026-12-22 |  |
 | 74 | [eevaain/tiny-tpu-old](https://github.com/eevaain/tiny-tpu-old) | 206 | 16 | 1 | — | 2024-08-10 | A minimal Tensor Processing Unit (TPU) inspired by Google's TPUv1. |
-| 75 | [courageheart/AMBA_APB_SRAM](https://github.com/courageheart/AMBA_APB_SRAM) | 204 | 75 | 0 | MIT | 2018-07-23 | AMBA v.3 APB v.1 Specification Complaint Slave SRAM Core design and testbench. The testbench is developed using Syste... |
-| 76 | [aignacio/ravenoc](https://github.com/aignacio/ravenoc) | 204 | 40 | 1 | MIT | 2024-11-18 | RaveNoC is a configurable HDL NoC (Network-On-Chip) suitable for MPSoCs and different MP applications |
+| 75 | [aignacio/ravenoc](https://github.com/aignacio/ravenoc) | 205 | 40 | 1 | MIT | 2024-11-18 | RaveNoC is a configurable HDL NoC (Network-On-Chip) suitable for MPSoCs and different MP applications |
+| 76 | [courageheart/AMBA_APB_SRAM](https://github.com/courageheart/AMBA_APB_SRAM) | 204 | 75 | 0 | MIT | 2018-07-23 | AMBA v.3 APB v.1 Specification Complaint Slave SRAM Core design and testbench. The testbench is developed using Syste... |
 | 77 | [tscheipel/HaDes-V](https://github.com/tscheipel/HaDes-V) | 202 | 106 | 0 | MIT | 2026-02-02 | HaDes-V is an Open Educational Resource for learning microcontroller design. It guides you through creating a pipelin... |
-| 78 | [bsc-loca/sargantana](https://github.com/bsc-loca/sargantana) | 201 | 44 | 82 | NOASSERTION | 2026-12-17 |  |
+| 78 | [bsc-loca/sargantana](https://github.com/bsc-loca/sargantana) | 201 | 44 | 83 | NOASSERTION | 2026-12-17 |  |
 | 79 | [PacktPublishing/The-FPGA-Programming-Handbook-Second-Edition](https://github.com/PacktPublishing/The-FPGA-Programming-Handbook-Second-Edition) | 200 | 56 | 2 | MIT | 2026-04-22 | Code Repository for The FPGA Programming Handbook Second Edition, Published by Packt |
 | 80 | [nand2mario/z386](https://github.com/nand2mario/z386) | 199 | 18 | 2 | Apache-2.0 | 2026-12-10 | Compact 80386 CPU in SystemVerilog |
 | 81 | [azonenberg/starshipraider](https://github.com/azonenberg/starshipraider) | 195 | 23 | 4 | BSD-3-Clause | 2024-10-16 | Open hardware test equipment |
@@ -92,15 +92,15 @@ Ranked by stars. GitHub reports **58,973** total repositories matching `language
 | 86 | [mbits-mirafra/SystemVerilogCourse](https://github.com/mbits-mirafra/SystemVerilogCourse) | 177 | 63 | 0 | — | 2025-03-04 | This is a detailed SystemVerilog course |
 | 87 | [agg23/fpga-tamagotchi](https://github.com/agg23/fpga-tamagotchi) | 177 | 6 | 1 | MIT | 2024-05-19 | Tamagotchi P1 for Analogue Pocket and MiSTer |
 | 88 | [munetomo-maruyama/mmRISC-2](https://github.com/munetomo-maruyama/mmRISC-2) | 175 | 32 | 0 | Apache-2.0 | 2026-10-20 | 64-bit RISC-V (RV64GC) core that boots Linux on an Arty A7 FPGA. Designed entirely by Claude Code: the specifications... |
-| 89 | [chipsalliance/caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) | 172 | 112 | 163 | Apache-2.0 | 2026-12-23 | HW Design Collateral  for Caliptra RoT IP |
+| 89 | [chipsalliance/caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) | 172 | 112 | 165 | Apache-2.0 | 2026-12-24 | HW Design Collateral  for Caliptra RoT IP |
 | 90 | [riscv-verification/RVVI](https://github.com/riscv-verification/RVVI) | 172 | 24 | 1 | — | 2026-11-11 | RISC-V Verification Interface |
 | 91 | [ijor/fx68k](https://github.com/ijor/fx68k) | 172 | 40 | 4 | GPL-3.0 | 2021-06-01 | FX68K 68000 cycle accurate SystemVerilog core |
 | 92 | [zeroasiccorp/umi](https://github.com/zeroasiccorp/umi) | 172 | 22 | 29 | Apache-2.0 | 2026-12-22 | Universal Memory Interface (UMI) |
 | 93 | [mayurkubavat/DV-Libraries](https://github.com/mayurkubavat/DV-Libraries) | 170 | 74 | 1 | Apache-2.0 | 2026-12-20 | Public Design Verification knowledge base, OOP/UVM pattern catalog, 13 reusable SV-2012/UVM/C11 libraries, and classi... |
 | 94 | [srg320/Saturn_MiSTer](https://github.com/srg320/Saturn_MiSTer) | 166 | 16 | 18 | — | 2023-10-04 |  |
-| 95 | [openhwfoundation/cv32e40s](https://github.com/openhwfoundation/cv32e40s) | 165 | 31 | 7 | NOASSERTION | 2024-10-31 | 4 stage, in-order, secure RISC-V core based on the CV32E40P |
-| 96 | [accellera-official/uvm-core](https://github.com/accellera-official/uvm-core) | 165 | 50 | 20 | Apache-2.0 | 2024-09-03 |  |
-| 97 | [iammituraj/pequeno_riscv](https://github.com/iammituraj/pequeno_riscv) | 164 | 15 | 0 | Apache-2.0 | 2026-08-21 | Pequeno R5 (PQR5) is a 5-stage pipelined in-order RISC-V CPU Core compliant with RV32IM ISA. |
+| 95 | [iammituraj/pequeno_riscv](https://github.com/iammituraj/pequeno_riscv) | 165 | 15 | 0 | Apache-2.0 | 2026-08-21 | Pequeno R5 (PQR5) is a 5-stage pipelined in-order RISC-V CPU Core compliant with RV32IM ISA. |
+| 96 | [openhwfoundation/cv32e40s](https://github.com/openhwfoundation/cv32e40s) | 165 | 31 | 7 | NOASSERTION | 2024-10-31 | 4 stage, in-order, secure RISC-V core based on the CV32E40P |
+| 97 | [accellera-official/uvm-core](https://github.com/accellera-official/uvm-core) | 165 | 50 | 20 | Apache-2.0 | 2024-09-03 |  |
 | 98 | [GodelMachine/AHB2](https://github.com/GodelMachine/AHB2) | 164 | 67 | 1 | Apache-2.0 | 2020-03-31 | AMBA AHB 2.0 VIP in SystemVerilog UVM |
 | 99 | [gnodipac886/ViT-FPGA-TPU](https://github.com/gnodipac886/ViT-FPGA-TPU) | 163 | 17 | 0 | — | 2025-02-11 | FPGA based Vision Transformer accelerator (Harvard CS205) |
 | 100 | [amd/mini-isp](https://github.com/amd/mini-isp) | 162 | 32 | 0 | MIT | 2026-12-09 | A minimal, open-source Image Signal Processor (ISP) for AMD FPGA, implemented in Verilog. |

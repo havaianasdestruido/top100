@@ -1,12 +1,12 @@
 # Top 100 Visual Basic .NET repositories on GitHub
 
-Ranked by stars. GitHub reports **25,868** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,875** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,775 | 2,557 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
-| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,816 | 4,416 | 6,847 | MIT | 2026-12-24 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
-| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,681 | 313 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
+| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,804 | 2,557 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
+| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,817 | 4,416 | 6,848 | MIT | 2026-12-24 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
+| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,682 | 313 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
 | 4 | [NiclasOlofsson/MiNET](https://github.com/NiclasOlofsson/MiNET) | 880 | 193 | 23 | NOASSERTION | 2026-10-21 | A (not so) basic Minecraft Pocket Edition server written in C# |
 | 5 | [NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle) | 840 | 106 | 23 | MIT | 2026-12-15 | NetSparkle is a C#, cross-platform, highly-configurable software update framework with pre-built UI for .NET develope... |
 | 6 | [CiscoDevNet/netprog_basics](https://github.com/CiscoDevNet/netprog_basics) | 772 | 460 | 14 | MIT | 2026-12-23 | Code, Examples, and Resources for the Network Programmability Basics Video Course |
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **25,868** total repositories matching `language
 | 13 | [zszszszsz/.config](https://github.com/zszszszsz/.config) | 381 | 96 | 41 | MIT | 2023-10-05 | # # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # ... |
 | 14 | [GeorgRottensteiner/C64Studio](https://github.com/GeorgRottensteiner/C64Studio) | 350 | 46 | 11 | NOASSERTION | 2026-12-17 | C64Studio is a .NET based IDE specializing in game development for the C64 in assembler and BASIC |
 | 15 | [dotnet/vblang](https://github.com/dotnet/vblang) | 334 | 72 | 452 | — | 2024-12-18 | The home for design of the Visual Basic .NET programming language and runtime library. |
-| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 312 | 80 | 0 | MIT | 2026-12-23 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
+| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 313 | 80 | 0 | MIT | 2026-12-24 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
 | 17 | [pgvector/pgvector-dotnet](https://github.com/pgvector/pgvector-dotnet) | 307 | 29 | 0 | MIT | 2026-12-15 | pgvector support for .NET (C#, F#, and Visual Basic) |
 | 18 | [Yortw/RSSDP](https://github.com/Yortw/RSSDP) | 299 | 66 | 5 | MIT | 2026-01-07 | Really Simple Service Discovery Protocol - a 100% .Net implementation of the SSDP protocol for publishing custom/basi... |
 | 19 | [craigmj/json4lua](https://github.com/craigmj/json4lua) | 292 | 159 | 8 | — | 2024-10-02 | JSON (Javascript Object Notation - http://www.json.org) encoding / decoding module for Lua, and very basic JSON RPC m... |
@@ -65,8 +65,8 @@ Ranked by stars. GitHub reports **25,868** total repositories matching `language
 | 59 | [Hood3dRob1n/creep3r](https://github.com/Hood3dRob1n/creep3r) | 84 | 39 | 2 | — | 2014-05-09 | This is a big smash up of a lot of various tools I have made in the past along with some new ones. It includes a arra... |
 | 60 | [marklaygo/aspCart](https://github.com/marklaygo/aspCart) | 80 | 45 | 2 | MIT | 2020-10-01 | basic ecommerce website \| ASP.NET Core |
 | 61 | [xieguigang/sciBASIC](https://github.com/xieguigang/sciBASIC) | 80 | 33 | 2 | GPL-3.0 | 2026-12-22 | A VisualBasic(.NET) language kernel and runtime for scientific data computing, deep learning, LLM inference, GPU acce... |
-| 62 | [mihirdilip/aspnetcore-authentication-basic](https://github.com/mihirdilip/aspnetcore-authentication-basic) | 75 | 8 | 0 | MIT | 2025-01-09 | Easy to use and very light weight Microsoft style Basic Scheme Authentication Implementation for ASP.NET Core. |
-| 63 | [ahegazy0/network-basics-for-hackers-notes](https://github.com/ahegazy0/network-basics-for-hackers-notes) | 74 | 13 | 0 | — | 2026-09-13 | A structured course built from personal study notes of the book Network Basics for Hackers by OccupyTheWeb. |
+| 62 | [ahegazy0/network-basics-for-hackers-notes](https://github.com/ahegazy0/network-basics-for-hackers-notes) | 75 | 13 | 0 | — | 2026-09-13 | A structured course built from personal study notes of the book Network Basics for Hackers by OccupyTheWeb. |
+| 63 | [mihirdilip/aspnetcore-authentication-basic](https://github.com/mihirdilip/aspnetcore-authentication-basic) | 75 | 8 | 0 | MIT | 2025-01-09 | Easy to use and very light weight Microsoft style Basic Scheme Authentication Implementation for ASP.NET Core. |
 | 64 | [dange-academic/networkx_example_code](https://github.com/dange-academic/networkx_example_code) | 73 | 20 | 0 | — | 2022-09-18 | NetworkX programming practice basic course source code |
 | 65 | [cornflourblue/aspnet-core-3-basic-authentication-api](https://github.com/cornflourblue/aspnet-core-3-basic-authentication-api) | 72 | 30 | 0 | MIT | 2020-09-10 | ASP.NET Core 3.1 - Basic HTTP Authentication API |
 | 66 | [rexrex9/basic_neural_networks_pytorch](https://github.com/rexrex9/basic_neural_networks_pytorch) | 71 | 28 | 2 | — | 2023-12-02 | 最入门的神经网络示例代码,pytorch版 |

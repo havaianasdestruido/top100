@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **2,741** total repositories matching `language:
 | 2 | [matslina/awib](https://github.com/matslina/awib) | 607 | 21 | 3 | GPL-3.0 | 2025-02-16 | a brainfuck compiler written in brainfuck |
 | 3 | [eser/hayalet-sevgilim-sarki-sozleri](https://github.com/eser/hayalet-sevgilim-sarki-sozleri) | 551 | 68 | 31 | Apache-2.0 | 2023-08-07 |  |
 | 4 | [kosimst/FiraFlott](https://github.com/kosimst/FiraFlott) | 396 | 26 | 5 | — | 2018-09-03 | Free Operator Mono Alternative based on FiraCode and FlottFlott |
-| 5 | [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside) | 263 | 17 | 0 | MIT | 2026-12-15 | ** hardware-accelerated brainfuck ** |
+| 5 | [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside) | 264 | 17 | 0 | MIT | 2026-12-15 | ** hardware-accelerated brainfuck ** |
 | 6 | [howistart/howistart](https://github.com/howistart/howistart) | 245 | 38 | 2 | — | 2019-06-25 | Articles for How I Start |
 | 7 | [zenware/FizzBuzz](https://github.com/zenware/FizzBuzz) | 205 | 68 | 3 | — | 2026-02-12 | FizzBuzz in every programming language, inspired by https://github.com/leachim6/hello-world |
 | 8 | [mitxela/bf-tic-tac-toe](https://github.com/mitxela/bf-tic-tac-toe) | 172 | 13 | 0 | — | 2018-05-26 |  |
@@ -28,7 +28,7 @@ Ranked by stars. GitHub reports **2,741** total repositories matching `language:
 | 22 | [soirihiroka/bf-jit-rs](https://github.com/soirihiroka/bf-jit-rs) | 59 | 2 | 1 | MIT | 2026-01-26 | A Brainfuck JIT compiler written in Rust. |
 | 23 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 59 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
 | 24 | [SuperSodaSea/BfBf](https://github.com/SuperSodaSea/BfBf) | 59 | 7 | 0 | MIT | 2018-08-26 | A Brainfuck interpreter written by Brainfuck. |
-| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 52 | 1 | 0 | — | 2026-12-23 | Profile Config |
+| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 52 | 1 | 0 | — | 2026-12-24 | Profile Config |
 | 26 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 50 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 27 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
 | 28 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 46 | 2 | 2 | GPL-3.0 | 2026-12-16 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |

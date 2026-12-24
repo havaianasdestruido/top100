@@ -1,6 +1,6 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,813** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,815** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Ranked by stars. GitHub reports **10,813** total repositories matching `language
 | 3 | [pyjarrett/septum](https://github.com/pyjarrett/septum) | 465 | 14 | 9 | Apache-2.0 | 2026-09-26 | Context-based code search tool |
 | 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 377 | GPL-3.0 | 2026-12-14 | Command-line tool from the Alire project and supporting library |
 | 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 344 | 83 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
-| 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 337 | 50 | 11 | GPL-3.0 | 2026-12-23 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
+| 6 | [AdaCore/spark2014](https://github.com/AdaCore/spark2014) | 338 | 51 | 11 | GPL-3.0 | 2026-12-23 | SPARK 2014 is the new version of SPARK, a software development technology specifically designed for engineering high-... |
 | 7 | [AdaCore/ada_language_server](https://github.com/AdaCore/ada_language_server) | 308 | 70 | 27 | GPL-3.0 | 2026-12-23 | Server implementing the Microsoft Language Protocol for Ada and SPARK |
 | 8 | [AdaDoom3/AdaDoom3](https://github.com/AdaDoom3/AdaDoom3) | 291 | 24 | 8 | — | 2023-03-29 | Id Software's Id-tech-4-BFG in the Ada programming language. |
 | 9 | [AdaCore/Ada_Drivers_Library](https://github.com/AdaCore/Ada_Drivers_Library) | 285 | 166 | 23 | BSD-3-Clause | 2026-08-19 | Ada source code and complete sample GNAT projects for selected bare-board platforms supported by GNAT. |
@@ -28,7 +28,7 @@ Ranked by stars. GitHub reports **10,813** total repositories matching `language
 | 22 | [Lucretia/tamp](https://github.com/Lucretia/tamp) | 116 | 16 | 0 | — | 2015-05-13 | The Ada Microkernel Project |
 | 23 | [stcarrez/ada-awa](https://github.com/stcarrez/ada-awa) | 115 | 13 | 13 | Apache-2.0 | 2026-11-15 | Ada Web Application - Framework to build high performance secure web applications |
 | 24 | [AdaCore/gtkada](https://github.com/AdaCore/gtkada) | 112 | 21 | 34 | NOASSERTION | 2026-12-22 | Ada bindings for the GTK+ graphical library. |
-| 25 | [codelabs-ch/muen](https://github.com/codelabs-ch/muen) | 112 | 16 | 0 | NOASSERTION | 2026-12-22 | Official mirror of the Muen Separation Kernel repository |
+| 25 | [codelabs-ch/muen](https://github.com/codelabs-ch/muen) | 112 | 16 | 0 | NOASSERTION | 2026-12-24 | Official mirror of the Muen Separation Kernel repository |
 | 26 | [PatrikFehrenbach/amass-tools](https://github.com/PatrikFehrenbach/amass-tools) | 108 | 26 | 0 | — | 2020-10-18 | OWASP Amass data source scripts (assetfinder, findomain, github, subfinder) |
 | 27 | [flyx/OpenGLAda](https://github.com/flyx/OpenGLAda) | 107 | 18 | 4 | MIT | 2026-10-28 | Thick Ada binding for OpenGL and GLFW |
 | 28 | [AdaDoom3/TurboAda](https://github.com/AdaDoom3/TurboAda) | 106 | 14 | 0 | — | 2026-12-05 | An Ada ~2022 LLVM compiler |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **10,813** total repositories matching `language
 | 34 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 87 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
 | 35 | [cforler/Ada-Crypto-Library](https://github.com/cforler/Ada-Crypto-Library) | 86 | 20 | 6 | NOASSERTION | 2018-04-02 | This project is obsolete is no longer developed, maintained or serviced! |
 | 36 | [Prunt3D/prunt](https://github.com/Prunt3D/prunt) | 84 | 6 | 11 | MIT | 2026-12-06 | An advanced motion control system targetted at 3D printers. |
-| 37 | [stcarrez/ada-util](https://github.com/stcarrez/ada-util) | 84 | 19 | 8 | Apache-2.0 | 2026-12-23 | Ada Utility Library - Composing streams, processes, logs, serialization, encoders and more |
+| 37 | [stcarrez/ada-util](https://github.com/stcarrez/ada-util) | 84 | 19 | 8 | Apache-2.0 | 2026-12-24 | Ada Utility Library - Composing streams, processes, logs, serialization, encoders and more |
 | 38 | [AdaCore/gprbuild](https://github.com/AdaCore/gprbuild) | 81 | 26 | 40 | NOASSERTION | 2026-11-09 | GPRbuild is an advanced build system designed to help automate the construction of multi-language systems. |
 | 39 | [wookey-project/ewok-kernel](https://github.com/wookey-project/ewok-kernel) | 81 | 10 | 2 | Apache-2.0 | 2021-05-27 | A secure and high performances microkernel for building secure MCU-based IoTs |
 | 40 | [simonjwright/FreeRTOS-Ada](https://github.com/simonjwright/FreeRTOS-Ada) | 80 | 18 | 7 | GPL-3.0 | 2025-03-18 | This project contains various GNAT Ada Run Time Systems (RTSs) based on FreeRTOS for MCUs: the Arduino Due, the STM32... |

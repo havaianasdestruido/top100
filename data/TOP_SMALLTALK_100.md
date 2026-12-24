@@ -1,12 +1,12 @@
 # Top 100 Smalltalk repositories on GitHub
 
-Ranked by stars. GitHub reports **15,206** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **15,214** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,616 | 71 | 317 | MIT | 2026-12-23 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
-| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,526 | 441 | 1,392 | NOASSERTION | 2026-12-23 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
-| 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 160 | MIT | 2026-12-23 | The framework for developing sophisticated web applications in Smalltalk. |
+| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,616 | 71 | 317 | MIT | 2026-12-24 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
+| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,526 | 442 | 1,419 | NOASSERTION | 2026-12-24 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
+| 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 159 | MIT | 2026-12-24 | The framework for developing sophisticated web applications in Smalltalk. |
 | 4 | [Cuis-Smalltalk/Cuis-Smalltalk-Dev](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) | 541 | 82 | 19 | MIT | 2026-12-23 | Active development of Cuis Smalltalk |
 | 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 330 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
 | 6 | [redline-smalltalk/redline-smalltalk](https://github.com/redline-smalltalk/redline-smalltalk) | 321 | 46 | 17 | NOASSERTION | 2017-06-05 | Smalltalk for the JVM |
@@ -47,8 +47,8 @@ Ranked by stars. GitHub reports **15,206** total repositories matching `language
 | 41 | [magritte-metamodel/magritte](https://github.com/magritte-metamodel/magritte) | 70 | 37 | 11 | — | 2025-04-30 | The Magritte Meta-Model |
 | 42 | [woden-engine/woden](https://github.com/woden-engine/woden) | 70 | 10 | 10 | MIT | 2024-07-07 | World Dynamic Engine - A 3D graphics engine for Pharo |
 | 43 | [rmacnak/primordialsoup](https://github.com/rmacnak/primordialsoup) | 69 | 11 | 0 | NOASSERTION | 2026-12-05 | An implementation of the Newspeak programming language |
-| 44 | [ApptiveGrid/Soil](https://github.com/ApptiveGrid/Soil) | 69 | 15 | 27 | MIT | 2026-12-22 | An object oriented database that is easy to use and fun to play with |
-| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 201 | MIT | 2026-12-23 | Spec is a framework in Pharo for describing user interfaces. |
+| 44 | [ApptiveGrid/Soil](https://github.com/ApptiveGrid/Soil) | 69 | 15 | 32 | MIT | 2026-12-24 | An object oriented database that is easy to use and fun to play with |
+| 45 | [pharo-spec/Spec](https://github.com/pharo-spec/Spec) | 68 | 78 | 204 | MIT | 2026-12-23 | Spec is a framework in Pharo for describing user interfaces. |
 | 46 | [aserg-ufmg/JSClassFinder](https://github.com/aserg-ufmg/JSClassFinder) | 65 | 2 | 0 | MIT | 2020-07-01 | Detecting class-like structures in JavaScript |
 | 47 | [WengerAG/structured-text-utilities](https://github.com/WengerAG/structured-text-utilities) | 64 | 6 | 3 | MIT | 2023-09-18 | Utilities for Structured Text (IEC 61131-3) |
 | 48 | [kyle-github/littlesmalltalk](https://github.com/kyle-github/littlesmalltalk) | 62 | 11 | 3 | BSD-3-Clause | 2025-07-12 | Little Smalltalk fork |

@@ -1,13 +1,13 @@
 # Top 100 XQuery repositories on GitHub
 
-Ranked by stars. GitHub reports **2,232** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,231** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 11 | Apache-2.0 | 2026-12-21 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-12-22 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 97 | CC-BY-SA-4.0 | 2026-12-23 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 98 | CC-BY-SA-4.0 | 2026-12-23 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
@@ -59,7 +59,7 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 53 | [ediarum/ediarum.DB](https://github.com/ediarum/ediarum.DB) | 14 | 10 | 19 | GPL-3.0 | 2024-03-01 | eXistdb App for ediarum.BASE.edit and ediarum.REGISTER.edit |
 | 54 | [jpcs/xqueryparser.xq](https://github.com/jpcs/xqueryparser.xq) | 13 | 3 | 4 | Apache-2.0 | 2016-03-08 | An parser for XQuery 3.0 and MarkLogic extensions. |
 | 55 | [inspire-eu-validation/ets-repository](https://github.com/inspire-eu-validation/ets-repository) | 13 | 28 | 74 | EUPL-1.2 | 2026-03-17 | Repository for Executable Test Suites of the INSPIRE validator (under development) |
-| 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 13 | NOASSERTION | 2026-12-16 | Automated testing for MarkLogic |
+| 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 12 | NOASSERTION | 2026-12-16 | Automated testing for MarkLogic |
 | 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 99 | MIT | 2026-12-21 | eXistdb application for dracor.org |
 | 58 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
 | 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 64 | GPL-3.0 | 2026-12-23 | A new application generator for TEI Publisher |

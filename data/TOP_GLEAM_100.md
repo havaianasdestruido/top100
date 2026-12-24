@@ -1,12 +1,12 @@
 # Top 100 Gleam repositories on GitHub
 
-Ranked by stars. GitHub reports **5,610** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,608** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,529 | 158 | 16 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
+| 1 | [lustre-labs/lustre](https://github.com/lustre-labs/lustre) | 2,530 | 158 | 16 | MIT | 2026-12-07 | A Gleam web framework for building HTML templates, single page applications, and real-time server components. |
 | 2 | [gleam-lang/awesome-gleam](https://github.com/gleam-lang/awesome-gleam) | 2,073 | 113 | 27 | — | 2026-11-23 | 💯 A collection of Gleam libraries, projects, and resources |
-| 3 | [gleam-wisp/wisp](https://github.com/gleam-wisp/wisp) | 1,508 | 75 | 21 | Apache-2.0 | 2026-12-06 | 🧚 A practical web framework for Gleam |
+| 3 | [gleam-wisp/wisp](https://github.com/gleam-wisp/wisp) | 1,509 | 75 | 21 | Apache-2.0 | 2026-12-06 | 🧚 A practical web framework for Gleam |
 | 4 | [gleam-lang/otp](https://github.com/gleam-lang/otp) | 887 | 80 | 14 | Apache-2.0 | 2026-10-15 | 📫 Fault tolerant multicore programs with actors |
 | 5 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 717 | 228 | 33 | Apache-2.0 | 2026-12-12 | 🎁  Gleam's standard library |
 | 6 | [giacomocavalieri/squirrel](https://github.com/giacomocavalieri/squirrel) | 698 | 38 | 13 | Apache-2.0 | 2026-09-10 | 🐿️ Type safe SQL in Gleam |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **5,610** total repositories matching `language:
 | 9 | [CrowdHailer/eyg-lang](https://github.com/CrowdHailer/eyg-lang) | 390 | 16 | 7 | Apache-2.0 | 2026-12-23 | Building better languages and tools; for some measure of better. |
 | 10 | [gleam-lang/http](https://github.com/gleam-lang/http) | 286 | 39 | 4 | Apache-2.0 | 2026-12-17 | 🕸️ Types and functions for HTTP clients and servers! |
 | 11 | [lpil/pog](https://github.com/lpil/pog) | 269 | 35 | 21 | Apache-2.0 | 2026-03-09 | 🐘 A PostgreSQL database client for Gleam, based on PGO |
-| 12 | [gleam-lang/cookbook](https://github.com/gleam-lang/cookbook) | 241 | 7 | 0 | — | 2024-12-08 | 👩🏾‍🍳 How to do many things in Gleam |
+| 12 | [gleam-lang/cookbook](https://github.com/gleam-lang/cookbook) | 242 | 7 | 0 | — | 2024-12-08 | 👩🏾‍🍳 How to do many things in Gleam |
 | 13 | [alii/arc](https://github.com/alii/arc) | 237 | 8 | 0 | MPL-2.0 | 2026-11-15 | ⌒ JavaScript on the BEAM |
 | 14 | [glimr-org/glimr](https://github.com/glimr-org/glimr) | 231 | 3 | 6 | — | 2026-10-27 | ✨ A batteries-included web framework for Gleam. |
 | 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 219 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
@@ -23,11 +23,11 @@ Ranked by stars. GitHub reports **5,610** total repositories matching `language:
 | 17 | [giacomocavalieri/birdie](https://github.com/giacomocavalieri/birdie) | 211 | 15 | 1 | Apache-2.0 | 2026-12-02 | 🐦‍⬛ Snapshot testing in Gleam |
 | 18 | [lustre-labs/ui](https://github.com/lustre-labs/ui) | 178 | 19 | 7 | MIT | 2026-11-25 | A collection of components and design tokens for building Lustre apps. |
 | 19 | [gleam-lang/httpc](https://github.com/gleam-lang/httpc) | 176 | 32 | 13 | Apache-2.0 | 2026-12-06 | 📡 Make requests to HTTP servers with httpc |
-| 20 | [lpil/sqlight](https://github.com/lpil/sqlight) | 162 | 27 | 7 | — | 2026-07-10 | 💡 Use SQLite from Gleam! |
-| 21 | [gleam-lang/example-todomvc](https://github.com/gleam-lang/example-todomvc) | 158 | 14 | 5 | — | 2024-07-15 | 📝 An example web application in Gleam |
+| 20 | [lpil/sqlight](https://github.com/lpil/sqlight) | 163 | 27 | 7 | — | 2026-07-10 | 💡 Use SQLite from Gleam! |
+| 21 | [gleam-lang/example-todomvc](https://github.com/gleam-lang/example-todomvc) | 159 | 14 | 5 | — | 2024-07-15 | 📝 An example web application in Gleam |
 | 22 | [gleam-lang/json](https://github.com/gleam-lang/json) | 152 | 22 | 7 | Apache-2.0 | 2026-05-04 | 🐑 Work with JSON in Gleam! |
 | 23 | [bcpeinhardt/simplifile](https://github.com/bcpeinhardt/simplifile) | 147 | 26 | 3 | Apache-2.0 | 2026-10-28 | Simple file operations for Gleam that work on all targets (Erlang/Node/Deno) |
-| 24 | [vshakitskiy/ewe](https://github.com/vshakitskiy/ewe) | 142 | 5 | 2 | Apache-2.0 | 2026-12-12 | 🐑 a fluffy Gleam web server |
+| 24 | [vshakitskiy/ewe](https://github.com/vshakitskiy/ewe) | 143 | 5 | 2 | Apache-2.0 | 2026-12-12 | 🐑 a fluffy Gleam web server |
 | 25 | [gleam-lang/website](https://github.com/gleam-lang/website) | 141 | 246 | 53 | Apache-2.0 | 2026-12-21 | 🏡 Gleam's website and guide |
 | 26 | [aslilac/nakai](https://github.com/aslilac/nakai) | 140 | 9 | 3 | MIT | 2025-08-04 | An HTML generation library for building web apps with Gleam ✨ |
 | 27 | [gleam-lang/erlang](https://github.com/gleam-lang/erlang) | 137 | 57 | 10 | Apache-2.0 | 2026-12-14 | 🐙 Types and functions for programs running on Erlang! |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **5,610** total repositories matching `language:
 | 96 | [lpil/gleeunit](https://github.com/lpil/gleeunit) | 50 | 36 | 14 | Apache-2.0 | 2026-06-07 | Gleam bindings for the Erlang EUnit test framework |
 | 97 | [okkdev/glailglind](https://github.com/okkdev/glailglind) | 50 | 3 | 1 | — | 2026-11-10 | 🌬️ tailwindcss for gleam |
 | 98 | [lpil/json-typedef](https://github.com/lpil/json-typedef) | 50 | 10 | 4 | — | 2026-12-07 | Work with JSON using a schema! RFC8927 |
-| 99 | [howdy-gleam/howdy](https://github.com/howdy-gleam/howdy) | 49 | 1 | 0 | Apache-2.0 | 2026-12-12 |  |
-| 100 | [TrustBound/dream](https://github.com/TrustBound/dream) | 49 | 6 | 3 | MIT | 2026-12-23 | Clean, composable web development for Gleam. No magic. |
+| 99 | [seamus-brady/springdrift](https://github.com/seamus-brady/springdrift) | 50 | 4 | 1 | AGPL-3.0 | 2026-04-27 | A persistent runtime for long-lived LLM agents |
+| 100 | [howdy-gleam/howdy](https://github.com/howdy-gleam/howdy) | 49 | 1 | 0 | Apache-2.0 | 2026-12-12 |  |

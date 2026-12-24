@@ -1,6 +1,6 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,136** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,140** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -29,8 +29,8 @@ Ranked by stars. GitHub reports **10,136** total repositories matching `language
 | 23 | [navikt/DSF](https://github.com/navikt/DSF) | 57 | 4 | 0 | MIT | 2020-10-05 | Det Sentrale Folketrygdsystemet |
 | 24 | [IBM/Bank-of-Z](https://github.com/IBM/Bank-of-Z) | 46 | 68 | 105 | Apache-2.0 | 2026-12-24 | Sample Z application showing how to work with mainframe software. |
 | 25 | [continuous-copilot/modernize-legacy-cobol-app](https://github.com/continuous-copilot/modernize-legacy-cobol-app) | 45 | 78 | 0 | MIT | 2025-02-22 | This is a repository to modernizing a legacy software project written in Cobol using GitHub Copilot |
-| 26 | [IBM/bob-demo](https://github.com/IBM/bob-demo) | 43 | 45 | 5 | Apache-2.0 | 2026-12-23 | A playground of fun, bite-sized IBM Bob demos. Because learning works better when you push it. |
-| 27 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 43 | 7 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
+| 26 | [IBM/bob-demo](https://github.com/IBM/bob-demo) | 43 | 46 | 5 | Apache-2.0 | 2026-12-23 | A playground of fun, bite-sized IBM Bob demos. Because learning works better when you push it. |
+| 27 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 43 | 8 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
 | 28 | [cicsdev/cics-genapp](https://github.com/cicsdev/cics-genapp) | 42 | 77 | 5 | EPL-2.0 | 2026-07-10 | Sample General Insurance Application (GenApp) for CICS® TS |
 | 29 | [skills/modernize-your-legacy-code-with-github-copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) | 41 | 28 | 1 | MIT | 2026-04-15 | Modernize a school's legacy accounting system from Cobol to Node.js with the help of GitHub Copilot. |
 | 30 | [etalab/taxe-fonciere](https://github.com/etalab/taxe-fonciere) | 40 | 8 | 1 | CECILL-2.1 | 2021-04-17 | Code source des taxes foncières |

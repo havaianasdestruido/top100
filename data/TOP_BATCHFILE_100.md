@@ -1,53 +1,53 @@
 # Top 100 Batchfile repositories on GitHub
 
-Ranked by stars. GitHub reports **178,324** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **178,354** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,358 | 19,132 | 8 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
-| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,973 | 5,867 | 51 | NOASSERTION | 2026-12-21 | Python best practices guidebook, written for humans. |
-| 3 | [AveYo/MediaCreationTool.bat](https://github.com/AveYo/MediaCreationTool.bat) | 10,345 | 3,137 | 113 | MIT | 2024-08-15 | Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2! |
-| 4 | [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) | 8,892 | 554 | 25 | — | 2026-11-11 | A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11. |
+| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,412 | 19,130 | 8 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
+| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,975 | 5,867 | 51 | NOASSERTION | 2026-12-21 | Python best practices guidebook, written for humans. |
+| 3 | [AveYo/MediaCreationTool.bat](https://github.com/AveYo/MediaCreationTool.bat) | 10,344 | 3,138 | 113 | MIT | 2024-08-15 | Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2! |
+| 4 | [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) | 8,897 | 554 | 25 | — | 2026-11-11 | A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11. |
 | 5 | [ntriver-org/IDM-Activation-Script](https://github.com/ntriver-org/IDM-Activation-Script) | 7,629 | 967 | 0 | — | 2024-04-09 | An open source tool to activate and reset trial of Internet Download Manager |
 | 6 | [bmrf/tron](https://github.com/bmrf/tron) | 6,632 | 424 | 1 | MIT | 2026-10-30 | Tron |
-| 7 | [enhorse/java-interview](https://github.com/enhorse/java-interview) | 6,240 | 2,034 | 21 | — | 2026-09-01 | Вопросы и ответы к интервью Java разработчика |
-| 8 | [ShadowWhisperer/Remove-MS-Edge](https://github.com/ShadowWhisperer/Remove-MS-Edge) | 5,603 | 212 | 9 | CC0-1.0 | 2026-10-30 | Uninstall Microsoft Edge with a batch script. |
-| 9 | [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | 4,816 | 824 | 2 | MIT | 2026-11-05 | REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any pr... |
-| 10 | [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | 4,557 | 395 | 24 | Apache-2.0 | 2026-12-17 | A modern cross-platform low-level graphics library and rendering framework |
-| 11 | [Prodesire/Python-Guide-CN](https://github.com/Prodesire/Python-Guide-CN) | 4,472 | 746 | 0 | NOASSERTION | 2026-10-27 | Python最佳实践指南。 The chinese translation of "Hitchhiker's Guide to Python". |
-| 12 | [kkkgo/LTSC-Add-MicrosoftStore](https://github.com/kkkgo/LTSC-Add-MicrosoftStore) | 4,092 | 589 | 38 | — | 2024-07-30 | Add Windows Store for LTSC |
-| 13 | [awesome-windows11/windows11](https://github.com/awesome-windows11/windows11) | 3,664 | 173 | 14 | GPL-3.0 | 2026-08-26 | 🌎 Windows 11 Settings, Tweaks, Scripts |
+| 7 | [enhorse/java-interview](https://github.com/enhorse/java-interview) | 6,239 | 2,034 | 21 | — | 2026-09-01 | Вопросы и ответы к интервью Java разработчика |
+| 8 | [ShadowWhisperer/Remove-MS-Edge](https://github.com/ShadowWhisperer/Remove-MS-Edge) | 5,607 | 212 | 9 | CC0-1.0 | 2026-10-30 | Uninstall Microsoft Edge with a batch script. |
+| 9 | [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | 4,824 | 824 | 2 | MIT | 2026-11-05 | REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any pr... |
+| 10 | [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | 4,558 | 395 | 24 | Apache-2.0 | 2026-12-17 | A modern cross-platform low-level graphics library and rendering framework |
+| 11 | [Prodesire/Python-Guide-CN](https://github.com/Prodesire/Python-Guide-CN) | 4,473 | 746 | 0 | NOASSERTION | 2026-10-27 | Python最佳实践指南。 The chinese translation of "Hitchhiker's Guide to Python". |
+| 12 | [kkkgo/LTSC-Add-MicrosoftStore](https://github.com/kkkgo/LTSC-Add-MicrosoftStore) | 4,093 | 589 | 38 | — | 2024-07-30 | Add Windows Store for LTSC |
+| 13 | [awesome-windows11/windows11](https://github.com/awesome-windows11/windows11) | 3,663 | 173 | 14 | GPL-3.0 | 2026-08-26 | 🌎 Windows 11 Settings, Tweaks, Scripts |
 | 14 | [kkkgo/KMS_VL_ALL](https://github.com/kkkgo/KMS_VL_ALL) | 3,040 | 419 | 5 | — | 2022-10-18 | 🔑KMS_VL_ALL - Smart Activation Script |
 | 15 | [hanmaoye/IDM-Activation-Script](https://github.com/hanmaoye/IDM-Activation-Script) | 2,889 | 685 | 2 | — | 2025-07-02 | IDM 激活脚本 |
-| 16 | [Nextron-Labs/APTSimulator](https://github.com/Nextron-Labs/APTSimulator) | 2,802 | 457 | 4 | MIT | 2025-09-23 | A toolset to make a system look as if it was the victim of an APT attack |
+| 16 | [Nextron-Labs/APTSimulator](https://github.com/Nextron-Labs/APTSimulator) | 2,801 | 457 | 4 | MIT | 2025-09-23 | A toolset to make a system look as if it was the victim of an APT attack |
 | 17 | [CesiumGS/3d-tiles](https://github.com/CesiumGS/3d-tiles) | 2,670 | 502 | 100 | — | 2026-12-18 | Specification for streaming massive heterogeneous 3D geospatial datasets :earth_americas: |
 | 18 | [qmlbook/qmlbook](https://github.com/qmlbook/qmlbook) | 2,578 | 583 | 91 | BSD-3-Clause | 2023-06-02 | The source code for the upcoming qml book |
 | 19 | [Alex313031/Thorium-Win](https://github.com/Alex313031/Thorium-Win) | 2,567 | 56 | 27 | BSD-3-Clause | 2026-12-19 | Chromium fork for Windows named after radioactive element No. 90; Windows builds of https://github.com/Alex313031/Tho... |
-| 20 | [tsgrgo/windows-update-disabler](https://github.com/tsgrgo/windows-update-disabler) | 2,501 | 228 | 16 | — | 2026-11-01 | Disable/Enable Windows update with a lightweight batch tool. |
-| 21 | [VirtualHotBar/HotPEToolBox](https://github.com/VirtualHotBar/HotPEToolBox) | 2,418 | 167 | 44 | MIT | 2026-06-24 | 一个纯净、强大、优雅的WinPE |
+| 20 | [tsgrgo/windows-update-disabler](https://github.com/tsgrgo/windows-update-disabler) | 2,501 | 227 | 16 | — | 2026-11-01 | Disable/Enable Windows update with a lightweight batch tool. |
+| 21 | [VirtualHotBar/HotPEToolBox](https://github.com/VirtualHotBar/HotPEToolBox) | 2,418 | 166 | 44 | MIT | 2026-06-24 | 一个纯净、强大、优雅的WinPE |
 | 22 | [xinggsf/Adblock-Plus-Rule](https://github.com/xinggsf/Adblock-Plus-Rule) | 2,416 | 287 | 81 | — | 2026-03-20 | uBlock Origin 乘风广告过滤规则 |
 | 23 | [zkteco-home/redis-windows](https://github.com/zkteco-home/redis-windows) | 2,413 | 222 | 2 | MIT | 2026-12-23 | Native port of Redis for Windows,it can be installed as service,It is by far the fastest and most stable Windows vers... |
-| 24 | [RockBlack-VPN/ip-address](https://github.com/RockBlack-VPN/ip-address) | 2,388 | 211 | 82 | MIT | 2026-12-22 | ip address - Youtube, Instagtam, Twitter, Netflix |
-| 25 | [shorthorn-project/One-Core-API-Binaries](https://github.com/shorthorn-project/One-Core-API-Binaries) | 2,343 | 101 | 145 | — | 2026-08-15 |  |
-| 26 | [dockur/windows-arm](https://github.com/dockur/windows-arm) | 2,284 | 242 | 4 | MIT | 2026-10-05 | Windows for ARM in a Docker container. |
-| 27 | [ckjbug/Hacking](https://github.com/ckjbug/Hacking) | 2,207 | 443 | 27 | GPL-3.0 | 2023-10-05 | 🌐Collate and develop network security, Hackers technical documentation and tools, code. |
+| 24 | [RockBlack-VPN/ip-address](https://github.com/RockBlack-VPN/ip-address) | 2,389 | 211 | 82 | MIT | 2026-12-22 | ip address - Youtube, Instagtam, Twitter, Netflix |
+| 25 | [shorthorn-project/One-Core-API-Binaries](https://github.com/shorthorn-project/One-Core-API-Binaries) | 2,344 | 102 | 145 | — | 2026-08-15 |  |
+| 26 | [dockur/windows-arm](https://github.com/dockur/windows-arm) | 2,285 | 242 | 4 | MIT | 2026-10-05 | Windows for ARM in a Docker container. |
+| 27 | [ckjbug/Hacking](https://github.com/ckjbug/Hacking) | 2,208 | 443 | 27 | GPL-3.0 | 2023-10-05 | 🌐Collate and develop network security, Hackers technical documentation and tools, code. |
 | 28 | [sagishahar/lpeworkshop](https://github.com/sagishahar/lpeworkshop) | 2,161 | 478 | 0 | MIT | 2022-10-09 | Windows / Linux Local Privilege Escalation Workshop |
 | 29 | [cmontage/mas-cn](https://github.com/cmontage/mas-cn) | 1,766 | 153 | 0 | GPL-3.0 | 2026-11-13 | Windows 和 Office 激活脚本 MAS (Microsoft-Activation-Scripts) 的中文汉化版 |
-| 30 | [cyberhavik/IDM-Activation-Script](https://github.com/cyberhavik/IDM-Activation-Script) | 1,739 | 224 | 6 | MIT | 2026-12-24 | Open-source Windows Batch and Registry automation utility for managing IDM activation and trial states, including tri... |
-| 31 | [shuhongfan/NavicatCracker](https://github.com/shuhongfan/NavicatCracker) | 1,682 | 371 | 5 | — | 2023-10-03 | navicat 激活 Navicat所有版本破解 A keygen for Navicat 16 Navicat16破解 Navicat Keygen Navicat 16 Keygen注册机(NavicatCracker)  Nav... |
+| 30 | [cyberhavik/IDM-Activation-Script](https://github.com/cyberhavik/IDM-Activation-Script) | 1,746 | 224 | 6 | MIT | 2026-12-24 | Open-source Windows Batch and Registry automation utility for managing IDM activation and trial states, including tri... |
+| 31 | [shuhongfan/NavicatCracker](https://github.com/shuhongfan/NavicatCracker) | 1,683 | 371 | 5 | — | 2023-10-03 | navicat 激活 Navicat所有版本破解 A keygen for Navicat 16 Navicat16破解 Navicat Keygen Navicat 16 Keygen注册机(NavicatCracker)  Nav... |
 | 32 | [GreatScottyMac/roo-code-memory-bank](https://github.com/GreatScottyMac/roo-code-memory-bank) | 1,665 | 178 | 11 | Apache-2.0 | 2025-05-15 | 🧠 Roo Code Memory Bank: Seamless project context in Roo Code.  No more repetition, just continuous development! |
 | 33 | [kellwinr/galaxybook_mask](https://github.com/kellwinr/galaxybook_mask) | 1,659 | 133 | 0 | NOASSERTION | 2025-05-18 | Samsung Notes is now supported on any Windows device already!! This script will allow you to mimic your windows pc as... |
 | 34 | [vokins/yhosts](https://github.com/vokins/yhosts) | 1,616 | 488 | 1 | — | 2026-08-14 | yhosts |
 | 35 | [pal1000/mesa-dist-win](https://github.com/pal1000/mesa-dist-win) | 1,477 | 112 | 97 | MIT | 2026-12-18 | Pre-built Mesa3D drivers for Windows |
 | 36 | [maguowei/k8s-docker-desktop-for-mac](https://github.com/maguowei/k8s-docker-desktop-for-mac) | 1,472 | 322 | 1 | MIT | 2024-05-26 | Docker Desktop for Mac 开启并使用 Kubernetes |
-| 37 | [pal1000/Realtek-UAD-generic](https://github.com/pal1000/Realtek-UAD-generic) | 1,466 | 49 | 85 | — | 2025-11-02 | An unofficial package of generic Realtek Universal Audio Driver made from parts of various OEM specific Reatek Univer... |
+| 37 | [pal1000/Realtek-UAD-generic](https://github.com/pal1000/Realtek-UAD-generic) | 1,467 | 49 | 85 | — | 2025-11-02 | An unofficial package of generic Realtek Universal Audio Driver made from parts of various OEM specific Reatek Univer... |
 | 38 | [LordOfMice/hidusbf](https://github.com/LordOfMice/hidusbf) | 1,420 | 269 | 4 | — | 2026-10-03 | USB Mice Overclocking Software (for Windows) |
 | 39 | [YanWenKun/Hunyuan3D-2-WinPortable](https://github.com/YanWenKun/Hunyuan3D-2-WinPortable) | 1,412 | 127 | 52 | GPL-3.0 | 2025-11-19 | 📦Portable package for running Hunyuan3D 2.0/2.1 on Windows. \| 混元 3D 2.0/2.1 整合包 |
 | 40 | [nodemcu/nodemcu-devkit-v1.0](https://github.com/nodemcu/nodemcu-devkit-v1.0) | 1,404 | 375 | 30 | MIT | 2018-01-10 |  |
 | 41 | [jaredrhod/fullstack-agent](https://github.com/jaredrhod/fullstack-agent) | 1,319 | 427 | 12 | AGPL-3.0 | 2026-08-30 | Give your AI a full stack: memory, voice, face, and hands. This is the "I want an AI agent" shortcut. It sets up the ... |
 | 42 | [moshowgame/Navicat_Keygen_Patch](https://github.com/moshowgame/Navicat_Keygen_Patch) | 1,297 | 231 | 1 | — | 2026-10-04 | Navicat Keygen Patch/Navicat Cracker for 17 , warning , its for trial only ,please delete it within 12 hours. |
 | 43 | [alwsl/alwsl](https://github.com/alwsl/alwsl) | 1,295 | 64 | 17 | MIT | 2017-11-21 | Install archlinux as the WSL (Windows Subsystem for Linux) host. |
-| 44 | [isc30/ryzen-gpu-passthrough-proxmox](https://github.com/isc30/ryzen-gpu-passthrough-proxmox) | 1,292 | 124 | 63 | — | 2026-10-29 | Get the Ryzen processors with AMD Radeon 680M/780M integrated graphics or RDNA2/RDNA3 GPUs running with Proxmox, GPU ... |
+| 44 | [isc30/ryzen-gpu-passthrough-proxmox](https://github.com/isc30/ryzen-gpu-passthrough-proxmox) | 1,293 | 124 | 63 | — | 2026-10-29 | Get the Ryzen processors with AMD Radeon 680M/780M integrated graphics or RDNA2/RDNA3 GPUs running with Proxmox, GPU ... |
 | 45 | [EdgelessPE/Edgeless](https://github.com/EdgelessPE/Edgeless) | 1,218 | 65 | 7 | MPL-2.0 | 2026-03-14 | 🏠 The opensource repository of Edgeless PE Project |
 | 46 | [osm0sis/Android-Image-Kitchen](https://github.com/osm0sis/Android-Image-Kitchen) | 1,148 | 318 | 2 | — | 2023-04-04 | Automated scripts to unpack/repack Android kernel/recovery images + ramdisks |
 | 47 | [npocmaka/batch.scripts](https://github.com/npocmaka/batch.scripts) | 1,135 | 869 | 36 | MIT | 2024-08-29 | batch script utils and examples by npocmaka - |
@@ -71,7 +71,7 @@ Ranked by stars. GitHub reports **178,324** total repositories matching `languag
 | 65 | [forza-painter/forza-painter](https://github.com/forza-painter/forza-painter) | 784 | 121 | 32 | NOASSERTION | 2023-11-09 | Import images into Forza |
 | 66 | [ossaw/books](https://github.com/ossaw/books) | 772 | 282 | 0 | — | 2021-04-18 | Technical books and blogs |
 | 67 | [serpotapov/stable-diffusion-portable](https://github.com/serpotapov/stable-diffusion-portable) | 754 | 122 | 1 | — | 2026-02-24 | Stable Diffusion Portable |
-| 68 | [Yamato-Security/EnableWindowsLogSettings](https://github.com/Yamato-Security/EnableWindowsLogSettings) | 733 | 66 | 3 | GPL-3.0 | 2025-10-03 | Documentation and scripts to properly enable Windows event logs. |
+| 68 | [Yamato-Security/EnableWindowsLogSettings](https://github.com/Yamato-Security/EnableWindowsLogSettings) | 732 | 66 | 3 | GPL-3.0 | 2025-10-03 | Documentation and scripts to properly enable Windows event logs. |
 | 69 | [allcoolthingsatoneplace/UnrealPakTool](https://github.com/allcoolthingsatoneplace/UnrealPakTool) | 730 | 102 | 24 | — | 2021-08-28 | UnrealPak 4.27.0 [ Tool ] -extract *.pak files for Unreal Engine 4 [win64] |
 | 70 | [SeenKid/flipper-zero-bad-usb](https://github.com/SeenKid/flipper-zero-bad-usb) | 719 | 79 | 1 | MIT | 2026-06-21 | My collection of BadUSB scripts for the Flipper Zero. By downloading the files, you automatically agree to the licens... |
 | 71 | [Kometa-Team/Community-Configs](https://github.com/Kometa-Team/Community-Configs) | 704 | 321 | 0 | — | 2026-11-22 | Config files for Kometa |
@@ -86,21 +86,21 @@ Ranked by stars. GitHub reports **178,324** total repositories matching `languag
 | 80 | [slorelee/wimbuilder2](https://github.com/slorelee/wimbuilder2) | 632 | 127 | 28 | — | 2026-12-19 | wimbuilder with new UI & new syntax (hta+bat+vbs+js) |
 | 81 | [brokyz/Win10_LTSC_2021_FixPacks](https://github.com/brokyz/Win10_LTSC_2021_FixPacks) | 621 | 44 | 5 | — | 2022-05-28 | 一键修复win10 ltsc 2021官方镜像的CPU占用问题，输入法显示问题，激活系统并添加微软应用商店。 |
 | 82 | [rhwong/qsign-onekey](https://github.com/rhwong/qsign-onekey) | 620 | 71 | 3 | — | 2025-08-27 | Quickly start the Qsign service on Windows |
-| 83 | [SillyTavern/SillyTavern-Launcher](https://github.com/SillyTavern/SillyTavern-Launcher) | 611 | 126 | 40 | MIT | 2026-08-04 | Launcher scripts for SillyTavern and ST-Extras. |
+| 83 | [SillyTavern/SillyTavern-Launcher](https://github.com/SillyTavern/SillyTavern-Launcher) | 612 | 126 | 40 | MIT | 2026-08-04 | Launcher scripts for SillyTavern and ST-Extras. |
 | 84 | [kkkgo/LTSB-Add-MicrosoftStore](https://github.com/kkkgo/LTSB-Add-MicrosoftStore) | 601 | 131 | 15 | — | 2019-12-29 | Add Windows Store for LTSB |
 | 85 | [macvk/dnsleaktest](https://github.com/macvk/dnsleaktest) | 601 | 70 | 1 | MIT | 2026-10-22 | An open source script tests VPN connection for DNS Leak. |
-| 86 | [abbodi1406/C2R-R2V-AIO](https://github.com/abbodi1406/C2R-R2V-AIO) | 595 | 108 | 0 | GPL-3.0 | 2025-12-19 | Office Click-to-Run Retail-to-Volume AIO |
+| 86 | [abbodi1406/C2R-R2V-AIO](https://github.com/abbodi1406/C2R-R2V-AIO) | 596 | 108 | 0 | GPL-3.0 | 2025-12-19 | Office Click-to-Run Retail-to-Volume AIO |
 | 87 | [DrB0rk/Flipper-Zero-Boards](https://github.com/DrB0rk/Flipper-Zero-Boards) | 586 | 34 | 5 | GPL-3.0 | 2024-04-18 | a collection of boards ive designed for the Flipper zero. more are on their way! |
 | 88 | [so87/CISSP-Study-Guide](https://github.com/so87/CISSP-Study-Guide) | 582 | 260 | 1 | — | 2020-12-21 | study material used for the 2018 CISSP exam |
 | 89 | [LussacZheng/video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) | 579 | 101 | 2 | — | 2024-05-22 | Video Downloaders (you-get, youtube-dl, lux) One-Click Deployment Batch.  \|\|  视频下载器 (you-get, youtube-dl, lux) 一键配置脚本。 |
 | 90 | [lesuixin/Hearthstone-Hearthbuddy](https://github.com/lesuixin/Hearthstone-Hearthbuddy) | 579 | 121 | 26 | — | 2023-01-24 | Hearthstone 炉石传说 Hearthbuddy 炉石兄弟 |
 | 91 | [adavak/Win_ISO_Patching_Scripts](https://github.com/adavak/Win_ISO_Patching_Scripts) | 576 | 63 | 0 | MIT | 2026-12-12 | Win_ISO_Patching_Scripts |
-| 92 | [ChrisTitusTech/bypassnro](https://github.com/ChrisTitusTech/bypassnro) | 569 | 294 | 12 | — | 2025-10-07 | Fixing Microsoft's removal of BypassNRO |
+| 92 | [ChrisTitusTech/bypassnro](https://github.com/ChrisTitusTech/bypassnro) | 569 | 293 | 12 | — | 2025-10-07 | Fixing Microsoft's removal of BypassNRO |
 | 93 | [StunlockStudios/vrising-dedicated-server-instructions](https://github.com/StunlockStudios/vrising-dedicated-server-instructions) | 556 | 57 | 130 | — | 2025-05-26 | V Rising Dedicated Server Instructions |
 | 94 | [brett8883/DJI_Super-Patcher](https://github.com/brett8883/DJI_Super-Patcher) | 554 | 124 | 126 | — | 2024-10-22 | Liberate DJI drones. Height limit, NFZ limit, enable Galileo Satellites + more |
 | 95 | [Tavris1/AI-Toolkit-Easy-Install](https://github.com/Tavris1/AI-Toolkit-Easy-Install) | 550 | 42 | 0 | MIT | 2026-11-02 | One-click Portable Windows installation of 'AI-Toolkit by Ostris' |
 | 96 | [Kevincoooool/KS_Diy_Link](https://github.com/Kevincoooool/KS_Diy_Link) | 542 | 278 | 2 | GPL-3.0 | 2021-05-22 | 个人DIY JLINK V9  高速SWD 12000kHz |
-| 97 | [killgcd/justmysocks](https://github.com/killgcd/justmysocks) | 538 | 79 | 13 | — | 2023-05-13 | Just My Socks翻墙教程 |
+| 97 | [killgcd/justmysocks](https://github.com/killgcd/justmysocks) | 539 | 79 | 13 | — | 2023-05-13 | Just My Socks翻墙教程 |
 | 98 | [ziglang/zig-bootstrap](https://github.com/ziglang/zig-bootstrap) | 536 | 112 | 16 | — | 2025-11-25 | take off every zig |
 | 99 | [minihub/LTSC-Add-MicrosoftStore](https://github.com/minihub/LTSC-Add-MicrosoftStore) | 532 | 25 | 0 | NOASSERTION | 2024-12-01 | Add Windows Store to Windows 11 24H2 LTSC |
-| 100 | [JuraSecurity/Worm-GPT](https://github.com/JuraSecurity/Worm-GPT) | 521 | 178 | 19 | — | 2024-08-13 | WormGPT is a malicious AI tool promoted on the dark web as the adversary of ChatGPT. It automates the creation of con... |
+| 100 | [JuraSecurity/Worm-GPT](https://github.com/JuraSecurity/Worm-GPT) | 522 | 179 | 19 | — | 2024-08-13 | WormGPT is a malicious AI tool promoted on the dark web as the adversary of ChatGPT. It automates the creation of con... |

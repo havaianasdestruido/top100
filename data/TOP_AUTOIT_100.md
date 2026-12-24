@@ -1,15 +1,15 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,778** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,782** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,366 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
 | 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,964 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,342 | 327 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,517 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,269 | 812 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,507 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,349 | 327 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,518 | 393 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,268 | 811 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,509 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,351 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 917 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **5,778** total repositories matching `language:
 | 23 | [jschicht/Mft2Csv](https://github.com/jschicht/Mft2Csv) | 290 | 29 | 3 | MIT | 2024-10-07 | Extract $MFT record info and log it to a csv file. |
 | 24 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 276 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
 | 25 | [ixjb94/ForceBindIP-Gui](https://github.com/ixjb94/ForceBindIP-Gui) | 276 | 23 | 0 | — | 2026-04-19 | A GUI For ForceBindIP |
-| 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 219 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
+| 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 220 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
 | 27 | [Universal-Rom-Tools/Universal-XML-Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) | 198 | 43 | 86 | — | 2019-02-27 | Scraper de Rom |
 | 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 189 | 65 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
 | 29 | [broodplank/APKtoJava](https://github.com/broodplank/APKtoJava) | 186 | 53 | 9 | — | 2014-06-01 | Decompile your APKs easily (to java/smali or/and resource) |
@@ -39,8 +39,8 @@ Ranked by stars. GitHub reports **5,778** total repositories matching `language:
 | 33 | [AJMartel/IRTriage](https://github.com/AJMartel/IRTriage) | 139 | 24 | 0 | — | 2016-04-21 | Incident Response Triage - Windows Evidence Collection for Forensic Analysis |
 | 34 | [Sunblood/D2RML](https://github.com/Sunblood/D2RML) | 137 | 20 | 8 | GPL-3.0 | 2022-09-27 | Diablo 2 Resurrected Multilauncher |
 | 35 | [WildByDesign/ACLViewer](https://github.com/WildByDesign/ACLViewer) | 135 | 15 | 0 | GPL-3.0 | 2025-05-04 | ACL Viewer for Windows |
-| 36 | [fiorescarlatto/four-tris](https://github.com/fiorescarlatto/four-tris) | 129 | 14 | 2 | GPL-3.0 | 2025-08-26 | four-tris is a training tool for block-stacking games, built to allow you to quickly explore different situations and... |
-| 37 | [jschicht/UsnJrnl2Csv](https://github.com/jschicht/UsnJrnl2Csv) | 126 | 15 | 1 | MIT | 2022-11-27 | Parser for $UsnJrnl on NTFS |
+| 36 | [fiorescarlatto/four-tris](https://github.com/fiorescarlatto/four-tris) | 129 | 15 | 2 | GPL-3.0 | 2025-08-26 | four-tris is a training tool for block-stacking games, built to allow you to quickly explore different situations and... |
+| 37 | [jschicht/UsnJrnl2Csv](https://github.com/jschicht/UsnJrnl2Csv) | 127 | 15 | 1 | MIT | 2022-11-27 | Parser for $UsnJrnl on NTFS |
 | 38 | [chainski/ForceAdmin](https://github.com/chainski/ForceAdmin) | 121 | 19 | 0 | GPL-3.0 | 2026-02-12 | Collection of script templates to create infinite UAC prompts forcing a user to run as admin ⚠ |
 | 39 | [fediaFedia/Omnimo](https://github.com/fediaFedia/Omnimo) | 121 | 27 | 20 | — | 2024-05-16 | Omnimo UI Official Repository |
 | 40 | [Danp2/au3WebDriver](https://github.com/Danp2/au3WebDriver) | 114 | 23 | 30 | MIT | 2026-07-25 | Web Driver UDF for AutoIt |
@@ -76,8 +76,8 @@ Ranked by stars. GitHub reports **5,778** total repositories matching `language:
 | 70 | [jschicht/SetMace](https://github.com/jschicht/SetMace) | 54 | 7 | 4 | NOASSERTION | 2014-11-10 | Manipulate timestamps on NTFS |
 | 71 | [xLinkOut/telegram-udf-autoit](https://github.com/xLinkOut/telegram-udf-autoit) | 52 | 15 | 6 | MIT | 2024-05-17 | 🚀 Telegram Bot UDFs for AutoIt. |
 | 72 | [sdoddler/D-D-Software-Suite](https://github.com/sdoddler/D-D-Software-Suite) | 51 | 11 | 1 | — | 2018-08-27 | Doddler's D&D Software Suite |
-| 73 | [ptrumpis/snap-camera-server-auto-config](https://github.com/ptrumpis/snap-camera-server-auto-config) | 49 | 14 | 0 | MIT | 2025-05-08 | Snap Camera Server Auto Configuration Tool for Windows and macOS. |
-| 74 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 49 | 2 | 5 | — | 2026-12-24 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 73 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 50 | 2 | 7 | — | 2026-12-24 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 74 | [ptrumpis/snap-camera-server-auto-config](https://github.com/ptrumpis/snap-camera-server-auto-config) | 49 | 14 | 0 | MIT | 2025-05-08 | Snap Camera Server Auto Configuration Tool for Windows and macOS. |
 | 75 | [mlibre2/myLogin](https://github.com/mlibre2/myLogin) | 46 | 18 | 1 | MIT | 2026-07-02 | 🛡️ Secure lock screen Windows 🖥️ |
 | 76 | [KeshHere/POE-Timeless-Jewel-Finder](https://github.com/KeshHere/POE-Timeless-Jewel-Finder) | 46 | 13 | 2 | MIT | 2024-07-19 | Find the best timeless Jewel seed for your needs in POE |
 | 77 | [CroodSolutions/BypassIT](https://github.com/CroodSolutions/BypassIT) | 45 | 13 | 0 | GPL-3.0 | 2025-07-06 | BypassIT is a framework for covert malware delivery and post-exploitation using AutoIT for red / blue team self asses... |

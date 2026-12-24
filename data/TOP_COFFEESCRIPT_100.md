@@ -4,18 +4,18 @@ Ranked by stars. GitHub reports **63,338** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,593 | 3,661 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
+| 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,594 | 3,662 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
 | 2 | [mojs/mojs](https://github.com/mojs/mojs) | 19,009 | 915 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
 | 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,592 | 1,972 | 100 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,106 | 1,005 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,106 | 1,006 | 146 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
 | 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,531 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
 | 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,856 | 1,184 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,230 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
-| 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,957 | 605 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
-| 9 | [danielgtaylor/aglio](https://github.com/danielgtaylor/aglio) | 4,736 | 470 | 135 | — | 2019-05-13 | An API Blueprint renderer with theme support that outputs static HTML |
+| 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,957 | 606 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
+| 9 | [danielgtaylor/aglio](https://github.com/danielgtaylor/aglio) | 4,735 | 470 | 135 | — | 2019-05-13 | An API Blueprint renderer with theme support that outputs static HTML |
 | 10 | [jariz/vibrant.js](https://github.com/jariz/vibrant.js) | 4,573 | 227 | 2 | MIT | 2017-11-28 | Extract prominent colors from an image. JS port of Android's Palette. |
 | 11 | [nicolaskruchten/pivottable](https://github.com/nicolaskruchten/pivottable) | 4,433 | 1,071 | 390 | MIT | 2024-01-06 | Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop. |
-| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,394 | 905 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
+| 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,394 | 904 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
 | 13 | [yakyak/yakyak](https://github.com/yakyak/yakyak) | 3,739 | 301 | 108 | MIT | 2025-09-30 | Desktop chat client for Google Hangouts |
 | 14 | [for-GET/http-decision-diagram](https://github.com/for-GET/http-decision-diagram) | 3,723 | 196 | 16 | Apache-2.0 | 2026-10-15 | An activity diagram to describe the resolution of HTTP response status codes, given various headers. |
 | 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,554 | 410 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **63,338** total repositories matching `language
 | 28 | [chaplinjs/chaplin](https://github.com/chaplinjs/chaplin) | 2,819 | 219 | 45 | NOASSERTION | 2022-12-30 | HTML5 application architecture using Backbone.js |
 | 29 | [jianliaoim/talk-os](https://github.com/jianliaoim/talk-os) | 2,687 | 769 | 9 | MIT | 2017-09-05 | Open source version of jianliao.com |
 | 30 | [jkbrzt/cloudtunes](https://github.com/jkbrzt/cloudtunes) | 2,504 | 228 | 20 | NOASSERTION | 2023-08-26 | Web-based music player for the cloud :cloud: :notes: Play music from YouTube, Dropbox, etc. |
-| 31 | [angular-ui/angular-google-maps](https://github.com/angular-ui/angular-google-maps) | 2,501 | 1,050 | 337 | — | 2018-11-14 | AngularJS directives for the Google Maps Javascript API |
+| 31 | [angular-ui/angular-google-maps](https://github.com/angular-ui/angular-google-maps) | 2,501 | 1,049 | 337 | — | 2018-11-14 | AngularJS directives for the Google Maps Javascript API |
 | 32 | [bergie/hallo](https://github.com/bergie/hallo) | 2,433 | 303 | 97 | MIT | 2020-09-03 | Simple rich text editor (contentEditable) for jQuery UI |
 | 33 | [dmotz/oriDomi](https://github.com/dmotz/oriDomi) | 2,420 | 198 | 9 | MIT | 2026-11-23 | 🪭 Fold up DOM elements like paper |
 | 34 | [node-cache/node-cache](https://github.com/node-cache/node-cache) | 2,372 | 146 | 76 | MIT | 2024-06-04 | a node internal (in-memory) caching module |
@@ -75,8 +75,8 @@ Ranked by stars. GitHub reports **63,338** total repositories matching `language
 | 69 | [easelinc/tourist](https://github.com/easelinc/tourist) | 1,217 | 94 | 13 | — | 2018-10-11 | Simple, flexible tours for your app |
 | 70 | [clutchski/coffeelint](https://github.com/clutchski/coffeelint) | 1,217 | 168 | 87 | NOASSERTION | 2021-10-19 | Lint your CoffeeScript. |
 | 71 | [andreyvit/json-diff](https://github.com/andreyvit/json-diff) | 1,203 | 135 | 32 | MIT | 2026-11-08 | Structural diff for JSON files |
-| 72 | [boennemann/badges](https://github.com/boennemann/badges) | 1,200 | 718 | 9 | — | 2019-04-05 | :flower_playing_cards: Readme Badges – Gotta catch 'em all |
-| 73 | [pksunkara/octonode](https://github.com/pksunkara/octonode) | 1,182 | 232 | 25 | MIT | 2022-12-06 | github api v3 in nodejs |
+| 72 | [boennemann/badges](https://github.com/boennemann/badges) | 1,200 | 717 | 9 | — | 2019-04-05 | :flower_playing_cards: Readme Badges – Gotta catch 'em all |
+| 73 | [pksunkara/octonode](https://github.com/pksunkara/octonode) | 1,181 | 232 | 25 | MIT | 2022-12-06 | github api v3 in nodejs |
 | 74 | [ccd0/4chan-x](https://github.com/ccd0/4chan-x) | 1,170 | 159 | 1,015 | NOASSERTION | 2026-08-27 | Adds various features to anonymous imageboards. |
 | 75 | [linemanjs/lineman](https://github.com/linemanjs/lineman) | 1,166 | 78 | 28 | MIT | 2021-11-12 | Lineman helps you build fat-client JavaScript apps. It produces happiness by building assets, mocking servers, runnin... |
 | 76 | [rs/pushd](https://github.com/rs/pushd) | 1,151 | 216 | 60 | MIT | 2020-07-15 | Blazing fast multi-protocol mobile and web push notification service |
@@ -100,7 +100,7 @@ Ranked by stars. GitHub reports **63,338** total repositories matching `language
 | 94 | [pyalot/webgl-heatmap](https://github.com/pyalot/webgl-heatmap) | 918 | 143 | 10 | — | 2015-06-05 | A high performance WebGL/JS heatmap display library |
 | 95 | [williamngan/pt](https://github.com/williamngan/pt) | 908 | 62 | 10 | Apache-2.0 | 2018-02-13 | An experimental library on point, form, and space. |
 | 96 | [jeremyfa/yaml.js](https://github.com/jeremyfa/yaml.js) | 880 | 140 | 65 | MIT | 2021-03-29 | Standalone JavaScript YAML 1.2 Parser & Encoder. Works under node.js and all major browsers. Also brings command line... |
-| 97 | [openstf/adbkit](https://github.com/openstf/adbkit) | 875 | 259 | 72 | NOASSERTION | 2023-03-24 | A pure Node.js client for the Android Debug Bridge. |
+| 97 | [openstf/adbkit](https://github.com/openstf/adbkit) | 875 | 258 | 72 | NOASSERTION | 2023-03-24 | A pure Node.js client for the Android Debug Bridge. |
 | 98 | [techpines/bone.io](https://github.com/techpines/bone.io) | 850 | 46 | 7 | NOASSERTION | 2014-04-13 | Realtime HTML5 Framework |
 | 99 | [ksylvest/jquery-gridly](https://github.com/ksylvest/jquery-gridly) | 845 | 253 | 20 | MIT | 2026-04-02 | Gridly is a jQuery plugin to enable dragging and dropping as well as resizing on a grid. |
 | 100 | [fredwu/jquery-endless-scroll](https://github.com/fredwu/jquery-endless-scroll) | 837 | 172 | 28 | — | 2017-07-29 | Endless/infinite scrolling/pagination. |

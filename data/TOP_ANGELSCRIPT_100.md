@@ -1,12 +1,12 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,552** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,553** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,475 | 95 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
-| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,471 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
-| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,099 | 74 | 3 | GPL-3.0 | 2026-12-14 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
+| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,472 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
+| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,100 | 74 | 3 | GPL-3.0 | 2026-12-24 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
 | 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 540 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
 | 6 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 277 | 127 | 766 | — | 2026-12-20 | King Arthur's Gold base folder. |
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **2,552** total repositories matching `language:
 | 8 | [TwitchPotPlayer/TwitchPotPlayer](https://github.com/TwitchPotPlayer/TwitchPotPlayer) | 270 | 21 | 18 | GPL-3.0 | 2024-09-30 | Extensions for PotPlayer to watch Twitch streams without streamlinks or any crap. |
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
 | 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
-| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 171 | 6 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
+| 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 171 | 7 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
 | 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 169 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
 | 13 | [mattbatwings/BatPU-2](https://github.com/mattbatwings/BatPU-2) | 152 | 35 | 3 | — | 2026-11-04 |  |
 | 14 | [veritas501/Potplayer-Subtitle-Translate-GoogleFix](https://github.com/veritas501/Potplayer-Subtitle-Translate-GoogleFix) | 126 | 24 | 2 | — | 2022-10-06 | Fix bug(restriction) in potplayer subtitle google translate |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **2,552** total repositories matching `language:
 | 17 | [teachingtechYT/SuperSlicer](https://github.com/teachingtechYT/SuperSlicer) | 98 | 23 | 3 | — | 2022-12-06 |  |
 | 18 | [lindowx/potplayer-shootercn-subtitle](https://github.com/lindowx/potplayer-shootercn-subtitle) | 91 | 12 | 0 | MIT | 2023-07-16 | PotPlayer 射手字幕扩展/插件 |
 | 19 | [chen310/NeteasePotPlayer](https://github.com/chen310/NeteasePotPlayer) | 82 | 4 | 1 | — | 2025-04-06 | PotPlayer 网易云音乐插件：可以直接在 PotPlayer 中播放网易云音乐中的歌曲和视频 |
-| 20 | [hgcat-360/PotPlayer-Extension_yt-dlp](https://github.com/hgcat-360/PotPlayer-Extension_yt-dlp) | 77 | 4 | 0 | GPL-3.0 | 2026-12-22 | PotPlayer Extension to parse streaming sites |
+| 20 | [hgcat-360/PotPlayer-Extension_yt-dlp](https://github.com/hgcat-360/PotPlayer-Extension_yt-dlp) | 78 | 4 | 0 | GPL-3.0 | 2026-12-22 | PotPlayer Extension to parse streaming sites |
 | 21 | [alttpo/alttpo](https://github.com/alttpo/alttpo) | 70 | 10 | 4 | — | 2026-11-30 | Contains AngelScript code for bsnes-as integration and alttp-server |
 | 22 | [cloudsmithy/potplayer_translate_plug_in](https://github.com/cloudsmithy/potplayer_translate_plug_in) | 67 | 5 | 2 | — | 2026-02-06 | PotPlayer 字幕在线翻译插件- 基于aws translate翻译的potplayer实时字幕 |
 | 23 | [rotators/fo2238](https://github.com/rotators/fo2238) | 65 | 37 | 0 | — | 2023-04-26 | FOnline: 2238 and related tools |
@@ -92,7 +92,7 @@ Ranked by stars. GitHub reports **2,552** total repositories matching `language:
 | 86 | [ogmp/ogmp_client](https://github.com/ogmp/ogmp_client) | 11 | 4 | 6 | GPL-2.0 | 2019-03-03 | Client for the Overgrowth Multiplayer mod |
 | 87 | [Ecco-SC/Ecco](https://github.com/Ecco-SC/Ecco) | 11 | 1 | 7 | MPL-2.0 | 2024-09-01 | A complete economy & buy menu plugin for Sven Co-op 5.x |
 | 88 | [Skeletonxf/star-ruler-2-mod-ce](https://github.com/Skeletonxf/star-ruler-2-mod-ce) | 10 | 3 | 0 | MIT | 2026-11-21 | Colonisation Expansion - Star Ruler 2 mod |
-| 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 3 | MIT | 2026-11-16 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
+| 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 4 | MIT | 2026-12-24 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
 | 90 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 10 | 14 | 14 | Unlicense | 2026-12-21 |  |
 | 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 2 | 10 | — | 2026-12-23 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
 | 92 | [mengchunm/PotPlayer_Ollama_RealTimeTranslate](https://github.com/mengchunm/PotPlayer_Ollama_RealTimeTranslate) | 9 | 0 | 1 | — | 2025-11-17 | potplayer插件，用于翻译实时生成字幕为指定语言 |

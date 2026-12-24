@@ -1,13 +1,13 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,571** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,570** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,792 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,093 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,094 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **4,571** total repositories matching `language:
 | 44 | [abbeycode/AppleScripts](https://github.com/abbeycode/AppleScripts) | 128 | 24 | 3 | — | 2019-03-24 | My collection of scripts I've written over the years |
 | 45 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
 | 46 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 116 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
-| 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 11 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
+| 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 12 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
 | 48 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 112 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
 | 49 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
 | 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |

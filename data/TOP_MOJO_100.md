@@ -1,13 +1,13 @@
 # Top 100 Mojo repositories on GitHub
 
-Ranked by stars. GitHub reports **1,609** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,611** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [modular/modular](https://github.com/modular/modular) | 30,322 | 3,303 | 1,265 | NOASSERTION | 2026-12-24 | The Modular Platform (includes MAX & Mojo) |
+| 1 | [modular/modular](https://github.com/modular/modular) | 30,321 | 3,303 | 1,269 | NOASSERTION | 2026-12-24 | The Modular Platform (includes MAX & Mojo) |
 | 2 | [tairov/llama2.mojo](https://github.com/tairov/llama2.mojo) | 2,127 | 141 | 0 | MIT | 2026-09-30 | Inference Llama 2 in one file of pure 🔥 |
 | 3 | [Lightbug-HQ/lightbug_http](https://github.com/Lightbug-HQ/lightbug_http) | 733 | 50 | 9 | MIT | 2026-05-12 | Simple and fast HTTP framework for Mojo |
-| 4 | [modular/mojo-gpu-puzzles](https://github.com/modular/mojo-gpu-puzzles) | 455 | 398 | 3 | NOASSERTION | 2026-12-23 | Learn GPU Programming in Mojo🔥 by Solving Puzzles |
+| 4 | [modular/mojo-gpu-puzzles](https://github.com/modular/mojo-gpu-puzzles) | 455 | 398 | 3 | NOASSERTION | 2026-12-24 | Learn GPU Programming in Mojo🔥 by Solving Puzzles |
 | 5 | [basalt-org/basalt](https://github.com/basalt-org/basalt) | 445 | 28 | 31 | NOASSERTION | 2025-01-18 | A Machine Learning framework from scratch in Pure Mojo 🔥 |
 | 6 | [dorjeduck/llm.mojo](https://github.com/dorjeduck/llm.mojo) | 385 | 17 | 0 | MIT | 2026-10-04 | port of Andrjey Karpathy's llm.c to Mojo |
 | 7 | [Mojo-Numerics-and-Algorithms-group/NuMojo](https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo) | 251 | 30 | 19 | Apache-2.0 | 2026-12-18 | NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python. |
@@ -61,7 +61,7 @@ Ranked by stars. GitHub reports **1,609** total repositories matching `language:
 | 55 | [forfudan/argmojo](https://github.com/forfudan/argmojo) | 24 | 2 | 0 | Apache-2.0 | 2026-12-17 | A feature-rich command-line argument parser library for Mojo, with both builder and struct-based declarative APIs. |
 | 56 | [mzaks/mojo-sort](https://github.com/mzaks/mojo-sort) | 24 | 3 | 0 | MIT | 2026-02-07 |  |
 | 57 | [msaelices/mojo-websockets](https://github.com/msaelices/mojo-websockets) | 23 | 0 | 5 | MIT | 2025-06-22 | Library for building WebSocket servers and clients in Mojo |
-| 58 | [HomericIntelligence/Odyssey](https://github.com/HomericIntelligence/Odyssey) | 23 | 5 | 34 | BSD-3-Clause | 2026-12-23 | Training framework written in Mojo |
+| 58 | [HomericIntelligence/Odyssey](https://github.com/HomericIntelligence/Odyssey) | 23 | 5 | 34 | BSD-3-Clause | 2026-12-24 | Training framework written in Mojo |
 | 59 | [larecs/larecs](https://github.com/larecs/larecs) | 22 | 0 | 47 | NOASSERTION | 2026-12-22 | Larecs🌲 – a performance-oriented archetype-based ECS |
 | 60 | [dbusteed/mojolings](https://github.com/dbusteed/mojolings) | 22 | 2 | 3 | — | 2024-05-12 | Learn to read and write Mojo code by fixing small programs |
 | 61 | [Hammad-hab/CombustUI](https://github.com/Hammad-hab/CombustUI) | 21 | 0 | 0 | MIT | 2026-10-03 | Combustible 🔥 UI prototyping with the FLTK-based framework, CombustUI. |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **1,609** total repositories matching `language:
 | 67 | [ratulb/tenmo](https://github.com/ratulb/tenmo) | 19 | 8 | 4 | MIT | 2026-12-23 | A fast, lean and high performance Tensor library in Mojo🔥 |
 | 68 | [guidorice/mogeo](https://github.com/guidorice/mogeo) | 19 | 1 | 0 | MIT | 2024-03-22 | Mojo geographic and geometric vector features |
 | 69 | [thatstoasty/stump](https://github.com/thatstoasty/stump) | 19 | 2 | 1 | MIT | 2026-12-23 | A Structured Logger for Mojo! Inspired by charmbracelet's `log` package and the Python `structlog` package. |
-| 70 | [msaelices/mojo-regex](https://github.com/msaelices/mojo-regex) | 18 | 5 | 9 | MIT | 2026-12-23 | Mojo Regular Expressions Library |
+| 70 | [msaelices/mojo-regex](https://github.com/msaelices/mojo-regex) | 18 | 5 | 9 | MIT | 2026-12-24 | Mojo Regular Expressions Library |
 | 71 | [martinvuyk/forge-tools](https://github.com/martinvuyk/forge-tools) | 18 | 0 | 0 | NOASSERTION | 2025-08-30 | Tools to extend the functionality of the Mojo standard library |
 | 72 | [ahmetax/Practical-Mojo-Examples](https://github.com/ahmetax/Practical-Mojo-Examples) | 18 | 0 | 0 | MIT | 2026-04-16 | Practical Mojo Examples From Beginner to Advanced |
 | 73 | [ssslakter/stargine](https://github.com/ssslakter/stargine) | 18 | 0 | 0 | Apache-2.0 | 2026-08-28 | A little game engine based on mojo, openGL and SDL3 |

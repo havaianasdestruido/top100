@@ -1,12 +1,12 @@
 # Top 100 Squirrel repositories on GitHub
 
-Ranked by stars. GitHub reports **2,843** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,849** total repositories matching `language:Squirrel`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,800 | 133 | 53 | — | 2026-12-19 | Northstar mono repo |
-| 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 659 | 12 | 20 | GPL-3.0 | 2026-12-11 | Battle Brothers(战场兄弟)中文翻译项目 |
-| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 525 | 73 | 2 | — | 2026-12-23 | Frequently updated War Thunder Datamine repository |
+| 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 660 | 12 | 20 | GPL-3.0 | 2026-12-11 | Battle Brothers(战场兄弟)中文翻译项目 |
+| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 525 | 73 | 2 | — | 2026-12-24 | Frequently updated War Thunder Datamine repository |
 | 4 | [p2r3/HTTPortal](https://github.com/p2r3/HTTPortal) | 433 | 10 | 0 | GPL-3.0 | 2025-05-26 | HTTP/1.1 implementation in Portal 2 |
 | 5 | [CafeFPS/r5_flowstate](https://github.com/CafeFPS/r5_flowstate) | 399 | 56 | 2 | — | 2025-05-05 | Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED) |
 | 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 383 | 36 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
@@ -19,16 +19,16 @@ Ranked by stars. GitHub reports **2,843** total repositories matching `language:
 | 13 | [KelvinShadewing/supertux-advance](https://github.com/KelvinShadewing/supertux-advance) | 95 | 20 | 12 | AGPL-3.0 | 2026-08-09 | A SuperTux game made in Brux GDK with 16bit-style graphics. |
 | 14 | [electricimp/reference](https://github.com/electricimp/reference) | 92 | 65 | 8 | MIT | 2020-12-26 | Electric Imp Reference Code |
 | 15 | [samisalreadytaken/vs_library](https://github.com/samisalreadytaken/vs_library) | 87 | 14 | 0 | MIT | 2025-02-15 | vscript library |
-| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 4 | — | 2026-12-24 |  |
+| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 5 | — | 2026-12-24 |  |
 | 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 22 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
 | 18 | [smilz0/Left4Bots](https://github.com/smilz0/Left4Bots) | 81 | 22 | 27 | — | 2026-02-28 | Improvements for the L4D2 survivor bots |
 | 19 | [Tsuey/L4D2-Community-Update](https://github.com/Tsuey/L4D2-Community-Update) | 80 | 23 | 294 | — | 2025-05-19 | Help us shape the potential future of L4D2 vanilla. |
 | 20 | [p2r3/p2minimap](https://github.com/p2r3/p2minimap) | 64 | 0 | 0 | GPL-3.0 | 2025-05-26 | Browser-based Portal 2 minimap experiment |
-| 21 | [gszabi99/War-Thunder-Mobile-Datamine](https://github.com/gszabi99/War-Thunder-Mobile-Datamine) | 61 | 2 | 0 | — | 2026-12-18 |  |
+| 21 | [gszabi99/War-Thunder-Mobile-Datamine](https://github.com/gszabi99/War-Thunder-Mobile-Datamine) | 61 | 2 | 0 | — | 2026-12-24 |  |
 | 22 | [gflze/CSGO-ZE-Configs](https://github.com/gflze/CSGO-ZE-Configs) | 57 | 67 | 0 | — | 2024-07-11 | A collection of configs for CS:GO ZE |
 | 23 | [misyltoad/riscv-vscript](https://github.com/misyltoad/riscv-vscript) | 56 | 2 | 1 | NOASSERTION | 2022-12-01 | A port of mini-rv32ima to VScript (Squirrel 3) |
 | 24 | [ficool2/TF2Ware_Ultimate](https://github.com/ficool2/TF2Ware_Ultimate) | 56 | 25 | 46 | MIT | 2026-10-31 | TF2Ware Ultimate |
-| 25 | [Battle-Modders/mod-reforged](https://github.com/Battle-Modders/mod-reforged) | 50 | 4 | 94 | — | 2026-12-23 | The main repository for the Battle Brothers Reforged mod. |
+| 25 | [Battle-Modders/mod-reforged](https://github.com/Battle-Modders/mod-reforged) | 50 | 4 | 95 | — | 2026-12-24 | The main repository for the Battle Brothers Reforged mod. |
 | 26 | [L4D2Scripters/vslib](https://github.com/L4D2Scripters/vslib) | 47 | 7 | 6 | — | 2022-10-25 | A simple, powerful VScript library for L4D2 |
 | 27 | [Lin515/L4D2_LinGe_VScripts](https://github.com/Lin515/L4D2_LinGe_VScripts) | 46 | 6 | 1 | MIT | 2026-06-30 | 求生之路2 脚本实现多特控制、伤害与击杀统计、友伤提示、HUD(排行榜、时间)等等 |
 | 28 | [p2sr/Portal2SpeedrunMod](https://github.com/p2sr/Portal2SpeedrunMod) | 42 | 9 | 7 | — | 2026-12-15 | Portal 2 Speedrun Mod - a modification for the game to make it faster to speedrun. |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **2,843** total repositories matching `language:
 | 46 | [mikangogo/JRTrainPack](https://github.com/mikangogo/JRTrainPack) | 24 | 9 | 7 | — | 2022-10-18 | Bve trainsim用アドオンの「JR線車両パック」です。 |
 | 47 | [etsmit/sp_levels](https://github.com/etsmit/sp_levels) | 24 | 2 | 0 | — | 2023-09-17 | Unpacked level scripts and map data for Titanfall 2's single player campaign |
 | 48 | [s-ol/csgo-vscripts](https://github.com/s-ol/csgo-vscripts) | 24 | 11 | 0 | — | 2018-02-19 | Collection of (squirrel) vScripts for CS:GO |
-| 49 | [NiDE-gg/ZE-Configs](https://github.com/NiDE-gg/ZE-Configs) | 24 | 9 | 1 | — | 2026-12-23 | CSS ZE Configs |
+| 49 | [NiDE-gg/ZE-Configs](https://github.com/NiDE-gg/ZE-Configs) | 24 | 9 | 1 | — | 2026-12-24 | CSS ZE Configs |
 | 50 | [newrelic/futurestack14_badge](https://github.com/newrelic/futurestack14_badge) | 24 | 20 | 1 | MIT | 2020-04-02 | Source code for the badges from New Relic's FutureStack 2014 conference |
 | 51 | [deinferno/CSGO-Vscript-collection](https://github.com/deinferno/CSGO-Vscript-collection) | 23 | 1 | 0 | — | 2016-07-07 | Some little collection of scripts that allow to do little more with vscript |
 | 52 | [luizluca/nut-snmpagent](https://github.com/luizluca/nut-snmpagent) | 23 | 3 | 0 | — | 2014-10-22 | SNMP wrapper in order to expose the upsc output into Net-SNMP |

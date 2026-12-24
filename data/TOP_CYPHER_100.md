@@ -1,11 +1,11 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,702** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,705** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 171 | 73 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 35 | Apache-2.0 | 2026-12-23 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 172 | 73 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 36 | Apache-2.0 | 2026-12-24 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
@@ -38,9 +38,9 @@ Ranked by stars. GitHub reports **2,702** total repositories matching `language:
 | 32 | [ikwattro/neo4j-sso-keycloak](https://github.com/ikwattro/neo4j-sso-keycloak) | 15 | 6 | 4 | — | 2025-12-16 | Neo4j SSO with Keycloak setup on Docker |
 | 33 | [sfrechette/adventureworks-neo4j](https://github.com/sfrechette/adventureworks-neo4j) | 15 | 41 | 1 | — | 2025-06-17 | Importing AdventureWorks (SQL Server Sample Database) to Neo4j |
 | 34 | [ongdb-contrib/graph-qabot-demo](https://github.com/ongdb-contrib/graph-qabot-demo) | 14 | 4 | 1 | Apache-2.0 | 2023-04-11 | Graph QABot Demo\| 图谱问答案例 |
-| 35 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
-| 36 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 13 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
-| 37 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 12 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
+| 35 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 13 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
+| 36 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
+| 37 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 13 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
 | 38 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
 | 39 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
 | 40 | [halftermeyer/semantic-lpg-neo4j](https://github.com/halftermeyer/semantic-lpg-neo4j) | 11 | 0 | 0 | — | 2025-11-06 | labeled property graph native ontologies and reasoning |

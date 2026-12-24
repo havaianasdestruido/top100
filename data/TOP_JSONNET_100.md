@@ -6,9 +6,9 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 |---|---|---|---|---|---|---|---|
 | 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,771 | 2,052 | 203 | Apache-2.0 | 2026-12-21 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
 | 2 | [google/jsonnet](https://github.com/google/jsonnet) | 7,611 | 488 | 234 | Apache-2.0 | 2026-03-30 | Jsonnet - The data templating language |
-| 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,505 | 679 | 36 | Apache-2.0 | 2026-12-23 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
+| 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,505 | 679 | 35 | Apache-2.0 | 2026-12-23 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
 | 4 | [monitoringartist/grafana-aws-cloudwatch-dashboards](https://github.com/monitoringartist/grafana-aws-cloudwatch-dashboards) | 2,271 | 795 | 5 | GPL-3.0 | 2026-08-28 | :cloud: 40+ Grafana dashboards for AWS CloudWatch metrics: EC2, Lambda, S3, ELB, EMR, EBS, SNS, SES, SQS, RDS, EFS, E... |
-| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,737 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
+| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,739 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
 | 6 | [kubeflow/examples](https://github.com/kubeflow/examples) | 1,459 | 748 | 112 | Apache-2.0 | 2025-04-14 | A repository to host extended examples and tutorials |
 | 7 | [grafana-cold-storage/grafonnet-lib](https://github.com/grafana-cold-storage/grafonnet-lib) | 1,072 | 208 | 52 | Apache-2.0 | 2026-06-05 | Jsonnet library for generating Grafana dashboard files. |
 | 8 | [carlosedp/cluster-monitoring](https://github.com/carlosedp/cluster-monitoring) | 749 | 196 | 4 | MIT | 2025-08-22 | Cluster monitoring stack for clusters based on Prometheus Operator |
@@ -30,9 +30,9 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 24 | [bitnami/kube-libsonnet](https://github.com/bitnami/kube-libsonnet) | 173 | 50 | 15 | Apache-2.0 | 2023-06-20 | Bitnami's jsonnet library for building Kubernetes manifests |
 | 25 | [CGamesPlay/infra](https://github.com/CGamesPlay/infra) | 162 | 13 | 0 | — | 2026-12-21 | selfhosted infra scripts |
 | 26 | [BlackCCCat/ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) | 160 | 12 | 0 | MIT | 2026-12-21 | iOS端仓（Hamster）输入法、元书（Hamster3）输入法的自定义资源（包含自定义键盘、皮肤、脚本） |
-| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 116 | 69 | Apache-2.0 | 2026-12-24 | Earth Engine Public Data Catalog in STAC form |
+| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 116 | 70 | Apache-2.0 | 2026-12-24 | Earth Engine Public Data Catalog in STAC form |
 | 28 | [DFKI-NLP/thermostat](https://github.com/DFKI-NLP/thermostat) | 142 | 8 | 4 | Apache-2.0 | 2023-06-26 | Collection of NLP model explanations and accompanying analysis tools |
-| 29 | [buildbarn/bb-deployments](https://github.com/buildbarn/bb-deployments) | 140 | 93 | 11 | Apache-2.0 | 2026-12-17 | Example deployments of Buildbarn on various platforms |
+| 29 | [buildbarn/bb-deployments](https://github.com/buildbarn/bb-deployments) | 140 | 93 | 11 | Apache-2.0 | 2026-12-24 | Example deployments of Buildbarn on various platforms |
 | 30 | [adinhodovic/tailscale-exporter](https://github.com/adinhodovic/tailscale-exporter) | 135 | 11 | 0 | Apache-2.0 | 2026-12-20 | A Prometheus exporter that collects metrics from both Tailscale and Headscale tailnets. |
 | 31 | [vmware-archive/kube-manifests](https://github.com/vmware-archive/kube-manifests) | 131 | 27 | 0 | Apache-2.0 | 2021-07-14 | A collection of misc Kubernetes configs for various jobs, as used in Bitnami's production clusters. |
 | 32 | [metalmatze/slo-libsonnet](https://github.com/metalmatze/slo-libsonnet) | 118 | 19 | 16 | Apache-2.0 | 2022-06-29 | Generate Prometheus alerting & recording rules and Grafana dashboards for your SLOs. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 34 | [adinhodovic/argo-cd-mixin](https://github.com/adinhodovic/argo-cd-mixin) | 110 | 14 | 1 | Apache-2.0 | 2026-11-16 | Monitoring mixin for ArgoCD. A set of Grafana dashboards and Prometheus rules for ArgoCD. |
 | 35 | [adinhodovic/kubernetes-autoscaling-mixin](https://github.com/adinhodovic/kubernetes-autoscaling-mixin) | 85 | 14 | 1 | Apache-2.0 | 2026-11-16 | Monitoring mixin for Kubernetes Autoscaling. A set of Grafana dashboards and Prometheus rules for Kubernetes Autoscal... |
 | 36 | [adinhodovic/django-mixin](https://github.com/adinhodovic/django-mixin) | 80 | 3 | 0 | — | 2026-04-27 | Monitoring mixin for Django-prometheus. A set of Grafana dashboards and Prometheus rules for Django. |
-| 37 | [RadxaOS-SDK/rsdk](https://github.com/RadxaOS-SDK/rsdk) | 80 | 64 | 12 | GPL-3.0 | 2026-12-23 | Managed Development Environment for RadxaOS |
+| 37 | [RadxaOS-SDK/rsdk](https://github.com/RadxaOS-SDK/rsdk) | 80 | 64 | 12 | GPL-3.0 | 2026-12-24 | Managed Development Environment for RadxaOS |
 | 38 | [luozikuan/kongshan-suying](https://github.com/luozikuan/kongshan-suying) | 79 | 15 | 0 | — | 2026-12-23 | 一款元书输入法皮肤 |
 | 39 | [kubeflow/kubebench](https://github.com/kubeflow/kubebench) | 78 | 34 | 68 | Apache-2.0 | 2024-06-17 | Repository for benchmarking |
 | 40 | [grafana-cold-storage/cortex-jsonnet](https://github.com/grafana-cold-storage/cortex-jsonnet) | 72 | 51 | 23 | Apache-2.0 | 2023-01-13 | Deprecated: see https://github.com/grafana/mimir/tree/main/operations/mimir instead |
@@ -57,7 +57,7 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 51 | [mkmik/udig](https://github.com/mkmik/udig) | 51 | 4 | 10 | Apache-2.0 | 2026-12-21 | public-key addressed TCP tunnel broker |
 | 52 | [anguslees/kustomize-libsonnet](https://github.com/anguslees/kustomize-libsonnet) | 51 | 7 | 1 | Apache-2.0 | 2021-08-31 | A jsonnet library that implements most of the kustomize operations |
 | 53 | [learnk8s/resource-review-mixin](https://github.com/learnk8s/resource-review-mixin) | 49 | 5 | 1 | Apache-2.0 | 2026-11-20 | A Grafana and Prometheus mixin for reviewing Kubernetes resource usage, requests, limits, throttling, restarts, and O... |
-| 54 | [GoogleCloudPlatform/guest-test-infra](https://github.com/GoogleCloudPlatform/guest-test-infra) | 46 | 55 | 11 | Apache-2.0 | 2026-12-23 | Compute Engine Guest OS - Test infrastructure |
+| 54 | [GoogleCloudPlatform/guest-test-infra](https://github.com/GoogleCloudPlatform/guest-test-infra) | 46 | 55 | 12 | Apache-2.0 | 2026-12-24 | Compute Engine Guest OS - Test infrastructure |
 | 55 | [tarantool/grafana-dashboard](https://github.com/tarantool/grafana-dashboard) | 45 | 15 | 13 | MIT | 2026-12-10 | Dashboard for Tarantool application and database server monitoring with Grafana |
 | 56 | [WarpCloud/walm](https://github.com/WarpCloud/walm) | 45 | 7 | 1 | Apache-2.0 | 2023-04-18 | Warp Application Lifecycle Manager，应用生命周期管理 |
 | 57 | [anguslees/k8s-home](https://github.com/anguslees/k8s-home) | 41 | 4 | 10 | Apache-2.0 | 2026-12-19 | Manifests used for home (private) k8s cluster |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 95 | [povilasv/nodelocaldns-mixin](https://github.com/povilasv/nodelocaldns-mixin) | 17 | 2 | 0 | Apache-2.0 | 2021-06-18 | A set of Prometheus alerts for Node Local DNS. |
 | 96 | [appleboy/ansible-drone](https://github.com/appleboy/ansible-drone) | 17 | 7 | 0 | MIT | 2019-11-27 | Ansible role to configure drone (server and agent) |
 | 97 | [Taipei-HUG/Prometheus-workshop](https://github.com/Taipei-HUG/Prometheus-workshop) | 17 | 6 | 0 | — | 2019-08-21 | Repository for prometheus workshop |
-| 98 | [theplant/plantbuild](https://github.com/theplant/plantbuild) | 16 | 2 | 1 | — | 2026-12-16 | test, build and push docker images, and deploy to kubernetes cluster |
+| 98 | [theplant/plantbuild](https://github.com/theplant/plantbuild) | 16 | 2 | 1 | — | 2026-12-24 | test, build and push docker images, and deploy to kubernetes cluster |
 | 99 | [jdbaldry/helm-jsonnet](https://github.com/jdbaldry/helm-jsonnet) | 16 | 0 | 0 | — | 2020-09-30 | Proof of concept rendering Helm charts from Jsonnet |
 | 100 | [metalmatze/loki-kube-prometheus](https://github.com/metalmatze/loki-kube-prometheus) | 16 | 4 | 1 | Apache-2.0 | 2019-04-22 | Grafana's Loki integrated with kube-prometheus monitoring stack |

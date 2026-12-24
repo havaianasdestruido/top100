@@ -1,6 +1,6 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,793** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,794** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -33,8 +33,8 @@ Ranked by stars. GitHub reports **1,793** total repositories matching `language:
 | 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 27 | NOASSERTION | 2026-12-21 | An expressive modal way to write code (esp. Lisp) in Emacs |
 | 28 | [kiwanami/emacs-deferred](https://github.com/kiwanami/emacs-deferred) | 317 | 44 | 16 | GPL-3.0 | 2022-05-26 | Simple asynchronous functions for emacs lisp |
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-12-09 | ✨ Future-proof your Emacs Lisp customizations! |
-| 30 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
-| 31 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 262 | 13 | 2 | GPL-3.0 | 2026-12-24 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 30 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 263 | 13 | 2 | GPL-3.0 | 2026-12-24 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 31 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
 | 32 | [xuchunyang/elisp-demos](https://github.com/xuchunyang/elisp-demos) | 260 | 25 | 4 | — | 2026-08-26 | Demonstrate Emacs Lisp APIs |
 | 33 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
 | 34 | [skeeto/emacs-aio](https://github.com/skeeto/emacs-aio) | 250 | 17 | 2 | Unlicense | 2026-09-30 | async/await for Emacs Lisp |
@@ -61,8 +61,8 @@ Ranked by stars. GitHub reports **1,793** total repositories matching `language:
 | 55 | [larsbrinkhoff/emacs-cl](https://github.com/larsbrinkhoff/emacs-cl) | 172 | 17 | 9 | GPL-2.0 | 2017-12-14 | Common Lisp implemented in Emacs Lisp. |
 | 56 | [jtmoulia/elisp-koans](https://github.com/jtmoulia/elisp-koans) | 170 | 22 | 3 | Apache-2.0 | 2026-08-22 | Emacs Lisp Koans -- learn elisp through test-driven development. |
 | 57 | [waymondo/frog-jump-buffer](https://github.com/waymondo/frog-jump-buffer) | 166 | 7 | 3 | — | 2025-12-28 | The fastest buffer-jumping Emacs lisp package around |
-| 58 | [Silex/elmacro](https://github.com/Silex/elmacro) | 161 | 16 | 5 | — | 2026-12-09 | Package to display keyboard macros or latest interactive commands as emacs lisp. |
-| 59 | [enzuru/.emacs.d](https://github.com/enzuru/.emacs.d) | 161 | 4 | 0 | GPL-3.0 | 2026-12-13 | A maximalist Emacs config tracking the latest trends |
+| 58 | [enzuru/.emacs.d](https://github.com/enzuru/.emacs.d) | 162 | 4 | 0 | GPL-3.0 | 2026-12-13 | A maximalist Emacs config tracking the latest trends |
+| 59 | [Silex/elmacro](https://github.com/Silex/elmacro) | 161 | 16 | 5 | — | 2026-12-09 | Package to display keyboard macros or latest interactive commands as emacs lisp. |
 | 60 | [purcell/elisp-slime-nav](https://github.com/purcell/elisp-slime-nav) | 159 | 12 | 0 | — | 2026-04-22 | Slime-style navigation of Emacs Lisp source with M-. & M-, |
 | 61 | [rougier/org-bib-mode](https://github.com/rougier/org-bib-mode) | 144 | 6 | 7 | GPL-3.0 | 2022-08-22 | An Emacs minor mode for literate & annotated bibliography |
 | 62 | [burtonsamograd/emacs-jit](https://github.com/burtonsamograd/emacs-jit) | 143 | 8 | 1 | GPL-3.0 | 2016-12-03 | Emacs with an Emacs Lisp JIT (Just In Time) compiler using libjit. |
@@ -81,9 +81,9 @@ Ranked by stars. GitHub reports **1,793** total repositories matching `language:
 | 75 | [rougier/sideframe](https://github.com/rougier/sideframe) | 95 | 1 | 4 | GPL-3.0 | 2022-09-03 | Emacs side frames |
 | 76 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
 | 77 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
-| 78 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
-| 79 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
-| 80 | [LispMachineLab/lispm-agent](https://github.com/LispMachineLab/lispm-agent) | 85 | 11 | 3 | AGPL-3.0 | 2026-12-22 | LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp ... |
+| 78 | [LispMachineLab/lispm-agent](https://github.com/LispMachineLab/lispm-agent) | 88 | 11 | 4 | AGPL-3.0 | 2026-12-24 | LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp ... |
+| 79 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
+| 80 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
 | 81 | [Wilfred/refine](https://github.com/Wilfred/refine) | 85 | 7 | 8 | — | 2024-09-14 | interactive value editing in emacs lisp |
 | 82 | [andreasjansson/language-detection.el](https://github.com/andreasjansson/language-detection.el) | 81 | 7 | 3 | — | 2016-11-23 | Automatic programming language detection of code snippets, in Emacs Lisp |
 | 83 | [redraiment/wechat.el](https://github.com/redraiment/wechat.el) | 80 | 24 | 3 | — | 2013-10-24 | 用Emacs Lisp开发的微信小游戏； Wechat game in Email Lisp |

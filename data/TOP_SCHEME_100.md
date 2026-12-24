@@ -1,16 +1,16 @@
 # Top 100 Scheme repositories on GitHub
 
-Ranked by stars. GitHub reports **22,376** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,391** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [cisco/ChezScheme](https://github.com/cisco/ChezScheme) | 7,401 | 1,044 | 163 | Apache-2.0 | 2026-12-22 | Chez Scheme |
+| 1 | [cisco/ChezScheme](https://github.com/cisco/ChezScheme) | 7,403 | 1,044 | 163 | Apache-2.0 | 2026-12-22 | Chez Scheme |
 | 2 | [opencog/opencog](https://github.com/opencog/opencog) | 2,485 | 736 | 47 | NOASSERTION | 2025-08-26 | A framework for integrated Artificial Intelligence & Artificial General Intelligence (AGI) |
 | 3 | [JeffBezanson/femtolisp](https://github.com/JeffBezanson/femtolisp) | 1,726 | 123 | 21 | BSD-3-Clause | 2020-02-26 | a lightweight, robust, scheme-like lisp implementation |
 | 4 | [addy-dclxvi/i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack) | 1,664 | 167 | 12 | — | 2026-11-23 | A simple guide (and example of configuration) about how to install i3 & its and essentials packages, then make them l... |
 | 5 | [gambit/gambit](https://github.com/gambit/gambit) | 1,445 | 207 | 300 | — | 2026-12-21 | Gambit is an efficient implementation of the Scheme programming language. |
 | 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,430 | 92 | 53 | NOASSERTION | 2026-12-09 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
-| 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,417 | 172 | 101 | NOASSERTION | 2026-12-21 | Official chibi-scheme repository |
+| 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,417 | 172 | 101 | NOASSERTION | 2026-12-24 | Official chibi-scheme repository |
 | 8 | [google/schism](https://github.com/google/schism) | 1,275 | 67 | 24 | Apache-2.0 | 2021-08-30 | A self-hosting Scheme to WebAssembly compiler |
 | 9 | [mighty-gerbils/gerbil](https://github.com/mighty-gerbils/gerbil) | 1,269 | 119 | 170 | LGPL-2.1 | 2026-12-15 | Gerbil Scheme public release mirror; development happens at https://gerbil.cons.io |
 | 10 | [jiacai2050/sicp](https://github.com/jiacai2050/sicp) | 1,234 | 178 | 13 | — | 2020-01-03 | 📖 SICP 读书笔记，习题解答 |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **22,376** total repositories matching `language
 | 12 | [eholk/harlan](https://github.com/eholk/harlan) | 1,189 | 81 | 68 | NOASSERTION | 2015-11-04 | A language for GPU computing. |
 | 13 | [webyrd/Barliman](https://github.com/webyrd/Barliman) | 1,086 | 31 | 4 | MIT | 2026-08-16 | Prototype smart text editor |
 | 14 | [namin/inc](https://github.com/namin/inc) | 980 | 116 | 1 | MIT | 2019-10-09 | an incremental approach to compiler construction |
-| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 914 | 89 | 179 | NOASSERTION | 2026-12-23 | Scheme Scripting Engine |
+| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 915 | 90 | 179 | NOASSERTION | 2026-12-24 | Scheme Scripting Engine |
 | 16 | [justinethier/cyclone](https://github.com/justinethier/cyclone) | 887 | 48 | 82 | MIT | 2026-03-13 | :cyclone: A brand-new compiler that allows practical application development using R7RS Scheme. We provide modern fea... |
 | 17 | [huangzworks/SICP-answers](https://github.com/huangzworks/SICP-answers) | 877 | 182 | 55 | — | 2022-04-01 | 我的 SICP 解题集 |
 | 18 | [Phantas0s/.dotfiles](https://github.com/Phantas0s/.dotfiles) | 742 | 75 | 1 | — | 2026-10-16 | :fireworks: Arch Linux with i3 / nvim / tmux / urxvt / zsh / ... |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **22,376** total repositories matching `language
 | 24 | [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) | 475 | 41 | 6 | Apache-2.0 | 2022-07-05 | Simple statusline component that shows what scope you are working inside |
 | 25 | [evilbinary/scheme-lib](https://github.com/evilbinary/scheme-lib) | 474 | 45 | 0 | MIT | 2024-02-27 | 鸭库 duck lib scheme for gui gles gl slib openal socket web mongodb box2d game glfw mysql libevent  libuv uv json http ... |
 | 26 | [ChrisTitusTech/Debian-titus](https://github.com/ChrisTitusTech/Debian-titus) | 471 | 151 | 27 | GPL-3.0 | 2024-04-21 | Debian customizations from Chris Titus Tech |
-| 27 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 449 | 36 | 22 | EPL-2.0 | 2026-12-24 | A Clojure compiler implemented on top of Chez Scheme |
+| 27 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 449 | 37 | 20 | EPL-2.0 | 2026-12-24 | A Clojure compiler implemented on top of Chez Scheme |
 | 28 | [bintracker/bintracker](https://github.com/bintracker/bintracker) | 445 | 10 | 4 | MIT | 2025-05-25 | A hackable Chiptune Audio Workstation. https://bintracker.org |
 | 29 | [the-little-prover/j-bob](https://github.com/the-little-prover/j-bob) | 438 | 69 | 5 | BSD-2-Clause | 2024-02-08 |  |
 | 30 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 437 | 20 | 6 | Apache-2.0 | 2026-12-20 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **22,376** total repositories matching `language
 | 33 | [theGuildHall/pwnbox](https://github.com/theGuildHall/pwnbox) | 422 | 79 | 4 | — | 2022-09-22 | Instructions on how to create your very own Pwnbox, originally created by HTB |
 | 34 | [IronScheme/IronScheme](https://github.com/IronScheme/IronScheme) | 416 | 45 | 25 | NOASSERTION | 2026-01-15 | IronScheme |
 | 35 | [ivanjovanovic/sicp](https://github.com/ivanjovanovic/sicp) | 404 | 71 | 2 | — | 2022-02-11 | Structure and Interpretation of Computer Programs study notes with exercise solutions |
-| 36 | [scality/metalk8s](https://github.com/scality/metalk8s) | 395 | 47 | 509 | Apache-2.0 | 2026-12-23 | An opinionated Kubernetes distribution with a focus on long-term on-prem deployments |
+| 36 | [scality/metalk8s](https://github.com/scality/metalk8s) | 395 | 47 | 510 | Apache-2.0 | 2026-12-24 | An opinionated Kubernetes distribution with a focus on long-term on-prem deployments |
 | 37 | [akeep/scheme-to-c](https://github.com/akeep/scheme-to-c) | 372 | 43 | 0 | MIT | 2021-05-01 | A small nanopass compiler from a subset of Scheme to C.  (Developed for Clojure Conj 2013) |
 | 38 | [miniKanren/miniKanren](https://github.com/miniKanren/miniKanren) | 369 | 31 | 4 | MIT | 2018-04-11 | Canonical miniKanren implementation |
 | 39 | [chenyukang/eopl](https://github.com/chenyukang/eopl) | 364 | 66 | 3 | — | 2018-11-06 | my solutions to EOPL3 |
@@ -49,7 +49,7 @@ Ranked by stars. GitHub reports **22,376** total repositories matching `language
 | 43 | [akeep/nanopass-framework](https://github.com/akeep/nanopass-framework) | 324 | 41 | 0 | MIT | 2021-05-01 | The new nanopass framework; an embedded DSL for writing compilers in Scheme |
 | 44 | [jasonhemann/microKanren](https://github.com/jasonhemann/microKanren) | 324 | 35 | 0 | — | 2014-06-12 | The implementation of microKanren, a featherweight relational programming language |
 | 45 | [hjcapple/reading-sicp](https://github.com/hjcapple/reading-sicp) | 319 | 43 | 0 | MIT | 2023-12-08 | 《计算机程序的构造和解释》(SICP) 解题集 |
-| 46 | [ufo5260987423/scheme-langserver](https://github.com/ufo5260987423/scheme-langserver) | 300 | 21 | 6 | NOASSERTION | 2026-12-04 | Scheme language server |
+| 46 | [ufo5260987423/scheme-langserver](https://github.com/ufo5260987423/scheme-langserver) | 300 | 21 | 6 | NOASSERTION | 2026-12-24 | Scheme language server |
 | 47 | [Calysto/calysto_scheme](https://github.com/Calysto/calysto_scheme) | 299 | 27 | 1 | BSD-3-Clause | 2026-07-25 | A Scheme kernel for Jupyter that can use Python libraries |
 | 48 | [SystemCrafters/guix-installer](https://github.com/SystemCrafters/guix-installer) | 292 | 43 | 18 | GPL-3.0 | 2026-03-25 | A GNU Guix installer image with the full Linux kernel! |
 | 49 | [uim/uim](https://github.com/uim/uim) | 286 | 79 | 31 | NOASSERTION | 2026-12-20 | A multilingual input method framework |
