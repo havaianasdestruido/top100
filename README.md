@@ -4,9 +4,9 @@
 hour from the GitHub Search API and published as raw JSONL you can download without an
 API key.**
 
-🌐 **Website:** <https://havaianasdestruido.github.io/top100/> · 📦 **Data:**
+🌐 **Website:** <https://pato.is-a.dev/top100/> · 📦 **Data:**
 [`data/JSONL/`](data/JSONL) · 📖 **Methodology:**
-[how the lists are built](https://havaianasdestruido.github.io/top100/methodology.html)
+[how the lists are built](https://pato.is-a.dev/top100/methodology.html)
 
 <a href="https://www.star-history.com/?repos=havaianasdestruido%2Ftop100&type=date&legend=top-left">
  <picture>
@@ -22,8 +22,8 @@ API key.**
 | --- | --- |
 | [`data/JSONL/<language>.jsonl`](data/JSONL) | One line per repository — the **full, untouched** object GitHub's Search API returns: owner, licence, topics, every count, every timestamp. 46 files × 100 records = 4,600 repositories. |
 | [`data/TOP_<LANGUAGE>_100.md`](data) | A readable table per language: rank, name, stars, forks, open issues, licence, last push, description. |
-| [The website](https://havaianasdestruido.github.io/top100/) | One indexable page per language (`Top 100 Rust Repositories by Stars`), a language index, statistics, a methodology page, a dataset field reference, a comparison against GitHub Trending and other ranking sites, and an FAQ. |
-| [`feed.xml`](https://havaianasdestruido.github.io/top100/feed.xml) | RSS of data updates — one item per language, refreshed daily. |
+| [The website](https://pato.is-a.dev/top100/) | One indexable page per language (`Top 100 Rust Repositories by Stars`), a language index, statistics, a methodology page, a dataset field reference, a comparison against GitHub Trending and other ranking sites, and an FAQ. |
+| [`feed.xml`](https://pato.is-a.dev/top100/feed.xml) | RSS of data updates — one item per language, refreshed daily. |
 
 No scraping, no API key, no rate limit for readers: the JSONL files are static and
 cacheable, and the whole dataset is ~21 MB.
@@ -49,7 +49,7 @@ Refreshed daily; these numbers are generated from the live dataset on every buil
 Refreshed 24 December 2026, 03:55 UTC — these ten are the most-starred repositories across every language Top100 tracks.
 <!-- LEADERS:END -->
 
-See the [statistics table](https://havaianasdestruido.github.io/top100/#statistics) for
+See the [statistics table](https://pato.is-a.dev/top100/#statistics) for
 all 46 languages.
 
 ## How it works
@@ -67,7 +67,7 @@ refresh of all 46 languages costs **46 Search API requests**.
 
 A scheduled GitHub Actions workflow runs that once a day, writes the JSONL and Markdown
 files, rebuilds the website and commits everything back to this repository. The
-[methodology page](https://havaianasdestruido.github.io/top100/methodology.html)
+[methodology page](https://pato.is-a.dev/top100/methodology.html)
 documents the query, the rate-limit back-off, the fields the Search API omits and the
 known limitations.
 
@@ -127,7 +127,7 @@ tools, all same-origin, retuned per page type:
 
 Machines can read the same catalogue from
 [`data/webmcp-manifest.json`](data/webmcp-manifest.json); the human-readable version is
-[webmcp.html](https://havaianasdestruido.github.io/top100/webmcp.html).
+[webmcp.html](https://pato.is-a.dev/top100/webmcp.html).
 
 ## Languages
 

@@ -999,7 +999,7 @@ function testSources() {
     const hosts = new Set();
     for (const match of code.matchAll(/https?:\/\/([a-z0-9.-]+)/gi)) hosts.add(match[1]);
     const allowed = new Set(["developer.chrome.com", "github.com",
-      "havaianasdestruido.github.io"]);
+      "pato.is-a.dev"]);
     const strays = [...hosts].filter((h) => !allowed.has(h));
     ok(strays.length === 0, `${name} references no third-party endpoints`, strays.join(", "));
     ok(!/http:\/\//.test(code), `${name} contains no plaintext http URL`);

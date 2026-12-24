@@ -1,6 +1,6 @@
 /*!
  * Top100 — WebMCP core runtime (v1.0.0)
- * https://havaianasdestruido.github.io/top100/webmcp.html
+ * https://pato.is-a.dev/top100/webmcp.html
  *
  * Brings Web Model Context Protocol support to this static site:
  *   1. Uses the browser's native `document.modelContext` when it exists

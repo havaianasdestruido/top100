@@ -274,7 +274,7 @@
     pages: ["all"],
     execute: function (args) {
       var site = Core.data.site || {};
-      var base = clean(site.base_url, 120) || "https://havaianasdestruido.github.io/top100";
+      var base = clean(site.base_url, 120) || "https://pato.is-a.dev/top100";
       var langs = Core.data.languages || [];
       var family = args.family || "all";
 

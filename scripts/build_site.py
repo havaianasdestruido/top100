@@ -1277,7 +1277,7 @@ def build_sitemap(ctx):
 
 
 def build_robots(ctx):
-    return f"""# Top100 — https://havaianasdestruido.github.io/top100/
+    return f"""# Top100 — {C.BASE_URL}/
 # Everything here is public, static and meant to be read by humans and agents alike.
 
 User-agent: *
