@@ -1,10 +1,10 @@
 {
  "schema": "top100.webmcp-context/1",
- "generated_at": "2026-12-24T14:08:41Z",
+ "generated_at": "2026-12-25T03:40:07Z",
  "faq": [
   {
    "q": "What are the top GitHub repositories by stars right now?",
-   "a": "As of 24 December 2026, the most-starred repositories on GitHub are morluto/rea with 509,542 stars, public-apis/public-apis with 506,152, freeCodeCamp/freeCodeCamp with 460,529, EbookFoundation/free-programming-books with 404,282 and openclaw/openclaw with 396,716. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
+   "a": "As of 25 December 2026, the most-starred repositories on GitHub are morluto/rea with 510,034 stars, public-apis/public-apis with 506,208, freeCodeCamp/freeCodeCamp with 460,544, EbookFoundation/free-programming-books with 404,304 and openclaw/openclaw with 396,756. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
   },
   {
    "q": "Where can I find a top 100 GitHub repositories list?",
@@ -32,7 +32,7 @@
   },
   {
    "q": "What is the average number of GitHub stars and how do repos rank by stars?",
-   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 546 stars and the mean is 8,387, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,519 for Python. See the statistics table for the per-language thresholds."
+   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 546 stars and the mean is 8,391, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,527 for Python. See the statistics table for the per-language thresholds."
   },
   {
    "q": "Is the Top100 dataset free to use?",
@@ -48,7 +48,7 @@
   },
   {
    "q": "Do the lists include forks and archived repositories?",
-   "a": "Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,616 listed repositories are forks. Archived repositories are included, and 644 of them are archived and read-only."
+   "a": "Forks, no; archived repositories, yes. GitHub's repository search excludes forks unless the query adds fork:true or fork:only, which is why 0 of the 9,616 listed repositories are forks. Archived repositories are included, and 643 of them are archived and read-only."
   },
   {
    "q": "Why is my repository missing from a top 100 list?",
@@ -64,7 +64,7 @@
   },
   {
    "q": "How should I cite or attribute the dataset?",
-   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 24 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
+   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 25 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
   }
  ],
  "docs": [

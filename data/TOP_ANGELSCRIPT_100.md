@@ -1,6 +1,6 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,553** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,559** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **2,553** total repositories matching `language:
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
 | 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
 | 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 171 | 7 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
-| 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 169 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
+| 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 170 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
 | 13 | [mattbatwings/BatPU-2](https://github.com/mattbatwings/BatPU-2) | 152 | 35 | 3 | — | 2026-11-04 |  |
 | 14 | [veritas501/Potplayer-Subtitle-Translate-GoogleFix](https://github.com/veritas501/Potplayer-Subtitle-Translate-GoogleFix) | 126 | 24 | 2 | — | 2022-10-06 | Fix bug(restriction) in potplayer subtitle google translate |
 | 15 | [gene9831/AliyunDrivePotPlayer](https://github.com/gene9831/AliyunDrivePotPlayer) | 123 | 26 | 0 | — | 2024-04-07 | PotPlayer 在线播放阿里云盘视频外链 |
@@ -92,9 +92,9 @@ Ranked by stars. GitHub reports **2,553** total repositories matching `language:
 | 86 | [ogmp/ogmp_client](https://github.com/ogmp/ogmp_client) | 11 | 4 | 6 | GPL-2.0 | 2019-03-03 | Client for the Overgrowth Multiplayer mod |
 | 87 | [Ecco-SC/Ecco](https://github.com/Ecco-SC/Ecco) | 11 | 1 | 7 | MPL-2.0 | 2024-09-01 | A complete economy & buy menu plugin for Sven Co-op 5.x |
 | 88 | [Skeletonxf/star-ruler-2-mod-ce](https://github.com/Skeletonxf/star-ruler-2-mod-ce) | 10 | 3 | 0 | MIT | 2026-11-21 | Colonisation Expansion - Star Ruler 2 mod |
-| 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 4 | MIT | 2026-12-24 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
+| 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 3 | MIT | 2026-12-24 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
 | 90 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 10 | 14 | 14 | Unlicense | 2026-12-21 |  |
-| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 2 | 10 | — | 2026-12-23 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
+| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 2 | 10 | — | 2026-12-25 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
 | 92 | [mengchunm/PotPlayer_Ollama_RealTimeTranslate](https://github.com/mengchunm/PotPlayer_Ollama_RealTimeTranslate) | 9 | 0 | 1 | — | 2025-11-17 | potplayer插件，用于翻译实时生成字幕为指定语言 |
 | 93 | [G-Paris/kawapai](https://github.com/G-Paris/kawapai) | 9 | 7 | 3 | — | 2020-10-08 | Python library for interfacing with Kawasaki D, E and F series controllers |
 | 94 | [ArchivesML/north-korean-flash-games](https://github.com/ArchivesML/north-korean-flash-games) | 9 | 2 | 0 | — | 2019-01-08 | Decompiled sourcecode of Flash games from the government websites of the Democratic People's Republic of Korea (North... |

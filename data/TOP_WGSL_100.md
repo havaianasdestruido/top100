@@ -1,12 +1,12 @@
 # Top 100 WGSL repositories on GitHub
 
-Ranked by stars. GitHub reports **594** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **597** total repositories matching `language:WGSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [PistonDevelopers/piston-examples](https://github.com/PistonDevelopers/piston-examples) | 355 | 84 | 26 | MIT | 2026-10-11 | A collection of examples using the Piston game engine |
 | 2 | [chenmozhijin/NijiLucid](https://github.com/chenmozhijin/NijiLucid) | 262 | 17 | 12 | NOASSERTION | 2026-09-10 | 基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 \| A WebGPU browser extension with multiple super-resolution models for real-tim... |
-| 3 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 172 | 24 | 0 | MIT | 2026-12-20 | 러스트기반 구동 AI 잡다한 연구 |
+| 3 | [octopus7/rustlab](https://github.com/octopus7/rustlab) | 174 | 24 | 0 | MIT | 2026-12-20 | 러스트기반 구동 AI 잡다한 연구 |
 | 4 | [Anime4KWebBoost/Anime4K-WebGPU](https://github.com/Anime4KWebBoost/Anime4K-WebGPU) | 140 | 9 | 3 | MIT | 2024-06-07 | Implementation of Anime4K in WebGPU |
 | 5 | [Ludicon/spark.js](https://github.com/Ludicon/spark.js) | 138 | 8 | 9 | NOASSERTION | 2026-12-21 | Real-Time GPU Texture Codecs for the Web |
 | 6 | [FL33TW00D/wgpu-mm](https://github.com/FL33TW00D/wgpu-mm) | 73 | 4 | 2 | — | 2024-03-15 |  |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **594** total repositories matching `language:WG
 | 29 | [SamG-Coder/stratum-hyperdetail](https://github.com/SamG-Coder/stratum-hyperdetail) | 9 | 3 | 0 | MIT | 2026-09-19 |  |
 | 30 | [gokayfem/ember-grove-valley](https://github.com/gokayfem/ember-grove-valley) | 9 | 1 | 0 | — | 2026-11-21 | A fully procedural 720p valley rendered in five GLSL passes |
 | 31 | [C-none/Web-RTRT](https://github.com/C-none/Web-RTRT) | 9 | 0 | 0 | MIT | 2024-06-17 |  |
-| 32 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 4 | — | 2026-12-21 | Real-time WebGPU shader playground for images, video, and webcam effects. |
+| 32 | [ford442/image_video_effects](https://github.com/ford442/image_video_effects) | 9 | 0 | 4 | — | 2026-12-24 | Real-time WebGPU shader playground for images, video, and webcam effects. |
 | 33 | [shanecelis/bevy_terminal_shader](https://github.com/shanecelis/bevy_terminal_shader) | 9 | 1 | 1 | Apache-2.0 | 2024-07-23 | An old school terminal shader for the bevy game engine |
 | 34 | [haihala/bevy-shader-testing](https://github.com/haihala/bevy-shader-testing) | 9 | 0 | 0 | — | 2025-10-07 | A repo I use as a playground for testing various shaders. |
 | 35 | [jeantimex/lenticular-lens](https://github.com/jeantimex/lenticular-lens) | 8 | 2 | 1 | MIT | 2026-05-03 | WebGPU Lenticular Lens & Holographic Card Simulator |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **594** total repositories matching `language:WG
 | 48 | [XorDev/Singularity](https://github.com/XorDev/Singularity) | 5 | 1 | 0 | MIT | 2025-07-18 |  |
 | 49 | [al1h3n/apple-skills](https://github.com/al1h3n/apple-skills) | 5 | 0 | 0 | — | 2026-11-29 | Skills for Apple Human Interface Guidelines, iOS interface design, and Liquid Glass materials. |
 | 50 | [almarklein/ppaa-experiments](https://github.com/almarklein/ppaa-experiments) | 4 | 0 | 1 | MIT | 2026-10-27 | Compare post-processing aa methods (and ssaa) |
-| 51 | [matthew777777/CinematicRAWStudio-Android](https://github.com/matthew777777/CinematicRAWStudio-Android) | 4 | 1 | 0 | GPL-3.0 | 2026-12-23 | A native Android editor for .CRAW raw video an any RAW photos: browse takes, grade them with RapidRAW own image proce... |
+| 51 | [matthew777777/CinematicRAWStudio-Android](https://github.com/matthew777777/CinematicRAWStudio-Android) | 4 | 1 | 0 | GPL-3.0 | 2026-12-24 | A native Android editor for .CRAW raw video an any RAW photos: browse takes, grade them with RapidRAW own image proce... |
 | 52 | [hollinwilkins/wb_segsort](https://github.com/hollinwilkins/wb_segsort) | 4 | 0 | 0 | NOASSERTION | 2026-09-25 | WebGPU Binning Segmented Sort |
 | 53 | [ordinals-wallet/tapvanitygen](https://github.com/ordinals-wallet/tapvanitygen) | 4 | 2 | 0 | MIT | 2026-07-20 | Taproot Vanity Address Miner |
 | 54 | [jtsorlinis/nBodyWebGPU](https://github.com/jtsorlinis/nBodyWebGPU) | 4 | 0 | 0 | — | 2026-11-11 |  |
@@ -66,41 +66,41 @@ Ranked by stars. GitHub reports **594** total repositories matching `language:WG
 | 60 | [Neopallium/bevy_fake_interior](https://github.com/Neopallium/bevy_fake_interior) | 4 | 0 | 0 | — | 2025-01-12 | Fake interior material for Bevy |
 | 61 | [UnveilStudio/wgsl-shm](https://github.com/UnveilStudio/wgsl-shm) | 4 | 0 | 0 | MIT | 2026-09-25 | Real-time WGSL compute shaders on AMD iGPU → TouchDesigner Shared Memory In TOP or NDI. 4K @ 60+ fps with a live HTML... |
 | 62 | [WebGPU-Art/protea-ts-workflow](https://github.com/WebGPU-Art/protea-ts-workflow) | 3 | 0 | 0 | — | 2023-11-26 | Fireworks example based on Protea |
-| 63 | [seanpm2001/Learn-WGSL](https://github.com/seanpm2001/Learn-WGSL) | 3 | 1 | 0 | GPL-3.0 | 2024-05-22 | 📚️ A repository for showcasing my knowledge of the WGSL programming language, and continuing to learn the language. |
-| 64 | [WebGPU-Art/lagopus](https://github.com/WebGPU-Art/lagopus) | 3 | 0 | 3 | — | 2026-12-24 | Calcit binding for lagopus.ts , for WebGPU based toys |
+| 63 | [WebGPU-Art/lagopus](https://github.com/WebGPU-Art/lagopus) | 3 | 0 | 4 | — | 2026-12-25 | Calcit binding for lagopus.ts , for WebGPU based toys |
+| 64 | [seanpm2001/Learn-WGSL](https://github.com/seanpm2001/Learn-WGSL) | 3 | 1 | 0 | GPL-3.0 | 2024-05-22 | 📚️ A repository for showcasing my knowledge of the WGSL programming language, and continuing to learn the language. |
 | 65 | [Elabajaba/bevy_cmaa2](https://github.com/Elabajaba/bevy_cmaa2) | 3 | 1 | 2 | — | 2024-03-04 |  |
 | 66 | [Wealthometer/scaling-giggle](https://github.com/Wealthometer/scaling-giggle) | 3 | 0 | 0 | — | 2026-11-08 |  |
 | 67 | [cut-hand/spektra-web](https://github.com/cut-hand/spektra-web) | 3 | 0 | 0 | GPL-3.0 | 2026-10-31 | 纯浏览器胶片暗房：25 款胶片、9 款印相材料、RAW 本地显影、TIFF 与批量导出。基于 SpektraLab / spektrafilm 的实验移植。 |
 | 68 | [entrenchedosx/GTA5](https://github.com/entrenchedosx/GTA5) | 3 | 7 | 1 | MIT | 2026-10-15 | WebAssembly/WebGPU browser client, local setup tools and measured performance work |
 | 69 | [weijiekoh/wgsl-experiments](https://github.com/weijiekoh/wgsl-experiments) | 3 | 1 | 0 | — | 2023-09-07 |  |
-| 70 | [aresbit/game-dev-skill](https://github.com/aresbit/game-dev-skill) | 3 | 1 | 0 | MIT | 2026-10-15 | Claude Code skill: 用 AI 从零制作可玩 3D 游戏的流水线——PRD → 多视角参考图 → text-to-3D 资产 → 引擎 MCP 搭场景写代码 → 独立 agent 多机位盲审。Five-stage pi... |
-| 71 | [AngkasaMuhammad/Silsilatayn-tanam-apokat](https://github.com/AngkasaMuhammad/Silsilatayn-tanam-apokat) | 3 | 0 | 0 | CC0-1.0 | 2025-09-06 | Animasi seorang petarung disuruh tanam biji apokat yang dislepet pake rantai bunga |
-| 72 | [mokugen/dnam](https://github.com/mokugen/dnam) | 3 | 0 | 6 | NOASSERTION | 2026-12-23 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
-| 73 | [cristiano-s-r-filho/hashcracker](https://github.com/cristiano-s-r-filho/hashcracker) | 3 | 0 | 0 | MIT | 2026-06-28 | Cracking hashes with WGPU |
-| 74 | [webgpu-tools/wesl-testsuite](https://github.com/webgpu-tools/wesl-testsuite) | 2 | 1 | 1 | Apache-2.0 | 2026-08-06 | Shared tests for WESL |
-| 75 | [Mrmayman/rustracer](https://github.com/Mrmayman/rustracer) | 2 | 0 | 0 | GPL-3.0 | 2025-10-29 | A real time raytracer in Rust |
-| 76 | [AngkasaMuhammad/Dua_Rantai](https://github.com/AngkasaMuhammad/Dua_Rantai) | 2 | 0 | 0 | MIT | 2026-11-10 | Animasi tentang rantai bunga & stick bomb |
-| 77 | [Perdume/meridian-shaders](https://github.com/Perdume/meridian-shaders) | 2 | 0 | 1 | MIT | 2026-11-03 | Meridian: a shader pack for Horizon (the Rust Minecraft: Java Edition) — shadow-mapped sun, clear water, stars and au... |
-| 78 | [SamG-Coder/FLOOF-CUDA](https://github.com/SamG-Coder/FLOOF-CUDA) | 2 | 0 | 0 | MIT | 2026-09-16 | A playable procedural creature meadow: CUDA WebShader, WebGPU fur, rigging, grass and 24-sample rendering. |
-| 79 | [Evan-lhm/vivid-horizon-raytracing](https://github.com/Evan-lhm/vivid-horizon-raytracing) | 2 | 1 | 2 | MIT | 2026-11-21 | Vivid Horizon Vibrant: a ray-traced shader pack for Horizon (shader API 0.2) |
-| 80 | [SamG-Coder/xylem-cuda](https://github.com/SamG-Coder/xylem-cuda) | 2 | 0 | 0 | MIT | 2026-09-15 | Procedural trees, roots, leaves and materials authored in CUDA, running in the browser via WebGPU. |
-| 81 | [idle-intelligence/llm-life](https://github.com/idle-intelligence/llm-life) | 2 | 0 | 0 | MIT | 2026-10-30 |  |
-| 82 | [SamG-Coder/arbor-cuda](https://github.com/SamG-Coder/arbor-cuda) | 2 | 0 | 0 | MIT | 2026-09-18 | CUDA-authored procedural forest: 324 seeded trees, two-level traversal, ray-intersected leaves and continuous footpri... |
-| 83 | [monjar/Advanced-Shaders](https://github.com/monjar/Advanced-Shaders) | 2 | 0 | 0 | — | 2026-09-25 |  |
-| 84 | [feroldi/bevy_subpixel](https://github.com/feroldi/bevy_subpixel) | 2 | 0 | 0 | Apache-2.0 | 2026-10-10 | A Bevy subpixel smoothing shader for pixel art. |
-| 85 | [Keith-CY/mo-engine](https://github.com/Keith-CY/mo-engine) | 2 | 1 | 0 | MIT | 2026-11-03 | Mo (墨): a WebGPU engine in TypeScript for walkable worlds painted as Chinese ink. First world: 临安 (linan.lapla.si) |
-| 86 | [compute-toys/public-shaders](https://github.com/compute-toys/public-shaders) | 2 | 0 | 0 | — | 2026-12-23 |  |
-| 87 | [inhibitor1217/babylonjs-wgsl](https://github.com/inhibitor1217/babylonjs-wgsl) | 2 | 1 | 0 | — | 2023-07-09 | WGSL shader library |
-| 88 | [SamG-Coder/grain-cuda-sand](https://github.com/SamG-Coder/grain-cuda-sand) | 2 | 0 | 0 | MIT | 2026-09-14 | CUDA-authored WebGPU granular laboratory: 131,072 grains, three experiments, GPU-resident Three.js rendering. |
-| 89 | [SecondHalfGames/ibl-filter-wgpu](https://github.com/SecondHalfGames/ibl-filter-wgpu) | 2 | 0 | 0 | MIT | 2023-08-07 | Real time environment map filtering for IBL in wgpu+WGSL |
-| 90 | [xagr/KN-Web](https://github.com/xagr/KN-Web) | 2 | 0 | 0 | GPL-3.0 | 2026-10-22 |  |
-| 91 | [kalexis1994/ignis-web](https://github.com/kalexis1994/ignis-web) | 2 | 0 | 0 | — | 2026-07-14 | Real-time WebGPU Monte Carlo Path Tracer with SHaRC, temporal denoising, and FSR upscaling. Runs on mobile (Adreno 750). |
-| 92 | [seanpm2001/SNU_2D_ProgrammingTools_IDE_WGSL](https://github.com/seanpm2001/SNU_2D_ProgrammingTools_IDE_WGSL) | 2 | 1 | 0 | GPL-3.0 | 2024-05-22 | ⌨️ The WGSL programming language IDE submodule for SNU Programming Tools (2D Mode) |
-| 93 | [prime31/zig-naga-oil](https://github.com/prime31/zig-naga-oil) | 2 | 0 | 0 | — | 2023-10-23 | Zig wrapper for naga_oil Rust crate |
-| 94 | [pcwalton/bevy-gltf-pbr-extras](https://github.com/pcwalton/bevy-gltf-pbr-extras) | 2 | 1 | 0 | — | 2024-06-28 | Advanced glTF PBR features for the Bevy game engine (iridescence, etc.) |
-| 95 | [buckster123/Enthea-RS](https://github.com/buckster123/Enthea-RS) | 2 | 0 | 0 | — | 2026-06-11 | Native Rust port of ENTHEA — psychedelic music visualizer. wgpu/WGSL/cpal, 29 GPU-computed visionary modes, no browser. |
-| 96 | [Rycbartbad/Refabricate](https://github.com/Rycbartbad/Refabricate) | 2 | 0 | 0 | NOASSERTION | 2026-12-23 | A manufacturing-process-driven procedural asset library built with Rust, wgpu, and WGSL. |
-| 97 | [ngaymaisetothon0-bit/proto-editor](https://github.com/ngaymaisetothon0-bit/proto-editor) | 2 | 3 | 2 | AGPL-3.0 | 2026-12-22 |  |
-| 98 | [mighdoll/random-wgsl](https://github.com/mighdoll/random-wgsl) | 2 | 1 | 0 | — | 2024-10-29 | random functions for wgsl |
-| 99 | [qnzhou/implicit_shader](https://github.com/qnzhou/implicit_shader) | 2 | 0 | 1 | NOASSERTION | 2024-07-22 | Implicit surface and gradient evaluation using Shaders |
-| 100 | [Aero-Apex/complementary-reimagined-horizon](https://github.com/Aero-Apex/complementary-reimagined-horizon) | 2 | 0 | 0 | — | 2026-11-17 |  |
+| 70 | [ngaymaisetothon0-bit/proto-editor](https://github.com/ngaymaisetothon0-bit/proto-editor) | 3 | 3 | 2 | AGPL-3.0 | 2026-12-22 |  |
+| 71 | [aresbit/game-dev-skill](https://github.com/aresbit/game-dev-skill) | 3 | 1 | 0 | MIT | 2026-10-15 | Claude Code skill: 用 AI 从零制作可玩 3D 游戏的流水线——PRD → 多视角参考图 → text-to-3D 资产 → 引擎 MCP 搭场景写代码 → 独立 agent 多机位盲审。Five-stage pi... |
+| 72 | [AngkasaMuhammad/Silsilatayn-tanam-apokat](https://github.com/AngkasaMuhammad/Silsilatayn-tanam-apokat) | 3 | 0 | 0 | CC0-1.0 | 2025-09-06 | Animasi seorang petarung disuruh tanam biji apokat yang dislepet pake rantai bunga |
+| 73 | [mokugen/dnam](https://github.com/mokugen/dnam) | 3 | 0 | 6 | NOASSERTION | 2026-12-23 | Dynamic Neural Audio Modeler (DNAM) — Real-time stereo neural audio modeling, differentiable DSP, and parametric syst... |
+| 74 | [cristiano-s-r-filho/hashcracker](https://github.com/cristiano-s-r-filho/hashcracker) | 3 | 0 | 0 | MIT | 2026-06-28 | Cracking hashes with WGPU |
+| 75 | [webgpu-tools/wesl-testsuite](https://github.com/webgpu-tools/wesl-testsuite) | 2 | 1 | 1 | Apache-2.0 | 2026-08-06 | Shared tests for WESL |
+| 76 | [Mrmayman/rustracer](https://github.com/Mrmayman/rustracer) | 2 | 0 | 0 | GPL-3.0 | 2025-10-29 | A real time raytracer in Rust |
+| 77 | [AngkasaMuhammad/Dua_Rantai](https://github.com/AngkasaMuhammad/Dua_Rantai) | 2 | 0 | 0 | MIT | 2026-11-10 | Animasi tentang rantai bunga & stick bomb |
+| 78 | [tinrab/bitey](https://github.com/tinrab/bitey) | 2 | 0 | 0 | MIT | 2026-12-24 | Data-driven game engine written in Blood, made for you and AI. |
+| 79 | [Perdume/meridian-shaders](https://github.com/Perdume/meridian-shaders) | 2 | 0 | 1 | MIT | 2026-11-03 | Meridian: a shader pack for Horizon (the Rust Minecraft: Java Edition) — shadow-mapped sun, clear water, stars and au... |
+| 80 | [SamG-Coder/FLOOF-CUDA](https://github.com/SamG-Coder/FLOOF-CUDA) | 2 | 0 | 0 | MIT | 2026-09-16 | A playable procedural creature meadow: CUDA WebShader, WebGPU fur, rigging, grass and 24-sample rendering. |
+| 81 | [kvvasuu/blood-bath](https://github.com/kvvasuu/blood-bath) | 2 | 0 | 0 | — | 2026-12-24 | Real-time 3D blood simulation written in Blood, compiled to WebAssembly and rendered with WebGPU. |
+| 82 | [Evan-lhm/vivid-horizon-raytracing](https://github.com/Evan-lhm/vivid-horizon-raytracing) | 2 | 1 | 2 | MIT | 2026-11-21 | Vivid Horizon Vibrant: a ray-traced shader pack for Horizon (shader API 0.2) |
+| 83 | [SamG-Coder/xylem-cuda](https://github.com/SamG-Coder/xylem-cuda) | 2 | 0 | 0 | MIT | 2026-09-15 | Procedural trees, roots, leaves and materials authored in CUDA, running in the browser via WebGPU. |
+| 84 | [idle-intelligence/llm-life](https://github.com/idle-intelligence/llm-life) | 2 | 0 | 0 | MIT | 2026-10-30 |  |
+| 85 | [SamG-Coder/arbor-cuda](https://github.com/SamG-Coder/arbor-cuda) | 2 | 0 | 0 | MIT | 2026-09-18 | CUDA-authored procedural forest: 324 seeded trees, two-level traversal, ray-intersected leaves and continuous footpri... |
+| 86 | [monjar/Advanced-Shaders](https://github.com/monjar/Advanced-Shaders) | 2 | 0 | 0 | — | 2026-09-25 |  |
+| 87 | [feroldi/bevy_subpixel](https://github.com/feroldi/bevy_subpixel) | 2 | 0 | 0 | Apache-2.0 | 2026-10-10 | A Bevy subpixel smoothing shader for pixel art. |
+| 88 | [Keith-CY/mo-engine](https://github.com/Keith-CY/mo-engine) | 2 | 1 | 0 | MIT | 2026-11-03 | Mo (墨): a WebGPU engine in TypeScript for walkable worlds painted as Chinese ink. First world: 临安 (linan.lapla.si) |
+| 89 | [compute-toys/public-shaders](https://github.com/compute-toys/public-shaders) | 2 | 0 | 0 | — | 2026-12-23 |  |
+| 90 | [inhibitor1217/babylonjs-wgsl](https://github.com/inhibitor1217/babylonjs-wgsl) | 2 | 1 | 0 | — | 2023-07-09 | WGSL shader library |
+| 91 | [SamG-Coder/grain-cuda-sand](https://github.com/SamG-Coder/grain-cuda-sand) | 2 | 0 | 0 | MIT | 2026-09-14 | CUDA-authored WebGPU granular laboratory: 131,072 grains, three experiments, GPU-resident Three.js rendering. |
+| 92 | [SecondHalfGames/ibl-filter-wgpu](https://github.com/SecondHalfGames/ibl-filter-wgpu) | 2 | 0 | 0 | MIT | 2023-08-07 | Real time environment map filtering for IBL in wgpu+WGSL |
+| 93 | [xagr/KN-Web](https://github.com/xagr/KN-Web) | 2 | 0 | 0 | GPL-3.0 | 2026-10-22 |  |
+| 94 | [kalexis1994/ignis-web](https://github.com/kalexis1994/ignis-web) | 2 | 0 | 0 | — | 2026-07-14 | Real-time WebGPU Monte Carlo Path Tracer with SHaRC, temporal denoising, and FSR upscaling. Runs on mobile (Adreno 750). |
+| 95 | [seanpm2001/SNU_2D_ProgrammingTools_IDE_WGSL](https://github.com/seanpm2001/SNU_2D_ProgrammingTools_IDE_WGSL) | 2 | 1 | 0 | GPL-3.0 | 2024-05-22 | ⌨️ The WGSL programming language IDE submodule for SNU Programming Tools (2D Mode) |
+| 96 | [prime31/zig-naga-oil](https://github.com/prime31/zig-naga-oil) | 2 | 0 | 0 | — | 2023-10-23 | Zig wrapper for naga_oil Rust crate |
+| 97 | [pcwalton/bevy-gltf-pbr-extras](https://github.com/pcwalton/bevy-gltf-pbr-extras) | 2 | 1 | 0 | — | 2024-06-28 | Advanced glTF PBR features for the Bevy game engine (iridescence, etc.) |
+| 98 | [buckster123/Enthea-RS](https://github.com/buckster123/Enthea-RS) | 2 | 0 | 0 | — | 2026-06-11 | Native Rust port of ENTHEA — psychedelic music visualizer. wgpu/WGSL/cpal, 29 GPU-computed visionary modes, no browser. |
+| 99 | [Rycbartbad/Refabricate](https://github.com/Rycbartbad/Refabricate) | 2 | 0 | 0 | NOASSERTION | 2026-12-24 | A manufacturing-process-driven procedural asset library built with Rust, wgpu, and WGSL. |
+| 100 | [mighdoll/random-wgsl](https://github.com/mighdoll/random-wgsl) | 2 | 1 | 0 | — | 2024-10-29 | random functions for wgsl |

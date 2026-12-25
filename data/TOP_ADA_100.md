@@ -1,11 +1,11 @@
 # Top 100 Ada repositories on GitHub
 
-Ranked by stars. GitHub reports **10,815** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,819** total repositories matching `language:Ada`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [AdaCore/gnatstudio](https://github.com/AdaCore/gnatstudio) | 537 | 67 | 57 | — | 2026-12-17 | GNAT Studio is a powerful and lightweight IDE for Ada and SPARK. |
-| 2 | [tsoding/eepers](https://github.com/tsoding/eepers) | 488 | 29 | 5 | MIT | 2024-05-26 | Simple Turn-based Game |
+| 2 | [tsoding/eepers](https://github.com/tsoding/eepers) | 489 | 29 | 5 | MIT | 2024-05-26 | Simple Turn-based Game |
 | 3 | [pyjarrett/septum](https://github.com/pyjarrett/septum) | 465 | 14 | 9 | Apache-2.0 | 2026-09-26 | Context-based code search tool |
 | 4 | [alire-project/alire](https://github.com/alire-project/alire) | 421 | 64 | 377 | GPL-3.0 | 2026-12-14 | Command-line tool from the Alire project and supporting library |
 | 5 | [mk270/whitakers-words](https://github.com/mk270/whitakers-words) | 344 | 83 | 50 | NOASSERTION | 2026-11-28 | William Whitaker's WORDS, a Latin dictionary |
@@ -35,9 +35,9 @@ Ranked by stars. GitHub reports **10,815** total repositories matching `language
 | 29 | [AdaCore/langkit](https://github.com/AdaCore/langkit) | 96 | 34 | 11 | NOASSERTION | 2026-12-22 | Language creation framework. |
 | 30 | [docandrew/CuBit](https://github.com/docandrew/CuBit) | 92 | 5 | 0 | GPL-3.0 | 2026-12-23 | General-purpose, formally-verified, 64-bit operating system in SPARK/Ada for x86-64 |
 | 31 | [MayaPosch/Sarge](https://github.com/MayaPosch/Sarge) | 91 | 15 | 0 | BSD-3-Clause | 2025-08-26 | Simple command line argument parser for C++ and Ada. |
-| 32 | [Lucretia/bare_bones](https://github.com/Lucretia/bare_bones) | 88 | 12 | 0 | NOASSERTION | 2016-11-20 | Ada Bare Bones OS development tutorial source code |
-| 33 | [godunko/adawebpack](https://github.com/godunko/adawebpack) | 87 | 10 | 4 | BSD-3-Clause | 2025-02-16 | Ada WASM Runtime and Bindings for Web API |
-| 34 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 87 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
+| 32 | [Hazrat-Ali9/Car-Assistant](https://github.com/Hazrat-Ali9/Car-Assistant) | 89 | 0 | 0 | MIT | 2025-05-26 | 🚗 Car Assistant 🤢 Your Smart 🥶 Driving Companion 👽 Powered by Code 🤖 Fuel Tracking 👹Service Reminders 🤡 Trip History ... |
+| 33 | [Lucretia/bare_bones](https://github.com/Lucretia/bare_bones) | 88 | 12 | 0 | NOASSERTION | 2016-11-20 | Ada Bare Bones OS development tutorial source code |
+| 34 | [godunko/adawebpack](https://github.com/godunko/adawebpack) | 87 | 10 | 4 | BSD-3-Clause | 2025-02-16 | Ada WASM Runtime and Bindings for Web API |
 | 35 | [cforler/Ada-Crypto-Library](https://github.com/cforler/Ada-Crypto-Library) | 86 | 20 | 6 | NOASSERTION | 2018-04-02 | This project is obsolete is no longer developed, maintained or serviced! |
 | 36 | [Prunt3D/prunt](https://github.com/Prunt3D/prunt) | 84 | 6 | 11 | MIT | 2026-12-06 | An advanced motion control system targetted at 3D printers. |
 | 37 | [stcarrez/ada-util](https://github.com/stcarrez/ada-util) | 84 | 19 | 8 | Apache-2.0 | 2026-12-24 | Ada Utility Library - Composing streams, processes, logs, serialization, encoders and more |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **10,815** total repositories matching `language
 | 56 | [AdaCoreU/Courses](https://github.com/AdaCoreU/Courses) | 57 | 19 | 0 | — | 2020-03-16 | This repository contains course material published to the AdaCore University website |
 | 57 | [AdaCore/gnatcoll-core](https://github.com/AdaCore/gnatcoll-core) | 56 | 36 | 14 | NOASSERTION | 2026-12-07 | GNAT Components Collection – Core packages |
 | 58 | [parasail-lang/parasail](https://github.com/parasail-lang/parasail) | 54 | 5 | 2 | Apache-2.0 | 2026-12-15 | Parallel Specification and Implementation Language |
-| 59 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 54 | 6 | 0 | NOASSERTION | 2026-12-21 | Ada language framework |
+| 59 | [gabriele-galeotti/SweetAda](https://github.com/gabriele-galeotti/SweetAda) | 54 | 6 | 0 | NOASSERTION | 2026-12-24 | Ada language framework |
 | 60 | [lasp/adamant](https://github.com/lasp/adamant) | 53 | 13 | 9 | Apache-2.0 | 2026-12-22 | A model-based flight software framework for Ada |
 | 61 | [yaml/AdaYaml](https://github.com/yaml/AdaYaml) | 49 | 10 | 5 | MIT | 2026-03-05 | experimental YAML implementation in Ada |
 | 62 | [AdaCore/gnatcoverage](https://github.com/AdaCore/gnatcoverage) | 48 | 12 | 5 | — | 2026-12-23 | GNATcoverage: Coverage Analysis Tool |

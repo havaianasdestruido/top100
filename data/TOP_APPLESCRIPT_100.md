@@ -1,19 +1,19 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,570** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,569** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,792 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,094 | 49 | 7 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,095 | 49 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-24 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 1 | MIT | 2026-12-25 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -63,8 +63,8 @@ Ranked by stars. GitHub reports **4,570** total repositories matching `language:
 | 57 | [50ButtonsEach/hax-with-flic-osx](https://github.com/50ButtonsEach/hax-with-flic-osx) | 102 | 10 | 12 | — | 2022-08-03 | Basic Flic application for Mac. |
 | 58 | [jiwenxing/qimage-mac](https://github.com/jiwenxing/qimage-mac) | 101 | 11 | 11 | MIT | 2023-04-08 | Mac 版本的 Markdown 一键贴图工具，基于 Alfred 实现，支持本地文件、截图、网络图片一键上传七牛云，使用简单方便 |
 | 59 | [jamietr1/evernote-backup](https://github.com/jamietr1/evernote-backup) | 101 | 15 | 1 | MIT | 2016-02-13 | An AppleScript to backup Evernote data |
-| 60 | [Pe8er/Playbox.widget](https://github.com/Pe8er/Playbox.widget) | 100 | 26 | 18 | — | 2024-11-09 |  |
-| 61 | [aws-samples/amazon-ec2-mac-getting-started](https://github.com/aws-samples/amazon-ec2-mac-getting-started) | 100 | 12 | 8 | NOASSERTION | 2026-06-05 | Use Amazon EC2 Mac instances for building, testing, signing, and publishing applications for Apple hardware! |
+| 60 | [aws-samples/amazon-ec2-mac-getting-started](https://github.com/aws-samples/amazon-ec2-mac-getting-started) | 101 | 12 | 8 | NOASSERTION | 2026-06-05 | Use Amazon EC2 Mac instances for building, testing, signing, and publishing applications for Apple hardware! |
+| 61 | [Pe8er/Playbox.widget](https://github.com/Pe8er/Playbox.widget) | 100 | 26 | 18 | — | 2024-11-09 |  |
 | 62 | [sandai/madever](https://github.com/sandai/madever) | 99 | 22 | 0 | — | 2012-10-08 | EvernoteでmarkdownとHTMLの相互変換ができるAppleScriptです |
 | 63 | [ebaauw/homebridge-music](https://github.com/ebaauw/homebridge-music) | 98 | 5 | 0 | Apache-2.0 | 2026-08-29 | Homebridge plugin for iTunes with AirPlay speakers |
 | 64 | [RobTrew/txtquery-tools](https://github.com/RobTrew/txtquery-tools) | 94 | 21 | 0 | — | 2025-10-08 | Tools for generating custom perspectives & reports from FoldingText and TaskPaper docs |
@@ -86,9 +86,9 @@ Ranked by stars. GitHub reports **4,570** total repositories matching `language:
 | 80 | [erfnzdeh/too-lazy-to-refresh](https://github.com/erfnzdeh/too-lazy-to-refresh) | 74 | 0 | 0 | — | 2026-08-08 | A tiny AppleScript that refreshes my Sharif University course-registration page and blasts an alarm the moment it opens. |
 | 81 | [markokaestner/of-task-actions](https://github.com/markokaestner/of-task-actions) | 73 | 9 | 8 | NOASSERTION | 2013-12-27 | Alfred 2 OmniFocus Task Actions Workflow |
 | 82 | [rayman813/coda2-mode-jquery](https://github.com/rayman813/coda2-mode-jquery) | 72 | 10 | 0 | — | 2014-06-05 | jQuery Syntax Mode/Highlight/Autocomplete for Coda 2 |
-| 83 | [xeoron/foobar2000-mac](https://github.com/xeoron/foobar2000-mac) | 71 | 6 | 1 | NOASSERTION | 2019-06-29 | Run Foobar2000 on your Mac with this guide and launcher program |
-| 84 | [geekcomputers/Applescript](https://github.com/geekcomputers/Applescript) | 70 | 26 | 0 | — | 2013-10-05 | All my Applescript code I have used/developed |
-| 85 | [mgax/applescript-json](https://github.com/mgax/applescript-json) | 70 | 11 | 1 | MIT | 2017-09-08 | AppleScript JSON encoder |
+| 83 | [mgax/applescript-json](https://github.com/mgax/applescript-json) | 71 | 11 | 1 | MIT | 2017-09-08 | AppleScript JSON encoder |
+| 84 | [xeoron/foobar2000-mac](https://github.com/xeoron/foobar2000-mac) | 71 | 6 | 1 | NOASSERTION | 2019-06-29 | Run Foobar2000 on your Mac with this guide and launcher program |
+| 85 | [geekcomputers/Applescript](https://github.com/geekcomputers/Applescript) | 70 | 26 | 0 | — | 2013-10-05 | All my Applescript code I have used/developed |
 | 86 | [ttscoff/hook_goodies](https://github.com/ttscoff/hook_goodies) | 69 | 5 | 1 | — | 2022-03-16 |  |
 | 87 | [mobvoi/CBbot](https://github.com/mobvoi/CBbot) | 68 | 3 | 1 | MIT | 2026-05-15 | CBbot is a new product form within the CodeBanana ecosystem, positioned as a local-first intelligent agent with full-... |
 | 88 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 67 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |

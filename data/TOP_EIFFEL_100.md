@@ -32,9 +32,9 @@ Ranked by stars. GitHub reports **1,173** total repositories matching `language:
 | 26 | [ZXDunny/Docky](https://github.com/ZXDunny/Docky) | 10 | 0 | 2 | MIT | 2026-07-27 | Amiga OS3.2+ Icon dock with plugin API - PiStorm recommended |
 | 27 | [berenddeboer/xplain2sql](https://github.com/berenddeboer/xplain2sql) | 10 | 2 | 0 | NOASSERTION | 2021-02-01 | Translate semantic database language Xplain to SQL |
 | 28 | [mapr/drill-test-framework](https://github.com/mapr/drill-test-framework) | 9 | 43 | 22 | Apache-2.0 | 2026-09-29 | Test Framework for Apache Drill |
-| 29 | [EiffelSoftware/traffic](https://github.com/EiffelSoftware/traffic) | 9 | 4 | 0 | — | 2016-04-19 | Traffic Library and Examples |
-| 30 | [jocelyn/eel](https://github.com/jocelyn/eel) | 8 | 2 | 0 | — | 2010-12-22 | An encryption library in Eiffel |
-| 31 | [scottgw/language-eiffel](https://github.com/scottgw/language-eiffel) | 8 | 2 | 3 | BSD-3-Clause | 2024-03-06 |  |
+| 29 | [scottgw/language-eiffel](https://github.com/scottgw/language-eiffel) | 9 | 2 | 3 | BSD-3-Clause | 2024-03-06 |  |
+| 30 | [EiffelSoftware/traffic](https://github.com/EiffelSoftware/traffic) | 9 | 4 | 0 | — | 2016-04-19 | Traffic Library and Examples |
+| 31 | [jocelyn/eel](https://github.com/jocelyn/eel) | 8 | 2 | 0 | — | 2010-12-22 | An encryption library in Eiffel |
 | 32 | [nmaguirre/eiffel-2048](https://github.com/nmaguirre/eiffel-2048) | 8 | 10 | 55 | — | 2014-09-30 |  |
 | 33 | [zhufengGNSS/odtbx_nasa](https://github.com/zhufengGNSS/odtbx_nasa) | 8 | 5 | 0 | — | 2016-11-25 | Orbit Determination Toolbox |
 | 34 | [imustafin/pb-patience](https://github.com/imustafin/pb-patience) | 8 | 0 | 0 | GPL-2.0 | 2022-06-16 | PocketBook Patience Collection |

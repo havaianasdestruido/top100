@@ -1,14 +1,14 @@
 # Top 100 SystemVerilog repositories on GitHub
 
-Ranked by stars. GitHub reports **59,007** total repositories matching `language:SystemVerilog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **59,050** total repositories matching `language:SystemVerilog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [adam-maj/tiny-gpu](https://github.com/adam-maj/tiny-gpu) | 14,006 | 1,377 | 43 | — | 2024-08-18 | A minimal GPU design in Verilog to learn how GPUs work from the ground up |
-| 2 | [verilator/verilator](https://github.com/verilator/verilator) | 4,213 | 1,039 | 297 | NOASSERTION | 2026-12-23 | Verilator open-source SystemVerilog simulator and lint system |
-| 3 | [lowRISC/opentitan](https://github.com/lowRISC/opentitan) | 3,875 | 1,198 | 2,612 | Apache-2.0 | 2026-12-23 | OpenTitan: Open source silicon root of trust |
-| 4 | [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,238 | 860 | 327 | Apache-2.0 | 2026-12-23 | Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy) |
-| 5 | [pulp-platform/axi](https://github.com/pulp-platform/axi) | 1,782 | 391 | 78 | NOASSERTION | 2026-12-09 | AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication |
+| 1 | [adam-maj/tiny-gpu](https://github.com/adam-maj/tiny-gpu) | 14,011 | 1,377 | 43 | — | 2024-08-18 | A minimal GPU design in Verilog to learn how GPUs work from the ground up |
+| 2 | [verilator/verilator](https://github.com/verilator/verilator) | 4,213 | 1,039 | 301 | NOASSERTION | 2026-12-24 | Verilator open-source SystemVerilog simulator and lint system |
+| 3 | [lowRISC/opentitan](https://github.com/lowRISC/opentitan) | 3,877 | 1,198 | 2,630 | Apache-2.0 | 2026-12-23 | OpenTitan: Open source silicon root of trust |
+| 4 | [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,237 | 860 | 328 | Apache-2.0 | 2026-12-24 | Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy) |
+| 5 | [pulp-platform/axi](https://github.com/pulp-platform/axi) | 1,782 | 391 | 80 | NOASSERTION | 2026-12-09 | AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication |
 | 6 | [aws/aws-fpga](https://github.com/aws/aws-fpga) | 1,700 | 536 | 54 | NOASSERTION | 2026-12-22 | Official repository of the AWS EC2 FPGA Hardware and Software Development Kit |
 | 7 | [itsfrank/MinecraftHDL](https://github.com/itsfrank/MinecraftHDL) | 1,599 | 34 | 9 | — | 2020-11-25 | A Verilog synthesis flow for Minecraft redstone circuits |
 | 8 | [hughperkins/VeriGPU](https://github.com/hughperkins/VeriGPU) | 1,490 | 154 | 11 | MIT | 2024-11-22 | OpenSource GPU, in Verilog, loosely based on RISC-V ISA |
@@ -17,37 +17,37 @@ Ranked by stars. GitHub reports **59,007** total repositories matching `language
 | 11 | [rsd-devel/rsd](https://github.com/rsd-devel/rsd) | 1,228 | 121 | 7 | Apache-2.0 | 2026-12-10 | RSD: RISC-V Out-of-Order Superscalar Processor |
 | 12 | [fpganinja/taxi](https://github.com/fpganinja/taxi) | 1,056 | 176 | 50 | CERN-OHL-S-2.0 | 2026-08-28 | AXI, AXI stream, Ethernet, and PCIe components in System Verilog |
 | 13 | [syntacore/scr1](https://github.com/syntacore/scr1) | 1,021 | 374 | 26 | NOASSERTION | 2026-11-26 | SCR1 is a high-quality open-source RISC-V MCU core in Verilog |
-| 14 | [chipsalliance/Cores-VeeR-EH1](https://github.com/chipsalliance/Cores-VeeR-EH1) | 987 | 249 | 33 | Apache-2.0 | 2026-07-16 | VeeR EH1 core |
+| 14 | [chipsalliance/Cores-VeeR-EH1](https://github.com/chipsalliance/Cores-VeeR-EH1) | 986 | 249 | 33 | Apache-2.0 | 2026-07-16 | VeeR EH1 core |
 | 15 | [westerndigitalcorporation/swerv_eh1](https://github.com/westerndigitalcorporation/swerv_eh1) | 882 | 135 | 11 | Apache-2.0 | 2020-03-26 | A directory of Western Digital’s RISC-V SweRV Cores |
-| 16 | [black-parrot/black-parrot](https://github.com/black-parrot/black-parrot) | 860 | 245 | 68 | BSD-3-Clause | 2026-12-24 | A Linux-capable RISC-V multicore for and by the world |
+| 16 | [black-parrot/black-parrot](https://github.com/black-parrot/black-parrot) | 860 | 245 | 69 | BSD-3-Clause | 2026-12-25 | A Linux-capable RISC-V multicore for and by the world |
 | 17 | [pulp-platform/common_cells](https://github.com/pulp-platform/common_cells) | 827 | 215 | 14 | NOASSERTION | 2026-12-22 | Common SystemVerilog components |
 | 18 | [projf/projf-explore](https://github.com/projf/projf-explore) | 808 | 73 | 10 | MIT | 2026-01-28 | Project F brings FPGAs to life with exciting open-source designs you can build on. |
 | 19 | [hwayne/lets-prove-leftpad](https://github.com/hwayne/lets-prove-leftpad) | 767 | 70 | 4 | NOASSERTION | 2026-11-30 | Proving leftpad correct two-dozen different ways |
 | 20 | [bespoke-silicon-group/basejump_stl](https://github.com/bespoke-silicon-group/basejump_stl) | 701 | 122 | 192 | NOASSERTION | 2026-12-22 | BaseJump STL: A Standard Template Library for SystemVerilog |
-| 21 | [openhwfoundation/cvw](https://github.com/openhwfoundation/cvw) | 688 | 618 | 66 | NOASSERTION | 2026-12-23 | CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-s... |
-| 22 | [openhwfoundation/cvfpu](https://github.com/openhwfoundation/cvfpu) | 667 | 192 | 34 | Apache-2.0 | 2026-12-17 | Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision form... |
+| 21 | [openhwfoundation/cvw](https://github.com/openhwfoundation/cvw) | 688 | 618 | 69 | NOASSERTION | 2026-12-23 | CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-s... |
+| 22 | [openhwfoundation/cvfpu](https://github.com/openhwfoundation/cvfpu) | 668 | 192 | 34 | Apache-2.0 | 2026-12-17 | Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision form... |
 | 23 | [raysalemi/uvmprimer](https://github.com/raysalemi/uvmprimer) | 662 | 243 | 0 | — | 2021-12-24 | Contains the code examples from The UVM Primer Book sorted by chapters. |
 | 24 | [trivialmips/nontrivial-mips](https://github.com/trivialmips/nontrivial-mips) | 609 | 101 | 0 | NOASSERTION | 2020-07-07 | NonTrivial-MIPS is a synthesizable superscalar MIPS processor with branch prediction and FPU support, and it is capab... |
 | 25 | [lowRISC/lowrisc-chip](https://github.com/lowRISC/lowrisc-chip) | 602 | 147 | 49 | NOASSERTION | 2023-08-03 | The root repo for lowRISC project and FPGA demos. |
-| 26 | [pulp-platform/pulp](https://github.com/pulp-platform/pulp) | 578 | 132 | 39 | NOASSERTION | 2026-12-22 | This is the top-level project for the PULP Platform. It instantiates a PULP open-source system with a PULP SoC (micro... |
+| 26 | [pulp-platform/pulp](https://github.com/pulp-platform/pulp) | 579 | 132 | 39 | NOASSERTION | 2026-12-22 | This is the top-level project for the PULP Platform. It instantiates a PULP open-source system with a PULP SoC (micro... |
 | 27 | [baochip/baochip-1x](https://github.com/baochip/baochip-1x) | 514 | 48 | 9 | CERN-OHL-W-2.0 | 2026-12-22 | Baochip 1x Silicon |
 | 28 | [dpretet/async_fifo](https://github.com/dpretet/async_fifo) | 510 | 103 | 0 | NOASSERTION | 2026-10-17 | A dual clock asynchronous FIFO written in verilog, tested with Icarus Verilog |
 | 29 | [pulp-platform/pulpissimo](https://github.com/pulp-platform/pulpissimo) | 507 | 215 | 140 | NOASSERTION | 2026-05-08 | This is the top-level project for the PULPissimo Platform. It instantiates a PULPissimo open-source system with a PUL... |
-| 30 | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 505 | 105 | 27 | NOASSERTION | 2025-07-14 | Verilog evaluation benchmark for large language model |
+| 30 | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 505 | 104 | 27 | NOASSERTION | 2025-07-14 | Verilog evaluation benchmark for large language model |
 | 31 | [taichi-ishitani/tvip-axi](https://github.com/taichi-ishitani/tvip-axi) | 489 | 129 | 8 | Apache-2.0 | 2026-10-01 | AMBA AXI VIP |
-| 32 | [fpgasystems/Coyote](https://github.com/fpgasystems/Coyote) | 487 | 143 | 18 | MIT | 2026-12-23 | Framework providing operating system abstractions and a range of shared networking and memory services for common mod... |
+| 32 | [fpgasystems/Coyote](https://github.com/fpgasystems/Coyote) | 487 | 143 | 19 | MIT | 2026-12-25 | Framework providing operating system abstractions and a range of shared networking and memory services for common mod... |
 | 33 | [VerificationExcellence/SystemVerilogReference](https://github.com/VerificationExcellence/SystemVerilogReference) | 474 | 178 | 5 | — | 2022-08-01 | training labs and examples |
 | 34 | [xaskasdf/ntransformer](https://github.com/xaskasdf/ntransformer) | 470 | 21 | 11 | — | 2026-12-12 | High-efficiency LLM inference engine in C++/CUDA. Run Llama 70B on RTX 3090. |
-| 35 | [RoaLogic/RV12](https://github.com/RoaLogic/RV12) | 462 | 62 | 59 | NOASSERTION | 2025-06-24 | RISC-V CPU Core |
+| 35 | [RoaLogic/RV12](https://github.com/RoaLogic/RV12) | 462 | 62 | 61 | NOASSERTION | 2025-06-24 | RISC-V CPU Core |
 | 36 | [WangXuan95/USTC-RVSoC](https://github.com/WangXuan95/USTC-RVSoC) | 444 | 83 | 3 | GPL-3.0 | 2023-09-14 | An FPGA-based RISC-V CPU+SoC with a simple and extensible peripheral bus. 基于FPGA的RISC-V SoC，包含一个RV32I CPU、一个简单可扩展的总线、... |
 | 37 | [raulbehl/100DaysOfRTL](https://github.com/raulbehl/100DaysOfRTL) | 430 | 112 | 0 | — | 2024-08-15 | 100 Days of RTL |
-| 38 | [chipsalliance/sv-tests](https://github.com/chipsalliance/sv-tests) | 415 | 120 | 102 | ISC | 2026-12-24 | Test suite designed to check compliance with the SystemVerilog standard. |
+| 38 | [chipsalliance/sv-tests](https://github.com/chipsalliance/sv-tests) | 415 | 120 | 103 | ISC | 2026-12-25 | Test suite designed to check compliance with the SystemVerilog standard. |
 | 39 | [gtaylormb/opl3_fpga](https://github.com/gtaylormb/opl3_fpga) | 414 | 48 | 16 | LGPL-3.0 | 2026-12-16 | Reverse engineered SystemVerilog RTL version of the Yamaha OPL3 (YMF262) FM Synthesizer |
 | 40 | [facebookresearch/deepfloat](https://github.com/facebookresearch/deepfloat) | 401 | 40 | 6 | NOASSERTION | 2023-03-11 | An exploration of log domain "alternative floating point" for hardware ML/AI accelerators. |
 | 41 | [pulp-platform/FlooNoC](https://github.com/pulp-platform/FlooNoC) | 397 | 90 | 42 | Apache-2.0 | 2026-12-01 | A Fast, Low-Overhead On-chip Network |
 | 42 | [harishsg993010/tiny-NPU](https://github.com/harishsg993010/tiny-NPU) | 375 | 82 | 4 | — | 2026-11-08 | opensource NPU for LLM inference (this run gpt2) |
 | 43 | [MPSU/APS](https://github.com/MPSU/APS) | 372 | 90 | 2 | CC-BY-SA-4.0 | 2026-12-20 | Laboratory course on RISC-V Processor Development |
-| 44 | [chipsalliance/Cores-VeeR-EL2](https://github.com/chipsalliance/Cores-VeeR-EL2) | 360 | 124 | 82 | Apache-2.0 | 2026-12-24 | VeeR EL2 Core |
+| 44 | [chipsalliance/Cores-VeeR-EL2](https://github.com/chipsalliance/Cores-VeeR-EL2) | 360 | 124 | 84 | Apache-2.0 | 2026-12-25 | VeeR EL2 Core |
 | 45 | [RHSResearchLLC/NiteFury-and-LiteFury](https://github.com/RHSResearchLLC/NiteFury-and-LiteFury) | 340 | 87 | 17 | — | 2024-06-21 | Public repository for Litefury & Nitefury |
 | 46 | [pulp-platform/riscv-dbg](https://github.com/pulp-platform/riscv-dbg) | 331 | 106 | 13 | NOASSERTION | 2026-12-22 | RISC-V Debug Support for our PULP RISC-V Cores |
 | 47 | [VerificationExcellence/UVMReference](https://github.com/VerificationExcellence/UVMReference) | 310 | 160 | 2 | — | 2022-05-18 | Reference examples and short projects using UVM Methodology |
@@ -66,9 +66,9 @@ Ranked by stars. GitHub reports **59,007** total repositories matching `language
 | 60 | [risclite/SuperScalar-RISCV-CPU](https://github.com/risclite/SuperScalar-RISCV-CPU) | 244 | 45 | 3 | — | 2020-08-25 | SSRV(Super-Scalar RISC-V) --- Super-scalar out-of-order RV32IMC CPU core, 6.4 CoreMark/MHz. |
 | 61 | [zama-ai/hpu_fpga](https://github.com/zama-ai/hpu_fpga) | 236 | 36 | 0 | NOASSERTION | 2026-11-25 | Zama's Homomorphic Processing Unit implementation on FPGA |
 | 62 | [pulp-platform/snitch](https://github.com/pulp-platform/snitch) | 229 | 54 | 0 | Apache-2.0 | 2023-11-22 | ⛔ DEPRECATED ⛔ Lean but mean RISC-V system! |
-| 63 | [svunit/svunit](https://github.com/svunit/svunit) | 229 | 73 | 114 | Apache-2.0 | 2026-12-22 |  |
-| 64 | [agg23/openfpga-NES](https://github.com/agg23/openfpga-NES) | 229 | 16 | 16 | GPL-3.0 | 2026-12-24 | NES for the Analogue Pocket |
-| 65 | [subbdue/systemverilog.io](https://github.com/subbdue/systemverilog.io) | 229 | 32 | 0 | — | 2017-06-25 | Code used in |
+| 63 | [agg23/openfpga-NES](https://github.com/agg23/openfpga-NES) | 229 | 16 | 16 | GPL-3.0 | 2026-12-25 | NES for the Analogue Pocket |
+| 64 | [subbdue/systemverilog.io](https://github.com/subbdue/systemverilog.io) | 229 | 32 | 0 | — | 2017-06-25 | Code used in |
+| 65 | [svunit/svunit](https://github.com/svunit/svunit) | 228 | 73 | 114 | Apache-2.0 | 2026-12-22 |  |
 | 66 | [tilk/riscv-simple-sv](https://github.com/tilk/riscv-simple-sv) | 220 | 27 | 3 | BSD-3-Clause | 2026-06-02 | A simple RISC V core for teaching |
 | 67 | [openhwfoundation/core-v-mcu](https://github.com/openhwfoundation/core-v-mcu) | 217 | 81 | 91 | NOASSERTION | 2026-12-18 | This is the CORE-V MCU project, hosting CORE-V's embedded-class cores. |
 | 68 | [FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament) | 216 | 16 | 1 | Apache-2.0 | 2026-11-27 |  |
@@ -91,16 +91,16 @@ Ranked by stars. GitHub reports **59,007** total repositories matching `language
 | 85 | [kilmu1337/VGK-DMA-BYPASS](https://github.com/kilmu1337/VGK-DMA-BYPASS) | 180 | 24 | 2 | — | 2024-11-19 |  |
 | 86 | [mbits-mirafra/SystemVerilogCourse](https://github.com/mbits-mirafra/SystemVerilogCourse) | 177 | 63 | 0 | — | 2025-03-04 | This is a detailed SystemVerilog course |
 | 87 | [agg23/fpga-tamagotchi](https://github.com/agg23/fpga-tamagotchi) | 177 | 6 | 1 | MIT | 2024-05-19 | Tamagotchi P1 for Analogue Pocket and MiSTer |
-| 88 | [munetomo-maruyama/mmRISC-2](https://github.com/munetomo-maruyama/mmRISC-2) | 175 | 32 | 0 | Apache-2.0 | 2026-10-20 | 64-bit RISC-V (RV64GC) core that boots Linux on an Arty A7 FPGA. Designed entirely by Claude Code: the specifications... |
-| 89 | [chipsalliance/caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) | 172 | 112 | 165 | Apache-2.0 | 2026-12-24 | HW Design Collateral  for Caliptra RoT IP |
-| 90 | [riscv-verification/RVVI](https://github.com/riscv-verification/RVVI) | 172 | 24 | 1 | — | 2026-11-11 | RISC-V Verification Interface |
+| 88 | [munetomo-maruyama/mmRISC-2](https://github.com/munetomo-maruyama/mmRISC-2) | 174 | 32 | 0 | Apache-2.0 | 2026-10-20 | 64-bit RISC-V (RV64GC) core that boots Linux on an Arty A7 FPGA. Designed entirely by Claude Code: the specifications... |
+| 89 | [riscv-verification/RVVI](https://github.com/riscv-verification/RVVI) | 173 | 24 | 1 | — | 2026-11-11 | RISC-V Verification Interface |
+| 90 | [chipsalliance/caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) | 172 | 113 | 165 | Apache-2.0 | 2026-12-24 | HW Design Collateral  for Caliptra RoT IP |
 | 91 | [ijor/fx68k](https://github.com/ijor/fx68k) | 172 | 40 | 4 | GPL-3.0 | 2021-06-01 | FX68K 68000 cycle accurate SystemVerilog core |
-| 92 | [zeroasiccorp/umi](https://github.com/zeroasiccorp/umi) | 172 | 22 | 29 | Apache-2.0 | 2026-12-22 | Universal Memory Interface (UMI) |
+| 92 | [zeroasiccorp/umi](https://github.com/zeroasiccorp/umi) | 172 | 24 | 32 | Apache-2.0 | 2026-12-22 | Universal Memory Interface (UMI) |
 | 93 | [mayurkubavat/DV-Libraries](https://github.com/mayurkubavat/DV-Libraries) | 170 | 74 | 1 | Apache-2.0 | 2026-12-20 | Public Design Verification knowledge base, OOP/UVM pattern catalog, 13 reusable SV-2012/UVM/C11 libraries, and classi... |
 | 94 | [srg320/Saturn_MiSTer](https://github.com/srg320/Saturn_MiSTer) | 166 | 16 | 18 | — | 2023-10-04 |  |
 | 95 | [iammituraj/pequeno_riscv](https://github.com/iammituraj/pequeno_riscv) | 165 | 15 | 0 | Apache-2.0 | 2026-08-21 | Pequeno R5 (PQR5) is a 5-stage pipelined in-order RISC-V CPU Core compliant with RV32IM ISA. |
-| 96 | [openhwfoundation/cv32e40s](https://github.com/openhwfoundation/cv32e40s) | 165 | 31 | 7 | NOASSERTION | 2024-10-31 | 4 stage, in-order, secure RISC-V core based on the CV32E40P |
+| 96 | [openhwfoundation/cv32e40s](https://github.com/openhwfoundation/cv32e40s) | 165 | 31 | 8 | NOASSERTION | 2024-10-31 | 4 stage, in-order, secure RISC-V core based on the CV32E40P |
 | 97 | [accellera-official/uvm-core](https://github.com/accellera-official/uvm-core) | 165 | 50 | 20 | Apache-2.0 | 2024-09-03 |  |
 | 98 | [GodelMachine/AHB2](https://github.com/GodelMachine/AHB2) | 164 | 67 | 1 | Apache-2.0 | 2020-03-31 | AMBA AHB 2.0 VIP in SystemVerilog UVM |
 | 99 | [gnodipac886/ViT-FPGA-TPU](https://github.com/gnodipac886/ViT-FPGA-TPU) | 163 | 17 | 0 | — | 2025-02-11 | FPGA based Vision Transformer accelerator (Harvard CS205) |
-| 100 | [amd/mini-isp](https://github.com/amd/mini-isp) | 162 | 32 | 0 | MIT | 2026-12-09 | A minimal, open-source Image Signal Processor (ISP) for AMD FPGA, implemented in Verilog. |
+| 100 | [amd/mini-isp](https://github.com/amd/mini-isp) | 162 | 31 | 0 | MIT | 2026-12-09 | A minimal, open-source Image Signal Processor (ISP) for AMD FPGA, implemented in Verilog. |

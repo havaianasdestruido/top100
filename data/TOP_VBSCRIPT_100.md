@@ -1,6 +1,6 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,503** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,501** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **11,503** total repositories matching `language
 | 35 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 36 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 37 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
-| 38 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 128 | 27 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 38 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 60 | 128 | 26 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 39 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 40 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
 | 41 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |

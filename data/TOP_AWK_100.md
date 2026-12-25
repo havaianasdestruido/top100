@@ -1,10 +1,10 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,632** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,630** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,546 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,547 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
 | 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,785 | 175 | 131 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **3,632** total repositories matching `language:
 | 95 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
 | 96 | [johshoff/snawk](https://github.com/johshoff/snawk) | 19 | 2 | 0 | — | 2018-03-03 | Snake implementation in awk |
 | 97 | [masuday/data](https://github.com/masuday/data) | 19 | 22 | 3 | Unlicense | 2026-08-04 | Data files useful for BLUPF90 programs |
-| 98 | [babarot/manyawk](https://github.com/babarot/manyawk) | 19 | 0 | 0 | — | 2015-09-09 | :monkey: GNU AWK library |
-| 99 | [uwegeercken/awk_scripts](https://github.com/uwegeercken/awk_scripts) | 18 | 9 | 0 | — | 2019-08-04 | collection of awk scripts to process or analyze data/csv files |
-| 100 | [e36freak/tools](https://github.com/e36freak/tools) | 18 | 2 | 0 | — | 2013-08-26 | basic little tools |
+| 98 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 19 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 99 | [babarot/manyawk](https://github.com/babarot/manyawk) | 19 | 0 | 0 | — | 2015-09-09 | :monkey: GNU AWK library |
+| 100 | [uwegeercken/awk_scripts](https://github.com/uwegeercken/awk_scripts) | 18 | 9 | 0 | — | 2019-08-04 | collection of awk scripts to process or analyze data/csv files |

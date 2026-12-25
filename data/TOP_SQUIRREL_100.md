@@ -6,20 +6,20 @@ Ranked by stars. GitHub reports **2,849** total repositories matching `language:
 |---|---|---|---|---|---|---|---|
 | 1 | [R2Northstar/Northstar](https://github.com/R2Northstar/Northstar) | 1,800 | 133 | 53 | — | 2026-12-19 | Northstar mono repo |
 | 2 | [shabbywu/Battle-Brothers-CN](https://github.com/shabbywu/Battle-Brothers-CN) | 660 | 12 | 20 | GPL-3.0 | 2026-12-11 | Battle Brothers(战场兄弟)中文翻译项目 |
-| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 525 | 73 | 2 | — | 2026-12-24 | Frequently updated War Thunder Datamine repository |
+| 3 | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) | 526 | 73 | 2 | — | 2026-12-24 | Frequently updated War Thunder Datamine repository |
 | 4 | [p2r3/HTTPortal](https://github.com/p2r3/HTTPortal) | 433 | 10 | 0 | GPL-3.0 | 2025-05-26 | HTTP/1.1 implementation in Portal 2 |
 | 5 | [CafeFPS/r5_flowstate](https://github.com/CafeFPS/r5_flowstate) | 399 | 56 | 2 | — | 2025-05-05 | Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED) |
-| 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 383 | 36 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
+| 6 | [flashcarts/flashcard-archive](https://github.com/flashcarts/flashcard-archive) | 384 | 37 | 3 | — | 2026-10-22 | An archive of all the firmwares for Nintendo DS flashcards |
 | 7 | [Purple-CSGO/CSGO-Config-Presets](https://github.com/Purple-CSGO/CSGO-Config-Presets) | 214 | 32 | 0 | GPL-3.0 | 2023-10-31 | :tada:​ Presets of Config files for many scenarios in CS:GO and CS2 (Limited Test) |
 | 8 | [Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod) | 186 | 24 | 7 | NOASSERTION | 2026-10-07 | The official GitHub repository for the Portal 2: Multiplayer Mod. |
 | 9 | [R2Northstar/NorthstarMods](https://github.com/R2Northstar/NorthstarMods) | 168 | 125 | 47 | MIT | 2026-12-15 | Squirrel scripts used to recreate server-side gamelogic and add custom content to the game. |
 | 10 | [Mauler125/scripts_r5](https://github.com/Mauler125/scripts_r5) | 152 | 86 | 0 | — | 2023-09-14 |  |
-| 11 | [BEEmod/BEE2-items](https://github.com/BEEmod/BEE2-items) | 145 | 48 | 732 | — | 2026-11-28 | Standard Items for the BEE2.4 |
+| 11 | [BEEmod/BEE2-items](https://github.com/BEEmod/BEE2-items) | 146 | 48 | 732 | — | 2026-11-28 | Standard Items for the BEE2.4 |
 | 12 | [samisalreadytaken/csgo-benchmark](https://github.com/samisalreadytaken/csgo-benchmark) | 115 | 10 | 3 | GPL-2.0 | 2022-09-16 | Benchmark CS:GO on any map |
 | 13 | [KelvinShadewing/supertux-advance](https://github.com/KelvinShadewing/supertux-advance) | 95 | 20 | 12 | AGPL-3.0 | 2026-08-09 | A SuperTux game made in Brux GDK with 16bit-style graphics. |
 | 14 | [electricimp/reference](https://github.com/electricimp/reference) | 92 | 65 | 8 | MIT | 2020-12-26 | Electric Imp Reference Code |
 | 15 | [samisalreadytaken/vs_library](https://github.com/samisalreadytaken/vs_library) | 87 | 14 | 0 | MIT | 2025-02-15 | vscript library |
-| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 5 | — | 2026-12-24 |  |
+| 16 | [Battle-Brothers-Legends/Legends-public](https://github.com/Battle-Brothers-Legends/Legends-public) | 83 | 39 | 4 | — | 2026-12-24 |  |
 | 17 | [Syampuuh/Titanfall2](https://github.com/Syampuuh/Titanfall2) | 82 | 22 | 0 | — | 2018-01-19 | Titanfall 2 client tracking |
 | 18 | [smilz0/Left4Bots](https://github.com/smilz0/Left4Bots) | 81 | 22 | 27 | — | 2026-02-28 | Improvements for the L4D2 survivor bots |
 | 19 | [Tsuey/L4D2-Community-Update](https://github.com/Tsuey/L4D2-Community-Update) | 80 | 23 | 294 | — | 2025-05-19 | Help us shape the potential future of L4D2 vanilla. |
@@ -84,7 +84,7 @@ Ranked by stars. GitHub reports **2,849** total repositories matching `language:
 | 78 | [x3Karma/Admin-Abuse-Mod](https://github.com/x3Karma/Admin-Abuse-Mod) | 13 | 4 | 0 | GPL-3.0 | 2025-12-02 | Admin Abuse Mod for Northstar Client in Titanfall 2 |
 | 79 | [newk5/decui](https://github.com/newk5/decui) | 12 | 6 | 3 | — | 2021-11-10 | A library to create VCMP GUI's in a declarative manner. Also provides many lower level abstractions and some new comp... |
 | 80 | [ScureX/Takyon.PlayerVote](https://github.com/ScureX/Takyon.PlayerVote) | 12 | 9 | 4 | GPL-3.0 | 2022-09-24 | Enables players to vote on different things like skipping a map or kicking a player, to add a true community feeling ... |
-| 81 | [Suor/battle-brothers-mods](https://github.com/Suor/battle-brothers-mods) | 12 | 2 | 2 | BSD-2-Clause | 2026-12-22 | Mods for Battle Brothers |
+| 81 | [Suor/battle-brothers-mods](https://github.com/Suor/battle-brothers-mods) | 12 | 2 | 2 | BSD-2-Clause | 2026-12-24 | Mods for Battle Brothers |
 | 82 | [MasterHellish/OpenTTDMods](https://github.com/MasterHellish/OpenTTDMods) | 12 | 7 | 5 | — | 2026-09-04 |  |
 | 83 | [mickelson/attract-extra](https://github.com/mickelson/attract-extra) | 12 | 30 | 0 | — | 2023-02-14 | Attract-Mode Extras |
 | 84 | [EladNLG/Roguelike](https://github.com/EladNLG/Roguelike) | 12 | 2 | 10 | — | 2023-09-15 | [IN DEVELOPMENT] a roguelike mod for Titanfall 2's campaign. You're welcome to contribute & playtest - however this m... |
@@ -97,7 +97,7 @@ Ranked by stars. GitHub reports **2,849** total repositories matching `language:
 | 91 | [simutrans/pak128](https://github.com/simutrans/pak128) | 11 | 12 | 4 | Artistic-2.0 | 2026-10-01 | Graphical pak set 128x128 tile size |
 | 92 | [jacob404/Official-Vscripts-Decompiled](https://github.com/jacob404/Official-Vscripts-Decompiled) | 11 | 6 | 2 | — | 2023-08-23 |  |
 | 93 | [sqy941013/R6S-SDK-Scripts](https://github.com/sqy941013/R6S-SDK-Scripts) | 11 | 0 | 0 | — | 2025-05-14 |  |
-| 94 | [r1delta/CORE](https://github.com/r1delta/CORE) | 11 | 9 | 3 | — | 2026-12-23 | Server scripts, navmeshes and other things |
+| 94 | [r1delta/CORE](https://github.com/r1delta/CORE) | 11 | 9 | 4 | — | 2026-12-24 | Server scripts, navmeshes and other things |
 | 95 | [ersatzavian/flowbright](https://github.com/ersatzavian/flowbright) | 10 | 6 | 0 | — | 2014-05-05 | Hackbright for Good Smart Water Meter |
 | 96 | [electricimp/MCP2515](https://github.com/electricimp/MCP2515) | 10 | 5 | 0 | NOASSERTION | 2019-06-04 | Driver code for the MCP2515, a stand-alone Controller Area Network (CAN) controller. |
 | 97 | [ficool2/vscript_vehicle](https://github.com/ficool2/vscript_vehicle) | 10 | 2 | 0 | — | 2024-12-06 | Adds Source vehicles in VScript |

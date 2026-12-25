@@ -1,21 +1,21 @@
 # Top 100 Smalltalk repositories on GitHub
 
-Ranked by stars. GitHub reports **15,214** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **15,231** total repositories matching `language:Smalltalk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,616 | 71 | 317 | MIT | 2026-12-24 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
-| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,526 | 442 | 1,419 | NOASSERTION | 2026-12-24 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
+| 1 | [feenkcom/gtoolkit](https://github.com/feenkcom/gtoolkit) | 1,617 | 71 | 317 | MIT | 2026-12-24 | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contex... |
+| 2 | [pharo-project/pharo](https://github.com/pharo-project/pharo) | 1,527 | 442 | 1,413 | NOASSERTION | 2026-12-24 | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. |
 | 3 | [SeasideSt/Seaside](https://github.com/SeasideSt/Seaside) | 569 | 79 | 159 | MIT | 2026-12-24 | The framework for developing sophisticated web applications in Smalltalk. |
 | 4 | [Cuis-Smalltalk/Cuis-Smalltalk-Dev](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev) | 541 | 82 | 19 | MIT | 2026-12-23 | Active development of Cuis Smalltalk |
-| 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 330 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
+| 5 | [dolphinsmalltalk/Dolphin](https://github.com/dolphinsmalltalk/Dolphin) | 331 | 61 | 18 | MIT | 2026-06-25 | Dolphin Smalltalk Core Image |
 | 6 | [redline-smalltalk/redline-smalltalk](https://github.com/redline-smalltalk/redline-smalltalk) | 321 | 46 | 17 | NOASSERTION | 2017-06-05 | Smalltalk for the JVM |
 | 7 | [h31h31/H31DHTMgr](https://github.com/h31h31/H31DHTMgr) | 210 | 126 | 1 | — | 2016-05-17 |  |
 | 8 | [gnu-smalltalk/smalltalk](https://github.com/gnu-smalltalk/smalltalk) | 207 | 35 | 7 | GPL-2.0 | 2026-01-21 | GNU Smalltalk |
 | 9 | [Small-JS/SmallJS](https://github.com/Small-JS/SmallJS) | 205 | 9 | 1 | MIT | 2026-12-21 | Smalltalk development in your browser and Node.js |
 | 10 | [stasganiev/OnesTemplates](https://github.com/stasganiev/OnesTemplates) | 203 | 36 | 3 | MIT | 2026-10-18 | Шаблоны кода для конфигуратора 1С:Предприятия 8.3 · Code templates (snippets) for 1C Designer |
 | 11 | [multi30k/dataset](https://github.com/multi30k/dataset) | 195 | 57 | 1 | — | 2026-07-07 | Multi30k Dataset |
-| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 178 | 13 | 13 | NOASSERTION | 2026-12-24 | Newspeak is a live object-capability language in the Smalltalk tradition |
+| 12 | [newspeaklanguage/newspeak](https://github.com/newspeaklanguage/newspeak) | 178 | 13 | 12 | NOASSERTION | 2026-12-25 | Newspeak is a live object-capability language in the Smalltalk tradition |
 | 13 | [PolyMathOrg/PolyMath](https://github.com/PolyMathOrg/PolyMath) | 177 | 40 | 58 | MIT | 2026-05-29 | Scientific Computing with Pharo |
 | 14 | [sl4m/gnu_smalltalk_koans](https://github.com/sl4m/gnu_smalltalk_koans) | 175 | 34 | 0 | — | 2020-06-19 | A set of tests to teach you Smalltalk |
 | 15 | [linzehui/mRASP](https://github.com/linzehui/mRASP) | 167 | 31 | 29 | — | 2021-12-24 |  |

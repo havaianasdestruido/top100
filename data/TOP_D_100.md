@@ -1,39 +1,39 @@
 # Top 100 D repositories on GitHub
 
-Ranked by stars. GitHub reports **16,780** total repositories matching `language:D`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **16,782** total repositories matching `language:D`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abraunegg/onedrive](https://github.com/abraunegg/onedrive) | 13,108 | 922 | 12 | GPL-3.0 | 2026-12-24 | OneDrive Client for Linux |
+| 1 | [abraunegg/onedrive](https://github.com/abraunegg/onedrive) | 13,109 | 922 | 12 | GPL-3.0 | 2026-12-24 | OneDrive Client for Linux |
 | 2 | [gnunn1/tilix](https://github.com/gnunn1/tilix) | 5,749 | 330 | 460 | MPL-2.0 | 2026-07-01 | A tiling terminal emulator for Linux using GTK+ 3 |
 | 3 | [skilion/onedrive](https://github.com/skilion/onedrive) | 3,938 | 324 | 0 | GPL-3.0 | 2021-11-04 | Free Client for OneDrive on Linux |
-| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,359 | 733 | 3,863 | BSL-1.0 | 2026-12-24 | dmd D Programming Language compiler |
-| 5 | [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | 1,938 | 85 | 14 | BSD-2-Clause | 2026-11-25 | Inochi2D SDK - Bring your characters to life |
+| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,360 | 733 | 3,859 | BSL-1.0 | 2026-12-24 | dmd D Programming Language compiler |
+| 5 | [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | 1,938 | 86 | 14 | BSD-2-Clause | 2026-11-25 | Inochi2D SDK - Bring your characters to life |
 | 6 | [eBay/tsv-utils](https://github.com/eBay/tsv-utils) | 1,485 | 84 | 24 | BSL-1.0 | 2022-09-14 | eBay's TSV Utilities: Command line tools for large, tabular data files. Filtering, statistics, sampling, joins and more. |
 | 7 | [ldc-developers/ldc](https://github.com/ldc-developers/ldc) | 1,389 | 301 | 597 | NOASSERTION | 2026-12-24 | The LLVM-based D Compiler. |
-| 8 | [Netflix/vectorflow](https://github.com/Netflix/vectorflow) | 1,294 | 90 | 15 | Apache-2.0 | 2024-05-02 |  |
-| 9 | [Inochi2D/inochi-creator](https://github.com/Inochi2D/inochi-creator) | 1,294 | 103 | 146 | BSD-2-Clause | 2025-06-16 | Inochi2D Rigging Application |
-| 10 | [dlang/phobos](https://github.com/dlang/phobos) | 1,270 | 777 | 1,048 | BSL-1.0 | 2026-12-23 | The standard library of the D programming language |
+| 8 | [Inochi2D/inochi-creator](https://github.com/Inochi2D/inochi-creator) | 1,296 | 103 | 146 | BSD-2-Clause | 2025-06-16 | Inochi2D Rigging Application |
+| 9 | [Netflix/vectorflow](https://github.com/Netflix/vectorflow) | 1,294 | 90 | 15 | Apache-2.0 | 2024-05-02 |  |
+| 10 | [dlang/phobos](https://github.com/dlang/phobos) | 1,271 | 778 | 1,050 | BSL-1.0 | 2026-12-23 | The standard library of the D programming language |
 | 11 | [vibe-d/vibe.d](https://github.com/vibe-d/vibe.d) | 1,226 | 280 | 429 | MIT | 2026-11-27 | Official vibe.d development |
-| 12 | [Dadoum/Sideloader](https://github.com/Dadoum/Sideloader) | 1,137 | 168 | 52 | GPL-3.0 | 2026-11-06 | Open-source cross-platform iOS app sideloader (yep, even Linux is supported). Alternative to Sideloadly, AltServer, S... |
+| 12 | [Dadoum/Sideloader](https://github.com/Dadoum/Sideloader) | 1,138 | 168 | 52 | GPL-3.0 | 2026-11-06 | Open-source cross-platform iOS app sideloader (yep, even Linux is supported). Alternative to Sideloadly, AltServer, S... |
 | 13 | [zyedidia/Literate](https://github.com/zyedidia/Literate) | 923 | 57 | 33 | NOASSERTION | 2022-07-10 | A literate programming tool for any language |
-| 14 | [buggins/dlangui](https://github.com/buggins/dlangui) | 875 | 128 | 64 | BSL-1.0 | 2026-12-20 | Cross Platform GUI for D programming language |
+| 14 | [buggins/dlangui](https://github.com/buggins/dlangui) | 876 | 128 | 64 | BSL-1.0 | 2026-12-20 | Cross Platform GUI for D programming language |
 | 15 | [spikespaz/search-deflector](https://github.com/spikespaz/search-deflector) | 868 | 49 | 139 | MIT | 2021-12-26 | A small program that forwards searches from Cortana to your preferred browser and search engine. |
 | 16 | [dlang-community/awesome-d](https://github.com/dlang-community/awesome-d) | 776 | 101 | 3 | — | 2026-12-08 | A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python. |
-| 17 | [dlang/dub](https://github.com/dlang/dub) | 745 | 251 | 451 | MIT | 2026-12-22 | Package and build management system for D |
-| 18 | [Dadoum/Provision](https://github.com/Dadoum/Provision) | 701 | 2,889 | 8 | NOASSERTION | 2025-06-23 | Set of tools interracting with Apple servers. Don't hesitate to leave a star if you appreciate it. |
+| 17 | [dlang/dub](https://github.com/dlang/dub) | 745 | 251 | 445 | MIT | 2026-12-25 | Package and build management system for D |
+| 18 | [Dadoum/Provision](https://github.com/Dadoum/Provision) | 702 | 2,890 | 8 | NOASSERTION | 2025-06-23 | Set of tools interracting with Apple servers. Don't hesitate to leave a star if you appreciate it. |
 | 19 | [CyberShadow/btdu](https://github.com/CyberShadow/btdu) | 699 | 11 | 4 | GPL-2.0 | 2026-12-16 | sampling disk usage profiler for btrfs |
-| 20 | [Dadoum/anisette-v3-server](https://github.com/Dadoum/anisette-v3-server) | 687 | 2,989 | 21 | — | 2026-11-26 | sidestore's anisette-v3 compatible server |
-| 21 | [silq-lang/silq](https://github.com/silq-lang/silq) | 660 | 55 | 11 | BSL-1.0 | 2026-12-24 | Silq quantum programming language type checker, compiler, and experimental interpreter. |
+| 20 | [Dadoum/anisette-v3-server](https://github.com/Dadoum/anisette-v3-server) | 688 | 2,996 | 21 | — | 2026-11-26 | sidestore's anisette-v3 compatible server |
+| 21 | [silq-lang/silq](https://github.com/silq-lang/silq) | 661 | 56 | 11 | BSL-1.0 | 2026-12-24 | Silq quantum programming language type checker, compiler, and experimental interpreter. |
 | 22 | [dlang/druntime](https://github.com/dlang/druntime) | 649 | 406 | 25 | BSL-1.0 | 2022-10-12 | Low level runtime library for the D programming language |
 | 23 | [facebookarchive/flint](https://github.com/facebookarchive/flint) | 618 | 66 | 14 | BSL-1.0 | 2020-04-16 | An open-source lint program for C++ developed by, and formerly used at Facebook. |
 | 24 | [biod/sambamba](https://github.com/biod/sambamba) | 612 | 103 | 35 | GPL-2.0 | 2024-12-22 | Tools for working with SAM/BAM data |
 | 25 | [AuburnSounds/Dplug](https://github.com/AuburnSounds/Dplug) | 575 | 34 | 88 | NOASSERTION | 2026-10-24 | Make VST2 / VST3 / AU / AAX / CLAP / LV2 / FLP  plug-ins for Linux/macOS/Windows, using D. |
-| 26 | [adamdruppe/arsd](https://github.com/adamdruppe/arsd) | 571 | 132 | 53 | — | 2026-12-20 | This is a collection of modules that I've released over the years. Most of them stand alone, or have just one or two ... |
+| 26 | [adamdruppe/arsd](https://github.com/adamdruppe/arsd) | 571 | 132 | 54 | — | 2026-12-24 | This is a collection of modules that I've released over the years. Most of them stand alone, or have just one or two ... |
 | 27 | [dlang-community/Pegged](https://github.com/dlang-community/Pegged) | 547 | 69 | 67 | — | 2025-07-31 | A Parsing Expression Grammar (PEG) module, using the D programming language. |
 | 28 | [facebookarchive/warp](https://github.com/facebookarchive/warp) | 528 | 46 | 7 | BSL-1.0 | 2021-09-26 | A fast preprocessor for C and C++ |
 | 29 | [PowerNex/PowerNex](https://github.com/PowerNex/PowerNex) | 507 | 43 | 14 | MPL-2.0 | 2019-03-02 | An operating system written in D |
-| 30 | [buggins/dlangide](https://github.com/buggins/dlangide) | 500 | 59 | 38 | BSL-1.0 | 2026-12-24 | D language IDE based on DlangUI |
+| 30 | [buggins/dlangide](https://github.com/buggins/dlangide) | 500 | 59 | 40 | BSL-1.0 | 2026-12-24 | D language IDE based on DlangUI |
 | 31 | [CyberShadow/RABCDAsm](https://github.com/CyberShadow/RABCDAsm) | 459 | 95 | 4 | GPL-3.0 | 2023-03-31 | Robust ABC (ActionScript Bytecode) [Dis-]Assembler |
 | 32 | [gecko0307/dagon](https://github.com/gecko0307/dagon) | 432 | 35 | 5 | NOASSERTION | 2026-12-06 | 3D game engine for D |
 | 33 | [Circular-Studios/Dash](https://github.com/Circular-Studios/Dash) | 422 | 65 | 32 | MIT | 2020-12-18 | A free and open 3D game engine written in D. |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **16,780** total repositories matching `language
 | 48 | [vk-cli/vk](https://github.com/vk-cli/vk) | 289 | 34 | 0 | Apache-2.0 | 2018-07-13 | A console client for vk.com |
 | 49 | [CyberShadow/trimcheck](https://github.com/CyberShadow/trimcheck) | 283 | 25 | 5 | — | 2016-06-12 | SSD TRIM check tool for Windows |
 | 50 | [Pure-D/serve-d](https://github.com/Pure-D/serve-d) | 279 | 71 | 157 | MIT | 2026-11-29 | D LSP server (dlang language server protocol server) |
-| 51 | [snazzy-d/sdc](https://github.com/snazzy-d/sdc) | 273 | 57 | 95 | MIT | 2026-12-24 | The Snazzy D Compiler |
+| 51 | [snazzy-d/sdc](https://github.com/snazzy-d/sdc) | 273 | 57 | 95 | MIT | 2026-12-25 | The Snazzy D Compiler |
 | 52 | [dlang-community/D-Scanner](https://github.com/dlang-community/D-Scanner) | 261 | 85 | 135 | BSL-1.0 | 2026-02-18 | Swiss-army knife for D source code |
 | 53 | [atilaneves/dpp](https://github.com/atilaneves/dpp) | 245 | 32 | 86 | BSL-1.0 | 2024-06-11 | Directly include C headers in D source code |
 | 54 | [gecko0307/dlib](https://github.com/gecko0307/dlib) | 231 | 32 | 3 | BSL-1.0 | 2026-11-14 | Allocators, I/O streams, math, geometry, image and audio processing for D |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **16,780** total repositories matching `language
 | 56 | [dlang-community/dfmt](https://github.com/dlang-community/dfmt) | 223 | 53 | 112 | BSL-1.0 | 2026-05-30 | Dfmt is a formatter for D source code |
 | 57 | [skoppe/spasm](https://github.com/skoppe/spasm) | 221 | 19 | 20 | MIT | 2020-09-12 | Write single page applications in D that compile to webassembly |
 | 58 | [nin-jin/tree.d](https://github.com/nin-jin/tree.d) | 217 | 14 | 3 | Unlicense | 2024-07-21 | Tree - simple fast compact user-readable binary-safe extensible structural format |
-| 59 | [dlang/tools](https://github.com/dlang/tools) | 212 | 146 | 43 | BSL-1.0 | 2026-10-31 | Ancillary tools for the D programming language compiler |
+| 59 | [dlang/tools](https://github.com/dlang/tools) | 213 | 146 | 42 | BSL-1.0 | 2026-12-24 | Ancillary tools for the D programming language compiler |
 | 60 | [libmir/mir](https://github.com/libmir/mir) | 212 | 20 | 0 | BSL-1.0 | 2022-06-05 | Mir (backports): Sparse tensors, Hoffman |
 | 61 | [godot-d/godot-d](https://github.com/godot-d/godot-d) | 211 | 21 | 33 | MIT | 2023-09-04 | D language bindings for the Godot Engine's GDNative API |
 | 62 | [brendangregg/dtrace-cloud-tools](https://github.com/brendangregg/dtrace-cloud-tools) | 203 | 58 | 1 | — | 2013-11-24 | Some DTrace tools written for the SmartOS/SmartDataCenter cloud (illumos-based) |
@@ -74,18 +74,18 @@ Ranked by stars. GitHub reports **16,780** total repositories matching `language
 | 68 | [CyberShadow/ae](https://github.com/CyberShadow/ae) | 177 | 41 | 13 | — | 2026-12-24 | An auxiliary general-purpose D library |
 | 69 | [JakobOvrum/LuaD](https://github.com/JakobOvrum/LuaD) | 176 | 36 | 53 | NOASSERTION | 2023-03-13 | Bridge to Lua from the D programming language |
 | 70 | [DiamondMVC/Diamond](https://github.com/DiamondMVC/Diamond) | 176 | 5 | 2 | MIT | 2020-03-31 | Diamond is a full-stack web-framework written in The D Programming Language using vibe.d |
-| 71 | [opendlang/opend](https://github.com/opendlang/opend) | 172 | 28 | 28 | BSL-1.0 | 2026-12-19 |  |
+| 71 | [opendlang/opend](https://github.com/opendlang/opend) | 173 | 28 | 28 | BSL-1.0 | 2026-12-19 |  |
 | 72 | [ariovistus/pyd](https://github.com/ariovistus/pyd) | 169 | 35 | 44 | MIT | 2025-11-13 | Interoperability between Python and D |
 | 73 | [SimonN/LixD](https://github.com/SimonN/LixD) | 168 | 22 | 90 | — | 2026-10-11 | Lix: Lemmings-like game with puzzles, editor, multiplayer |
 | 74 | [mdparker/Derelict3](https://github.com/mdparker/Derelict3) | 167 | 33 | 2 | — | 2014-10-22 | A collection of dynamic D bindings to C libraries, useful for multimedia and game development. |
-| 75 | [dlang/DIPs](https://github.com/dlang/DIPs) | 163 | 97 | 10 | CC0-1.0 | 2026-09-24 | D Improvement Proposals |
+| 75 | [dlang/DIPs](https://github.com/dlang/DIPs) | 164 | 97 | 10 | CC0-1.0 | 2026-09-24 | D Improvement Proposals |
 | 76 | [ikod/dlang-requests](https://github.com/ikod/dlang-requests) | 160 | 34 | 10 | BSL-1.0 | 2026-11-25 | dlang http client library inspired by python-requests |
 | 77 | [theyamo/CheeseCutter](https://github.com/theyamo/CheeseCutter) | 160 | 16 | 23 | GPL-2.0 | 2026-03-29 | CheeseCutter SID music editor |
 | 78 | [VoltLang/Volta](https://github.com/VoltLang/Volta) | 159 | 11 | 3 | — | 2026-06-08 | Compiler for the Volt Programming Language |
-| 79 | [Kapendev/parin](https://github.com/Kapendev/parin) | 153 | 6 | 2 | MIT | 2026-12-22 | A delightfully simple 2D game engine. |
+| 79 | [Kapendev/parin](https://github.com/Kapendev/parin) | 154 | 6 | 2 | MIT | 2026-12-25 | A delightfully simple 2D game engine. |
 | 80 | [etcimon/libasync](https://github.com/etcimon/libasync) | 147 | 29 | 5 | MIT | 2026-08-19 | Cross-platform event loop library of asynchronous objects |
-| 81 | [rampadc/arduino-thinkpadkb-usb](https://github.com/rampadc/arduino-thinkpadkb-usb) | 145 | 29 | 0 | Apache-2.0 | 2014-04-26 | Using an Arduino Micro as a USB adapter for ThinkPad T60 keyboard with TrackPoint support. Supports different keyboar... |
-| 82 | [MrcSnm/HipremeEngine](https://github.com/MrcSnm/HipremeEngine) | 145 | 10 | 5 | NOASSERTION | 2026-12-04 | Cross Platform D-Lang Game Engine with scripting support |
+| 81 | [MrcSnm/HipremeEngine](https://github.com/MrcSnm/HipremeEngine) | 146 | 10 | 5 | NOASSERTION | 2026-12-04 | Cross Platform D-Lang Game Engine with scripting support |
+| 82 | [rampadc/arduino-thinkpadkb-usb](https://github.com/rampadc/arduino-thinkpadkb-usb) | 145 | 29 | 0 | Apache-2.0 | 2014-04-26 | Using an Arduino Micro as a USB adapter for ThinkPad T60 keyboard with TrackPoint support. Supports different keyboar... |
 | 83 | [libmir/dcompute](https://github.com/libmir/dcompute) | 144 | 36 | 23 | BSL-1.0 | 2026-11-02 | DCompute: Native execution of D on GPUs and other Accelerators |
 | 84 | [zyedidia/multiplix](https://github.com/zyedidia/multiplix) | 144 | 7 | 1 | MIT | 2023-08-31 | An operating system kernel for RISC-V and AArch64 SBCs |
 | 85 | [trikko/tshare](https://github.com/trikko/tshare) | 143 | 12 | 0 | MIT | 2023-12-13 | The fastest way to share your files on the web, for free |

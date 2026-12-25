@@ -12,14 +12,14 @@ Ranked by stars. GitHub reports **2,557** total repositories matching `language:
 | 6 | [zeroflag/punyforth](https://github.com/zeroflag/punyforth) | 423 | 42 | 18 | NOASSERTION | 2026-09-28 | Forth inspired programming language for the ESP8266 |
 | 7 | [urlysses/1991](https://github.com/urlysses/1991) | 406 | 16 | 4 | Unlicense | 2024-01-26 | A server-side web framework written in Forth. |
 | 8 | [nineties/planckforth](https://github.com/nineties/planckforth) | 380 | 14 | 0 | MIT | 2022-08-18 | Bootstrapping a Forth interpreter from hand-written tiny ELF binary. Just for fun. |
-| 9 | [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) | 369 | 48 | 42 | MIT | 2026-12-21 | A not-so-small Forth for Cortex-M |
+| 9 | [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) | 369 | 48 | 42 | MIT | 2026-12-24 | A not-so-small Forth for Cortex-M |
 | 10 | [jamesbowman/swapforth](https://github.com/jamesbowman/swapforth) | 308 | 62 | 35 | BSD-3-Clause | 2023-12-26 | Swapforth is a cross-platform ANS Forth |
 | 11 | [jkotlinski/durexforth](https://github.com/jkotlinski/durexforth) | 277 | 36 | 27 | NOASSERTION | 2026-06-25 | Modern C64 Forth |
-| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 243 | 12 | 0 | MIT | 2026-12-24 | r3 programing language - ColorForth inspired |
+| 12 | [phreda4/r3](https://github.com/phreda4/r3) | 243 | 12 | 0 | MIT | 2026-12-25 | r3 programing language - ColorForth inspired |
 | 13 | [asrp/flpc](https://github.com/asrp/flpc) | 225 | 6 | 2 | — | 2022-02-20 | Forth Lisp Python Continuum: A small highly dynamic self-bootstrapping language |
 | 14 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | 206 | 16 | 32 | GPL-3.0 | 2026-01-20 | Compiler for the M language, used to compute the income tax of French taxpayers |
 | 15 | [forthy42/gforth](https://github.com/forthy42/gforth) | 193 | 38 | 25 | GPL-3.0 | 2026-11-20 | Gforth mirror on GitHub (original is on Savannah) |
-| 16 | [jamesbowman/j1](https://github.com/jamesbowman/j1) | 191 | 36 | 4 | BSD-3-Clause | 2020-10-14 | The J1 CPU |
+| 16 | [jamesbowman/j1](https://github.com/jamesbowman/j1) | 192 | 36 | 4 | BSD-3-Clause | 2020-10-14 | The J1 CPU |
 | 17 | [marczych/RayTracer](https://github.com/marczych/RayTracer) | 183 | 32 | 1 | Apache-2.0 | 2023-01-16 | Ray tracer with phong lighting, reflections, refractions, normal mapping, procedural textures, super sampling, and de... |
 | 18 | [chipwits/chipwits-forth](https://github.com/chipwits/chipwits-forth) | 176 | 11 | 9 | NOASSERTION | 2026-10-26 | Macintosh and Commodore 64 raw disk images from the archives of the original author of ChipWits, Doug Sharp. |
 | 19 | [meithecatte/miniforth](https://github.com/meithecatte/miniforth) | 163 | 9 | 4 | MIT | 2025-03-19 | A bootsector FORTH |
@@ -51,8 +51,8 @@ Ranked by stars. GitHub reports **2,557** total repositories matching `language:
 | 45 | [forth-ev/VolksForth](https://github.com/forth-ev/VolksForth) | 83 | 17 | 10 | BSD-2-Clause | 2026-11-09 | volksFORTH is a 16bit Forth System maintained by the German Forth Gesellschaft e.V. |
 | 46 | [irdvo/ffl](https://github.com/irdvo/ffl) | 82 | 18 | 3 | NOASSERTION | 2017-07-29 | A general purpose Forth library |
 | 47 | [larsbrinkhoff/nybbleForth](https://github.com/larsbrinkhoff/nybbleForth) | 81 | 6 | 5 | — | 2017-12-14 | Stack machine with 4-bit instructions |
-| 48 | [MPETREMANN11/ESP32forth](https://github.com/MPETREMANN11/ESP32forth) | 79 | 5 | 1 | — | 2026-12-20 | FORTH developments for ESP32 |
-| 49 | [schierlm/collapseos-uxn](https://github.com/schierlm/collapseos-uxn) | 79 | 3 | 0 | GPL-3.0 | 2022-06-07 | Port of CollapseOS to uxn Tal |
+| 48 | [schierlm/collapseos-uxn](https://github.com/schierlm/collapseos-uxn) | 80 | 3 | 0 | GPL-3.0 | 2022-06-07 | Port of CollapseOS to uxn Tal |
+| 49 | [MPETREMANN11/ESP32forth](https://github.com/MPETREMANN11/ESP32forth) | 79 | 5 | 1 | — | 2026-12-20 | FORTH developments for ESP32 |
 | 50 | [ramenengine/RamenEngine](https://github.com/ramenengine/RamenEngine) | 75 | 3 | 4 | MIT | 2019-10-12 | A game engine written in SwiftForth. |
 | 51 | [openbios/openboot](https://github.com/openbios/openboot) | 72 | 11 | 0 | — | 2026-12-19 | Sun's OpenBoot implementation of OpenFirmware |
 | 52 | [RickCarlino/fbbs2](https://github.com/RickCarlino/fbbs2) | 70 | 2 | 3 | — | 2022-01-16 | Forth BBS 2, 1985 Bulletin Board software written in Forth (historic reconstruction) |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **2,557** total repositories matching `language:
 | 63 | [ablevm/able-forth](https://github.com/ablevm/able-forth) | 58 | 2 | 0 | ISC | 2026-06-03 | A Forth-like programming language that targets the AbleVM |
 | 64 | [mangpo/chlorophyll](https://github.com/mangpo/chlorophyll) | 57 | 6 | 0 | BSD-3-Clause | 2016-12-30 | Synthesis-Aided Compiler for GreenArrays GA144 |
 | 65 | [CharleyShattuck/myforth-arduino](https://github.com/CharleyShattuck/myforth-arduino) | 51 | 5 | 1 | — | 2021-03-11 | A simple, non-standard, tethered Forth for the Arduino; including several steno keyboard applications, the most recen... |
-| 66 | [mattsteeldue/vforth-next](https://github.com/mattsteeldue/vforth-next) | 47 | 2 | 0 | MIT | 2026-12-14 | Z80N Forth system suitable to run on the new ZX Spectrum Next |
+| 66 | [mattsteeldue/vforth-next](https://github.com/mattsteeldue/vforth-next) | 47 | 2 | 0 | MIT | 2026-12-24 | Z80N Forth system suitable to run on the new ZX Spectrum Next |
 | 67 | [rongarret/gll-mag-patch](https://github.com/rongarret/gll-mag-patch) | 47 | 6 | 1 | — | 2017-11-12 |  |
 | 68 | [ForthHub/F83](https://github.com/ForthHub/F83) | 45 | 8 | 0 | — | 2015-05-05 | F83 Forth by Laxen & Perry |
 | 69 | [ForthHub/cmFORTH](https://github.com/ForthHub/cmFORTH) | 44 | 8 | 0 | — | 2021-11-23 | Copy of cmFORTH |
