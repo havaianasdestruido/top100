@@ -767,11 +767,10 @@ languages, forks &mdash; are answered on the <a href="faq.html">FAQ page</a>.</p
         ]},
     ]
     return html_page(
-        ctx=ctx, prefix="", title=f"Top 100 GitHub Repositories by Stars — {ctx['languages']} Languages, Free JSONL Dataset",
+        ctx=ctx, prefix="", title=f"Top 100 GitHub Repositories by Stars — {ctx['languages']} Languages",
         description=(
             f"Ranked lists of the 100 most-starred GitHub repositories for {ctx['languages']} programming "
-            "languages, refreshed daily from the GitHub Search API. Download the raw "
-            "JSONL dataset of GitHub repository metadata for free."
+            "languages, refreshed daily, with a free JSONL dataset download."
         ),
         canonical=f"{C.BASE_URL}/",
         body=body, jsonld=jsonld,
@@ -985,11 +984,10 @@ the rate limits, the fields the Search API omits and the known limitations, and 
     ]
     return html_page(
         ctx=ctx, prefix="../",
-        title=f"Top 100 {info['display']} Repositories by Stars ({ctx['date_short']})",
+        title=f"Top 100 {info['display']} Repositories by Stars",
         description=(
             f"The {info['n']} most-starred {info['display']} repositories on GitHub, ranked by "
-            f"stars and refreshed daily. Includes stars, forks, open issues, licence and "
-            f"last push, plus a free JSONL download of the raw GitHub API data."
+            f"stars, refreshed daily, with a free JSONL download."
         ),
         canonical=url, body=body, jsonld=jsonld,
         updated_line=f"Data refreshed {ctx['datetime_long']}",
@@ -1115,11 +1113,10 @@ link back here and credit GitHub as the source.</p>
         ]},
     ]
     return html_page(
-        ctx=ctx, prefix="", title="GitHub Repository Metadata JSONL Dataset — Field Reference & Download",
+        ctx=ctx, prefix="", title="GitHub Repository Metadata JSONL Dataset — Field Reference",
         description=(
-            f"Download {ctx['languages']} JSONL files of raw GitHub repository metadata — {fmt(ctx['records'])} records, "
-            "one complete Search API object per line — with a documented reference for "
-            "every field."
+            f"Download {ctx['languages']} JSONL files of raw GitHub repository metadata "
+            f"({fmt(ctx['records'])} records), with a reference for every field."
         ),
         canonical=url, body=body, jsonld=jsonld,
         updated_line=f"Data refreshed {ctx['datetime_long']}",
@@ -1206,11 +1203,10 @@ implementation questions.</p>
         ]},
     ]
     return html_page(
-        ctx=ctx, prefix="", title="FAQ: Top 100 GitHub Repositories, JSONL Dataset & GitHub Actions Automation",
+        ctx=ctx, prefix="", title="FAQ: Top 100 GitHub Repositories & JSONL Dataset",
         description=(
-            "Sixteen questions with direct answers: where to find a top 100 GitHub "
-            "repositories list, how to download GitHub repo metadata as JSONL, and how to "
-            "automate collection with GitHub Actions."
+            "Sixteen direct answers about the top 100 GitHub repositories lists, "
+            "the JSONL metadata download and the GitHub Actions automation."
         ),
         canonical=url, body=body, jsonld=jsonld,
         updated_line=f"Data refreshed {ctx['datetime_long']}",
