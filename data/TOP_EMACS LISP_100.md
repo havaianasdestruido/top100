@@ -1,12 +1,12 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,795** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,796** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [rougier/nano-emacs](https://github.com/rougier/nano-emacs) | 2,968 | 198 | 42 | GPL-3.0 | 2026-06-12 | GNU Emacs / N Λ N O - Emacs made simple |
 | 2 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,943 | 202 | 255 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
-| 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 59 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
+| 3 | [LuxLang/lux](https://github.com/LuxLang/lux) | 1,752 | 58 | 0 | Apache-2.0 | 2026-12-04 | The Lux Programming Language |
 | 4 | [abo-abo/lispy](https://github.com/abo-abo/lispy) | 1,299 | 145 | 172 | — | 2026-01-23 | Short and sweet LISP editing |
 | 5 | [emacs-tree-sitter/elisp-tree-sitter](https://github.com/emacs-tree-sitter/elisp-tree-sitter) | 859 | 72 | 74 | MIT | 2026-09-01 | Emacs Lisp bindings for tree-sitter |
 | 6 | [emacs-os/systemE](https://github.com/emacs-os/systemE) | 729 | 13 | 2 | — | 2026-02-19 | 🤣 A lightweight systemd replacement written in Emacs lisp 🤣 |
@@ -33,8 +33,8 @@ Ranked by stars. GitHub reports **1,795** total repositories matching `language:
 | 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 27 | NOASSERTION | 2026-12-21 | An expressive modal way to write code (esp. Lisp) in Emacs |
 | 28 | [kiwanami/emacs-deferred](https://github.com/kiwanami/emacs-deferred) | 317 | 44 | 16 | GPL-3.0 | 2022-05-26 | Simple asynchronous functions for emacs lisp |
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-12-09 | ✨ Future-proof your Emacs Lisp customizations! |
-| 30 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
-| 31 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 262 | 13 | 2 | GPL-3.0 | 2026-12-25 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 30 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 263 | 13 | 2 | GPL-3.0 | 2026-12-26 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 31 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
 | 32 | [xuchunyang/elisp-demos](https://github.com/xuchunyang/elisp-demos) | 260 | 25 | 4 | — | 2026-08-26 | Demonstrate Emacs Lisp APIs |
 | 33 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
 | 34 | [skeeto/emacs-aio](https://github.com/skeeto/emacs-aio) | 250 | 17 | 2 | Unlicense | 2026-09-30 | async/await for Emacs Lisp |
@@ -80,8 +80,8 @@ Ranked by stars. GitHub reports **1,795** total repositories matching `language:
 | 74 | [oakmac/parinfer-elisp](https://github.com/oakmac/parinfer-elisp) | 98 | 3 | 5 | ISC | 2022-06-17 | Parinfer in Emacs Lisp |
 | 75 | [rougier/sideframe](https://github.com/rougier/sideframe) | 95 | 1 | 4 | GPL-3.0 | 2022-09-03 | Emacs side frames |
 | 76 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
-| 77 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
-| 78 | [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) | 90 | 11 | 3 | AGPL-3.0 | 2026-12-24 | LispM: an AI agent harness and classic-style desktop built on GNU Emacs and the ideas of the Lisp Machine (top-level ... |
+| 77 | [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) | 92 | 11 | 3 | AGPL-3.0 | 2026-12-25 | LispM: an AI agent harness and classic-style desktop built on GNU Emacs and the ideas of the Lisp Machine (top-level ... |
+| 78 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
 | 79 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
 | 80 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |
 | 81 | [Wilfred/refine](https://github.com/Wilfred/refine) | 85 | 7 | 8 | — | 2024-09-14 | interactive value editing in emacs lisp |

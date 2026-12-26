@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,630** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,633** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,547 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,785 | 175 | 131 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,784 | 175 | 131 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -22,14 +22,14 @@ Ranked by stars. GitHub reports **3,630** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 3 | — | 2026-12-24 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 3 | — | 2026-12-25 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 32 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-24 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-25 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -96,11 +96,11 @@ Ranked by stars. GitHub reports **3,630** total repositories matching `language:
 | 90 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
 | 91 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
 | 92 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
-| 93 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
-| 94 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
-| 95 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
-| 96 | [johshoff/snawk](https://github.com/johshoff/snawk) | 19 | 2 | 0 | — | 2018-03-03 | Snake implementation in awk |
-| 97 | [masuday/data](https://github.com/masuday/data) | 19 | 22 | 3 | Unlicense | 2026-08-04 | Data files useful for BLUPF90 programs |
-| 98 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 19 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 93 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 20 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 94 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
+| 95 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
+| 96 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
+| 97 | [johshoff/snawk](https://github.com/johshoff/snawk) | 19 | 2 | 0 | — | 2018-03-03 | Snake implementation in awk |
+| 98 | [masuday/data](https://github.com/masuday/data) | 19 | 22 | 3 | Unlicense | 2026-08-04 | Data files useful for BLUPF90 programs |
 | 99 | [babarot/manyawk](https://github.com/babarot/manyawk) | 19 | 0 | 0 | — | 2015-09-09 | :monkey: GNU AWK library |
 | 100 | [uwegeercken/awk_scripts](https://github.com/uwegeercken/awk_scripts) | 18 | 9 | 0 | — | 2019-08-04 | collection of awk scripts to process or analyze data/csv files |

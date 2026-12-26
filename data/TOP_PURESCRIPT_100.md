@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **6,908** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 135 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
+| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 133 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 138 | 43 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
@@ -64,7 +64,7 @@ Ranked by stars. GitHub reports **6,908** total repositories matching `language:
 | 58 | [purescript/trypurescript](https://github.com/purescript/trypurescript) | 122 | 51 | 27 | BSD-3-Clause | 2026-11-18 | PureScript in the browser |
 | 59 | [thomashoneyman/purescript-halogen-hooks](https://github.com/thomashoneyman/purescript-halogen-hooks) | 119 | 12 | 5 | MIT | 2026-10-09 | Reusable stateful logic in Halogen, inspired by React Hooks |
 | 60 | [doolse/purescript-reactnative](https://github.com/doolse/purescript-reactnative) | 118 | 23 | 7 | MIT | 2022-02-11 | React Native bindings for purescript |
-| 61 | [bodil/purescript-is-magic](https://github.com/bodil/purescript-is-magic) | 117 | 13 | 2 | GPL-3.0 | 2017-04-12 | An educational game with ponies |
+| 61 | [bodil/purescript-is-magic](https://github.com/bodil/purescript-is-magic) | 118 | 13 | 2 | GPL-3.0 | 2017-04-12 | An educational game with ponies |
 | 62 | [tsirysndr/tunein-cli](https://github.com/tsirysndr/tunein-cli) | 116 | 10 | 6 | MIT | 2026-11-13 | Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨ |
 | 63 | [nwolverson/atom-ide-purescript](https://github.com/nwolverson/atom-ide-purescript) | 115 | 15 | 24 | MIT | 2023-04-16 | Atom package for PureScript build, completion, etc support |
 | 64 | [paf31/purescript-purview](https://github.com/paf31/purescript-purview) | 113 | 10 | 3 | MIT | 2018-07-11 | A UI library based on the incremental lambda calculus |

@@ -1,106 +1,106 @@
 # Top 100 Ruby repositories on GitHub
 
-Ranked by stars. GitHub reports **2,977,090** total repositories matching `language:Ruby`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,977,187** total repositories matching `language:Ruby`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rails/rails](https://github.com/rails/rails) | 59,211 | 22,388 | 1,660 | MIT | 2026-12-25 | Ruby on Rails |
-| 2 | [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | 54,139 | 5,649 | 0 | AGPL-3.0 | 2025-07-24 | The personal finance app for everyone |
-| 3 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51,845 | 10,319 | 328 | MIT | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
-| 4 | [huginn/huginn](https://github.com/huginn/huginn) | 50,900 | 4,402 | 699 | MIT | 2026-12-25 | Create agents that monitor and act on your behalf.  Your agents are standing by! |
-| 5 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | 50,870 | 7,582 | 4,746 | AGPL-3.0 | 2026-12-25 | Your self-hosted, globally interconnected microblogging community |
-| 6 | [Homebrew/brew](https://github.com/Homebrew/brew) | 50,634 | 11,473 | 16 | BSD-2-Clause | 2026-12-25 | 🍺 The Package Manager for Everywhere |
-| 7 | [discourse/discourse](https://github.com/discourse/discourse) | 48,223 | 9,066 | 343 | GPL-2.0 | 2026-12-25 | A platform for community discussion. Free, open, simple. |
-| 8 | [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,700 | 6,089 | 565 | MIT | 2026-12-25 | 🚀 The easiest way to automate building and releasing your iOS and Android apps |
-| 9 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,907 | 10,239 | 1,732 | NOASSERTION | 2026-12-24 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Clou... |
-| 10 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39,882 | 15,124 | 710 | NOASSERTION | 2026-12-24 | Metasploit Framework |
-| 11 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39,752 | 2,668 | 183 | MPL-2.0 | 2026-12-24 | API Documentation Browser |
-| 12 | [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs) | 39,148 | 2,083 | 154 | — | 2024-08-21 | A curated list of engineering blogs |
-| 13 | [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 33,851 | 3,590 | 66 | — | 2024-06-02 | A curated list of awesome awesomeness |
-| 14 | [hashicorp/vagrant](https://github.com/hashicorp/vagrant) | 27,248 | 4,410 | 762 | MIT | 2026-12-14 | Vagrant is a tool for building and distributing development environments. |
-| 15 | [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,442 | 3,172 | 50 | CC0-1.0 | 2026-11-11 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
-| 16 | [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) | 24,536 | 5,847 | 42 | NOASSERTION | 2026-10-23 | GitLab CE Mirror \| Please open new issues in our issue tracker on GitLab.com |
-| 17 | [heartcombo/devise](https://github.com/heartcombo/devise) | 24,336 | 5,448 | 253 | MIT | 2026-10-06 | Flexible authentication solution for Rails with Warden. |
-| 18 | [ruby/ruby](https://github.com/ruby/ruby) | 23,941 | 5,745 | 898 | NOASSERTION | 2026-12-25 | The Ruby Programming Language |
-| 19 | [forem/forem](https://github.com/forem/forem) | 22,860 | 4,193 | 220 | AGPL-3.0 | 2026-12-24 | For empowering community 🌱 |
-| 20 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 22,363 | 12,322 | 29 | BSD-2-Clause | 2026-12-25 | 🍻 Default casks (upstream binary packages) for the package manager for everywhere |
-| 21 | [we-promise/sure](https://github.com/we-promise/sure) | 19,718 | 1,743 | 1,202 | AGPL-3.0 | 2026-12-24 | The personal finance app for everyone (by everyone) |
+| 1 | [rails/rails](https://github.com/rails/rails) | 59,226 | 22,388 | 1,655 | MIT | 2026-12-26 | Ruby on Rails |
+| 2 | [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | 54,138 | 5,649 | 0 | AGPL-3.0 | 2025-07-24 | The personal finance app for everyone |
+| 3 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51,846 | 10,319 | 328 | MIT | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
+| 4 | [huginn/huginn](https://github.com/huginn/huginn) | 50,910 | 4,402 | 699 | MIT | 2026-12-25 | Create agents that monitor and act on your behalf.  Your agents are standing by! |
+| 5 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | 50,890 | 7,585 | 4,749 | AGPL-3.0 | 2026-12-25 | Your self-hosted, globally interconnected microblogging community |
+| 6 | [Homebrew/brew](https://github.com/Homebrew/brew) | 50,640 | 11,475 | 18 | BSD-2-Clause | 2026-12-26 | 🍺 The Package Manager for Everywhere |
+| 7 | [discourse/discourse](https://github.com/discourse/discourse) | 48,225 | 9,067 | 439 | GPL-2.0 | 2026-12-26 | A platform for community discussion. Free, open, simple. |
+| 8 | [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,706 | 6,089 | 565 | MIT | 2026-12-25 | 🚀 The easiest way to automate building and releasing your iOS and Android apps |
+| 9 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,935 | 10,247 | 1,739 | NOASSERTION | 2026-12-25 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Clou... |
+| 10 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39,891 | 15,126 | 714 | NOASSERTION | 2026-12-24 | Metasploit Framework |
+| 11 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39,753 | 2,668 | 184 | MPL-2.0 | 2026-12-24 | API Documentation Browser |
+| 12 | [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs) | 39,154 | 2,083 | 154 | — | 2024-08-21 | A curated list of engineering blogs |
+| 13 | [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 33,852 | 3,590 | 66 | — | 2024-06-02 | A curated list of awesome awesomeness |
+| 14 | [hashicorp/vagrant](https://github.com/hashicorp/vagrant) | 27,247 | 4,410 | 763 | MIT | 2026-12-14 | Vagrant is a tool for building and distributing development environments. |
+| 15 | [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,443 | 3,171 | 50 | CC0-1.0 | 2026-11-11 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
+| 16 | [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) | 24,537 | 5,847 | 42 | NOASSERTION | 2026-10-23 | GitLab CE Mirror \| Please open new issues in our issue tracker on GitLab.com |
+| 17 | [heartcombo/devise](https://github.com/heartcombo/devise) | 24,336 | 5,449 | 254 | MIT | 2026-10-06 | Flexible authentication solution for Rails with Warden. |
+| 18 | [ruby/ruby](https://github.com/ruby/ruby) | 23,940 | 5,746 | 894 | NOASSERTION | 2026-12-26 | The Ruby Programming Language |
+| 19 | [forem/forem](https://github.com/forem/forem) | 22,862 | 4,192 | 219 | AGPL-3.0 | 2026-12-25 | For empowering community 🌱 |
+| 20 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 22,363 | 12,324 | 32 | BSD-2-Clause | 2026-12-26 | 🍻 Default casks (upstream binary packages) for the package manager for everywhere |
+| 21 | [we-promise/sure](https://github.com/we-promise/sure) | 19,741 | 1,755 | 1,222 | AGPL-3.0 | 2026-12-25 | The personal finance app for everyone (by everyone) |
 | 22 | [lewagon/setup](https://github.com/lewagon/setup) | 19,662 | 1,557 | 2 | — | 2026-11-23 | Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp |
-| 23 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | 19,405 | 2,029 | 136 | AGPL-3.0 | 2026-12-21 | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
-| 24 | [opf/openproject](https://github.com/opf/openproject) | 18,567 | 4,007 | 379 | GPL-3.0 | 2026-12-25 | OpenProject is the leading open source project management software for product, project and portfolio management. A p... |
-| 25 | [postalserver/postal](https://github.com/postalserver/postal) | 17,043 | 1,352 | 113 | MIT | 2026-12-18 | 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail |
-| 26 | [spree/spree](https://github.com/spree/spree) | 15,903 | 5,340 | 249 | BSD-3-Clause | 2026-12-24 | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-re... |
-| 27 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | 15,740 | 14,026 | 172 | BSD-2-Clause | 2026-12-25 | 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere |
-| 28 | [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | 14,952 | 862 | 168 | CC0-1.0 | 2026-02-11 | :city_sunrise: A collection of links for free stock photography, video and Illustration websites |
+| 23 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | 19,410 | 2,029 | 136 | AGPL-3.0 | 2026-12-21 | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
+| 24 | [opf/openproject](https://github.com/opf/openproject) | 18,589 | 4,011 | 381 | GPL-3.0 | 2026-12-26 | OpenProject is the leading open source project management software for product, project and portfolio management. A p... |
+| 25 | [postalserver/postal](https://github.com/postalserver/postal) | 17,043 | 1,353 | 114 | MIT | 2026-12-18 | 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail |
+| 26 | [spree/spree](https://github.com/spree/spree) | 15,904 | 5,340 | 242 | BSD-3-Clause | 2026-12-25 | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-re... |
+| 27 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | 15,741 | 14,030 | 282 | BSD-2-Clause | 2026-12-26 | 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere |
+| 28 | [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | 14,957 | 863 | 169 | CC0-1.0 | 2026-02-11 | :city_sunrise: A collection of links for free stock photography, video and Illustration websites |
 | 29 | [basecamp/kamal](https://github.com/basecamp/kamal) | 14,828 | 784 | 179 | MIT | 2026-12-23 | Deploy web apps anywhere. |
-| 30 | [CocoaPods/CocoaPods](https://github.com/CocoaPods/CocoaPods) | 14,828 | 2,680 | 819 | NOASSERTION | 2026-11-15 | The Cocoa Dependency Manager. |
-| 31 | [mame/quine-relay](https://github.com/mame/quine-relay) | 14,640 | 567 | 20 | — | 2026-09-01 | An uroboros program with 100+ programming languages |
+| 30 | [CocoaPods/CocoaPods](https://github.com/CocoaPods/CocoaPods) | 14,828 | 2,679 | 818 | NOASSERTION | 2026-11-15 | The Cocoa Dependency Manager. |
+| 31 | [mame/quine-relay](https://github.com/mame/quine-relay) | 14,641 | 567 | 20 | — | 2026-09-01 | An uroboros program with 100+ programming languages |
 | 32 | [gollum/gollum](https://github.com/gollum/gollum) | 14,358 | 1,556 | 93 | MIT | 2026-12-24 | A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content. |
-| 33 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13,907 | 5,583 | 234 | MIT | 2026-12-09 | Language Savant. If your repository's language is being reported incorrectly, send us a pull request! |
-| 34 | [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator) | 13,746 | 628 | 96 | MIT | 2026-12-10 | Manage complex tmux sessions easily |
-| 35 | [fluent/fluentd](https://github.com/fluent/fluentd) | 13,652 | 1,435 | 116 | Apache-2.0 | 2026-12-25 | Fluentd: Unified Logging Layer (project under CNCF) |
-| 36 | [diaspora/diaspora](https://github.com/diaspora/diaspora) | 13,649 | 2,867 | 426 | AGPL-3.0 | 2026-11-18 | A privacy-aware, distributed, open source social network. |
-| 37 | [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq) | 13,574 | 2,478 | 22 | NOASSERTION | 2026-12-24 | Simple, efficient background processing for Ruby |
+| 33 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13,909 | 5,585 | 239 | MIT | 2026-12-09 | Language Savant. If your repository's language is being reported incorrectly, send us a pull request! |
+| 34 | [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator) | 13,746 | 630 | 97 | MIT | 2026-12-25 | Manage complex tmux sessions easily |
+| 35 | [fluent/fluentd](https://github.com/fluent/fluentd) | 13,652 | 1,437 | 118 | Apache-2.0 | 2026-12-25 | Fluentd: Unified Logging Layer (project under CNCF) |
+| 36 | [diaspora/diaspora](https://github.com/diaspora/diaspora) | 13,650 | 2,867 | 426 | AGPL-3.0 | 2026-11-18 | A privacy-aware, distributed, open source social network. |
+| 37 | [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq) | 13,574 | 2,478 | 23 | NOASSERTION | 2026-12-26 | Simple, efficient background processing for Ruby |
 | 38 | [capistrano/capistrano](https://github.com/capistrano/capistrano) | 13,007 | 1,734 | 76 | MIT | 2026-11-02 | A deployment automation tool built on Ruby, Rake, and SSH. |
-| 39 | [rubocop/rubocop](https://github.com/rubocop/rubocop) | 12,933 | 3,186 | 237 | MIT | 2026-12-24 | A Ruby static code analyzer and formatter, based on the community Ruby style guide. |
-| 40 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | 12,485 | 601 | 173 | AGPL-3.0 | 2026-12-24 | Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed ... |
+| 39 | [rubocop/rubocop](https://github.com/rubocop/rubocop) | 12,934 | 3,189 | 248 | MIT | 2026-12-25 | A Ruby static code analyzer and formatter, based on the community Ruby style guide. |
+| 40 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | 12,486 | 602 | 173 | AGPL-3.0 | 2026-12-25 | Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed ... |
 | 41 | [sinatra/sinatra](https://github.com/sinatra/sinatra) | 12,463 | 2,084 | 68 | MIT | 2026-11-18 | Classy web-development dressed in a DSL (official / canonical repo) |
-| 42 | [faker-ruby/faker](https://github.com/faker-ruby/faker) | 11,946 | 3,196 | 39 | MIT | 2026-12-21 | A library for generating fake data such as names, addresses, and phone numbers. |
-| 43 | [Shopify/liquid](https://github.com/Shopify/liquid) | 11,942 | 1,558 | 451 | MIT | 2026-12-23 | Liquid markup language. Safe, customer facing template language for flexible web apps. |
-| 44 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 11,867 | 901 | 1 | MIT | 2026-12-23 | 收集整理远程工作相关的资料 |
-| 45 | [jordansissel/fpm](https://github.com/jordansissel/fpm) | 11,527 | 1,065 | 779 | NOASSERTION | 2026-12-10 | Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity. |
-| 46 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | 11,301 | 1,518 | 1 | — | 2026-06-26 | MIT视频公开课《计算机程序的构造和解释》中文化项目及课程学习资料搜集。 |
-| 47 | [Freika/dawarich](https://github.com/Freika/dawarich) | 11,234 | 450 | 94 | AGPL-3.0 | 2026-12-25 | Your favorite self-hostable alternative to Google Timeline (Google Location History) |
-| 48 | [antiwork/gumroad](https://github.com/antiwork/gumroad) | 10,336 | 2,155 | 17 | MIT | 2026-12-25 | See what sticks |
-| 49 | [teamcapybara/capybara](https://github.com/teamcapybara/capybara) | 10,176 | 1,482 | 38 | MIT | 2026-12-02 | Acceptance test framework for web applications |
-| 50 | [ruby-grape/grape](https://github.com/ruby-grape/grape) | 10,003 | 1,238 | 110 | MIT | 2026-12-22 | An opinionated framework for creating REST-like APIs in Ruby. |
-| 51 | [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) | 9,925 | 1,349 | 7 | NOASSERTION | 2026-12-24 | WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of th... |
-| 52 | [activeadmin/activeadmin](https://github.com/activeadmin/activeadmin) | 9,713 | 3,311 | 28 | MIT | 2026-12-17 | The administration framework for Ruby on Rails applications. |
-| 53 | [thoughtbot/guides](https://github.com/thoughtbot/guides) | 9,568 | 1,344 | 8 | — | 2026-12-08 | A guide for programming in style. |
+| 42 | [Shopify/liquid](https://github.com/Shopify/liquid) | 11,965 | 1,560 | 454 | MIT | 2026-12-23 | Liquid markup language. Safe, customer facing template language for flexible web apps. |
+| 43 | [faker-ruby/faker](https://github.com/faker-ruby/faker) | 11,947 | 3,196 | 39 | MIT | 2026-12-21 | A library for generating fake data such as names, addresses, and phone numbers. |
+| 44 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 11,868 | 901 | 1 | MIT | 2026-12-23 | 收集整理远程工作相关的资料 |
+| 45 | [jordansissel/fpm](https://github.com/jordansissel/fpm) | 11,528 | 1,065 | 780 | NOASSERTION | 2026-12-10 | Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity. |
+| 46 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | 11,302 | 1,518 | 1 | — | 2026-06-26 | MIT视频公开课《计算机程序的构造和解释》中文化项目及课程学习资料搜集。 |
+| 47 | [Freika/dawarich](https://github.com/Freika/dawarich) | 11,240 | 450 | 91 | AGPL-3.0 | 2026-12-25 | Your favorite self-hostable alternative to Google Timeline (Google Location History) |
+| 48 | [antiwork/gumroad](https://github.com/antiwork/gumroad) | 10,339 | 2,155 | 14 | MIT | 2026-12-26 | See what sticks |
+| 49 | [teamcapybara/capybara](https://github.com/teamcapybara/capybara) | 10,177 | 1,482 | 38 | MIT | 2026-12-02 | Acceptance test framework for web applications |
+| 50 | [ruby-grape/grape](https://github.com/ruby-grape/grape) | 10,004 | 1,238 | 107 | MIT | 2026-12-25 | An opinionated framework for creating REST-like APIs in Ruby. |
+| 51 | [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) | 9,926 | 1,349 | 10 | NOASSERTION | 2026-12-25 | WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of th... |
+| 52 | [activeadmin/activeadmin](https://github.com/activeadmin/activeadmin) | 9,714 | 3,310 | 28 | MIT | 2026-12-17 | The administration framework for Ruby on Rails applications. |
+| 53 | [thoughtbot/guides](https://github.com/thoughtbot/guides) | 9,569 | 1,345 | 8 | — | 2026-12-08 | A guide for programming in style. |
 | 54 | [resque/resque](https://github.com/resque/resque) | 9,461 | 1,663 | 62 | MIT | 2026-12-23 | Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing t... |
-| 55 | [freeCodeCamp/how-to-contribute-to-open-source](https://github.com/freeCodeCamp/how-to-contribute-to-open-source) | 9,353 | 1,867 | 101 | CC-BY-SA-4.0 | 2025-05-30 | A guide to contributing to open source |
-| 56 | [imathis/octopress](https://github.com/imathis/octopress) | 9,228 | 2,537 | 241 | — | 2024-03-29 | Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet ... |
-| 57 | [community/community](https://github.com/community/community) | 9,041 | 4,943 | 4 | CC-BY-4.0 | 2026-11-30 | Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues... |
+| 55 | [freeCodeCamp/how-to-contribute-to-open-source](https://github.com/freeCodeCamp/how-to-contribute-to-open-source) | 9,353 | 1,866 | 101 | CC-BY-SA-4.0 | 2025-05-30 | A guide to contributing to open source |
+| 56 | [imathis/octopress](https://github.com/imathis/octopress) | 9,228 | 2,536 | 241 | — | 2024-03-29 | Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet ... |
+| 57 | [community/community](https://github.com/community/community) | 9,047 | 4,952 | 5 | CC-BY-4.0 | 2026-11-30 | Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues... |
 | 58 | [thoughtbot/paperclip](https://github.com/thoughtbot/paperclip) | 9,009 | 2,398 | 53 | NOASSERTION | 2023-07-13 | Easy file attachment management for ActiveRecord |
-| 59 | [thoughtbot/bourbon](https://github.com/thoughtbot/bourbon) | 8,977 | 852 | 0 | MIT | 2024-09-13 | A Lightweight Sass Tool Set |
+| 59 | [thoughtbot/bourbon](https://github.com/thoughtbot/bourbon) | 8,978 | 852 | 0 | MIT | 2024-09-13 | A Lightweight Sass Tool Set |
 | 60 | [ankane/pghero](https://github.com/ankane/pghero) | 8,964 | 485 | 7 | MIT | 2026-12-21 | A performance dashboard for Postgres |
-| 61 | [javan/whenever](https://github.com/javan/whenever) | 8,842 | 714 | 81 | MIT | 2026-10-21 | Cron jobs in Ruby |
+| 61 | [javan/whenever](https://github.com/javan/whenever) | 8,841 | 715 | 82 | MIT | 2026-10-21 | Cron jobs in Ruby |
 | 62 | [carrierwaveuploader/carrierwave](https://github.com/carrierwaveuploader/carrierwave) | 8,760 | 1,638 | 10 | — | 2026-12-21 | Classier solution for file uploads for Rails, Sinatra and other Ruby web frameworks |
 | 63 | [kaminari/kaminari](https://github.com/kaminari/kaminari) | 8,652 | 1,078 | 56 | MIT | 2026-11-05 | ⚡ A Scope & Engine based, clean, powerful, customizable and sophisticated paginator for Ruby webapps |
-| 64 | [varvet/pundit](https://github.com/varvet/pundit) | 8,514 | 643 | 17 | MIT | 2026-10-16 | Minimal authorization through OO design and pure Ruby classes |
-| 65 | [basecamp/fizzy](https://github.com/basecamp/fizzy) | 8,348 | 1,206 | 85 | NOASSERTION | 2026-12-24 | Kanban as it should be. Not as it has been. |
-| 66 | [chef/chef](https://github.com/chef/chef) | 8,285 | 2,517 | 408 | Apache-2.0 | 2026-12-24 | Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is ... |
-| 67 | [heartcombo/simple_form](https://github.com/heartcombo/simple_form) | 8,221 | 1,291 | 40 | MIT | 2026-04-01 | Forms made easy for Rails! It's tied to a simple DSL, with no opinion on markup. |
-| 68 | [thoughtbot/factory_bot](https://github.com/thoughtbot/factory_bot) | 8,155 | 2,547 | 65 | MIT | 2026-11-27 | A library for setting up Ruby objects as test data. |
-| 69 | [omniauth/omniauth](https://github.com/omniauth/omniauth) | 8,106 | 973 | 1 | MIT | 2026-12-22 | OmniAuth is a flexible authentication system utilizing Rack middleware. |
+| 64 | [varvet/pundit](https://github.com/varvet/pundit) | 8,514 | 644 | 18 | MIT | 2026-10-16 | Minimal authorization through OO design and pure Ruby classes |
+| 65 | [basecamp/fizzy](https://github.com/basecamp/fizzy) | 8,350 | 1,206 | 85 | NOASSERTION | 2026-12-26 | Kanban as it should be. Not as it has been. |
+| 66 | [chef/chef](https://github.com/chef/chef) | 8,285 | 2,517 | 409 | Apache-2.0 | 2026-12-24 | Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is ... |
+| 67 | [heartcombo/simple_form](https://github.com/heartcombo/simple_form) | 8,221 | 1,289 | 40 | MIT | 2026-04-01 | Forms made easy for Rails! It's tied to a simple DSL, with no opinion on markup. |
+| 68 | [thoughtbot/factory_bot](https://github.com/thoughtbot/factory_bot) | 8,155 | 2,548 | 66 | MIT | 2026-11-27 | A library for setting up Ruby objects as test data. |
+| 69 | [omniauth/omniauth](https://github.com/omniauth/omniauth) | 8,107 | 974 | 2 | MIT | 2026-12-22 | OmniAuth is a flexible authentication system utilizing Rack middleware. |
 | 70 | [puppetlabs/puppet](https://github.com/puppetlabs/puppet) | 7,991 | 2,195 | 94 | Apache-2.0 | 2026-08-06 | Server automation framework and application |
 | 71 | [railsadminteam/rails_admin](https://github.com/railsadminteam/rails_admin) | 7,952 | 2,214 | 88 | MIT | 2026-12-22 | RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data |
-| 72 | [puma/puma](https://github.com/puma/puma) | 7,941 | 1,530 | 35 | BSD-3-Clause | 2026-12-24 | A Ruby/Rack web server built for parallelism |
+| 72 | [puma/puma](https://github.com/puma/puma) | 7,941 | 1,530 | 34 | BSD-3-Clause | 2026-12-25 | A Ruby/Rack web server built for parallelism |
 | 73 | [github/scientist](https://github.com/github/scientist) | 7,812 | 511 | 19 | MIT | 2026-12-18 | :microscope: A Ruby library for carefully refactoring critical paths. |
 | 74 | [github-changelog-generator/github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator) | 7,534 | 843 | 57 | MIT | 2026-12-15 | Automatically generate change log from your tags, issues, labels and pull requests on GitHub. |
 | 75 | [realm/jazzy](https://github.com/realm/jazzy) | 7,384 | 413 | 75 | MIT | 2026-10-01 | Soulful docs for Swift & Objective-C |
 | 76 | [flyerhzm/bullet](https://github.com/flyerhzm/bullet) | 7,345 | 457 | 3 | MIT | 2026-10-27 | help to kill N+1 queries and unused eager loading |
 | 77 | [presidentbeef/brakeman](https://github.com/presidentbeef/brakeman) | 7,301 | 785 | 122 | NOASSERTION | 2026-11-20 | A static analysis security vulnerability scanner for Ruby on Rails applications |
 | 78 | [middleman/middleman](https://github.com/middleman/middleman) | 7,111 | 751 | 12 | MIT | 2026-12-21 | Hand-crafted frontend development |
-| 79 | [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) | 7,100 | 1,028 | 55 | GPL-2.0 | 2026-12-16 | Next generation web scanner |
-| 80 | [midudev/autoskills](https://github.com/midudev/autoskills) | 7,046 | 635 | 0 | NOASSERTION | 2026-12-21 | One command. Your entire AI skill stack. Installed. |
-| 81 | [paper-trail-gem/paper_trail](https://github.com/paper-trail-gem/paper_trail) | 7,028 | 908 | 16 | MIT | 2026-12-21 | Track changes to your rails models |
-| 82 | [skwp/dotfiles](https://github.com/skwp/dotfiles) | 6,966 | 1,344 | 4 | BSD-2-Clause | 2026-01-17 | YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen |
-| 83 | [instructure/canvas-lms](https://github.com/instructure/canvas-lms) | 6,951 | 3,080 | 486 | AGPL-3.0 | 2026-11-10 | The open LMS by Instructure, Inc. |
-| 84 | [BetterErrors/better_errors](https://github.com/BetterErrors/better_errors) | 6,853 | 428 | 69 | MIT | 2024-07-09 | Better error page for Rack apps |
-| 85 | [chyingp/nodejs-learning-guide](https://github.com/chyingp/nodejs-learning-guide) | 6,852 | 1,194 | 10 | NOASSERTION | 2023-08-22 | Nodejs学习笔记以及经验总结，公众号"程序猿小卡" |
+| 79 | [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) | 7,103 | 1,029 | 55 | GPL-2.0 | 2026-12-16 | Next generation web scanner |
+| 80 | [midudev/autoskills](https://github.com/midudev/autoskills) | 7,058 | 635 | 0 | NOASSERTION | 2026-12-25 | One command. Your entire AI skill stack. Installed. |
+| 81 | [paper-trail-gem/paper_trail](https://github.com/paper-trail-gem/paper_trail) | 7,028 | 908 | 14 | MIT | 2026-12-25 | Track changes to your rails models |
+| 82 | [skwp/dotfiles](https://github.com/skwp/dotfiles) | 6,965 | 1,344 | 4 | BSD-2-Clause | 2026-01-17 | YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen |
+| 83 | [instructure/canvas-lms](https://github.com/instructure/canvas-lms) | 6,952 | 3,081 | 486 | AGPL-3.0 | 2026-11-10 | The open LMS by Instructure, Inc. |
+| 84 | [chyingp/nodejs-learning-guide](https://github.com/chyingp/nodejs-learning-guide) | 6,852 | 1,194 | 10 | NOASSERTION | 2023-08-22 | Nodejs学习笔记以及经验总结，公众号"程序猿小卡" |
+| 85 | [BetterErrors/better_errors](https://github.com/BetterErrors/better_errors) | 6,852 | 428 | 69 | MIT | 2024-07-09 | Better error page for Rack apps |
 | 86 | [pry/pry](https://github.com/pry/pry) | 6,837 | 612 | 126 | NOASSERTION | 2026-11-15 | A runtime developer console and IRB alternative with powerful introspection capabilities. |
 | 87 | [sj26/mailcatcher](https://github.com/sj26/mailcatcher) | 6,783 | 602 | 41 | NOASSERTION | 2026-11-10 | Catches mail and serves it through a dream. |
 | 88 | [bkeepers/dotenv](https://github.com/bkeepers/dotenv) | 6,768 | 516 | 20 | MIT | 2026-06-22 | A Ruby gem to load environment variables from `.env`. |
 | 89 | [ankane/searchkick](https://github.com/ankane/searchkick) | 6,716 | 757 | 10 | MIT | 2026-11-11 | Intelligent search made easy |
 | 90 | [busyloop/lolcat](https://github.com/busyloop/lolcat) | 6,601 | 230 | 32 | BSD-3-Clause | 2024-03-05 | Rainbows and unicorns! |
-| 91 | [kkuchta/css-only-chat](https://github.com/kkuchta/css-only-chat) | 6,571 | 260 | 14 | MIT | 2023-09-08 | A truly monstrous async web chat using no JS whatsoever on the frontend |
+| 91 | [kkuchta/css-only-chat](https://github.com/kkuchta/css-only-chat) | 6,572 | 260 | 14 | MIT | 2023-09-08 | A truly monstrous async web chat using no JS whatsoever on the frontend |
 | 92 | [ankane/chartkick](https://github.com/ankane/chartkick) | 6,527 | 558 | 7 | MIT | 2026-12-19 | Create beautiful JavaScript charts with one line of Ruby |
-| 93 | [alexreisner/geocoder](https://github.com/alexreisner/geocoder) | 6,449 | 1,206 | 57 | MIT | 2026-12-25 | Complete Ruby geocoding solution. |
+| 93 | [alexreisner/geocoder](https://github.com/alexreisner/geocoder) | 6,450 | 1,207 | 54 | MIT | 2026-12-26 | Complete Ruby geocoding solution. |
 | 94 | [hanami/hanami](https://github.com/hanami/hanami) | 6,434 | 554 | 26 | MIT | 2026-12-23 | A flexible framework for maintainable Ruby apps |
 | 95 | [guard/guard](https://github.com/guard/guard) | 6,420 | 494 | 67 | MIT | 2026-11-17 | Guard is a command line tool to easily handle events on file system modifications. |
-| 96 | [zammad/zammad](https://github.com/zammad/zammad) | 6,228 | 1,140 | 510 | AGPL-3.0 | 2026-12-23 | Zammad is a web based open source helpdesk/customer support system. |
+| 96 | [zammad/zammad](https://github.com/zammad/zammad) | 6,231 | 1,139 | 511 | AGPL-3.0 | 2026-12-23 | Zammad is a web based open source helpdesk/customer support system. |
 | 97 | [norman/friendly_id](https://github.com/norman/friendly_id) | 6,216 | 589 | 32 | MIT | 2026-08-18 | FriendlyId is the “Swiss Army bulldozer” of slugging and permalink plugins for ActiveRecord. It allows you to create ... |
 | 98 | [ryanb/cancan](https://github.com/ryanb/cancan) | 6,192 | 768 | 244 | MIT | 2021-12-11 | Authorization Gem for Ruby on Rails. |
-| 99 | [felixonmars/dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 6,171 | 949 | 52 | NOASSERTION | 2026-12-24 | Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes. |
+| 99 | [felixonmars/dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 6,171 | 949 | 53 | NOASSERTION | 2026-12-24 | Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes. |
 | 100 | [ddollar/foreman](https://github.com/ddollar/foreman) | 6,165 | 626 | 72 | MIT | 2025-07-27 | Manage Procfile-based applications |

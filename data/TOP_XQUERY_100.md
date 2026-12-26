@@ -1,13 +1,13 @@
 # Top 100 XQuery repositories on GitHub
 
-Ranked by stars. GitHub reports **2,232** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,233** total repositories matching `language:XQuery`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 11 | Apache-2.0 | 2026-12-21 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-12-22 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 100 | CC-BY-SA-4.0 | 2026-12-24 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 102 | CC-BY-SA-4.0 | 2026-12-24 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |

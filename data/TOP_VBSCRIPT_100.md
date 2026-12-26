@@ -4,10 +4,10 @@ Ranked by stars. GitHub reports **11,501** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,381 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 589 | 169 | MIT | 2026-12-18 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,383 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 589 | 169 | MIT | 2026-12-25 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,761 | 402 | 23 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,539 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,541 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **11,501** total repositories matching `language
 | 12 | [lixk/easy-window](https://github.com/lixk/easy-window) | 158 | 45 | 7 | MIT | 2020-03-23 | HTML5桌面应用程序开发通用工具 |
 | 13 | [vaishnavucv/cybersecurity-note](https://github.com/vaishnavucv/cybersecurity-note) | 154 | 83 | 2 | — | 2026-10-07 | notes |
 | 14 | [erwan2212/tinypxeserver](https://github.com/erwan2212/tinypxeserver) | 151 | 38 | 4 | — | 2021-03-03 |  |
-| 15 | [mgeeky/RobustPentestMacro](https://github.com/mgeeky/RobustPentestMacro) | 145 | 36 | 0 | GPL-3.0 | 2021-10-24 | This is a rich-featured Visual Basic macro code for use during Penetration Testing assignments, implementing various ... |
+| 15 | [mgeeky/RobustPentestMacro](https://github.com/mgeeky/RobustPentestMacro) | 144 | 36 | 0 | GPL-3.0 | 2021-10-24 | This is a rich-featured Visual Basic macro code for use during Penetration Testing assignments, implementing various ... |
 | 16 | [stanleyguevara/win10-bluetooth-headphones](https://github.com/stanleyguevara/win10-bluetooth-headphones) | 132 | 18 | 3 | — | 2022-01-13 | Connect / disconnect your BT headphones with one button on Win10 |
 | 17 | [NYAN-x-CAT/Bypass-Windows-Defender-VBS](https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS) | 118 | 38 | 1 | — | 2022-10-03 | Disable WD using VBS |
 | 18 | [DoctorLai/VBScript_Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) | 117 | 34 | 0 | MIT | 2026-12-22 | The VBScript Obfuscator written in VBScript |
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **11,501** total repositories matching `language
 | 31 | [aikoncwd/win10script](https://github.com/aikoncwd/win10script) | 78 | 30 | 4 | — | 2022-07-13 | Windows 10 Script |
 | 32 | [vbousquet/flexdmd](https://github.com/vbousquet/flexdmd) | 74 | 16 | 21 | Apache-2.0 | 2024-03-10 | A DMD renderer for Visual Pinball original tables. |
 | 33 | [6skills/-](https://github.com/6skills/-) | 73 | 20 | 4 | — | 2024-04-30 | 包含：IDEA、PhpStorm激活、PyCharm激活、WebStorm激活、CLion激活、DataGrip激活、GoLand激活 |
-| 34 | [seeumail/OfficeRTool](https://github.com/seeumail/OfficeRTool) | 66 | 11 | 0 | — | 2022-05-05 | OfficeRTool Offical GitHub Page |
+| 34 | [seeumail/OfficeRTool](https://github.com/seeumail/OfficeRTool) | 67 | 11 | 0 | — | 2022-05-05 | OfficeRTool Offical GitHub Page |
 | 35 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
 | 36 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 37 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
@@ -99,8 +99,8 @@ Ranked by stars. GitHub reports **11,501** total repositories matching `language
 | 93 | [AdiMarianMutu/MSHTA-VBS-download-and-execute](https://github.com/AdiMarianMutu/MSHTA-VBS-download-and-execute) | 18 | 10 | 0 | — | 2020-06-26 | Downloads, decode, decrypt and executes a VBScript using cmd and mshta |
 | 94 | [SQL-FineBuild/v3.5](https://github.com/SQL-FineBuild/v3.5) | 18 | 7 | 0 | MS-PL | 2021-12-22 | SQL FineBuild provides 1-click install and best-practice configuration on Windows of SQL Server 2019 through to SQL S... |
 | 95 | [rescenic/autossh](https://github.com/rescenic/autossh) | 18 | 1 | 0 | MIT | 2020-06-06 | Support for starting SSH services in Windows Subsystem for Linux (WSL) on Windows 10 startup. |
-| 96 | [happycola233/HardwareInfoModifier](https://github.com/happycola233/HardwareInfoModifier) | 18 | 0 | 0 | MIT | 2024-07-18 | 修改电脑硬件信息，可修改CPU型号和GPU型号。Modify computer hardware information, able to modify CPU model and GPU model. |
-| 97 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
-| 98 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
-| 99 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
-| 100 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |
+| 96 | [micksmix/RegUpdateAllUsers](https://github.com/micksmix/RegUpdateAllUsers) | 18 | 9 | 2 | BSD-3-Clause | 2025-05-29 | Modify HKCU registry key(s) for ALL users on a system |
+| 97 | [zelon88/HR-AV](https://github.com/zelon88/HR-AV) | 17 | 3 | 0 | — | 2019-12-19 | A fully original Windows anti-virus client from HonestRepair using the same custom antivirus engine as our Cloud. |
+| 98 | [dankunex/DFXWinTweaks](https://github.com/dankunex/DFXWinTweaks) | 17 | 0 | 0 | GPL-3.0 | 2025-04-19 | Tweak your OS easily |
+| 99 | [PluginsOCSInventory-NG/officepack](https://github.com/PluginsOCSInventory-NG/officepack) | 17 | 26 | 4 | GPL-2.0 | 2026-05-19 | Retrieve microsoft office keys |
+| 100 | [fconhkd/admin-scripts](https://github.com/fconhkd/admin-scripts) | 17 | 1 | 0 | MIT | 2024-07-06 | Scripts for windows administrator |

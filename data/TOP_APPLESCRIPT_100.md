@@ -1,19 +1,19 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,569** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,572** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,792 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,095 | 49 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,096 | 48 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 1 | MIT | 2026-12-25 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-26 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 375 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **4,569** total repositories matching `language:
 | 23 | [toursprung/iOS-Screenshot-Automator](https://github.com/toursprung/iOS-Screenshot-Automator) | 255 | 28 | 0 | BSD-2-Clause | 2018-02-17 | Batch-creates screenshots for all iOS devices in every language you define, ready for immediate upload in iTunes Conn... |
 | 24 | [codez/ImportPhotoFolders](https://github.com/codez/ImportPhotoFolders) | 248 | 41 | 3 | MIT | 2017-10-18 | Import a folder hierarchy as albums into OS X Photos. |
 | 25 | [stisti/jenkins-app](https://github.com/stisti/jenkins-app) | 247 | 20 | 5 | — | 2014-07-20 | Make Jenkins behave like a Mac application to make it easier to manage. |
-| 26 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 228 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
+| 26 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 229 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 27 | [ripperhe/bob-popclip](https://github.com/ripperhe/bob-popclip) | 227 | 16 | 6 | GPL-3.0 | 2026-05-30 | 用于快捷调用 Bob 的 PopClip 插件 |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **4,569** total repositories matching `language:
 | 45 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
 | 46 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 116 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
 | 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 12 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
-| 48 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 112 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
+| 48 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 111 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
 | 49 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
 | 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
 | 51 | [pjv/open-in-sublime](https://github.com/pjv/open-in-sublime) | 107 | 11 | 0 | WTFPL | 2016-05-12 | (OS X only) Open the current finder window in Sublime Text 2 with a button click |

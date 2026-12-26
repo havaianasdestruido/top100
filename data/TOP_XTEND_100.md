@@ -1,11 +1,11 @@
 # Top 100 Xtend repositories on GitHub
 
-Ranked by stars. GitHub reports **1,494** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,493** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [tobykurien/WebApps](https://github.com/tobykurien/WebApps) | 251 | 33 | 87 | MIT | 2024-12-09 | DEPRECATED ⛔️ Android app to provide sandboxed (private) browsing of webapps |
-| 2 | [franca/franca](https://github.com/franca/franca) | 242 | 73 | 86 | EPL-1.0 | 2026-03-27 | A framework for defining and transforming interfaces |
+| 2 | [franca/franca](https://github.com/franca/franca) | 243 | 73 | 86 | EPL-1.0 | 2026-03-27 | A framework for defining and transforming interfaces |
 | 3 | [tobykurien/Xtendroid](https://github.com/tobykurien/Xtendroid) | 240 | 22 | 19 | MIT | 2017-02-14 | Xtendroid is a DSL (domain-specific language) for Android that greatly reduces boilerplate code while providing great... |
 | 4 | [jhipster/jhipster-ide](https://github.com/jhipster/jhipster-ide) | 131 | 36 | 4 | — | 2025-12-31 | An IDE for the JHipster Domain Language |
 | 5 | [ThomDietrich/openhab-config](https://github.com/ThomDietrich/openhab-config) | 127 | 30 | 0 | — | 2018-07-17 | My complete home automation setup as configured in openHAB 🏠💡🎚🤖 |
@@ -49,58 +49,58 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 43 | [modal-dsl/modal](https://github.com/modal-dsl/modal) | 15 | 4 | 4 | Apache-2.0 | 2022-08-03 | A Domain Specific Language for AL Extension Development |
 | 44 | [TypeFox/vscode-xtext-sprotty-example](https://github.com/TypeFox/vscode-xtext-sprotty-example) | 15 | 8 | 3 | EPL-2.0 | 2021-01-12 | A VS Code extension for a DSL implemented in Xtext with Sprotty diagrams |
 | 45 | [blueneogeo/xtend-async](https://github.com/blueneogeo/xtend-async) | 15 | 1 | 0 | — | 2018-02-16 | Promises and Java8 / RXJava like streaming for Xtend |
-| 46 | [Namek/TheConsole](https://github.com/Namek/TheConsole) | 15 | 1 | 1 | MIT | 2026-12-21 | :wrench: JavaScriptable shell |
-| 47 | [OpenNTF/CommandLineEmailClient](https://github.com/OpenNTF/CommandLineEmailClient) | 15 | 1 | 1 | Apache-2.0 | 2017-11-21 | Command Line Email Client |
-| 48 | [Bitub/step](https://github.com/Bitub/step) | 15 | 1 | 6 | EPL-1.0 | 2016-11-13 | EXPRESS / IFC M2M Ecore Generator |
-| 49 | [xtext/xtext-external-editors](https://github.com/xtext/xtext-external-editors) | 14 | 0 | 0 | EPL-1.0 | 2020-10-30 |  |
-| 50 | [wwu-pi/md2-framework](https://github.com/wwu-pi/md2-framework) | 14 | 10 | 7 | Apache-2.0 | 2022-10-05 | MD2 – Model-driven Mobile Development |
-| 51 | [PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend](https://github.com/PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend) | 14 | 6 | 0 | MIT | 2023-01-30 | Implementing Domain-Specific Languages with Xtext and Xtend, published by Packt |
-| 52 | [Xpitfire/xtext-dnn](https://github.com/Xpitfire/xtext-dnn) | 14 | 5 | 2 | EPL-1.0 | 2017-04-18 | Deep Learning DSL |
-| 53 | [fuinorg/org.fuin.dsl.ddd](https://github.com/fuinorg/org.fuin.dsl.ddd) | 12 | 1 | 0 | — | 2018-12-30 | Xtext based DSL supporting Domain-driven design (DDD) |
-| 54 | [svenefftinge/jsonized](https://github.com/svenefftinge/jsonized) | 12 | 9 | 2 | EPL-1.0 | 2023-07-15 | A simple statically-typed way to access JSON Data from Java |
-| 55 | [spagnuolocarmine/FLY-language](https://github.com/spagnuolocarmine/FLY-language) | 12 | 3 | 6 | MIT | 2023-04-11 | FLY a Domain Specific Language for scientific computing on the Multi Cloud |
-| 56 | [danieldietrich/xtext-protected-regions](https://github.com/danieldietrich/xtext-protected-regions) | 12 | 6 | 7 | — | 2016-09-15 | Xtext Protected Regions |
-| 57 | [TypeFox/xtext2langium](https://github.com/TypeFox/xtext2langium) | 11 | 2 | 0 | MIT | 2023-11-02 | A tool for migrating an Xtext language to Langium |
-| 58 | [plugback/jpa](https://github.com/plugback/jpa) | 10 | 5 | 1 | — | 2015-04-22 | Type safe JPA queries using Xtend |
-| 59 | [fuinorg/emt-xtext-archetype](https://github.com/fuinorg/emt-xtext-archetype) | 10 | 4 | 0 | LGPL-2.1 | 2019-11-08 | Eclipse Maven Tycho XText Archetype |
-| 60 | [kbirken/xtendency](https://github.com/kbirken/xtendency) | 10 | 0 | 6 | EPL-1.0 | 2015-02-16 | A collection of neat tools related to the Xtend language. |
-| 61 | [btc-ag/service-idl](https://github.com/btc-ag/service-idl) | 8 | 8 | 51 | EPL-2.0 | 2023-07-16 | Xtext-based Service IDL (Interface Definition Language) and Code Generators for Protobuf, C++, Java and .NET |
-| 62 | [vaulttec/isis-script](https://github.com/vaulttec/isis-script) | 8 | 2 | 9 | EPL-1.0 | 2017-02-20 | Isis Script is an Xtext-based DSL for generating Java code for the Apache Isis framework from a textual representation. |
-| 63 | [basilfx/xtext-standalone-maven-build](https://github.com/basilfx/xtext-standalone-maven-build) | 8 | 7 | 0 | — | 2017-07-10 | Xtext standalone maven build, without Eclipse. |
-| 64 | [vorburger/xtendbeans](https://github.com/vorburger/xtendbeans) | 8 | 3 | 1 | EPL-1.0 | 2020-06-06 | Xtend bean "With" expression generator test utility |
-| 65 | [scottopell/vim-xtext](https://github.com/scottopell/vim-xtext) | 7 | 0 | 0 | — | 2015-12-14 | Generate a vim plugin alongside your xtext language! |
-| 66 | [UBC-Stat-ML/nowellpack](https://github.com/UBC-Stat-ML/nowellpack) | 7 | 3 | 25 | — | 2025-04-17 | Blang library for cancer genomics |
-| 67 | [Hellmy/plantuml-eclipse-xtext](https://github.com/Hellmy/plantuml-eclipse-xtext) | 7 | 2 | 0 | Apache-2.0 | 2016-01-20 |  |
-| 68 | [TypeFox/languageserver-example](https://github.com/TypeFox/languageserver-example) | 7 | 4 | 3 | EPL-1.0 | 2017-02-02 | A VS Code language server extension using an Xtext example language |
-| 69 | [sargunv/cursed-languages](https://github.com/sargunv/cursed-languages) | 7 | 0 | 0 | Unlicense | 2020-05-18 | Experimental and unofficial Fabric language adapters |
-| 70 | [theia-ide/yang-eclipse](https://github.com/theia-ide/yang-eclipse) | 6 | 3 | 14 | Apache-2.0 | 2022-09-08 | An Eclipse Plug-in for YANG |
-| 71 | [gzsombor/logging-annotation](https://github.com/gzsombor/logging-annotation) | 6 | 1 | 0 | — | 2013-03-25 | Simple active annotation for Xtend, which automaticly generate helper methods for logging |
-| 72 | [davidB/jme3_ext_deferred](https://github.com/davidB/jme3_ext_deferred) | 6 | 0 | 4 | CC0-1.0 | 2016-04-14 | [experimental] a deferred rendering for jME3 |
-| 73 | [itemisCREATE/custom-generator-example](https://github.com/itemisCREATE/custom-generator-example) | 6 | 1 | 1 | EPL-2.0 | 2023-12-15 | This is an example how to develop a custom code generator for itemis CREATE |
-| 74 | [hypery2k/galen_ide](https://github.com/hypery2k/galen_ide) | 6 | 2 | 31 | MIT | 2025-02-04 | IDE plugins for Intellij and Eclipse with syntax highlighting which helps to create Layout Specifications |
-| 75 | [markus1978/xraw](https://github.com/markus1978/xraw) | 6 | 0 | 2 | MIT | 2016-10-27 | Easy development of RESTful API wrapper for Java with Xtend. |
-| 76 | [2over12/sleigh-lsp-extension](https://github.com/2over12/sleigh-lsp-extension) | 6 | 1 | 0 | Apache-2.0 | 2022-07-04 |  |
-| 77 | [czarly/scilla-language-server](https://github.com/czarly/scilla-language-server) | 6 | 0 | 0 | — | 2019-01-11 | A analysis server for the smart contract language Scilla following the language server protocol. |
-| 78 | [kuniss/xtext-ide-extensions](https://github.com/kuniss/xtext-ide-extensions) | 6 | 2 | 1 | EPL-2.0 | 2026-10-03 | IDE extensions for the Xtext grammar language, mainly for VSCode and Theia/Gitpod |
-| 79 | [markus1978/emf-compress](https://github.com/markus1978/emf-compress) | 6 | 0 | 0 | — | 2016-03-16 | A framework for delta compressing similar models |
-| 80 | [oddgen/bitemp](https://github.com/oddgen/bitemp) | 6 | 1 | 1 | Apache-2.0 | 2022-11-12 | Code generator to switch between non-temporal, uni-temporal and bi-temporal models while preserving data. |
-| 81 | [thm-mni-ii/JooMDD](https://github.com/thm-mni-ii/JooMDD) | 6 | 6 | 40 | GPL-3.0 | 2020-11-24 | An MDD infrastructure for Joomla 3 and 4 extensions |
-| 82 | [Open-Source-Compliance/OSCake](https://github.com/Open-Source-Compliance/OSCake) | 6 | 0 | 0 | EPL-2.0 | 2023-05-09 | OSCake stands for Open Source Compliance Artifact Knowlede Engine |
-| 83 | [skatun/Openhab-CONF](https://github.com/skatun/Openhab-CONF) | 5 | 1 | 0 | — | 2018-08-28 |  |
-| 84 | [nittka/Xtend-examples](https://github.com/nittka/Xtend-examples) | 5 | 2 | 0 | — | 2013-06-21 | snippets adding to the examples shipped with Xtend |
-| 85 | [gts-morpher/gts_morpher](https://github.com/gts-morpher/gts_morpher) | 5 | 0 | 20 | MIT | 2023-05-12 | Tool for building GTS Morphisms and Amalgamations |
-| 86 | [HolyCityAudio/SpinCAD-Builder](https://github.com/HolyCityAudio/SpinCAD-Builder) | 5 | 5 | 0 | — | 2026-04-16 | SpinCAD-Builder is code for a Domain-Specific Language (DSL) written in Xtext, Xtend, and Java.  This DSL allows user... |
-| 87 | [codepoke/util-xtend-gdx](https://github.com/codepoke/util-xtend-gdx) | 5 | 0 | 0 | — | 2015-04-29 | Active Annotations which can be used for LibGDX & Artemis |
-| 88 | [enikao/xcore-xtend-maven](https://github.com/enikao/xcore-xtend-maven) | 5 | 3 | 1 | EPL-1.0 | 2017-02-22 | Example how to combine Xcore, Xtend, Maven, and Ecore |
-| 89 | [LorenzoBettini/xtraitj](https://github.com/LorenzoBettini/xtraitj) | 5 | 1 | 0 | EPL-1.0 | 2016-07-05 | Pure Trait Programming for the Java Platform |
-| 90 | [rfaelens/nmparser](https://github.com/rfaelens/nmparser) | 5 | 1 | 0 | GPL-3.0 | 2019-11-04 | A proper lexer and parser for nonmem |
-| 91 | [oehme/sobula](https://github.com/oehme/sobula) | 5 | 2 | 1 | EPL-1.0 | 2016-03-08 | Gradle plugins to automate the release of Java projects |
-| 92 | [musketon/musketon](https://github.com/musketon/musketon) | 5 | 0 | 0 | Apache-2.0 | 2018-04-12 | 🔐 Identity data exchanges on the NEO blockchain |
-| 93 | [test-editor/deprecated-test-editor-xtext](https://github.com/test-editor/deprecated-test-editor-xtext) | 5 | 0 | 0 | EPL-1.0 | 2018-11-07 | WARNING DEPRECATED Repo |
-| 94 | [kieler/ptbrowser](https://github.com/kieler/ptbrowser) | 5 | 2 | 1 | EPL-1.0 | 2022-02-08 | An interactive browser for Ptolemy 2 models. |
-| 95 | [tobykurien/XtendApp](https://github.com/tobykurien/XtendApp) | 5 | 0 | 0 | MIT | 2016-10-18 | A skeleton Xtend app with gradle and Android Studio integration |
-| 96 | [viatra/viatra-cps-benchmark](https://github.com/viatra/viatra-cps-benchmark) | 5 | 2 | 7 | EPL-1.0 | 2020-04-08 | Performance benchmark using the VIATRA CPS demonstrator |
-| 97 | [monaco-ex/Monascript](https://github.com/monaco-ex/Monascript) | 5 | 0 | 0 | EPL-2.0 | 2019-11-13 | The language for Smart Contracts inspired by Sipa's Miniscript |
-| 98 | [jcabot/WordPress-Plugin-DSL](https://github.com/jcabot/WordPress-Plugin-DSL) | 4 | 0 | 1 | GPL-2.0 | 2019-07-01 | A Xtext-based DSL to generate scaffolding code for WordPress Plugins |
-| 99 | [sirolf2009/javafx-terminal](https://github.com/sirolf2009/javafx-terminal) | 4 | 0 | 0 | — | 2019-02-01 | A WIP JavaFX Terminal |
-| 100 | [rolve/rolez](https://github.com/rolve/rolez) | 4 | 0 | 1 | — | 2020-10-13 | The Rolez Programming Language |
+| 46 | [OpenNTF/CommandLineEmailClient](https://github.com/OpenNTF/CommandLineEmailClient) | 15 | 1 | 1 | Apache-2.0 | 2017-11-21 | Command Line Email Client |
+| 47 | [Bitub/step](https://github.com/Bitub/step) | 15 | 1 | 6 | EPL-1.0 | 2016-11-13 | EXPRESS / IFC M2M Ecore Generator |
+| 48 | [xtext/xtext-external-editors](https://github.com/xtext/xtext-external-editors) | 14 | 0 | 0 | EPL-1.0 | 2020-10-30 |  |
+| 49 | [wwu-pi/md2-framework](https://github.com/wwu-pi/md2-framework) | 14 | 10 | 7 | Apache-2.0 | 2022-10-05 | MD2 – Model-driven Mobile Development |
+| 50 | [PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend](https://github.com/PacktPublishing/Implementing-Domain-Specific-Languages-with-Xtext-and-Xtend) | 14 | 6 | 0 | MIT | 2023-01-30 | Implementing Domain-Specific Languages with Xtext and Xtend, published by Packt |
+| 51 | [Xpitfire/xtext-dnn](https://github.com/Xpitfire/xtext-dnn) | 14 | 5 | 2 | EPL-1.0 | 2017-04-18 | Deep Learning DSL |
+| 52 | [fuinorg/org.fuin.dsl.ddd](https://github.com/fuinorg/org.fuin.dsl.ddd) | 12 | 1 | 0 | — | 2018-12-30 | Xtext based DSL supporting Domain-driven design (DDD) |
+| 53 | [svenefftinge/jsonized](https://github.com/svenefftinge/jsonized) | 12 | 9 | 2 | EPL-1.0 | 2023-07-15 | A simple statically-typed way to access JSON Data from Java |
+| 54 | [spagnuolocarmine/FLY-language](https://github.com/spagnuolocarmine/FLY-language) | 12 | 3 | 6 | MIT | 2023-04-11 | FLY a Domain Specific Language for scientific computing on the Multi Cloud |
+| 55 | [danieldietrich/xtext-protected-regions](https://github.com/danieldietrich/xtext-protected-regions) | 12 | 6 | 7 | — | 2016-09-15 | Xtext Protected Regions |
+| 56 | [TypeFox/xtext2langium](https://github.com/TypeFox/xtext2langium) | 11 | 2 | 0 | MIT | 2023-11-02 | A tool for migrating an Xtext language to Langium |
+| 57 | [plugback/jpa](https://github.com/plugback/jpa) | 10 | 5 | 1 | — | 2015-04-22 | Type safe JPA queries using Xtend |
+| 58 | [fuinorg/emt-xtext-archetype](https://github.com/fuinorg/emt-xtext-archetype) | 10 | 4 | 0 | LGPL-2.1 | 2019-11-08 | Eclipse Maven Tycho XText Archetype |
+| 59 | [kbirken/xtendency](https://github.com/kbirken/xtendency) | 10 | 0 | 6 | EPL-1.0 | 2015-02-16 | A collection of neat tools related to the Xtend language. |
+| 60 | [btc-ag/service-idl](https://github.com/btc-ag/service-idl) | 8 | 8 | 51 | EPL-2.0 | 2023-07-16 | Xtext-based Service IDL (Interface Definition Language) and Code Generators for Protobuf, C++, Java and .NET |
+| 61 | [vaulttec/isis-script](https://github.com/vaulttec/isis-script) | 8 | 2 | 9 | EPL-1.0 | 2017-02-20 | Isis Script is an Xtext-based DSL for generating Java code for the Apache Isis framework from a textual representation. |
+| 62 | [basilfx/xtext-standalone-maven-build](https://github.com/basilfx/xtext-standalone-maven-build) | 8 | 7 | 0 | — | 2017-07-10 | Xtext standalone maven build, without Eclipse. |
+| 63 | [vorburger/xtendbeans](https://github.com/vorburger/xtendbeans) | 8 | 3 | 1 | EPL-1.0 | 2020-06-06 | Xtend bean "With" expression generator test utility |
+| 64 | [scottopell/vim-xtext](https://github.com/scottopell/vim-xtext) | 7 | 0 | 0 | — | 2015-12-14 | Generate a vim plugin alongside your xtext language! |
+| 65 | [UBC-Stat-ML/nowellpack](https://github.com/UBC-Stat-ML/nowellpack) | 7 | 3 | 25 | — | 2025-04-17 | Blang library for cancer genomics |
+| 66 | [Hellmy/plantuml-eclipse-xtext](https://github.com/Hellmy/plantuml-eclipse-xtext) | 7 | 2 | 0 | Apache-2.0 | 2016-01-20 |  |
+| 67 | [TypeFox/languageserver-example](https://github.com/TypeFox/languageserver-example) | 7 | 4 | 3 | EPL-1.0 | 2017-02-02 | A VS Code language server extension using an Xtext example language |
+| 68 | [sargunv/cursed-languages](https://github.com/sargunv/cursed-languages) | 7 | 0 | 0 | Unlicense | 2020-05-18 | Experimental and unofficial Fabric language adapters |
+| 69 | [theia-ide/yang-eclipse](https://github.com/theia-ide/yang-eclipse) | 6 | 3 | 14 | Apache-2.0 | 2022-09-08 | An Eclipse Plug-in for YANG |
+| 70 | [gzsombor/logging-annotation](https://github.com/gzsombor/logging-annotation) | 6 | 1 | 0 | — | 2013-03-25 | Simple active annotation for Xtend, which automaticly generate helper methods for logging |
+| 71 | [davidB/jme3_ext_deferred](https://github.com/davidB/jme3_ext_deferred) | 6 | 0 | 4 | CC0-1.0 | 2016-04-14 | [experimental] a deferred rendering for jME3 |
+| 72 | [itemisCREATE/custom-generator-example](https://github.com/itemisCREATE/custom-generator-example) | 6 | 1 | 1 | EPL-2.0 | 2023-12-15 | This is an example how to develop a custom code generator for itemis CREATE |
+| 73 | [hypery2k/galen_ide](https://github.com/hypery2k/galen_ide) | 6 | 2 | 31 | MIT | 2025-02-04 | IDE plugins for Intellij and Eclipse with syntax highlighting which helps to create Layout Specifications |
+| 74 | [markus1978/xraw](https://github.com/markus1978/xraw) | 6 | 0 | 2 | MIT | 2016-10-27 | Easy development of RESTful API wrapper for Java with Xtend. |
+| 75 | [2over12/sleigh-lsp-extension](https://github.com/2over12/sleigh-lsp-extension) | 6 | 1 | 0 | Apache-2.0 | 2022-07-04 |  |
+| 76 | [czarly/scilla-language-server](https://github.com/czarly/scilla-language-server) | 6 | 0 | 0 | — | 2019-01-11 | A analysis server for the smart contract language Scilla following the language server protocol. |
+| 77 | [kuniss/xtext-ide-extensions](https://github.com/kuniss/xtext-ide-extensions) | 6 | 2 | 1 | EPL-2.0 | 2026-10-03 | IDE extensions for the Xtext grammar language, mainly for VSCode and Theia/Gitpod |
+| 78 | [markus1978/emf-compress](https://github.com/markus1978/emf-compress) | 6 | 0 | 0 | — | 2016-03-16 | A framework for delta compressing similar models |
+| 79 | [oddgen/bitemp](https://github.com/oddgen/bitemp) | 6 | 1 | 1 | Apache-2.0 | 2022-11-12 | Code generator to switch between non-temporal, uni-temporal and bi-temporal models while preserving data. |
+| 80 | [thm-mni-ii/JooMDD](https://github.com/thm-mni-ii/JooMDD) | 6 | 6 | 40 | GPL-3.0 | 2020-11-24 | An MDD infrastructure for Joomla 3 and 4 extensions |
+| 81 | [Open-Source-Compliance/OSCake](https://github.com/Open-Source-Compliance/OSCake) | 6 | 0 | 0 | EPL-2.0 | 2023-05-09 | OSCake stands for Open Source Compliance Artifact Knowlede Engine |
+| 82 | [skatun/Openhab-CONF](https://github.com/skatun/Openhab-CONF) | 5 | 1 | 0 | — | 2018-08-28 |  |
+| 83 | [nittka/Xtend-examples](https://github.com/nittka/Xtend-examples) | 5 | 2 | 0 | — | 2013-06-21 | snippets adding to the examples shipped with Xtend |
+| 84 | [gts-morpher/gts_morpher](https://github.com/gts-morpher/gts_morpher) | 5 | 0 | 20 | MIT | 2023-05-12 | Tool for building GTS Morphisms and Amalgamations |
+| 85 | [HolyCityAudio/SpinCAD-Builder](https://github.com/HolyCityAudio/SpinCAD-Builder) | 5 | 5 | 0 | — | 2026-04-16 | SpinCAD-Builder is code for a Domain-Specific Language (DSL) written in Xtext, Xtend, and Java.  This DSL allows user... |
+| 86 | [codepoke/util-xtend-gdx](https://github.com/codepoke/util-xtend-gdx) | 5 | 0 | 0 | — | 2015-04-29 | Active Annotations which can be used for LibGDX & Artemis |
+| 87 | [enikao/xcore-xtend-maven](https://github.com/enikao/xcore-xtend-maven) | 5 | 3 | 1 | EPL-1.0 | 2017-02-22 | Example how to combine Xcore, Xtend, Maven, and Ecore |
+| 88 | [LorenzoBettini/xtraitj](https://github.com/LorenzoBettini/xtraitj) | 5 | 1 | 0 | EPL-1.0 | 2016-07-05 | Pure Trait Programming for the Java Platform |
+| 89 | [rfaelens/nmparser](https://github.com/rfaelens/nmparser) | 5 | 1 | 0 | GPL-3.0 | 2019-11-04 | A proper lexer and parser for nonmem |
+| 90 | [oehme/sobula](https://github.com/oehme/sobula) | 5 | 2 | 1 | EPL-1.0 | 2016-03-08 | Gradle plugins to automate the release of Java projects |
+| 91 | [musketon/musketon](https://github.com/musketon/musketon) | 5 | 0 | 0 | Apache-2.0 | 2018-04-12 | 🔐 Identity data exchanges on the NEO blockchain |
+| 92 | [test-editor/deprecated-test-editor-xtext](https://github.com/test-editor/deprecated-test-editor-xtext) | 5 | 0 | 0 | EPL-1.0 | 2018-11-07 | WARNING DEPRECATED Repo |
+| 93 | [kieler/ptbrowser](https://github.com/kieler/ptbrowser) | 5 | 2 | 1 | EPL-1.0 | 2022-02-08 | An interactive browser for Ptolemy 2 models. |
+| 94 | [tobykurien/XtendApp](https://github.com/tobykurien/XtendApp) | 5 | 0 | 0 | MIT | 2016-10-18 | A skeleton Xtend app with gradle and Android Studio integration |
+| 95 | [viatra/viatra-cps-benchmark](https://github.com/viatra/viatra-cps-benchmark) | 5 | 2 | 7 | EPL-1.0 | 2020-04-08 | Performance benchmark using the VIATRA CPS demonstrator |
+| 96 | [monaco-ex/Monascript](https://github.com/monaco-ex/Monascript) | 5 | 0 | 0 | EPL-2.0 | 2019-11-13 | The language for Smart Contracts inspired by Sipa's Miniscript |
+| 97 | [jcabot/WordPress-Plugin-DSL](https://github.com/jcabot/WordPress-Plugin-DSL) | 4 | 0 | 1 | GPL-2.0 | 2019-07-01 | A Xtext-based DSL to generate scaffolding code for WordPress Plugins |
+| 98 | [sirolf2009/javafx-terminal](https://github.com/sirolf2009/javafx-terminal) | 4 | 0 | 0 | — | 2019-02-01 | A WIP JavaFX Terminal |
+| 99 | [rolve/rolez](https://github.com/rolve/rolez) | 4 | 0 | 1 | — | 2020-10-13 | The Rolez Programming Language |
+| 100 | [orionll/jcats](https://github.com/orionll/jcats) | 4 | 0 | 3 | MIT | 2021-05-05 | Java Cats |

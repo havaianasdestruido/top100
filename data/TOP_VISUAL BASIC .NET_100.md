@@ -1,12 +1,12 @@
 # Top 100 Visual Basic .NET repositories on GitHub
 
-Ranked by stars. GitHub reports **25,878** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,883** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,830 | 2,558 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
-| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,818 | 4,416 | 6,854 | MIT | 2026-12-24 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
-| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,682 | 313 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
+| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,886 | 2,564 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
+| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,816 | 4,417 | 6,863 | MIT | 2026-12-26 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
+| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,684 | 313 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
 | 4 | [NiclasOlofsson/MiNET](https://github.com/NiclasOlofsson/MiNET) | 880 | 193 | 23 | NOASSERTION | 2026-10-21 | A (not so) basic Minecraft Pocket Edition server written in C# |
 | 5 | [NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle) | 840 | 106 | 23 | MIT | 2026-12-15 | NetSparkle is a C#, cross-platform, highly-configurable software update framework with pre-built UI for .NET develope... |
 | 6 | [CiscoDevNet/netprog_basics](https://github.com/CiscoDevNet/netprog_basics) | 772 | 459 | 14 | MIT | 2026-12-23 | Code, Examples, and Resources for the Network Programmability Basics Video Course |
@@ -19,11 +19,11 @@ Ranked by stars. GitHub reports **25,878** total repositories matching `language
 | 13 | [zszszszsz/.config](https://github.com/zszszszsz/.config) | 381 | 96 | 41 | MIT | 2023-10-05 | # # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # ... |
 | 14 | [GeorgRottensteiner/C64Studio](https://github.com/GeorgRottensteiner/C64Studio) | 350 | 45 | 11 | NOASSERTION | 2026-12-17 | C64Studio is a .NET based IDE specializing in game development for the C64 in assembler and BASIC |
 | 15 | [dotnet/vblang](https://github.com/dotnet/vblang) | 334 | 72 | 452 | — | 2024-12-18 | The home for design of the Visual Basic .NET programming language and runtime library. |
-| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 313 | 80 | 0 | MIT | 2026-12-24 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
-| 17 | [pgvector/pgvector-dotnet](https://github.com/pgvector/pgvector-dotnet) | 307 | 29 | 0 | MIT | 2026-12-15 | pgvector support for .NET (C#, F#, and Visual Basic) |
-| 18 | [Yortw/RSSDP](https://github.com/Yortw/RSSDP) | 299 | 66 | 5 | MIT | 2026-01-07 | Really Simple Service Discovery Protocol - a 100% .Net implementation of the SSDP protocol for publishing custom/basi... |
+| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 313 | 80 | 0 | MIT | 2026-12-25 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
+| 17 | [pgvector/pgvector-dotnet](https://github.com/pgvector/pgvector-dotnet) | 307 | 29 | 1 | MIT | 2026-12-15 | pgvector support for .NET (C#, F#, and Visual Basic) |
+| 18 | [Yortw/RSSDP](https://github.com/Yortw/RSSDP) | 298 | 66 | 5 | MIT | 2026-01-07 | Really Simple Service Discovery Protocol - a 100% .Net implementation of the SSDP protocol for publishing custom/basi... |
 | 19 | [craigmj/json4lua](https://github.com/craigmj/json4lua) | 292 | 159 | 8 | — | 2024-10-02 | JSON (Javascript Object Notation - http://www.json.org) encoding / decoding module for Lua, and very basic JSON RPC m... |
-| 20 | [thrillfall/nextcloud-gpodder](https://github.com/thrillfall/nextcloud-gpodder) | 272 | 14 | 2 | AGPL-3.0 | 2026-12-21 | nextcloud app that replicates basic gpodder.net api |
+| 20 | [thrillfall/nextcloud-gpodder](https://github.com/thrillfall/nextcloud-gpodder) | 272 | 14 | 2 | AGPL-3.0 | 2026-12-25 | nextcloud app that replicates basic gpodder.net api |
 | 21 | [otuncelli/Scalable-Vector-Graphics-Plugin-for-Paint.NET](https://github.com/otuncelli/Scalable-Vector-Graphics-Plugin-for-Paint.NET) | 272 | 24 | 2 | GPL-2.0 | 2025-04-30 | This is a paint.net filetype plugin for loading SVG (Scalable Vector Graphics) and its compressed variant SVGZ files.... |
 | 22 | [ManojKumarPatnaik/Major-project-list](https://github.com/ManojKumarPatnaik/Major-project-list) | 272 | 52 | 6 | MIT | 2025-07-29 | A list of practical projects that anyone can solve in any programming language (See solutions). These projects are di... |
 | 23 | [mattfeltonma/azure-network-journey](https://github.com/mattfeltonma/azure-network-journey) | 241 | 94 | 0 | MIT | 2025-01-16 | This repository contains a collection of core networking patterns starting from basic to advanced. The goal is to ass... |
@@ -42,12 +42,12 @@ Ranked by stars. GitHub reports **25,878** total repositories matching `language
 | 36 | [zdz72113/NETCore_BasicKnowledge.Examples](https://github.com/zdz72113/NETCore_BasicKnowledge.Examples) | 138 | 72 | 0 | MIT | 2020-07-13 | Examples of .net core basic knowledge points / .net core 基本知识点示例 |
 | 37 | [RJCodeAdvance/RJControls](https://github.com/RJCodeAdvance/RJControls) | 136 | 51 | 6 | MIT | 2023-03-23 | Modern, flat, and elegant Custom Controls for Windows Forms, C#, or Visual Basic.NET. This Custon Controls library wa... |
 | 38 | [saineshwar/WebTimeSheetManagement](https://github.com/saineshwar/WebTimeSheetManagement) | 134 | 132 | 14 | GPL-3.0 | 2023-03-03 | Basic TimeSheet Management Application in ASP.NET MVC 5 |
-| 39 | [mikeroyal/Networking-Guide](https://github.com/mikeroyal/Networking-Guide) | 132 | 17 | 1 | — | 2022-01-24 | A Networking Guide for getting started with basic/core network components such as wired and wireless network design, ... |
+| 39 | [mikeroyal/Networking-Guide](https://github.com/mikeroyal/Networking-Guide) | 132 | 17 | 2 | — | 2022-01-24 | A Networking Guide for getting started with basic/core network components such as wired and wireless network design, ... |
 | 40 | [JayPatwardhan/ResNet-PyTorch](https://github.com/JayPatwardhan/ResNet-PyTorch) | 129 | 34 | 2 | — | 2022-03-17 | Basic implementation of ResNet 50, 101, 152 in PyTorch |
 | 41 | [tblaase/Net_Practice](https://github.com/tblaase/Net_Practice) | 126 | 10 | 0 | MIT | 2023-07-17 | My solution and basic explanantion on Net_Practice and networking basics. |
 | 42 | [mrsalmon1976/Stateless.WorkflowEngine](https://github.com/mrsalmon1976/Stateless.WorkflowEngine) | 117 | 28 | 9 | MIT | 2026-11-13 | Basic .NET workflow engine based on the awesome stateless State Machine. |
 | 43 | [J700070/Stock-Analyzer-Python](https://github.com/J700070/Stock-Analyzer-Python) | 117 | 23 | 1 | MIT | 2024-06-14 | Real time scrapping of stock data in order to get the most recent available information. Cleaning, structuring and pa... |
-| 44 | [swati1024/torrents](https://github.com/swati1024/torrents) | 114 | 0 | 7 | — | 2020-02-23 | Skip to content   Search… All gists Back to GitHub Sign in Sign up Instantly share code, notes, and snippets.  @gians... |
+| 44 | [swati1024/torrents](https://github.com/swati1024/torrents) | 115 | 0 | 7 | — | 2020-02-23 | Skip to content   Search… All gists Back to GitHub Sign in Sign up Instantly share code, notes, and snippets.  @gians... |
 | 45 | [adhavpavan/BasicNetwork-2.0](https://github.com/adhavpavan/BasicNetwork-2.0) | 111 | 128 | 15 | — | 2022-12-22 |  |
 | 46 | [NARCOTIC/NETNOOB](https://github.com/NARCOTIC/NETNOOB) | 110 | 8 | 0 | MIT | 2020-10-18 | A simple program written in bash that contains basic Linux network tools, information gathering tools and scanning to... |
 | 47 | [atomind-ai/mlip-arena](https://github.com/atomind-ai/mlip-arena) | 110 | 9 | 12 | Apache-2.0 | 2026-07-02 | 🌟 [NeurIPS '25 Spotlight] Fair and transparent benchmark of machine learning interatomic potentials (MLIPs), beyond b... |

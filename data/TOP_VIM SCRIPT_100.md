@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **3,463** total repositories matching `language:
 | 27 | [jamis/fuzzyfinder_textmate](https://github.com/jamis/fuzzyfinder_textmate) | 209 | 27 | 0 | — | 2008-12-31 | A vim script that extends the fuzzyfinder plugin to support TextMate style file searches (e.g. cmd-T) (Unmaintained n... |
 | 28 | [wsdjeg/GitHub.vim](https://github.com/wsdjeg/GitHub.vim) | 199 | 17 | 2 | GPL-3.0 | 2023-04-01 | Another github v3 api implemented in vim script |
 | 29 | [BurntSushi/dotfiles](https://github.com/BurntSushi/dotfiles) | 198 | 11 | 0 | — | 2026-11-21 | My configuration files and personal collection of scripts. |
-| 30 | [Netherdrake/Dotfiles](https://github.com/Netherdrake/Dotfiles) | 186 | 35 | 1 | — | 2026-12-22 | My [NeoVim + Tmux + Fish Shell] Setup /w install scripts |
+| 30 | [Netherdrake/Dotfiles](https://github.com/Netherdrake/Dotfiles) | 186 | 36 | 1 | — | 2026-12-22 | My [NeoVim + Tmux + Fish Shell] Setup /w install scripts |
 | 31 | [vim-skk/eskk.vim](https://github.com/vim-skk/eskk.vim) | 182 | 28 | 63 | — | 2026-05-11 | eskk is pure Vim script implementation of input method engine SKK |
 | 32 | [laktak/tome](https://github.com/laktak/tome) | 180 | 4 | 0 | MIT | 2026-08-22 | 🔁 Interactive Script playbooks for your terminal with Vim/Neovim (and Tmux) |
 | 33 | [ciaranm/detectindent](https://github.com/ciaranm/detectindent) | 176 | 47 | 15 | — | 2023-02-26 | Vim script for automatically detecting indent settings |

@@ -1,19 +1,19 @@
 # Top 100 AngelScript repositories on GitHub
 
-Ranked by stars. GitHub reports **2,559** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,561** total repositories matching `language:AngelScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,475 | 95 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
-| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,472 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
-| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,100 | 74 | 3 | GPL-3.0 | 2026-12-24 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
-| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 540 | 61 | 3 | MIT | 2026-03-12 |  |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2,473 | 95 | 112 | — | 2025-05-24 | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
+| 2 | [fjqingyou/PotPlayer_Subtitle_Translate_Baidu](https://github.com/fjqingyou/PotPlayer_Subtitle_Translate_Baidu) | 1,475 | 168 | 9 | MIT | 2024-11-10 | PotPlayer 字幕在线翻译插件 - 百度平台 |
+| 3 | [Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) | 1,101 | 74 | 3 | GPL-3.0 | 2026-12-24 | [support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 T... |
+| 4 | [yxyxyz6/PotPlayer_ollama_Translate](https://github.com/yxyxyz6/PotPlayer_ollama_Translate) | 541 | 61 | 3 | MIT | 2026-03-12 |  |
 | 5 | [Exhen/PotplayerChineseSubs_assrt](https://github.com/Exhen/PotplayerChineseSubs_assrt) | 345 | 30 | 7 | — | 2025-07-20 | assrt的Potplayer字幕搜索下载插件 |
 | 6 | [transhumandesign/kag-base](https://github.com/transhumandesign/kag-base) | 277 | 127 | 766 | — | 2026-12-20 | King Arthur's Gold base folder. |
 | 7 | [BlackGlory/subtitle-translate-tmt](https://github.com/BlackGlory/subtitle-translate-tmt) | 277 | 21 | 0 | MIT | 2026-09-03 | 🍂 使用腾讯机器翻译 API 为 PotPlayer 翻译字幕. |
 | 8 | [TwitchPotPlayer/TwitchPotPlayer](https://github.com/TwitchPotPlayer/TwitchPotPlayer) | 270 | 21 | 18 | GPL-3.0 | 2024-09-30 | Extensions for PotPlayer to watch Twitch streams without streamlinks or any crap. |
 | 9 | [Fung-2025/potplayer-translation-openaiapi](https://github.com/Fung-2025/potplayer-translation-openaiapi) | 216 | 16 | 0 | MIT | 2025-03-20 | PotPlayer translation plugin, compatible with OpenAI API. |
-| 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 180 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
+| 10 | [Bleu404/PotplayerM3U8](https://github.com/Bleu404/PotplayerM3U8) | 181 | 19 | 1 | — | 2024-04-27 | 在Potplayer中搜索、播放在线资源网站M3U8视频 |
 | 11 | [736368217/PotplayerJavChineseSubs_subtitlecat](https://github.com/736368217/PotplayerJavChineseSubs_subtitlecat) | 171 | 7 | 0 | MIT | 2026-08-26 | 播放Jav视频时Potplayer自动搜索和下载该视频的中文字幕（爽看） |
 | 12 | [castlepower666/potplayer-plugin-aitranslate](https://github.com/castlepower666/potplayer-plugin-aitranslate) | 170 | 6 | 1 | MIT | 2026-07-23 | ✨ PotPlayer AI字幕翻译插件 - 看剧不再愁翻译  你的专业翻译官 🎯 黑科技加持： • 🤖 接入顶级AI（OpenAI/DeepSeek/通义千问） - 智能翻译从此开始 • 🎬 8种专项模式 - 动漫、美漫、科幻、剧情... |
 | 13 | [mattbatwings/BatPU-2](https://github.com/mattbatwings/BatPU-2) | 152 | 35 | 3 | — | 2026-11-04 |  |
@@ -30,8 +30,8 @@ Ranked by stars. GitHub reports **2,559** total repositories matching `language:
 | 24 | [codecat/tm-dashboard](https://github.com/codecat/tm-dashboard) | 60 | 19 | 25 | MIT | 2025-11-03 | Dashboard for Trackmania displaying a bunch of vehicle information on screen. |
 | 25 | [nyfelix/wikimindmap](https://github.com/nyfelix/wikimindmap) | 60 | 12 | 9 | — | 2018-08-29 | Source of wikimindmap.org |
 | 26 | [gnh1201/potplayer-lingva](https://github.com/gnh1201/potplayer-lingva) | 56 | 3 | 0 | MIT | 2025-07-28 | Lingva Translate integration for PotPlayer subtitles realtime translation |
-| 27 | [PhantomAppDevelopment/firebase-as3](https://github.com/PhantomAppDevelopment/firebase-as3) | 54 | 10 | 13 | MIT | 2019-05-25 | Integrate Firebase Auth, Realtime Database and Storage in your Adobe AIR projects. |
-| 28 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 54 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
+| 27 | [Nuo27/Potplayer-Ollama-Translate](https://github.com/Nuo27/Potplayer-Ollama-Translate) | 55 | 5 | 0 | MIT | 2026-09-16 | A live translation plugin for Potplayer, native ollama and custom api supported |
+| 28 | [PhantomAppDevelopment/firebase-as3](https://github.com/PhantomAppDevelopment/firebase-as3) | 54 | 10 | 13 | MIT | 2019-05-25 | Integrate Firebase Auth, Realtime Database and Storage in your Adobe AIR projects. |
 | 29 | [cvet/fonline-tla](https://github.com/cvet/fonline-tla) | 53 | 22 | 2 | MIT | 2026-12-23 | FOnline: The Life After |
 | 30 | [cenfun/cmp](https://github.com/cenfun/cmp) | 52 | 88 | 0 | — | 2018-10-06 | cenfun music player |
 | 31 | [donaldturinglee/potplayer-subtitle-translate-deepl](https://github.com/donaldturinglee/potplayer-subtitle-translate-deepl) | 51 | 6 | 1 | MIT | 2026-01-26 | Integrate DeepL for real-time translation of PotPlayer subtitles |
@@ -44,8 +44,8 @@ Ranked by stars. GitHub reports **2,559** total repositories matching `language:
 | 38 | [hyakugei/mustache.as](https://github.com/hyakugei/mustache.as) | 33 | 11 | 2 | MIT | 2020-10-20 | Minimal templating with {{mustaches}} in AS3 |
 | 39 | [incognico/svencoop-plugins](https://github.com/incognico/svencoop-plugins) | 32 | 7 | 0 | — | 2023-10-25 | Sven Co-op scripts (AngelScript plugins) |
 | 40 | [Laci1953/Z80AS](https://github.com/Laci1953/Z80AS) | 28 | 7 | 0 | MIT | 2025-11-23 | Z80 Assembler compatible with HiTech C compiler and linker |
-| 41 | [GreepTheSheep/openplanet-MXRandom](https://github.com/GreepTheSheep/openplanet-MXRandom) | 27 | 29 | 5 | GPL-3.0 | 2026-11-30 | An Openplanet plugin that takes a random map from MX / TMX and play it |
-| 42 | [najoast/AngelscriptAura](https://github.com/najoast/AngelscriptAura) | 27 | 8 | 0 | — | 2026-08-23 | Rewrites the GameplayAbilitySystem_Aura project using Unreal Engine Angelscript. |
+| 41 | [najoast/AngelscriptAura](https://github.com/najoast/AngelscriptAura) | 27 | 8 | 0 | — | 2026-08-23 | Rewrites the GameplayAbilitySystem_Aura project using Unreal Engine Angelscript. |
+| 42 | [GreepTheSheep/openplanet-MXRandom](https://github.com/GreepTheSheep/openplanet-MXRandom) | 27 | 29 | 5 | GPL-3.0 | 2026-12-25 | An Openplanet plugin that takes a random map from MX / TMX and play it |
 | 43 | [duncantl/RJSONIO](https://github.com/duncantl/RJSONIO) | 25 | 63 | 25 | NOASSERTION | 2025-03-26 | Serialize to and from R and JSON, JavaScript Object Notation |
 | 44 | [EdittheWall/BunkerVR](https://github.com/EdittheWall/BunkerVR) | 24 | 0 | 0 | MIT | 2026-12-15 | Amnesia: The Bunker VR mod. A free, unofficial VR port with full motion controls, playable from start to finish. |
 | 45 | [KernCore91/-SC-Counter-Strike-1.6-Weapons-Project](https://github.com/KernCore91/-SC-Counter-Strike-1.6-Weapons-Project) | 24 | 7 | 0 | — | 2025-07-30 | Custom weapons pack for Sven Co-op. |
@@ -56,9 +56,9 @@ Ranked by stars. GitHub reports **2,559** total repositories matching `language:
 | 50 | [Chen2226/PotPlayer_Subtitle_Translate](https://github.com/Chen2226/PotPlayer_Subtitle_Translate) | 22 | 2 | 0 | MIT | 2026-08-17 | potpalyer实时字幕翻译插件，接入多个平台 |
 | 51 | [Geekid812/TrackmaniaBingo](https://github.com/Geekid812/TrackmaniaBingo) | 21 | 11 | 80 | — | 2026-11-06 | An Openplanet plugin to race against your friends to be the first team to complete a Bingo board! |
 | 52 | [ForwardCom/code-examples](https://github.com/ForwardCom/code-examples) | 21 | 3 | 1 | — | 2024-08-11 | Code examples for ForwardCom |
-| 53 | [TFlippy/kag_territorycontrol](https://github.com/TFlippy/kag_territorycontrol) | 20 | 26 | 34 | — | 2023-04-27 | King Arthur's Gold - Territory Control Mod |
-| 54 | [asantee/ethanon-samples](https://github.com/asantee/ethanon-samples) | 20 | 23 | 0 | — | 2021-02-23 | Ethanon Engine programming samples. |
-| 55 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 20 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
+| 53 | [tetreum/wearedata](https://github.com/tetreum/wearedata) | 21 | 7 | 0 | — | 2019-08-11 | Reverse engineering Watch Dogs We Are Data map |
+| 54 | [TFlippy/kag_territorycontrol](https://github.com/TFlippy/kag_territorycontrol) | 20 | 26 | 34 | — | 2023-04-27 | King Arthur's Gold - Territory Control Mod |
+| 55 | [asantee/ethanon-samples](https://github.com/asantee/ethanon-samples) | 20 | 23 | 0 | — | 2021-02-23 | Ethanon Engine programming samples. |
 | 56 | [openplanet-nl/example-scripts](https://github.com/openplanet-nl/example-scripts) | 19 | 3 | 2 | — | 2024-04-28 | Example plugins for Openplanet. |
 | 57 | [hmatt1/angelscript-intellij](https://github.com/hmatt1/angelscript-intellij) | 18 | 4 | 3 | Apache-2.0 | 2024-05-31 | AngelScript Intellij Plugin Language Support |
 | 58 | [TheUltDev/TibiaFlashClient](https://github.com/TheUltDev/TibiaFlashClient) | 17 | 10 | 0 | — | 2018-10-16 | Decompiled sources of Cipsoft's Tibia Flash Client |
@@ -83,7 +83,7 @@ Ranked by stars. GitHub reports **2,559** total repositories matching `language:
 | 77 | [DaveOff/SubscenePotplayer](https://github.com/DaveOff/SubscenePotplayer) | 13 | 6 | 2 | — | 2021-07-28 | DAUM PotPlayer Extension For Subscene.com |
 | 78 | [openplanet-nl/plugin-manager](https://github.com/openplanet-nl/plugin-manager) | 12 | 9 | 28 | MIT | 2026-10-12 | In-game plugin manager, installer, and updater. |
 | 79 | [Ne4to-podobnoe/cbmrserver](https://github.com/Ne4to-podobnoe/cbmrserver) | 12 | 3 | 0 | — | 2026-11-02 | Official SCP Containment Breach 2 Dedicated Server and a toolkit for scripts and addons. |
-| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-12-18 | Settings and components pack for PotPlayer |
+| 80 | [potplayer-fanpack/FanPack](https://github.com/potplayer-fanpack/FanPack) | 12 | 1 | 0 | — | 2026-12-25 | Settings and components pack for PotPlayer |
 | 81 | [GHmods/scze](https://github.com/GHmods/scze) | 12 | 0 | 1 | GPL-3.0 | 2023-07-17 | Half-Life: Zombie Edition Port for Sven Co-op |
 | 82 | [GFL-Castling-Staff/GFL-Castling](https://github.com/GFL-Castling-Staff/GFL-Castling) | 11 | 4 | 27 | — | 2026-11-27 | 少女前线Mod |
 | 83 | [iotzo/pot_addic7ed](https://github.com/iotzo/pot_addic7ed) | 11 | 5 | 0 | — | 2019-04-12 | DAUM PotPlayer extension for addic7ed.com subtitle search |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **2,559** total repositories matching `language:
 | 88 | [Skeletonxf/star-ruler-2-mod-ce](https://github.com/Skeletonxf/star-ruler-2-mod-ce) | 10 | 3 | 0 | MIT | 2026-11-21 | Colonisation Expansion - Star Ruler 2 mod |
 | 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 3 | MIT | 2026-12-24 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
 | 90 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 10 | 14 | 14 | Unlicense | 2026-12-21 |  |
-| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 2 | 10 | — | 2026-12-25 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
+| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 3 | 11 | — | 2026-12-26 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
 | 92 | [mengchunm/PotPlayer_Ollama_RealTimeTranslate](https://github.com/mengchunm/PotPlayer_Ollama_RealTimeTranslate) | 9 | 0 | 1 | — | 2025-11-17 | potplayer插件，用于翻译实时生成字幕为指定语言 |
 | 93 | [G-Paris/kawapai](https://github.com/G-Paris/kawapai) | 9 | 7 | 3 | — | 2020-10-08 | Python library for interfacing with Kawasaki D, E and F series controllers |
 | 94 | [ArchivesML/north-korean-flash-games](https://github.com/ArchivesML/north-korean-flash-games) | 9 | 2 | 0 | — | 2019-01-08 | Decompiled sourcecode of Flash games from the government websites of the Democratic People's Republic of Korea (North... |

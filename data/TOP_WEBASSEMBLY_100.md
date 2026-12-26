@@ -1,15 +1,15 @@
 # Top 100 WebAssembly repositories on GitHub
 
-Ranked by stars. GitHub reports **2,896** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,897** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [AssemblyScript/assemblyscript](https://github.com/AssemblyScript/assemblyscript) | 18,056 | 700 | 224 | Apache-2.0 | 2026-12-12 | A TypeScript-like language for WebAssembly. |
-| 2 | [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) | 8,729 | 928 | 606 | Apache-2.0 | 2026-12-23 | Optimizer and compiler/toolchain library for WebAssembly |
+| 1 | [AssemblyScript/assemblyscript](https://github.com/AssemblyScript/assemblyscript) | 18,058 | 700 | 224 | Apache-2.0 | 2026-12-12 | A TypeScript-like language for WebAssembly. |
+| 2 | [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) | 8,730 | 928 | 606 | Apache-2.0 | 2026-12-23 | Optimizer and compiler/toolchain library for WebAssembly |
 | 3 | [WebAssembly/spec](https://github.com/WebAssembly/spec) | 3,484 | 558 | 116 | NOASSERTION | 2026-12-21 | WebAssembly specification, reference interpreter, and test suite. |
-| 4 | [iden3/circom](https://github.com/iden3/circom) | 1,710 | 378 | 149 | GPL-3.0 | 2026-12-24 | zkSnark circuit compiler |
+| 4 | [iden3/circom](https://github.com/iden3/circom) | 1,710 | 378 | 151 | GPL-3.0 | 2026-12-26 | zkSnark circuit compiler |
 | 5 | [torch2424/wasmboy](https://github.com/torch2424/wasmboy) | 1,510 | 73 | 88 | GPL-3.0 | 2023-03-04 | Game Boy / Game Boy Color Emulator Library, 🎮written for WebAssembly using AssemblyScript. 🚀Demos built with Preact a... |
-| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,410 | 136 | 156 | NOASSERTION | 2026-12-22 | Repository for design and specification of the Component Model |
+| 6 | [WebAssembly/component-model](https://github.com/WebAssembly/component-model) | 1,411 | 136 | 156 | NOASSERTION | 2026-12-22 | Repository for design and specification of the Component Model |
 | 7 | [mdn/webassembly-examples](https://github.com/mdn/webassembly-examples) | 1,215 | 265 | 2 | CC0-1.0 | 2026-09-18 | Code examples that accompany the MDN WebAssembly documentation — see https://developer.mozilla.org/en-US/docs/WebAsse... |
 | 8 | [WebAssembly/gc](https://github.com/WebAssembly/gc) | 1,055 | 84 | 22 | NOASSERTION | 2025-04-22 | Branch of the spec repo scoped to discussion of GC integration in WebAssembly |
 | 9 | [wasmlang/awesome-wasm-zh](https://github.com/wasmlang/awesome-wasm-zh) | 1,032 | 69 | 2 | BSD-3-Clause | 2024-10-12 | WebAssembly(wasm)资源精选 |
@@ -24,13 +24,13 @@ Ranked by stars. GitHub reports **2,896** total repositories matching `language:
 | 18 | [WebAssembly/esm-integration](https://github.com/WebAssembly/esm-integration) | 462 | 40 | 20 | NOASSERTION | 2026-12-16 | ECMAScript module integration |
 | 19 | [Evil0ctal/WeChat-Channels-Video-File-Decryption](https://github.com/Evil0ctal/WeChat-Channels-Video-File-Decryption) | 412 | 131 | 0 | MIT | 2026-06-10 | 一个可在线运行的微信视频号加密视频解密工具和 API 服务，基于逆向工程分析实现。本项目使用微信官方的 WebAssembly (WASM) 模块来生成 Isaac64 PRNG 密钥流，并通过 XOR 运算完成视频解密。 |
 | 20 | [danleh/wasabi](https://github.com/danleh/wasabi) | 410 | 51 | 8 | MIT | 2026-02-12 | A dynamic analysis framework for WebAssembly programs. |
-| 21 | [unoplatform/Uno.Wasm.Bootstrap](https://github.com/unoplatform/Uno.Wasm.Bootstrap) | 383 | 59 | 97 | NOASSERTION | 2026-12-14 | A simple nuget package to run C# code in a WASM-compatible browser |
+| 21 | [unoplatform/Uno.Wasm.Bootstrap](https://github.com/unoplatform/Uno.Wasm.Bootstrap) | 383 | 59 | 98 | NOASSERTION | 2026-12-25 | A simple nuget package to run C# code in a WASM-compatible browser |
 | 22 | [WebAssembly/tool-conventions](https://github.com/WebAssembly/tool-conventions) | 379 | 77 | 58 | Artistic-2.0 | 2026-12-22 | Conventions supporting interoperatibility between tools working with WebAssembly. |
 | 23 | [sdiehl/wasm](https://github.com/sdiehl/wasm) | 354 | 14 | 0 | MIT | 2017-12-24 | Haskell compiler infastructure for WebAssembly |
 | 24 | [mbebenita/WasmExplorer](https://github.com/mbebenita/WasmExplorer) | 338 | 50 | 8 | — | 2018-03-02 |  |
 | 25 | [FastVM/Web49](https://github.com/FastVM/Web49) | 331 | 18 | 8 | MIT | 2025-11-10 | Web49: WebAssembly Interpeter |
 | 26 | [AssemblyScript/examples](https://github.com/AssemblyScript/examples) | 312 | 51 | 13 | MIT | 2022-08-22 | A collection of AssemblyScript examples. |
-| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 36 | NOASSERTION | 2026-12-25 | WebAssembly AoT compiler for your favorite Operating System |
+| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 38 | NOASSERTION | 2026-12-25 | WebAssembly AoT compiler for your favorite Operating System |
 | 28 | [iRath96/webNBT](https://github.com/iRath96/webNBT) | 285 | 52 | 24 | — | 2022-04-29 | An HTML5 NBT-editor based on emscripten |
 | 29 | [WebAssembly/memory64](https://github.com/WebAssembly/memory64) | 271 | 20 | 0 | NOASSERTION | 2025-01-15 | Memory with 64-bit indexes |
 | 30 | [athre0z/wasm](https://github.com/athre0z/wasm) | 267 | 44 | 2 | MIT | 2021-07-20 | WebAssembly decoder & disassembler library |

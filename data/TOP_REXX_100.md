@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 773 | 66 | 3 | NOASSERTION | 2026-12-24 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 773 | 66 | 3 | NOASSERTION | 2026-12-26 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 471 | 220 | 17 | Apache-2.0 | 2026-12-07 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
 | 10 | [mainframed/TShOcker](https://github.com/mainframed/TShOcker) | 26 | 1 | 0 | — | 2025-02-18 | CATSO/JCL wrapper for z/OS FTP logic attack |
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
-| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 22 | NOASSERTION | 2026-12-24 | REXX Language implementation |
+| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 22 | NOASSERTION | 2026-12-25 | REXX Language implementation |
 | 13 | [IBM-Labs/zOS-BCPii](https://github.com/IBM-Labs/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 14 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
 | 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 | 25 | [MVS-sysgen/MVP](https://github.com/MVS-sysgen/MVP) | 10 | 5 | 4 | — | 2026-12-07 | MVS/CE Software package manager |
 | 26 | [stevelord/umadapple](https://github.com/stevelord/umadapple) | 10 | 4 | 0 | BSD-3-Clause | 2020-07-02 | Bad Apple in Amiga Anim format, complete with a guide on how to make your own Sound Anims |
 | 27 | [KONEY/octamed-arexx-repo](https://github.com/KONEY/octamed-arexx-repo) | 10 | 1 | 2 | — | 2025-10-29 | my ARexx scripts for OctaMED SoundStudio |
-| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-20 | Exercism exercises in Rexx. |
+| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-25 | Exercism exercises in Rexx. |
 | 29 | [roblthegreat/mainframe-misc](https://github.com/roblthegreat/mainframe-misc) | 9 | 4 | 1 | — | 2020-05-13 | Random small bits of useful things for mainframes (MVS 3.8J primarily). This repo will be moving to a new organizatio... |
 | 30 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 31 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |
@@ -100,7 +100,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 | 94 | [EMu-SIG/Admin-Anonymous](https://github.com/EMu-SIG/Admin-Anonymous) | 2 | 0 | 0 | — | 2026-11-20 | Repository for all things system and database administration |
 | 95 | [kmilne40/VIEW](https://github.com/kmilne40/VIEW) | 2 | 0 | 0 | — | 2024-12-17 | VIEW is a very simple REXX script for TSO in z/OS and MVS on Hercules.  I wrote it as, being an MS-DOS and Linux pers... |
 | 96 | [lbdyck/ckamnt](https://github.com/lbdyck/ckamnt) | 2 | 1 | 0 | — | 2024-10-07 | Check (report) on all automounted filesystems under z/OS |
-| 97 | [lbdyck/savelab](https://github.com/lbdyck/savelab) | 2 | 1 | 0 | — | 2025-01-30 | SAVELAB - Save, Restore, and Manage saved ISPF Edit Labels |
-| 98 | [edutilos6666/RexxProject](https://github.com/edutilos6666/RexxProject) | 2 | 0 | 0 | — | 2018-02-03 |  |
-| 99 | [viccross/zCS-SMF](https://github.com/viccross/zCS-SMF) | 2 | 1 | 3 | Apache-2.0 | 2023-11-21 | A little tool for analysing SMF 119 records from z/OS Communications Server IP Services |
-| 100 | [vinatron/VTE-CAD-CAM-System](https://github.com/vinatron/VTE-CAD-CAM-System) | 2 | 0 | 0 | NOASSERTION | 2023-02-16 | A CAD/CAM soloution for GDDM on mainframes |
+| 97 | [SComps/MVSTRADER](https://github.com/SComps/MVSTRADER) | 2 | 1 | 0 | MIT | 2026-12-25 | MVS 3.8j TRADER GAME |
+| 98 | [lbdyck/savelab](https://github.com/lbdyck/savelab) | 2 | 1 | 0 | — | 2025-01-30 | SAVELAB - Save, Restore, and Manage saved ISPF Edit Labels |
+| 99 | [edutilos6666/RexxProject](https://github.com/edutilos6666/RexxProject) | 2 | 0 | 0 | — | 2018-02-03 |  |
+| 100 | [viccross/zCS-SMF](https://github.com/viccross/zCS-SMF) | 2 | 1 | 3 | Apache-2.0 | 2023-11-21 | A little tool for analysing SMF 119 records from z/OS Communications Server IP Services |
