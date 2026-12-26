@@ -1,11 +1,11 @@
 # Top 100 Ballerina repositories on GitHub
 
-Ranked by stars. GitHub reports **5,631** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,632** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,884 | 846 | 1,774 | Apache-2.0 | 2026-12-25 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 15 | Apache-2.0 | 2026-12-25 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,884 | 847 | 1,775 | Apache-2.0 | 2026-12-25 | The Ballerina Programming Language |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 15 | Apache-2.0 | 2026-12-26 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
 | 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,508 | Apache-2.0 | 2026-12-23 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
 | 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 35 | 5 | Apache-2.0 | 2026-12-23 | Ballerina JWT module. |
@@ -72,7 +72,7 @@ Ranked by stars. GitHub reports **5,631** total repositories matching `language:
 | 66 | [ballerina-platform/module-ballerinax-azure.ad](https://github.com/ballerina-platform/module-ballerinax-azure.ad) | 104 | 17 | 1 | Apache-2.0 | 2026-10-05 | The Ballerina connector to perform operations on Azure Advance Directory. |
 | 67 | [ballerina-platform/module-ballerina-yaml](https://github.com/ballerina-platform/module-ballerina-yaml) | 104 | 13 | 0 | Apache-2.0 | 2026-11-02 | Ballerina YAML Parser |
 | 68 | [ballerina-platform/module-ballerinax-scim](https://github.com/ballerina-platform/module-ballerinax-scim) | 103 | 8 | 1 | Apache-2.0 | 2026-10-03 | Ballerina SCIM Module |
-| 69 | [ballerina-platform/module-ballerinax-azure-storage-service](https://github.com/ballerina-platform/module-ballerinax-azure-storage-service) | 103 | 20 | 0 | Apache-2.0 | 2026-11-18 |  |
+| 69 | [ballerina-platform/module-ballerinax-azure-storage-service](https://github.com/ballerina-platform/module-ballerinax-azure-storage-service) | 103 | 21 | 0 | Apache-2.0 | 2026-11-18 |  |
 | 70 | [ballerina-platform/module-ballerinax-h2.driver](https://github.com/ballerina-platform/module-ballerinax-h2.driver) | 103 | 5 | 1 | Apache-2.0 | 2026-10-20 | Ballerina H2 DB Driver |
 | 71 | [ballerina-platform/module-ballerina-math.vector](https://github.com/ballerina-platform/module-ballerina-math.vector) | 103 | 10 | 1 | Apache-2.0 | 2026-10-20 | Ballerina Math Vector Module |
 | 72 | [ballerina-platform/module-ballerinax-peoplehr](https://github.com/ballerina-platform/module-ballerinax-peoplehr) | 102 | 14 | 1 | Apache-2.0 | 2026-10-05 | Ballerina connector for People HR |
@@ -96,7 +96,7 @@ Ranked by stars. GitHub reports **5,631** total repositories matching `language:
 | 90 | [wso2/banking-demo](https://github.com/wso2/banking-demo) | 35 | 4 | 0 | Apache-2.0 | 2023-01-23 | This repo contains |
 | 91 | [wso2/choreo-apim-mediation-policies](https://github.com/wso2/choreo-apim-mediation-policies) | 34 | 27 | 0 | Apache-2.0 | 2026-05-26 | A set of mediation policies provided out of the box in Choreo |
 | 92 | [ballerina-guides/enterprise-integration-patterns](https://github.com/ballerina-guides/enterprise-integration-patterns) | 34 | 8 | 10 | Apache-2.0 | 2024-10-03 | Enterprise Integration Pattern samples in Ballerina |
-| 93 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 25 | 21 | 9 | Apache-2.0 | 2026-12-21 | The Ballerina AI Library |
+| 93 | [ballerina-platform/module-ballerina-ai](https://github.com/ballerina-platform/module-ballerina-ai) | 25 | 21 | 12 | Apache-2.0 | 2026-12-26 | The Ballerina AI Library |
 | 94 | [ballerina-platform/module-ballerina-data.xmldata](https://github.com/ballerina-platform/module-ballerina-data.xmldata) | 21 | 21 | 7 | Apache-2.0 | 2026-12-16 | The Ballerina XML Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of XML... |
 | 95 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 20 | 5 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
 | 96 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 6 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |

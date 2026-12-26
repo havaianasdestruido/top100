@@ -1,13 +1,13 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,572** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,574** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,792 | 425 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
+| 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,791 | 424 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,096 | 48 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,098 | 48 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **4,572** total repositories matching `language:
 | 27 | [ripperhe/bob-popclip](https://github.com/ripperhe/bob-popclip) | 227 | 16 | 6 | GPL-3.0 | 2026-05-30 | 用于快捷调用 Bob 的 PopClip 插件 |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
-| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 219 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
+| 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 218 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
 | 31 | [pawelgrzybek/div](https://github.com/pawelgrzybek/div) | 215 | 17 | 11 | — | 2022-05-19 | Div — a simple Alfred window manager |
 | 32 | [jeongwhanchoi/convert-ppt-to-pdf](https://github.com/jeongwhanchoi/convert-ppt-to-pdf) | 194 | 15 | 4 | — | 2026-03-17 | Batch convert ppt files to pdf files by Automator on MacOS |
 | 33 | [dbyler/omnifocus-scripts](https://github.com/dbyler/omnifocus-scripts) | 188 | 44 | 2 | MIT | 2020-02-16 | Scripts for use with OmniFocus |
@@ -45,7 +45,7 @@ Ranked by stars. GitHub reports **4,572** total repositories matching `language:
 | 39 | [Zettt/LaunchBar-Scripts](https://github.com/Zettt/LaunchBar-Scripts) | 165 | 20 | 12 | — | 2026-05-16 | Scripts for LaunchBar, Alfred, Keyboard Maestro and more. |
 | 40 | [lhagan/Open-in-Chrome](https://github.com/lhagan/Open-in-Chrome) | 162 | 21 | 8 | MIT | 2018-10-22 | Safari extension that opens the current page in Chrome. Note: this project is no longer maintained. |
 | 41 | [svg/svgo-osx-folder-action](https://github.com/svg/svgo-osx-folder-action) | 156 | 16 | 0 | — | 2016-01-31 | OS X Folder Action for SVGO |
-| 42 | [davepwsmith/zotpick-applescript](https://github.com/davepwsmith/zotpick-applescript) | 141 | 19 | 10 | — | 2021-03-13 | Leverage Better-BibTeX's citation picker in Scrivener |
+| 42 | [davepwsmith/zotpick-applescript](https://github.com/davepwsmith/zotpick-applescript) | 140 | 19 | 10 | — | 2021-03-13 | Leverage Better-BibTeX's citation picker in Scrivener |
 | 43 | [rkanter/Open-iTerm-or-Terminal-Here...](https://github.com/rkanter/Open-iTerm-or-Terminal-Here...) | 135 | 16 | 5 | MIT | 2020-01-16 | Generates an Applescript app that you can put in your Finder toolbar which will open an iTerm or Terminal tab at the ... |
 | 44 | [abbeycode/AppleScripts](https://github.com/abbeycode/AppleScripts) | 128 | 24 | 3 | — | 2019-03-24 | My collection of scripts I've written over the years |
 | 45 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
@@ -55,7 +55,7 @@ Ranked by stars. GitHub reports **4,572** total repositories matching `language:
 | 49 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
 | 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 16 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
 | 51 | [pjv/open-in-sublime](https://github.com/pjv/open-in-sublime) | 107 | 11 | 0 | WTFPL | 2016-05-12 | (OS X only) Open the current finder window in Sublime Text 2 with a button click |
-| 52 | [briangonzalez/awesome-applescripts](https://github.com/briangonzalez/awesome-applescripts) | 105 | 12 | 2 | — | 2017-12-11 | A collection of awesome, useful, not-so-obvious applescripts. |
+| 52 | [briangonzalez/awesome-applescripts](https://github.com/briangonzalez/awesome-applescripts) | 105 | 11 | 1 | — | 2017-12-11 | A collection of awesome, useful, not-so-obvious applescripts. |
 | 53 | [iandol/bookends-tools](https://github.com/iandol/bookends-tools) | 104 | 8 | 6 | MIT | 2026-05-18 | Alfred Workflow to Integrate with Bookends, an academic reference manager/bibliography tool for macOS |
 | 54 | [Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value](https://github.com/Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value) | 104 | 13 | 9 | NOASSERTION | 2021-08-08 | A useful script to simultaneously pair a bluetooth device to your Mac in OS X and Boot Camp Windows |
 | 55 | [dataduke/mac-taskpaper](https://github.com/dataduke/mac-taskpaper) | 103 | 20 | 0 | MIT | 2014-12-05 | TaskPaper for Mac - Themes and Settings |

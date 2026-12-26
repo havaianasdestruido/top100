@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
 | 10 | [mainframed/TShOcker](https://github.com/mainframed/TShOcker) | 26 | 1 | 0 | — | 2025-02-18 | CATSO/JCL wrapper for z/OS FTP logic attack |
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
-| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 22 | NOASSERTION | 2026-12-25 | REXX Language implementation |
+| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 22 | NOASSERTION | 2026-12-26 | REXX Language implementation |
 | 13 | [IBM-Labs/zOS-BCPii](https://github.com/IBM-Labs/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 14 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
 | 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **553** total repositories matching `language:RE
 | 48 | [kaan1212/python-for-oorexx](https://github.com/kaan1212/python-for-oorexx) | 5 | 1 | 1 | Apache-2.0 | 2026-02-26 | work in progress |
 | 49 | [stephenkjohnston/REXX](https://github.com/stephenkjohnston/REXX) | 5 | 0 | 0 | — | 2026-06-29 | A collection of REXX scripts and examples |
 | 50 | [mja65/PiStormAGS](https://github.com/mja65/PiStormAGS) | 5 | 1 | 0 | MIT | 2026-03-04 |  |
-| 51 | [beaker-project/zpxe](https://github.com/beaker-project/zpxe) | 5 | 5 | 1 | GPL-2.0 | 2022-12-15 | PXE-like network booting functionality for z/VM guests |
+| 51 | [beaker-project/zpxe](https://github.com/beaker-project/zpxe) | 5 | 4 | 1 | GPL-2.0 | 2022-12-15 | PXE-like network booting functionality for z/VM guests |
 | 52 | [JosepMariaBlasco/rexx-parser](https://github.com/JosepMariaBlasco/rexx-parser) | 4 | 0 | 1 | Apache-2.0 | 2026-10-18 | A parser for Rexx and ooRexx |
 | 53 | [mikebeer/pipe](https://github.com/mikebeer/pipe) | 4 | 0 | 1 | GPL-3.0 | 2026-10-30 | A REXX based pipe implementation |
 | 54 | [vinatron/zUTILS](https://github.com/vinatron/zUTILS) | 4 | 0 | 2 | NOASSERTION | 2026-12-20 | Utilities i developed for system setup |

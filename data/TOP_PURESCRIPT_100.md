@@ -6,13 +6,13 @@ Ranked by stars. GitHub reports **6,908** total repositories matching `language:
 |---|---|---|---|---|---|---|---|
 | 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 133 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
-| 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,605 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
+| 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,604 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 138 | 43 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |
 | 8 | [ozanvos/wring](https://github.com/ozanvos/wring) | 452 | 14 | 0 | MIT | 2016-02-28 | Extract content from webpages using CSS Selectors, XPath, and JS expressions |
-| 9 | [paf31/purescript-book](https://github.com/paf31/purescript-book) | 448 | 363 | 39 | — | 2018-10-16 | Sources for the PureScript book |
+| 9 | [paf31/purescript-book](https://github.com/paf31/purescript-book) | 448 | 362 | 39 | — | 2018-10-16 | Sources for the PureScript book |
 | 10 | [purescript-contrib/pulp](https://github.com/purescript-contrib/pulp) | 444 | 82 | 39 | LGPL-3.0 | 2022-06-18 | A build tool for PureScript projects |
 | 11 | [purescript-contrib/purescript-react](https://github.com/purescript-contrib/purescript-react) | 410 | 65 | 14 | MIT | 2026-10-11 | React Bindings for PureScript |
 | 12 | [paf31/purescript-thermite](https://github.com/paf31/purescript-thermite) | 350 | 51 | 14 | MIT | 2022-12-02 | A simple PureScript wrapper for React |

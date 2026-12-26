@@ -1,6 +1,6 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,796** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,798** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **1,796** total repositories matching `language:
 | 27 | [drym-org/symex.el](https://github.com/drym-org/symex.el) | 318 | 25 | 27 | NOASSERTION | 2026-12-21 | An expressive modal way to write code (esp. Lisp) in Emacs |
 | 28 | [kiwanami/emacs-deferred](https://github.com/kiwanami/emacs-deferred) | 317 | 44 | 16 | GPL-3.0 | 2022-05-26 | Simple asynchronous functions for emacs lisp |
 | 29 | [radian-software/el-patch](https://github.com/radian-software/el-patch) | 282 | 14 | 6 | MIT | 2026-12-09 | ✨ Future-proof your Emacs Lisp customizations! |
-| 30 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 263 | 13 | 2 | GPL-3.0 | 2026-12-26 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
+| 30 | [romacs-org/romacs](https://github.com/romacs-org/romacs) | 264 | 13 | 3 | GPL-3.0 | 2026-12-26 | The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like. |
 | 31 | [justinbarclay/parinfer-rust-mode](https://github.com/justinbarclay/parinfer-rust-mode) | 262 | 20 | 10 | GPL-3.0 | 2026-01-01 | Simplifying how you write Lisp |
 | 32 | [xuchunyang/elisp-demos](https://github.com/xuchunyang/elisp-demos) | 260 | 25 | 4 | — | 2026-08-26 | Demonstrate Emacs Lisp APIs |
 | 33 | [Malabarba/names](https://github.com/Malabarba/names) | 255 | 20 | 15 | — | 2024-07-16 | A Namespace implementation for Emacs-Lisp |
@@ -74,13 +74,13 @@ Ranked by stars. GitHub reports **1,796** total repositories matching `language:
 | 68 | [hober/html5-el](https://github.com/hober/html5-el) | 129 | 13 | 0 | MIT | 2014-04-16 | HTML5 and XHTML5 tools in Emacs Lisp |
 | 69 | [cute-jumper/parsec.el](https://github.com/cute-jumper/parsec.el) | 126 | 11 | 3 | — | 2021-05-07 | A parser combinator library for Emacs Lisp, similar to Haskell's Parsec library. |
 | 70 | [mmontone/emacs-inspector](https://github.com/mmontone/emacs-inspector) | 122 | 11 | 10 | GPL-3.0 | 2025-12-04 | Inspection tool for Emacs Lisp objects. |
-| 71 | [borkdude/cljbang.el](https://github.com/borkdude/cljbang.el) | 122 | 1 | 0 | MIT | 2026-10-28 | A Clojure-like language that runs as Emacs Lisp. |
+| 71 | [borkdude/cljbang.el](https://github.com/borkdude/cljbang.el) | 121 | 1 | 0 | MIT | 2026-10-28 | A Clojure-like language that runs as Emacs Lisp. |
 | 72 | [alphapapa/taxy.el](https://github.com/alphapapa/taxy.el) | 115 | 9 | 9 | GPL-3.0 | 2025-11-29 | Programmable taxonomical hierarchies for arbitrary objects |
 | 73 | [nicferrier/elmarmalade](https://github.com/nicferrier/elmarmalade) | 112 | 20 | 62 | — | 2015-07-03 | emacs-lisp version of the marmalade package repository |
 | 74 | [oakmac/parinfer-elisp](https://github.com/oakmac/parinfer-elisp) | 98 | 3 | 5 | ISC | 2022-06-17 | Parinfer in Emacs Lisp |
 | 75 | [rougier/sideframe](https://github.com/rougier/sideframe) | 95 | 1 | 4 | GPL-3.0 | 2022-09-03 | Emacs side frames |
-| 76 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
-| 77 | [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) | 92 | 11 | 3 | AGPL-3.0 | 2026-12-25 | LispM: an AI agent harness and classic-style desktop built on GNU Emacs and the ideas of the Lisp Machine (top-level ... |
+| 76 | [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) | 93 | 11 | 3 | AGPL-3.0 | 2026-12-25 | LispM: an AI agent harness and classic-style desktop built on GNU Emacs and the ideas of the Lisp Machine (top-level ... |
+| 77 | [plexus/a.el](https://github.com/plexus/a.el) | 93 | 10 | 0 | GPL-3.0 | 2022-04-01 | Emacs Lisp functions for dealing with association lists and hash tables. Inspired by Clojure. |
 | 78 | [syl20bnr/evil-lisp-state](https://github.com/syl20bnr/evil-lisp-state) | 91 | 28 | 26 | GPL-3.0 | 2020-02-13 | An evil state to navigate Lisp code and modify it with smartparens |
 | 79 | [rougier/nano-agenda](https://github.com/rougier/nano-agenda) | 88 | 6 | 2 | GPL-3.0 | 2024-12-31 | A minimal org agenda for Emacs |
 | 80 | [emacs-compat/compat](https://github.com/emacs-compat/compat) | 86 | 20 | 0 | GPL-3.0 | 2026-09-13 | COMPATibility Library for Emacs Lisp |

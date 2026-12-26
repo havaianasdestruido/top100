@@ -1,15 +1,15 @@
 # Top 100 Jsonnet repositories on GitHub
 
-Ranked by stars. GitHub reports **3,343** total repositories matching `language:Jsonnet`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,344** total repositories matching `language:Jsonnet`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,772 | 2,052 | 204 | Apache-2.0 | 2026-12-21 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
-| 2 | [google/jsonnet](https://github.com/google/jsonnet) | 7,613 | 488 | 234 | Apache-2.0 | 2026-03-30 | Jsonnet - The data templating language |
+| 2 | [google/jsonnet](https://github.com/google/jsonnet) | 7,614 | 488 | 234 | Apache-2.0 | 2026-03-30 | Jsonnet - The data templating language |
 | 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,505 | 680 | 36 | Apache-2.0 | 2026-12-23 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
 | 4 | [monitoringartist/grafana-aws-cloudwatch-dashboards](https://github.com/monitoringartist/grafana-aws-cloudwatch-dashboards) | 2,271 | 794 | 5 | GPL-3.0 | 2026-08-28 | :cloud: 40+ Grafana dashboards for AWS CloudWatch metrics: EC2, Lambda, S3, ELB, EMR, EBS, SNS, SES, SQS, RDS, EFS, E... |
-| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,738 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
-| 6 | [kubeflow/examples](https://github.com/kubeflow/examples) | 1,459 | 748 | 112 | Apache-2.0 | 2025-04-14 | A repository to host extended examples and tutorials |
+| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,742 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
+| 6 | [kubeflow/examples](https://github.com/kubeflow/examples) | 1,457 | 748 | 112 | Apache-2.0 | 2025-04-14 | A repository to host extended examples and tutorials |
 | 7 | [grafana-cold-storage/grafonnet-lib](https://github.com/grafana-cold-storage/grafonnet-lib) | 1,072 | 208 | 52 | Apache-2.0 | 2026-06-05 | Jsonnet library for generating Grafana dashboard files. |
 | 8 | [carlosedp/cluster-monitoring](https://github.com/carlosedp/cluster-monitoring) | 749 | 196 | 4 | MIT | 2025-08-22 | Cluster monitoring stack for clusters based on Prometheus Operator |
 | 9 | [vmware-archive/kube-prod-runtime](https://github.com/vmware-archive/kube-prod-runtime) | 749 | 127 | 94 | Apache-2.0 | 2022-12-27 | A standard infrastructure environment for Kubernetes |
@@ -19,21 +19,21 @@ Ranked by stars. GitHub reports **3,343** total repositories matching `language:
 | 13 | [rux616/karabiner-windows-mode](https://github.com/rux616/karabiner-windows-mode) | 527 | 93 | 20 | Unlicense | 2026-08-29 | Karabiner-Elements complex ruleset to make using macOS friendlier by enabling common keyboard functionality used in L... |
 | 14 | [ksonnet/ksonnet-lib](https://github.com/ksonnet/ksonnet-lib) | 443 | 79 | 22 | Apache-2.0 | 2020-02-12 | Codegen for Kubernetes-API-compatible Jsonnet libraries |
 | 15 | [aws-samples/aws-microservices-deploy-options](https://github.com/aws-samples/aws-microservices-deploy-options) | 436 | 182 | 32 | MIT-0 | 2023-03-02 | This repo contains a simple application that consists of three microservices. Each application is deployed using diff... |
-| 16 | [starsuzi/Adaptive-RAG](https://github.com/starsuzi/Adaptive-RAG) | 428 | 60 | 14 | Apache-2.0 | 2024-05-02 |  |
+| 16 | [starsuzi/Adaptive-RAG](https://github.com/starsuzi/Adaptive-RAG) | 429 | 60 | 14 | Apache-2.0 | 2024-05-02 |  |
 | 17 | [kubeflow/fairing](https://github.com/kubeflow/fairing) | 335 | 142 | 134 | Apache-2.0 | 2022-04-11 | Python SDK for building, training, and deploying ML models |
 | 18 | [kubeflow/pytorch-operator](https://github.com/kubeflow/pytorch-operator) | 308 | 142 | 63 | Apache-2.0 | 2021-12-01 | PyTorch on Kubernetes |
 | 19 | [StonyBrookNLP/ircot](https://github.com/StonyBrookNLP/ircot) | 289 | 45 | 13 | Apache-2.0 | 2024-06-12 | Repository for Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions, A... |
 | 20 | [grafana/tns](https://github.com/grafana/tns) | 241 | 64 | 28 | — | 2026-12-21 | Observability Demo App |
 | 21 | [brancz/kubernetes-grafana](https://github.com/brancz/kubernetes-grafana) | 233 | 49 | 21 | NOASSERTION | 2024-08-05 | The future of Grafana on Kubernetes with Prometheus. |
 | 22 | [jsonnet-libs/k8s-libsonnet](https://github.com/jsonnet-libs/k8s-libsonnet) | 220 | 21 | 1 | Apache-2.0 | 2026-10-20 | k8s jsonnet library |
-| 23 | [jsonnet-libs/k8s](https://github.com/jsonnet-libs/k8s) | 205 | 134 | 26 | Apache-2.0 | 2026-11-03 | Code generator for Jsonnet Kubernetes libraries. |
+| 23 | [jsonnet-libs/k8s](https://github.com/jsonnet-libs/k8s) | 205 | 133 | 26 | Apache-2.0 | 2026-11-03 | Code generator for Jsonnet Kubernetes libraries. |
 | 24 | [bitnami/kube-libsonnet](https://github.com/bitnami/kube-libsonnet) | 173 | 50 | 15 | Apache-2.0 | 2023-06-20 | Bitnami's jsonnet library for building Kubernetes manifests |
 | 25 | [CGamesPlay/infra](https://github.com/CGamesPlay/infra) | 162 | 13 | 0 | — | 2026-12-21 | selfhosted infra scripts |
 | 26 | [BlackCCCat/ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) | 160 | 12 | 0 | MIT | 2026-12-21 | iOS端仓（Hamster）输入法、元书（Hamster3）输入法的自定义资源（包含自定义键盘、皮肤、脚本） |
-| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 116 | 69 | Apache-2.0 | 2026-12-25 | Earth Engine Public Data Catalog in STAC form |
+| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 117 | 69 | Apache-2.0 | 2026-12-25 | Earth Engine Public Data Catalog in STAC form |
 | 28 | [DFKI-NLP/thermostat](https://github.com/DFKI-NLP/thermostat) | 142 | 8 | 4 | Apache-2.0 | 2023-06-26 | Collection of NLP model explanations and accompanying analysis tools |
 | 29 | [buildbarn/bb-deployments](https://github.com/buildbarn/bb-deployments) | 140 | 93 | 11 | Apache-2.0 | 2026-12-24 | Example deployments of Buildbarn on various platforms |
-| 30 | [adinhodovic/tailscale-exporter](https://github.com/adinhodovic/tailscale-exporter) | 135 | 11 | 0 | Apache-2.0 | 2026-12-20 | A Prometheus exporter that collects metrics from both Tailscale and Headscale tailnets. |
+| 30 | [adinhodovic/tailscale-exporter](https://github.com/adinhodovic/tailscale-exporter) | 136 | 11 | 0 | Apache-2.0 | 2026-12-20 | A Prometheus exporter that collects metrics from both Tailscale and Headscale tailnets. |
 | 31 | [vmware-archive/kube-manifests](https://github.com/vmware-archive/kube-manifests) | 131 | 27 | 0 | Apache-2.0 | 2021-07-14 | A collection of misc Kubernetes configs for various jobs, as used in Bitnami's production clusters. |
 | 32 | [metalmatze/slo-libsonnet](https://github.com/metalmatze/slo-libsonnet) | 118 | 19 | 16 | Apache-2.0 | 2022-06-29 | Generate Prometheus alerting & recording rules and Grafana dashboards for your SLOs. |
 | 33 | [openthings/kubernetes-tools](https://github.com/openthings/kubernetes-tools) | 118 | 59 | 2 | Apache-2.0 | 2021-09-16 | Some tools for kubernetes. |
@@ -80,7 +80,7 @@ Ranked by stars. GitHub reports **3,343** total repositories matching `language:
 | 74 | [alphagov/govuk-content-schemas](https://github.com/alphagov/govuk-content-schemas) | 26 | 12 | 7 | MIT | 2022-11-24 | Definitions of the data formats used to represent content on GOV.UK |
 | 75 | [dNationCloud/kubernetes-monitoring](https://github.com/dNationCloud/kubernetes-monitoring) | 25 | 7 | 12 | Apache-2.0 | 2026-12-18 | Monitor your Kubernetes infrastructure and applications at a glance using semaphore principle (green/orange/red) |
 | 76 | [knative-extensions/monitoring](https://github.com/knative-extensions/monitoring) | 24 | 22 | 0 | Apache-2.0 | 2026-11-03 | Monitoring support for Knative |
-| 77 | [aquaproj/aqua-renovate-config](https://github.com/aquaproj/aqua-renovate-config) | 24 | 6 | 8 | MIT | 2026-12-23 | Renovate Configuration to update packages and registries of aqua |
+| 77 | [aquaproj/aqua-renovate-config](https://github.com/aquaproj/aqua-renovate-config) | 24 | 6 | 8 | MIT | 2026-12-26 | Renovate Configuration to update packages and registries of aqua |
 | 78 | [adinhodovic/tanka-argocd-demo](https://github.com/adinhodovic/tanka-argocd-demo) | 24 | 4 | 1 | — | 2023-03-14 | A demo of using Tanka as a plugin for ArgoCD |
 | 79 | [HO-CTO/sre-monitoring-as-code](https://github.com/HO-CTO/sre-monitoring-as-code) | 24 | 18 | 67 | MIT | 2026-12-01 | Monitoring-as-Code (MaC) is a jsonnet mixin implementation of SLIs/SLO/Error Budgets using the open-source monitoring... |
 | 80 | [spinnaker/sponnet](https://github.com/spinnaker/sponnet) | 24 | 30 | 0 | Apache-2.0 | 2022-12-11 | Jsonnet library specifically for Spinnaker |

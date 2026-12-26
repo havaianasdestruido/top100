@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 | 12 | [ghosthamlet/ann.apl](https://github.com/ghosthamlet/ann.apl) | 32 | 1 | 1 | MIT | 2023-06-12 | Simple Neural Network Examples in 8 lines APL |
 | 13 | [arm-hpc-user-group/Cloud-HPC-Hackathon-2021](https://github.com/arm-hpc-user-group/Cloud-HPC-Hackathon-2021) | 31 | 59 | 1 | — | 2022-05-20 | Cloud Hackathon for Arm-based HPC with AWS and Arm |
 | 14 | [abrudz/dyalog-apl-extended](https://github.com/abrudz/dyalog-apl-extended) | 31 | 5 | 0 | MIT | 2024-05-14 | Dyalog APL Extended |
-| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 10 | 82 | MIT | 2026-12-16 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
+| 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 9 | 82 | MIT | 2026-12-16 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
 | 16 | [mattcunningham/naive-apl](https://github.com/mattcunningham/naive-apl) | 25 | 6 | 1 | — | 2018-01-21 | Naive Bayesian Classifier written in APL |
 | 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 35 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
 | 18 | [Co-dfns/APL-Skeleton](https://github.com/Co-dfns/APL-Skeleton) | 25 | 5 | 0 | Unlicense | 2018-02-14 | A basic APL Skeleton to get you started writing with APL |

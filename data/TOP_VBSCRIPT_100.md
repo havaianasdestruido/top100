@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,501** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,499** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,383 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,455 | 589 | 169 | MIT | 2026-12-25 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,761 | 402 | 23 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,541 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,384 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,456 | 589 | 169 | MIT | 2026-12-25 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,761 | 403 | 23 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,542 | 289 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |

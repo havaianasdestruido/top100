@@ -7,8 +7,8 @@ Ranked by stars. GitHub reports **2,233** total repositories matching `language:
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 11 | Apache-2.0 | 2026-12-21 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 84 | 34 | 79 | — | 2026-12-22 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 102 | CC-BY-SA-4.0 | 2026-12-24 | XML Canonical resources for Latin Literature |
-| 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 21 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 104 | CC-BY-SA-4.0 | 2026-12-24 | XML Canonical resources for Latin Literature |
+| 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 19 | 23 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
 | 8 | [CliffordAnderson/XQuery4Humanists](https://github.com/CliffordAnderson/XQuery4Humanists) | 53 | 12 | 2 | — | 2018-05-11 | Exercises for the XQuery Workshops at XQuery at DH2017 |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **2,233** total repositories matching `language:
 | 46 | [marklogic-community/data-explorer](https://github.com/marklogic-community/data-explorer) | 15 | 4 | 75 | NOASSERTION | 2020-02-04 | Data Explorer Tool |
 | 47 | [cmsmcq/Aparecium](https://github.com/cmsmcq/Aparecium) | 14 | 5 | 1 | GPL-3.0 | 2024-06-11 | An invisible-XML processor for XQuery and XSLT |
 | 48 | [eliudmeza/OOXML-Library-XQuery-BaseXdb](https://github.com/eliudmeza/OOXML-Library-XQuery-BaseXdb) | 14 | 3 | 0 | NOASSERTION | 2026-10-26 | Library for BaseX 8.4+ to handle OOXML Workbook [ECMA-376] |
-| 49 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 40 | 69 | — | 2026-12-25 | Documentation of eXist |
+| 49 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 41 | 70 | — | 2026-12-25 | Documentation of eXist |
 | 50 | [ssire/oppidum](https://github.com/ssire/oppidum) | 14 | 9 | 43 | — | 2026-10-12 | Open source XML MVC framework for eXist-db |
 | 51 | [holmesw/isbn](https://github.com/holmesw/isbn) | 14 | 2 | 1 | — | 2016-09-07 | ISBN Function Library |
 | 52 | [joewiz/punch](https://github.com/joewiz/punch) | 14 | 1 | 2 | — | 2020-01-25 | A simple app demonstrating how to create a dynamic, searchable website for TEI text using XQuery and eXist |

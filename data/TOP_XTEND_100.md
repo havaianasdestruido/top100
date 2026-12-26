@@ -1,6 +1,6 @@
 # Top 100 Xtend repositories on GitHub
 
-Ranked by stars. GitHub reports **1,493** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,494** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

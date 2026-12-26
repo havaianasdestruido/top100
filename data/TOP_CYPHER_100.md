@@ -1,6 +1,6 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,708** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,711** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -73,8 +73,8 @@ Ranked by stars. GitHub reports **2,708** total repositories matching `language:
 | 67 | [kvegter/gsummit2025](https://github.com/kvegter/gsummit2025) | 5 | 1 | 0 | — | 2025-03-14 |  |
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
 | 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |
-| 70 | [LtAo857/hospital](https://github.com/LtAo857/hospital) | 5 | 3 | 0 | — | 2026-06-20 | 医疗小程序、医疗挂号小程序移动端小程序为患者提供了挂号缴费、问诊等服务，并且为管理者提供了 MIS 管理平台，可以管理医疗系统各个模块的业务数据。由于采用了先 进的人脸识别和静态活体检测技术，可以识别挂号者是不是患者本人，杜绝黄牛倒卖... |
-| 71 | [ContainerSolutions/oscal-neo4j](https://github.com/ContainerSolutions/oscal-neo4j) | 5 | 1 | 0 | — | 2026-11-10 |  |
+| 70 | [ContainerSolutions/oscal-neo4j](https://github.com/ContainerSolutions/oscal-neo4j) | 5 | 1 | 0 | — | 2026-11-10 |  |
+| 71 | [LtAo857/hospital](https://github.com/LtAo857/hospital) | 5 | 3 | 0 | — | 2026-12-26 | 医疗小程序、医疗挂号小程序移动端小程序为患者提供了挂号缴费、问诊等服务，并且为管理者提供了 MIS 管理平台，可以管理医疗系统各个模块的业务数据。由于采用了先 进的人脸识别和静态活体检测技术，可以识别挂号者是不是患者本人，杜绝黄牛倒卖... |
 | 72 | [Zenika/ziem-graphanalysis](https://github.com/Zenika/ziem-graphanalysis) | 4 | 0 | 8 | Apache-2.0 | 2026-09-07 |  |
 | 73 | [LadybugDB/dataset](https://github.com/LadybugDB/dataset) | 4 | 2 | 1 | — | 2026-08-12 |  |
 | 74 | [sfrechette/azureservices-neo4j](https://github.com/sfrechette/azureservices-neo4j) | 4 | 0 | 0 | — | 2025-06-17 | Azure Cloud Services - Neo4j |

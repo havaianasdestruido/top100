@@ -1,6 +1,6 @@
 # Top 100 Brainfuck repositories on GitHub
 
-Ranked by stars. GitHub reports **2,743** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,745** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -25,13 +25,13 @@ Ranked by stars. GitHub reports **2,743** total repositories matching `language:
 | 19 | [windoze/brainfuck](https://github.com/windoze/brainfuck) | 77 | 16 | 0 | — | 2025-11-30 | Brianfuck compiler and JIT runner |
 | 20 | [Parou/Cocoa-Biscuit-Cake-with-Marshmallow-Cheese-Creme](https://github.com/Parou/Cocoa-Biscuit-Cake-with-Marshmallow-Cheese-Creme) | 72 | 10 | 0 | — | 2018-06-15 | Yes. It's a recipe. For a cake. Sort of. |
 | 21 | [liancheng/brainsuck](https://github.com/liancheng/brainsuck) | 62 | 24 | 0 | — | 2022-09-23 | A simple optimizing Brainfuck compiler (used as the demo for my QCon Beijing 2015 talk) |
-| 22 | [soirihiroka/bf-jit-rs](https://github.com/soirihiroka/bf-jit-rs) | 59 | 2 | 1 | MIT | 2026-01-26 | A Brainfuck JIT compiler written in Rust. |
-| 23 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 59 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
-| 24 | [SuperSodaSea/BfBf](https://github.com/SuperSodaSea/BfBf) | 59 | 7 | 0 | MIT | 2018-08-26 | A Brainfuck interpreter written by Brainfuck. |
-| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 53 | 1 | 0 | — | 2026-12-25 | Profile Config |
+| 22 | [SuperSodaSea/BfBf](https://github.com/SuperSodaSea/BfBf) | 60 | 7 | 0 | MIT | 2018-08-26 | A Brainfuck interpreter written by Brainfuck. |
+| 23 | [soirihiroka/bf-jit-rs](https://github.com/soirihiroka/bf-jit-rs) | 59 | 2 | 1 | MIT | 2026-01-26 | A Brainfuck JIT compiler written in Rust. |
+| 24 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 59 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
+| 25 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 53 | 1 | 0 | — | 2026-12-26 | Profile Config |
 | 26 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 50 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 27 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
-| 28 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 47 | 2 | 2 | GPL-3.0 | 2026-12-16 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
+| 28 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 47 | 2 | 3 | GPL-3.0 | 2026-12-16 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
 | 29 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 45 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
 | 30 | [hckuo2/Cozart](https://github.com/hckuo2/Cozart) | 42 | 9 | 1 | MIT | 2024-05-03 | Silm your kernel with better configuration. |
 | 31 | [mohanson/brainfuck](https://github.com/mohanson/brainfuck) | 41 | 17 | 1 | MIT | 2026-01-28 | Brainfuck is an esoteric programming language. |
@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **2,743** total repositories matching `language:
 | 57 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 18 | 1 | 0 | MIT | 2026-12-23 | Unlimited Original Backup with Video Boost and Library Management. |
 | 58 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
 | 59 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |
-| 60 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-25 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 60 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 18 | 11 | 0 | MIT | 2026-12-26 | OpenWrt firmware compile scripts with kernel 7.3.y |
 | 61 | [dawsbot/rusty-days](https://github.com/dawsbot/rusty-days) | 17 | 0 | 1 | — | 2026-11-23 | 🎓 My journey from JavaScript to Rust |
 | 62 | [mTvare6/rayfuck](https://github.com/mTvare6/rayfuck) | 17 | 0 | 1 | MIT | 2026-10-13 |  |
 | 63 | [jailctf/challenges-2025](https://github.com/jailctf/challenges-2025) | 16 | 0 | 0 | — | 2025-10-16 | EYES WIDE OPEN |

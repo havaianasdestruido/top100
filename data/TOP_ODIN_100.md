@@ -1,28 +1,28 @@
 # Top 100 Odin repositories on GitHub
 
-Ranked by stars. GitHub reports **9,543** total repositories matching `language:Odin`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **9,554** total repositories matching `language:Odin`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [odin-lang/Odin](https://github.com/odin-lang/Odin) | 12,615 | 1,210 | 733 | Zlib | 2026-12-24 | Odin Programming Language |
-| 2 | [pluk-inc/markdown-preview](https://github.com/pluk-inc/markdown-preview) | 3,201 | 159 | 51 | MIT | 2026-12-25 | A simple Markdown viewer for reading .md files |
-| 3 | [DanielGavin/ols](https://github.com/DanielGavin/ols) | 1,270 | 216 | 135 | MIT | 2026-12-25 | Language server for Odin |
+| 1 | [odin-lang/Odin](https://github.com/odin-lang/Odin) | 12,621 | 1,212 | 733 | Zlib | 2026-12-26 | Odin Programming Language |
+| 2 | [pluk-inc/markdown-preview](https://github.com/pluk-inc/markdown-preview) | 3,208 | 159 | 51 | MIT | 2026-12-25 | A simple Markdown viewer for reading .md files |
+| 3 | [DanielGavin/ols](https://github.com/DanielGavin/ols) | 1,270 | 216 | 136 | MIT | 2026-12-25 | Language server for Odin |
 | 4 | [jakubtomsu/awesome-odin](https://github.com/jakubtomsu/awesome-odin) | 1,104 | 59 | 10 | — | 2026-10-11 | A collection of Odin libraries, bindings, software and resources |
 | 5 | [odin-lang/examples](https://github.com/odin-lang/examples) | 800 | 115 | 32 | — | 2026-12-15 | Examples of idiomatic Odin code |
 | 6 | [karl-zylinski/karl2d](https://github.com/karl-zylinski/karl2d) | 755 | 67 | 38 | Zlib | 2026-12-21 | Odin 2D game library. Beginner friendly and easy to modify. |
-| 7 | [cristicretu/diri](https://github.com/cristicretu/diri) | 644 | 50 | 24 | AGPL-3.0 | 2026-12-25 | The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms. |
+| 7 | [cristicretu/diri](https://github.com/cristicretu/diri) | 644 | 48 | 18 | AGPL-3.0 | 2026-12-26 | The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms. |
 | 8 | [karl-zylinski/odin-raylib-hot-reload-game-template](https://github.com/karl-zylinski/odin-raylib-hot-reload-game-template) | 639 | 79 | 2 | Zlib | 2026-08-08 | An Odin + Raylib game template with Hot Reloading pre-setup |
 | 9 | [krig/LISP](https://github.com/krig/LISP) | 527 | 47 | 4 | MIT | 2025-08-15 | Moved to Forgejo! |
 | 10 | [colrdavidson/spall-web](https://github.com/colrdavidson/spall-web) | 487 | 20 | 7 | MIT | 2026-01-13 | Simple, Fast, Portable Profiling |
 | 11 | [gingerBill/titania](https://github.com/gingerBill/titania) | 486 | 22 | 0 | 0BSD | 2026-08-05 | Titania Programming Language |
 | 12 | [laytan/odin-http](https://github.com/laytan/odin-http) | 471 | 59 | 23 | MIT | 2026-12-26 | A HTTP/1.1 client/server implementation for Odin. |
-| 13 | [sudo-kw/wasmshake](https://github.com/sudo-kw/wasmshake) | 426 | 12 | 0 | MIT | 2026-12-24 | Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild) |
-| 14 | [pmbanugo/tina](https://github.com/pmbanugo/tina) | 426 | 12 | 0 | Apache-2.0 | 2026-10-12 | A shared-nothing, thread-per-core concurrency framework. Designed for massive concurrency because There Is No Alterna... |
+| 13 | [sudo-kw/wasmshake](https://github.com/sudo-kw/wasmshake) | 429 | 12 | 0 | MIT | 2026-12-24 | Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild) |
+| 14 | [pmbanugo/tina](https://github.com/pmbanugo/tina) | 427 | 12 | 0 | Apache-2.0 | 2026-10-12 | A shared-nothing, thread-per-core concurrency framework. Designed for massive concurrency because There Is No Alterna... |
 | 15 | [JanNeuendorf/SVC16](https://github.com/JanNeuendorf/SVC16) | 356 | 15 | 2 | MIT | 2026-09-12 | A Simple Virtual Computer |
-| 16 | [leotmp/no_gfx_api](https://github.com/leotmp/no_gfx_api) | 332 | 24 | 8 | MIT | 2026-12-23 |  |
-| 17 | [ps4star/WhiteRecomp](https://github.com/ps4star/WhiteRecomp) | 287 | 12 | 10 | NOASSERTION | 2026-12-25 | WhiteRecomp: builds FINAL FANTASY XIII from your Steam copy. Compiles for native Windows, macOS, Linux (ARM64 Support... |
-| 18 | [BuLEEto/Skald](https://github.com/BuLEEto/Skald) | 220 | 19 | 0 | Zlib | 2026-12-20 | A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode. |
-| 19 | [bones-ai/odin-mnist-nn](https://github.com/bones-ai/odin-mnist-nn) | 182 | 12 | 3 | MIT | 2024-09-25 | A MNIST neural network written from scratch in Odin, visualised with Raylib |
+| 16 | [leotmp/no_gfx_api](https://github.com/leotmp/no_gfx_api) | 333 | 24 | 8 | MIT | 2026-12-23 |  |
+| 17 | [ps4star/WhiteRecomp](https://github.com/ps4star/WhiteRecomp) | 289 | 12 | 12 | NOASSERTION | 2026-12-25 | WhiteRecomp: builds FINAL FANTASY XIII from your Steam copy. Compiles for native Windows, macOS, Linux (ARM64 Support... |
+| 18 | [BuLEEto/Skald](https://github.com/BuLEEto/Skald) | 221 | 19 | 0 | Zlib | 2026-12-20 | A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode. |
+| 19 | [bones-ai/odin-mnist-nn](https://github.com/bones-ai/odin-mnist-nn) | 181 | 12 | 3 | MIT | 2024-09-25 | A MNIST neural network written from scratch in Odin, visualised with Raylib |
 | 20 | [karl-zylinski/odin-raylib-web](https://github.com/karl-zylinski/odin-raylib-web) | 174 | 16 | 1 | Zlib | 2026-10-28 | Make games using Odin + Raylib that work in the browser |
 | 21 | [dresswithpockets/odin-godot](https://github.com/dresswithpockets/odin-godot) | 171 | 20 | 4 | Apache-2.0 | 2026-09-09 | Godot toolkit for the Odin programming language |
 | 22 | [oskarnp/odin-tracy](https://github.com/oskarnp/odin-tracy) | 165 | 23 | 3 | BSD-3-Clause | 2026-12-01 | Tracy profiler bindings/wrapper for the Odin programming language |
@@ -42,9 +42,9 @@ Ranked by stars. GitHub reports **9,543** total repositories matching `language:
 | 36 | [wrapperup/rivet-engine](https://github.com/wrapperup/rivet-engine) | 119 | 6 | 0 | MIT | 2026-12-05 | Code-first game engine project written in Odin |
 | 37 | [jakubtomsu/ravn](https://github.com/jakubtomsu/ravn) | 118 | 7 | 1 | MIT | 2026-12-24 | Collection of Odin libraries for the joy of game and engine development |
 | 38 | [algo-boyz/odins-raylib](https://github.com/algo-boyz/odins-raylib) | 114 | 3 | 0 | NOASSERTION | 2026-12-06 | Odin's collection of Raylib examples |
-| 39 | [webui-dev/odin-webui](https://github.com/webui-dev/odin-webui) | 112 | 8 | 0 | MIT | 2026-11-30 | Use any web browser as GUI, with Odin in the backend and modern web technologies in the frontend. |
-| 40 | [Samudevv/runic](https://github.com/Samudevv/runic) | 111 | 6 | 1 | GPL-2.0 | 2026-07-11 | Bindings Generator and Intermediate Format for languages using the C-ABI |
-| 41 | [ps4star/AlbaRecomp](https://github.com/ps4star/AlbaRecomp) | 110 | 2 | 11 | NOASSERTION | 2026-12-21 | AlbaRecomp: builds FINAL FANTASY XIII-2 from your Steam copy. Compiles for native Windows, macOS, or Linux (ARM64 Sup... |
+| 39 | [ps4star/AlbaRecomp](https://github.com/ps4star/AlbaRecomp) | 112 | 2 | 12 | NOASSERTION | 2026-12-21 | AlbaRecomp: builds FINAL FANTASY XIII-2 from your Steam copy. Compiles for native Windows, macOS, or Linux (ARM64 Sup... |
+| 40 | [webui-dev/odin-webui](https://github.com/webui-dev/odin-webui) | 112 | 8 | 0 | MIT | 2026-11-30 | Use any web browser as GUI, with Odin in the backend and modern web technologies in the frontend. |
+| 41 | [Samudevv/runic](https://github.com/Samudevv/runic) | 111 | 6 | 1 | GPL-2.0 | 2026-07-11 | Bindings Generator and Intermediate Format for languages using the C-ABI |
 | 42 | [laytan/back](https://github.com/laytan/back) | 107 | 12 | 1 | MIT | 2026-08-19 | Backtraces for Odin. |
 | 43 | [RaphGL/TermCL](https://github.com/RaphGL/TermCL) | 107 | 10 | 11 | BSD-3-Clause | 2026-07-10 | Terminal Control Library for Odin |
 | 44 | [karl-zylinski/atlas-builder](https://github.com/karl-zylinski/atlas-builder) | 106 | 20 | 6 | Zlib | 2026-11-17 | Atlas builder for Odin games with aseprite file format support |
@@ -79,16 +79,16 @@ Ranked by stars. GitHub reports **9,543** total repositories matching `language:
 | 73 | [bg-thompson/OpenGL-Tutorials-In-Odin](https://github.com/bg-thompson/OpenGL-Tutorials-In-Odin) | 58 | 2 | 0 | — | 2024-09-15 | A collection of introductory OpenGL examples in Odin. |
 | 74 | [PucklaJ/odin-gtk](https://github.com/PucklaJ/odin-gtk) | 57 | 4 | 6 | MIT | 2026-07-18 | Odin Bindings to GTK4 and libadwaita |
 | 75 | [mattt-b/odin-mode](https://github.com/mattt-b/odin-mode) | 56 | 20 | 5 | — | 2026-02-19 | Emacs major mode for the Odin programming language |
-| 76 | [Capati/odin-vma](https://github.com/Capati/odin-vma) | 55 | 4 | 0 | MIT | 2026-12-24 | Bindings for Vulkan Memory Allocator in Odin Programming Language. |
-| 77 | [kvist-lang/kvist](https://github.com/kvist-lang/kvist) | 55 | 1 | 0 | MIT | 2026-10-07 | A native, statically typed Lisp with a REPL that compiles to Odin. |
-| 78 | [DragosPopse/marshmallow](https://github.com/DragosPopse/marshmallow) | 54 | 1 | 0 | — | 2024-11-08 | Odin Game Framework |
-| 79 | [DragosPopse/odin-slang](https://github.com/DragosPopse/odin-slang) | 54 | 8 | 0 | — | 2026-01-16 | shader-slang bindings for odin |
-| 80 | [yasinkaraaslan/odin-wayland](https://github.com/yasinkaraaslan/odin-wayland) | 53 | 14 | 0 | MIT | 2026-12-23 | Wayland bindings for Odin |
-| 81 | [ps4star/WeissRecomp](https://github.com/ps4star/WeissRecomp) | 53 | 0 | 3 | NOASSERTION | 2026-12-25 | WeissRecomp: builds LIGHTNING RETURNS: FINAL FANTASY XIII from your Steam copy. Compiles for native Windows or Linux ... |
+| 76 | [ps4star/WeissRecomp](https://github.com/ps4star/WeissRecomp) | 55 | 0 | 3 | NOASSERTION | 2026-12-25 | WeissRecomp: builds LIGHTNING RETURNS: FINAL FANTASY XIII from your Steam copy. Compiles for native Windows or Linux ... |
+| 77 | [Capati/odin-vma](https://github.com/Capati/odin-vma) | 55 | 4 | 0 | MIT | 2026-12-24 | Bindings for Vulkan Memory Allocator in Odin Programming Language. |
+| 78 | [kvist-lang/kvist](https://github.com/kvist-lang/kvist) | 55 | 1 | 0 | MIT | 2026-10-07 | A native, statically typed Lisp with a REPL that compiles to Odin. |
+| 79 | [DragosPopse/marshmallow](https://github.com/DragosPopse/marshmallow) | 54 | 1 | 0 | — | 2024-11-08 | Odin Game Framework |
+| 80 | [DragosPopse/odin-slang](https://github.com/DragosPopse/odin-slang) | 54 | 8 | 0 | — | 2026-01-16 | shader-slang bindings for odin |
+| 81 | [yasinkaraaslan/odin-wayland](https://github.com/yasinkaraaslan/odin-wayland) | 53 | 14 | 0 | MIT | 2026-12-23 | Wayland bindings for Odin |
 | 82 | [Capati/odin-vk-bootstrap](https://github.com/Capati/odin-vk-bootstrap) | 53 | 5 | 0 | MIT | 2026-07-04 | A utility wrapper that jump starts initialization of Vulkan for Odin Language. |
-| 83 | [BuLEEto/Runa](https://github.com/BuLEEto/Runa) | 52 | 3 | 0 | Zlib | 2026-12-20 | A pure-Odin modern text engine — parsing, shaping, layout, COLRv1 emoji, bidi, OpenType features. |
-| 84 | [Breush/odin-binding-generator](https://github.com/Breush/odin-binding-generator) | 51 | 25 | 0 | MIT | 2022-12-06 | An Odin library to convert a C header file into an Odin binding file. |
-| 85 | [atomicptr/anima](https://github.com/atomicptr/anima) | 51 | 5 | 0 | MIT | 2026-10-31 | A 2D animation library for Odin |
+| 83 | [atomicptr/anima](https://github.com/atomicptr/anima) | 52 | 5 | 0 | MIT | 2026-10-31 | A 2D animation library for Odin |
+| 84 | [BuLEEto/Runa](https://github.com/BuLEEto/Runa) | 52 | 3 | 0 | Zlib | 2026-12-20 | A pure-Odin modern text engine — parsing, shaping, layout, COLRv1 emoji, bidi, OpenType features. |
+| 85 | [Breush/odin-binding-generator](https://github.com/Breush/odin-binding-generator) | 51 | 25 | 0 | MIT | 2022-12-06 | An Odin library to convert a C header file into an Odin binding file. |
 | 86 | [Bigfoot71/r3d-odin](https://github.com/Bigfoot71/r3d-odin) | 49 | 2 | 0 | Zlib | 2026-12-21 | Odin binding for r3d |
 | 87 | [karl-zylinski/odin-installer](https://github.com/karl-zylinski/odin-installer) | 49 | 1 | 0 | Zlib | 2026-12-03 | Windows installer for the Odin Programming Language + MSVC and Windows SDK |
 | 88 | [jakubtomsu/odin-fmod](https://github.com/jakubtomsu/odin-fmod) | 48 | 9 | 0 | MIT | 2026-01-03 | Odin bindings for FMOD |

@@ -1,10 +1,10 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,150** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,155** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,681 | 740 | 29 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
+| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,682 | 740 | 29 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
 | 2 | [azac/cobol-on-wheelchair](https://github.com/azac/cobol-on-wheelchair) | 1,037 | 49 | 11 | MIT | 2024-08-10 | Micro web-framework for COBOL |
 | 3 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 707 | 64 | 21 | MIT | 2026-06-28 | A Minecraft server written in COBOL |
 | 4 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 400 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |

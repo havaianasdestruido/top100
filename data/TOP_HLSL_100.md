@@ -1,38 +1,38 @@
 # Top 100 HLSL repositories on GitHub
 
-Ranked by stars. GitHub reports **7,340** total repositories matching `language:HLSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **7,361** total repositories matching `language:HLSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Blinue/Magpie](https://github.com/Blinue/Magpie) | 17,042 | 866 | 116 | GPL-3.0 | 2026-12-25 | A general-purpose window upscaler for Windows 10/11. |
-| 2 | [clshortfuse/renodx](https://github.com/clshortfuse/renodx) | 5,015 | 244 | 147 | MIT | 2026-12-26 | Renovation Engine for DirectX Games |
-| 3 | [JamesCJ60/Universal-x86-Tuning-Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) | 3,007 | 98 | 19 | GPL-3.0 | 2026-12-10 | Your Hardware. Your Rules. Open. Powerful. Unrestricted Tuning. |
+| 1 | [Blinue/Magpie](https://github.com/Blinue/Magpie) | 17,048 | 865 | 116 | GPL-3.0 | 2026-12-26 | A general-purpose window upscaler for Windows 10/11. |
+| 2 | [clshortfuse/renodx](https://github.com/clshortfuse/renodx) | 5,016 | 245 | 147 | MIT | 2026-12-26 | Renovation Engine for DirectX Games |
+| 3 | [JamesCJ60/Universal-x86-Tuning-Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) | 3,010 | 98 | 19 | GPL-3.0 | 2026-12-10 | Your Hardware. Your Rules. Open. Powerful. Unrestricted Tuning. |
 | 4 | [ray-cast/ray-mmd](https://github.com/ray-cast/ray-mmd) | 1,976 | 574 | 80 | NOASSERTION | 2024-06-23 | 🎨 The project is designed to create a physically-based rendering at mikumikudance. |
-| 5 | [EricLengyel/Slug](https://github.com/EricLengyel/Slug) | 1,609 | 78 | 0 | NOASSERTION | 2026-12-07 | Reference code for the Slug Algorithm. |
+| 5 | [EricLengyel/Slug](https://github.com/EricLengyel/Slug) | 1,610 | 78 | 0 | NOASSERTION | 2026-12-07 | Reference code for the Slug Algorithm. |
 | 6 | [hecomi/UnityFurURP](https://github.com/hecomi/UnityFurURP) | 1,447 | 189 | 19 | — | 2023-01-05 | Fur shader implementation for URP |
 | 7 | [hecomi/uRaymarching](https://github.com/hecomi/uRaymarching) | 1,408 | 129 | 10 | MIT | 2022-07-30 | Raymarching Shader Generator in Unity |
 | 8 | [keijiro/NoiseShader](https://github.com/keijiro/NoiseShader) | 1,383 | 132 | 1 | MIT | 2025-12-04 | Noise shader library for Unity |
 | 9 | [GarrettGunnell/AcerolaFX](https://github.com/GarrettGunnell/AcerolaFX) | 1,291 | 52 | 6 | MIT | 2024-06-29 | A suite of GShade shaders for Final Fantasy XIV |
-| 10 | [crosire/reshade-shaders](https://github.com/crosire/reshade-shaders) | 1,221 | 424 | 4 | — | 2026-12-18 | A collection of post-processing shaders written for ReShade. |
+| 10 | [crosire/reshade-shaders](https://github.com/crosire/reshade-shaders) | 1,222 | 424 | 4 | — | 2026-12-18 | A collection of post-processing shaders written for ReShade. |
 | 11 | [PavelDoGreat/Super-Blur](https://github.com/PavelDoGreat/Super-Blur) | 1,074 | 109 | 14 | MIT | 2020-03-12 | Screen and UI gaussian blur for Unity |
-| 12 | [Filoppi/Luma-Framework](https://github.com/Filoppi/Luma-Framework) | 1,016 | 92 | 61 | NOASSERTION | 2026-12-25 | Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the big... |
-| 13 | [keijiro/HdrpVatExample](https://github.com/keijiro/HdrpVatExample) | 952 | 91 | 1 | Unlicense | 2021-12-15 | VAT (Vertex Animation Texture) with Unity Shader Graph and Visual Effect Graph |
-| 14 | [NVIDIA-RTX/NRD](https://github.com/NVIDIA-RTX/NRD) | 911 | 89 | 8 | NOASSERTION | 2026-12-22 | NVIDIA Real-time Denoising (NRD) library |
-| 15 | [DeadlyRedCube/Cathode-Retro](https://github.com/DeadlyRedCube/Cathode-Retro) | 827 | 9 | 3 | BSL-1.0 | 2025-12-02 | A collection of shaders to emulate the display of an NTSC signal through a CRT TV |
-| 16 | [traggett/UnitySpriteShaders](https://github.com/traggett/UnitySpriteShaders) | 806 | 66 | 14 | MIT | 2020-12-07 | An Uber Shader for rendering Sprites in Unity. |
-| 17 | [Gaolingx/GenshinCelShaderURP](https://github.com/Gaolingx/GenshinCelShaderURP) | 792 | 116 | 0 | MIT | 2025-03-29 | 这是一个基于URP的开源仿原神卡通渲染项目 |
-| 18 | [Cyanilux/URP_ShaderGraphCustomLighting](https://github.com/Cyanilux/URP_ShaderGraphCustomLighting) | 791 | 82 | 5 | MIT | 2025-07-09 | 💡✨Custom lighting functions/sub-graphs for Shader Graph, Universal Render Pipeline. (See Readme!) |
-| 19 | [BlueSkyDefender/Depth3D](https://github.com/BlueSkyDefender/Depth3D) | 770 | 76 | 69 | — | 2026-12-18 | Depth Based 3D & Other post-process shaders |
-| 20 | [electronicarts/CnC_Modding_Support](https://github.com/electronicarts/CnC_Modding_Support) | 754 | 411 | 0 | NOASSERTION | 2025-08-15 | Command and Conquer: Modding Support |
-| 21 | [JimmyCushnie/Noisy-Nodes](https://github.com/JimmyCushnie/Noisy-Nodes) | 744 | 45 | 10 | WTFPL | 2026-01-01 | Adds various noise generation nodes to Unity Shader Graph, including 3D noise nodes. |
-| 22 | [recompdev/tequila](https://github.com/recompdev/tequila) | 696 | 39 | 37 | GPL-3.0 | 2026-12-26 | Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smoo... |
+| 12 | [recompdev/tequila](https://github.com/recompdev/tequila) | 1,073 | 65 | 95 | GPL-3.0 | 2026-12-26 | Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smoo... |
+| 13 | [Filoppi/Luma-Framework](https://github.com/Filoppi/Luma-Framework) | 1,017 | 94 | 62 | NOASSERTION | 2026-12-25 | Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the big... |
+| 14 | [keijiro/HdrpVatExample](https://github.com/keijiro/HdrpVatExample) | 952 | 91 | 1 | Unlicense | 2021-12-15 | VAT (Vertex Animation Texture) with Unity Shader Graph and Visual Effect Graph |
+| 15 | [NVIDIA-RTX/NRD](https://github.com/NVIDIA-RTX/NRD) | 911 | 89 | 9 | NOASSERTION | 2026-12-22 | NVIDIA Real-time Denoising (NRD) library |
+| 16 | [DeadlyRedCube/Cathode-Retro](https://github.com/DeadlyRedCube/Cathode-Retro) | 827 | 9 | 3 | BSL-1.0 | 2025-12-02 | A collection of shaders to emulate the display of an NTSC signal through a CRT TV |
+| 17 | [traggett/UnitySpriteShaders](https://github.com/traggett/UnitySpriteShaders) | 806 | 66 | 14 | MIT | 2020-12-07 | An Uber Shader for rendering Sprites in Unity. |
+| 18 | [Gaolingx/GenshinCelShaderURP](https://github.com/Gaolingx/GenshinCelShaderURP) | 792 | 116 | 0 | MIT | 2025-03-29 | 这是一个基于URP的开源仿原神卡通渲染项目 |
+| 19 | [Cyanilux/URP_ShaderGraphCustomLighting](https://github.com/Cyanilux/URP_ShaderGraphCustomLighting) | 791 | 82 | 5 | MIT | 2025-07-09 | 💡✨Custom lighting functions/sub-graphs for Shader Graph, Universal Render Pipeline. (See Readme!) |
+| 20 | [BlueSkyDefender/Depth3D](https://github.com/BlueSkyDefender/Depth3D) | 770 | 76 | 69 | — | 2026-12-18 | Depth Based 3D & Other post-process shaders |
+| 21 | [electronicarts/CnC_Modding_Support](https://github.com/electronicarts/CnC_Modding_Support) | 754 | 411 | 0 | NOASSERTION | 2025-08-15 | Command and Conquer: Modding Support |
+| 22 | [JimmyCushnie/Noisy-Nodes](https://github.com/JimmyCushnie/Noisy-Nodes) | 744 | 45 | 10 | WTFPL | 2026-01-01 | Adds various noise generation nodes to Unity Shader Graph, including 3D noise nodes. |
 | 23 | [electronicarts/ShaderToHuman](https://github.com/electronicarts/ShaderToHuman) | 692 | 22 | 0 | NOASSERTION | 2026-10-13 | HLSL/GLSL/Slang library for debugging shaders |
 | 24 | [Hammster/windows-terminal-shaders](https://github.com/Hammster/windows-terminal-shaders) | 645 | 46 | 6 | CC0-1.0 | 2026-01-24 | A small collection of terminal shaders |
 | 25 | [AshenOneArt/HPWater](https://github.com/AshenOneArt/HPWater) | 643 | 94 | 0 | MPL-2.0 | 2026-03-13 | HPWater |
 | 26 | [tgjones/HlslTools](https://github.com/tgjones/HlslTools) | 640 | 105 | 66 | NOASSERTION | 2026-04-09 | A Visual Studio extension that provides enhanced support for editing High Level Shading Language (HLSL) files |
-| 27 | [martymcmodding/qUINT](https://github.com/martymcmodding/qUINT) | 596 | 247 | 13 | — | 2023-07-22 | Collection of general-purpose effects for the ReShade shader injector. |
-| 28 | [NVIDIA-RTX/RTXDI](https://github.com/NVIDIA-RTX/RTXDI) | 589 | 103 | 16 | NOASSERTION | 2026-11-13 |  |
-| 29 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | 584 | 43 | 573 | GPL-3.0 | 2026-12-25 | Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0... |
+| 27 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | 608 | 44 | 606 | GPL-3.0 | 2026-12-25 | Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0... |
+| 28 | [martymcmodding/qUINT](https://github.com/martymcmodding/qUINT) | 596 | 247 | 13 | — | 2023-07-22 | Collection of general-purpose effects for the ReShade shader injector. |
+| 29 | [NVIDIA-RTX/RTXDI](https://github.com/NVIDIA-RTX/RTXDI) | 589 | 103 | 16 | NOASSERTION | 2026-11-13 |  |
 | 30 | [SpectrumQT/WWMI-Package](https://github.com/SpectrumQT/WWMI-Package) | 560 | 27 | 11 | GPL-3.0 | 2026-11-20 | XXMI Launcher package for Wuthering Waves |
 | 31 | [elringus/grass-bending](https://github.com/elringus/grass-bending) | 559 | 76 | 1 | MIT | 2025-10-15 | Vegetation shader with alpha blended rendering and touch bending effect |
 | 32 | [Mortalitas/GShade](https://github.com/Mortalitas/GShade) | 540 | 109 | 0 | NOASSERTION | 2026-12-22 | GShade is a highly modified ReShade fork & utility package with numerous improvements and settings autodetection for ... |
@@ -45,37 +45,37 @@ Ranked by stars. GitHub reports **7,340** total repositories matching `language:
 | 39 | [keijiro/SkeletalGeometricEffects](https://github.com/keijiro/SkeletalGeometricEffects) | 477 | 55 | 1 | — | 2019-02-06 | Experiments on geometry shader instancing with skeletal animations |
 | 40 | [EndlesslyFlowering/ReShade_HDR_shaders](https://github.com/EndlesslyFlowering/ReShade_HDR_shaders) | 455 | 13 | 10 | GPL-3.0 | 2026-09-10 | ReShade shaders focused on HDR analysis, (post) processing and (inverse) tone mapping. |
 | 41 | [chenyong2github/ExtendStandard](https://github.com/chenyong2github/ExtendStandard) | 435 | 122 | 3 | — | 2019-02-27 | 扩展Unity的Standard PBR |
-| 42 | [cgz12345/vodka-legacy](https://github.com/cgz12345/vodka-legacy) | 416 | 50 | 248 | — | 2026-12-26 | Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute-based Mesh Shader emulation, no-baryc... |
-| 43 | [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) | 414 | 42 | 27 | GPL-3.0 | 2026-12-24 | AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 \| Fork do larp para NVIDIA GTX 16 / DXR 1.0 |
+| 42 | [cgz12345/vodka-legacy](https://github.com/cgz12345/vodka-legacy) | 431 | 52 | 255 | — | 2026-12-26 | Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute-based Mesh Shader emulation, no-baryc... |
+| 43 | [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) | 417 | 43 | 28 | GPL-3.0 | 2026-12-24 | AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 \| Fork do larp para NVIDIA GTX 16 / DXR 1.0 |
 | 44 | [Unity-Technologies/MeasuredMaterialLibraryURP](https://github.com/Unity-Technologies/MeasuredMaterialLibraryURP) | 404 | 89 | 7 | MIT | 2020-10-16 |  |
 | 45 | [kaze-mio/UnityGenshinToonShader](https://github.com/kaze-mio/UnityGenshinToonShader) | 391 | 62 | 2 | MIT | 2023-12-10 | A custom genshin-like toon shader, based on URP. |
 | 46 | [Scrawk/Brunetons-Improved-Atmospheric-Scattering](https://github.com/Scrawk/Brunetons-Improved-Atmospheric-Scattering) | 382 | 61 | 4 | BSD-3-Clause | 2022-01-30 | A Unity port of Brunetons improved atmospheric scattering |
-| 47 | [RetroBat-Official/retrobat](https://github.com/RetroBat-Official/retrobat) | 379 | 34 | 3 | NOASSERTION | 2026-12-19 | RetroBat repository |
+| 47 | [RetroBat-Official/retrobat](https://github.com/RetroBat-Official/retrobat) | 379 | 34 | 4 | NOASSERTION | 2026-12-19 | RetroBat repository |
 | 48 | [keijiro/StandardGeometryShader](https://github.com/keijiro/StandardGeometryShader) | 368 | 41 | 1 | — | 2017-11-07 | An example of a geometry shader with Unity's standard lighting model support. |
 | 49 | [Fewes/BakerBoy](https://github.com/Fewes/BakerBoy) | 366 | 31 | 2 | MIT | 2021-07-17 | A single-component, GPU-based universal ambient occlusion and bent normal baker for Unity. The successor to my BNAO r... |
 | 50 | [keijiro/VfxGraphTestbed](https://github.com/keijiro/VfxGraphTestbed) | 357 | 46 | 0 | Unlicense | 2021-02-19 | My testbed for Unity VFX Graph |
 | 51 | [MaxwellGengYF/Unity-Ground-Truth-Ambient-Occlusion](https://github.com/MaxwellGengYF/Unity-Ground-Truth-Ambient-Occlusion) | 351 | 44 | 6 | — | 2019-03-12 | A physically based screen space ambient occulsion post processing effect |
-| 52 | [MorizBrasco/amer](https://github.com/MorizBrasco/amer) | 338 | 33 | 54 | GPL-3.0 | 2026-12-24 | Custom D3D12 runtime fork & lightweight Windows launcher by Moriz Brasco. Tuned for 6 GB GPUs, faster on 8 GB+ too. |
+| 52 | [MorizBrasco/amer](https://github.com/MorizBrasco/amer) | 349 | 33 | 56 | GPL-3.0 | 2026-12-26 | Custom D3D12 runtime fork & lightweight Windows launcher by Moriz Brasco. Tuned for 6 GB GPUs, faster on 8 GB+ too. |
 | 53 | [stegu/psrdnoise](https://github.com/stegu/psrdnoise) | 335 | 18 | 0 | — | 2023-03-07 | Tiling simplex flow noise in 2-D and 3-D compatible with GLSL 1.20 (WebGL 1.0) and above. |
 | 54 | [tuxalin/water-shader](https://github.com/tuxalin/water-shader) | 334 | 31 | 1 | MIT | 2019-08-15 | Procedural water shader for general use. |
 | 55 | [keijiro/RDSystem](https://github.com/keijiro/RDSystem) | 325 | 28 | 0 | Unlicense | 2025-08-11 | Reaction-diffusion system with CustomRenderTexture. |
-| 56 | [Slaktarn700/SlaktarnVI](https://github.com/Slaktarn700/SlaktarnVI) | 324 | 63 | 35 | GPL-3.0 | 2026-12-08 | Valhalla, by Slaktarn: play your own copy of an Xbox Series title on Linux with an AMD Radeon card. One-file AppImage... |
+| 56 | [Slaktarn700/SlaktarnVI](https://github.com/Slaktarn700/SlaktarnVI) | 324 | 62 | 31 | GPL-3.0 | 2026-12-08 | Valhalla, by Slaktarn: play your own copy of an Xbox Series title on Linux with an AMD Radeon card. One-file AppImage... |
 | 57 | [reiluisii/1-Click-DLSS5](https://github.com/reiluisii/1-Click-DLSS5) | 319 | 14 | 0 | MIT | 2026-11-05 | Universal Steam-style Game Center & 1-Click Neural DLSS 5 Injector for ALL PC Games (DX11/DX12/Vulkan) & All NVIDIA G... |
 | 58 | [Xiexe/Xiexes-Unity-Shaders](https://github.com/Xiexe/Xiexes-Unity-Shaders) | 313 | 35 | 11 | MIT | 2026-03-09 | A re-write and restructure of XSToon. |
 | 59 | [RetroBat-Official/retrobat-setup](https://github.com/RetroBat-Official/retrobat-setup) | 287 | 35 | 26 | NOASSERTION | 2025-08-13 | Configure and build the RetroBat Setup |
 | 60 | [CeeJayDK/SweetFX](https://github.com/CeeJayDK/SweetFX) | 278 | 44 | 4 | MIT | 2026-11-28 |  |
 | 61 | [UnityTechnologies/URP-Defender-Character-Demo](https://github.com/UnityTechnologies/URP-Defender-Character-Demo) | 274 | 44 | 2 | NOASSERTION | 2025-03-17 | TressFX Hair plugin (Beta), Character Package, and Hairstyles assets for Universal |
-| 62 | [Matsilagi/RSRetroArch](https://github.com/Matsilagi/RSRetroArch) | 272 | 20 | 15 | — | 2026-05-29 | (Curated) Repository of RetroArch and related ports for ReShade |
+| 62 | [Matsilagi/RSRetroArch](https://github.com/Matsilagi/RSRetroArch) | 273 | 20 | 15 | — | 2026-05-29 | (Curated) Repository of RetroArch and related ports for ReShade |
 | 63 | [jiaozi158/ShellFurURP](https://github.com/jiaozi158/ShellFurURP) | 268 | 32 | 4 | NOASSERTION | 2024-08-28 | Geometry/Multi-Pass Shell-based Fur shader for Unity's URP (Universal Render Pipeline). Based on hecomi's UnityFurURP... |
 | 64 | [peeweek/Unity-URP-SmokeLighting](https://github.com/peeweek/Unity-URP-SmokeLighting) | 266 | 20 | 0 | MIT | 2022-03-19 | Universal Render Pipeline Shaders for Smoke Lighting  (Normal, 6-Way + ASTA Workflows) for VFX Graph and Shuriken |
-| 65 | [notpeelz/reshade-xhair](https://github.com/notpeelz/reshade-xhair) | 262 | 51 | 3 | GPL-3.0 | 2024-01-20 | A customizable, fullscreen-compatible crosshair overlay for ReShade |
-| 66 | [ThirteenAG/MaxPayne3.FusionFix](https://github.com/ThirteenAG/MaxPayne3.FusionFix) | 262 | 13 | 31 | GPL-3.0 | 2026-12-24 | New features and fixes for Max Payne 3 |
-| 67 | [pema99/shader-knowledge](https://github.com/pema99/shader-knowledge) | 254 | 15 | 0 | MIT | 2026-09-16 | Documenting obscure technical shader knowledge (mostly VRChat specific) |
-| 68 | [Historical-Expansion-Mod/Greater-Flavor-Mod](https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod) | 252 | 121 | 25 | — | 2026-12-26 | Greater Flavor Mod (GFM) This mod is HFM, but further expanded upon, adding bountiful flavour, provinces, historical ... |
+| 65 | [ThirteenAG/MaxPayne3.FusionFix](https://github.com/ThirteenAG/MaxPayne3.FusionFix) | 263 | 13 | 31 | GPL-3.0 | 2026-12-24 | New features and fixes for Max Payne 3 |
+| 66 | [notpeelz/reshade-xhair](https://github.com/notpeelz/reshade-xhair) | 262 | 51 | 3 | GPL-3.0 | 2024-01-20 | A customizable, fullscreen-compatible crosshair overlay for ReShade |
+| 67 | [pema99/shader-knowledge](https://github.com/pema99/shader-knowledge) | 255 | 16 | 0 | MIT | 2026-09-16 | Documenting obscure technical shader knowledge (mostly VRChat specific) |
+| 68 | [Historical-Expansion-Mod/Greater-Flavor-Mod](https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod) | 253 | 121 | 25 | — | 2026-12-26 | Greater Flavor Mod (GFM) This mod is HFM, but further expanded upon, adding bountiful flavour, provinces, historical ... |
 | 69 | [wakka810/3dmigoto-arknights-endfield](https://github.com/wakka810/3dmigoto-arknights-endfield) | 250 | 11 | 1 | — | 2026-01-31 | 3DMigoto for Arknights: Endfield |
 | 70 | [akgunter/crt-royale-reshade](https://github.com/akgunter/crt-royale-reshade) | 247 | 13 | 16 | GPL-2.0 | 2023-05-12 | A port of crt-royale from libretro to ReShade |
 | 71 | [Parrot222/Unity-Water-Shaders](https://github.com/Parrot222/Unity-Water-Shaders) | 246 | 44 | 5 | — | 2025-07-12 | A simple water shader for Unity URP |
-| 72 | [erikgeo/msfs_g36_project](https://github.com/erikgeo/msfs_g36_project) | 241 | 13 | 12 | GPL-3.0 | 2021-12-15 | Improvement project for the MSFS default G36. |
+| 72 | [erikgeo/msfs_g36_project](https://github.com/erikgeo/msfs_g36_project) | 240 | 13 | 12 | GPL-3.0 | 2021-12-15 | Improvement project for the MSFS default G36. |
 | 73 | [keijiro/UnityAnime4K](https://github.com/keijiro/UnityAnime4K) | 233 | 32 | 0 | — | 2019-08-19 | Anime4K upscaler for Unity |
 | 74 | [lilxyzw/NonToon](https://github.com/lilxyzw/NonToon) | 226 | 7 | 5 | Zlib | 2026-10-04 | A shader combining PBR and NPR |
 | 75 | [prod80/prod80-ReShade-Repository](https://github.com/prod80/prod80-ReShade-Repository) | 223 | 51 | 3 | MIT | 2023-08-13 | Effects created for ReShade |
@@ -87,15 +87,15 @@ Ranked by stars. GitHub reports **7,340** total repositories matching `language:
 | 81 | [keijiro/BloodFx](https://github.com/keijiro/BloodFx) | 195 | 32 | 0 | — | 2018-12-14 | Procedural blood stain shader |
 | 82 | [Zenteon/ZenteonFX](https://github.com/Zenteon/ZenteonFX) | 192 | 14 | 1 | NOASSERTION | 2026-06-27 | Zenteon: Public ReShade Shaders |
 | 83 | [AkaiMage/VRC-Cancerspace](https://github.com/AkaiMage/VRC-Cancerspace) | 192 | 10 | 4 | MIT | 2026-12-17 | Cancerous screenspace shader for VRChat. Please use responsibly. :^) |
-| 84 | [mj-ehsan/NiceGuy-Shaders](https://github.com/mj-ehsan/NiceGuy-Shaders) | 190 | 30 | 1 | CC0-1.0 | 2024-10-08 | A collection of my ReShade shaders. |
-| 85 | [SinsOfSeven/TexFx](https://github.com/SinsOfSeven/TexFx) | 190 | 5 | 22 | CC-BY-SA-4.0 | 2026-12-21 |  |
-| 86 | [fablinoo/kelvaroq](https://github.com/fablinoo/kelvaroq) | 189 | 20 | 11 | GPL-3.0 | 2026-12-16 | Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0) |
+| 84 | [fablinoo/kelvaroq](https://github.com/fablinoo/kelvaroq) | 191 | 20 | 12 | GPL-3.0 | 2026-12-16 | Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0) |
+| 85 | [mj-ehsan/NiceGuy-Shaders](https://github.com/mj-ehsan/NiceGuy-Shaders) | 190 | 30 | 1 | CC0-1.0 | 2024-10-08 | A collection of my ReShade shaders. |
+| 86 | [SinsOfSeven/TexFx](https://github.com/SinsOfSeven/TexFx) | 190 | 5 | 22 | CC-BY-SA-4.0 | 2026-12-21 |  |
 | 87 | [morilove37/KoiPage](https://github.com/morilove37/KoiPage) | 186 | 6 | 3 | GPL-3.0 | 2026-12-25 | 恋页 KoiPage · Windows Galgame / 视觉小说管理器。整理本地游戏库、自动匹配资料、查看攻略与关联作品，记录游玩时长与月度回顾。 |
-| 88 | [dasidk/bandaid](https://github.com/dasidk/bandaid) | 185 | 10 | 27 | GPL-3.0 | 2026-12-18 |  |
+| 88 | [dasidk/bandaid](https://github.com/dasidk/bandaid) | 186 | 10 | 27 | GPL-3.0 | 2026-12-18 |  |
 | 89 | [simplestargame/SimpleURPToonLitOutlineExample](https://github.com/simplestargame/SimpleURPToonLitOutlineExample) | 185 | 24 | 6 | MIT | 2023-02-01 | SimpleURPToonLitOutlineExample |
-| 90 | [guifarias31/msfs_tbm930_project](https://github.com/guifarias31/msfs_tbm930_project) | 175 | 29 | 14 | MIT | 2022-10-07 | Improvement project for the MSFS default TBM930. |
-| 91 | [The-Grand-Combination/The-Grand-Combo](https://github.com/The-Grand-Combination/The-Grand-Combo) | 174 | 109 | 27 | — | 2026-12-26 | A deeply ambitious and complete Victoria II overhaul with improved map, historical and non historical flavor and new ... |
-| 92 | [shadder6/SHADDER](https://github.com/shadder6/SHADDER) | 174 | 9 | 17 | GPL-3.0 | 2026-12-24 |  |
+| 90 | [shadder6/SHADDER](https://github.com/shadder6/SHADDER) | 179 | 9 | 18 | GPL-3.0 | 2026-12-24 |  |
+| 91 | [guifarias31/msfs_tbm930_project](https://github.com/guifarias31/msfs_tbm930_project) | 175 | 29 | 14 | MIT | 2022-10-07 | Improvement project for the MSFS default TBM930. |
+| 92 | [The-Grand-Combination/The-Grand-Combo](https://github.com/The-Grand-Combination/The-Grand-Combo) | 174 | 109 | 27 | — | 2026-12-26 | A deeply ambitious and complete Victoria II overhaul with improved map, historical and non historical flavor and new ... |
 | 93 | [repalash/Open-Shaders](https://github.com/repalash/Open-Shaders) | 173 | 17 | 2 | — | 2026-07-14 | Collection of many open source shaders(GLSL, HLSL, CG) in popular open source game development and rendering engines ... |
 | 94 | [AlucardDH/dh-reshade-shaders](https://github.com/AlucardDH/dh-reshade-shaders) | 162 | 16 | 5 | GPL-2.0 | 2026-07-19 | Shaders for ReShade injector |
 | 95 | [FransBouma/OtisFX](https://github.com/FransBouma/OtisFX) | 161 | 35 | 12 | NOASSERTION | 2024-07-11 | A small set of effects for Reshade |

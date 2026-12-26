@@ -1,10 +1,10 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,486** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,485** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [maurymarkowitz/101-BASIC-Computer-Games](https://github.com/maurymarkowitz/101-BASIC-Computer-Games) | 371 | 27 | 0 | — | 2026-12-11 | Type-in programs from the original 101 BASIC Computer Games, in their original DEC and Dartmouth dialects. No, this i... |
+| 1 | [maurymarkowitz/101-BASIC-Computer-Games](https://github.com/maurymarkowitz/101-BASIC-Computer-Games) | 371 | 28 | 1 | — | 2026-12-11 | Type-in programs from the original 101 BASIC Computer Games, in their original DEC and Dartmouth dialects. No, this i... |
 | 2 | [coding-horror/donkey.bas](https://github.com/coding-horror/donkey.bas) | 327 | 43 | 2 | — | 2023-05-25 | It's freaking donkey.bas |
 | 3 | [dakk/qc64](https://github.com/dakk/qc64) | 156 | 15 | 10 | MIT | 2023-10-08 | Quantum Computing on the Commodore64 |
 | 4 | [tilleul/apple2](https://github.com/tilleul/apple2) | 145 | 4 | 0 | NOASSERTION | 2022-11-21 | Apple ][ stuff |

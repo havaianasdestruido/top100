@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,633** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,634** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,547 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,784 | 175 | 131 | Apache-2.0 | 2026-12-19 | Shell Superpowers for AI Agents. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,783 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **3,633** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 3 | — | 2026-12-25 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 3 | — | 2026-12-26 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **3,633** total repositories matching `language:
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
-| 30 | [aaronNGi/jj](https://github.com/aaronNGi/jj) | 102 | 2 | 1 | MIT | 2022-01-18 | An evolution of the suckless ii(1) file-based IRC client |
+| 30 | [aaronNGi/jj](https://github.com/aaronNGi/jj) | 103 | 2 | 1 | MIT | 2022-01-18 | An evolution of the suckless ii(1) file-based IRC client |
 | 31 | [bell-tower/zelta](https://github.com/bell-tower/zelta) | 101 | 15 | 1 | NOASSERTION | 2026-12-16 | ZFS tools used for data migration and backup management |
 | 32 | [wernsey/d.awk](https://github.com/wernsey/d.awk) | 101 | 4 | 0 | MIT-0 | 2026-12-20 | An Awk script to generate documentation from Markdown comments in C/C++/Java/JavaScript/C# source code. |
 | 33 | [cheriangeorge/System-Commands-course](https://github.com/cheriangeorge/System-Commands-course) | 99 | 62 | 0 | — | 2024-02-22 |  |
@@ -88,15 +88,15 @@ Ranked by stars. GitHub reports **3,633** total repositories matching `language:
 | 82 | [patsie75/awk-chip8](https://github.com/patsie75/awk-chip8) | 24 | 0 | 0 | — | 2025-02-13 | CHIP-8 emulator in gawk |
 | 83 | [patsie75/awk-3d](https://github.com/patsie75/awk-3d) | 24 | 0 | 0 | — | 2020-04-07 | Draw 3D objects on your terminal with awk |
 | 84 | [sevoku/doxygen-vb-filter](https://github.com/sevoku/doxygen-vb-filter) | 23 | 10 | 1 | — | 2018-10-30 | Convert Classic VB (VB6) and VB.NET code syntax to a C#-like syntax, so it can be read and understood by Doxygen. |
-| 85 | [shane-kerr/AWK-base64decode](https://github.com/shane-kerr/AWK-base64decode) | 23 | 2 | 0 | AGPL-3.0 | 2017-03-10 | Sample code to decode Base64 strings in AWK |
-| 86 | [patsie75/awk-videoplayer](https://github.com/patsie75/awk-videoplayer) | 23 | 0 | 0 | — | 2022-05-31 | A console videoplayer in gawk |
-| 87 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 22 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
-| 88 | [larsbrinkhoff/its-archives](https://github.com/larsbrinkhoff/its-archives) | 22 | 2 | 2 | — | 2024-11-11 | BUG-ITS, ITS-LOVERS, ITS-HACKERS, AI & LCS & DMCG memos |
-| 89 | [gibson042/canonicaljson-spec](https://github.com/gibson042/canonicaljson-spec) | 21 | 5 | 8 | — | 2020-08-20 | Specification of canonical-form JSON for equivalence comparison. |
-| 90 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
-| 91 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
-| 92 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
-| 93 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 20 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 85 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 23 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 86 | [shane-kerr/AWK-base64decode](https://github.com/shane-kerr/AWK-base64decode) | 23 | 2 | 0 | AGPL-3.0 | 2017-03-10 | Sample code to decode Base64 strings in AWK |
+| 87 | [patsie75/awk-videoplayer](https://github.com/patsie75/awk-videoplayer) | 23 | 0 | 0 | — | 2022-05-31 | A console videoplayer in gawk |
+| 88 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 22 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
+| 89 | [larsbrinkhoff/its-archives](https://github.com/larsbrinkhoff/its-archives) | 22 | 2 | 2 | — | 2024-11-11 | BUG-ITS, ITS-LOVERS, ITS-HACKERS, AI & LCS & DMCG memos |
+| 90 | [gibson042/canonicaljson-spec](https://github.com/gibson042/canonicaljson-spec) | 21 | 5 | 8 | — | 2020-08-20 | Specification of canonical-form JSON for equivalence comparison. |
+| 91 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
+| 92 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
+| 93 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
 | 94 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
 | 95 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
 | 96 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
