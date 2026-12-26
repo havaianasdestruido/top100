@@ -52,6 +52,10 @@ LANGUAGES = [
      "C#'s ranking is .NET tooling, desktop utilities, media servers and game "
      "mods. It is also the most permissively licensed list in the dataset — "
      "MIT alone covers more than 40 of the 100 repositories."),
+    ("visual basic .net", "Visual Basic .NET", "visual-basic-net",
+     "Visual Basic .NET's list is legacy Windows desktop software: the top "
+     "repository by stars is not even written in VB.NET, which is why this "
+     "entry is curated instead of auto-detected."),
     ("c++", "C++", "cpp",
      "C++ is where the big runtimes live: machine-learning frameworks, LLM "
      "inference engines, game engines, browsers and quant libraries."),
@@ -523,7 +527,7 @@ def extra_faq_entries(ctx):
 # ---------------------------------------------------------------------------
 
 METHODOLOGY = {
-    "title": "Methodology — how Top100 collects the top 100 GitHub repositories by language",
+    "title": "Methodology — How Top100 Ranks GitHub Repositories",
     "description": (
         "The exact GitHub Search API query, sort order, refresh cadence and known "
         "limitations behind every top 100 list on this site."
@@ -764,7 +768,7 @@ DATASET_MISSING = """
 # ---------------------------------------------------------------------------
 
 COMPARISON = {
-    "title": "Top100 vs GitHub Trending, gitstar-ranking, EvanLi/Github-Ranking and other sources",
+    "title": "Top100 vs GitHub Trending and Other Ranking Sources",
     "description": (
         "An honest comparison of Top100 against GitHub Trending, gitstar-ranking.com, "
         "EvanLi/Github-Ranking, OSS Insight, Star History, GH Archive and BigQuery."
