@@ -1,17 +1,17 @@
 # Top 100 GDScript repositories on GitHub
 
-Ranked by stars. GitHub reports **278,339** total repositories matching `language:GDScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **278,426** total repositories matching `language:GDScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | 11,592 | 652 | 87 | MIT | 2026-12-26 | Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want ... |
-| 2 | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 10,036 | 2,345 | 85 | MIT | 2026-12-11 | Demonstration and Template Projects |
+| 1 | [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | 11,594 | 652 | 87 | MIT | 2026-12-26 | Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want ... |
+| 2 | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 10,036 | 2,346 | 85 | MIT | 2026-12-11 | Demonstration and Template Projects |
 | 3 | [mbrlabs/Lorien](https://github.com/mbrlabs/Lorien) | 6,927 | 314 | 79 | MIT | 2025-09-22 | Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot. |
-| 4 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | 6,737 | 498 | 309 | MIT | 2026-12-24 | A procedural textures authoring and 3D model painting tool based on the Godot game engine |
+| 4 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | 6,751 | 499 | 310 | MIT | 2026-12-24 | A procedural textures authoring and 3D model painting tool based on the Godot game engine |
 | 5 | [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic) | 6,276 | 380 | 196 | MIT | 2026-12-19 | 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! |
-| 6 | [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | 4,370 | 243 | 32 | MIT | 2026-12-26 | Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun. |
+| 6 | [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | 4,372 | 243 | 32 | MIT | 2026-12-26 | Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun. |
 | 7 | [nathanhoad/godot_dialogue_manager](https://github.com/nathanhoad/godot_dialogue_manager) | 4,068 | 301 | 2 | MIT | 2026-12-24 | A powerful nonlinear dialogue system for Godot |
-| 8 | [ramokz/phantom-camera](https://github.com/ramokz/phantom-camera) | 3,744 | 161 | 63 | MIT | 2026-12-06 | A Camera addon for Godot 4. Inspired by Cinemachine. |
+| 8 | [ramokz/phantom-camera](https://github.com/ramokz/phantom-camera) | 3,745 | 161 | 63 | MIT | 2026-12-06 | A Camera addon for Godot 4. Inspired by Cinemachine. |
 | 9 | [JHDev2006/Super-Mario-Bros.-Remastered-Public](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public) | 3,383 | 352 | 188 | GPL-3.0 | 2026-11-14 | A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, ... |
 | 10 | [bitbrain/beehave](https://github.com/bitbrain/beehave) | 3,357 | 178 | 28 | MIT | 2026-09-20 | 🐝 behavior tree AI for Godot Engine |
 | 11 | [j-p-higgins/SoundThread](https://github.com/j-p-higgins/SoundThread) | 3,317 | 136 | 68 | MIT | 2026-12-21 | Node based GUI for The Composers Desktop Project |
@@ -25,7 +25,7 @@ Ranked by stars. GitHub reports **278,339** total repositories matching `languag
 | 19 | [Zylann/godot_heightmap_plugin](https://github.com/Zylann/godot_heightmap_plugin) | 2,322 | 191 | 195 | NOASSERTION | 2026-11-13 | HeightMap terrain for Godot implemented in GDScript |
 | 20 | [gdquest-demos/godot-4-procedural-generation](https://github.com/gdquest-demos/godot-4-procedural-generation) | 1,976 | 106 | 0 | NOASSERTION | 2026-06-26 | Procedural generation algorithms and demos for the Godot game engine |
 | 21 | [gdquest-demos/godot-3-demos](https://github.com/gdquest-demos/godot-3-demos) | 1,959 | 957 | 9 | MIT | 2023-06-30 | Dozens of free and open source demos for the Godot game engine, version 3. Head to the link below for newer demos for... |
-| 22 | [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) | 1,796 | 119 | 15 | MIT | 2026-12-10 | Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game s... |
+| 22 | [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) | 1,796 | 120 | 15 | MIT | 2026-12-10 | Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game s... |
 | 23 | [SirRamEsq/SmartShape2D](https://github.com/SirRamEsq/SmartShape2D) | 1,769 | 79 | 16 | MIT | 2026-08-07 | A 2D Terrain Tool for Godot |
 | 24 | [protongraph/protongraph](https://github.com/protongraph/protongraph) | 1,761 | 98 | 31 | MIT | 2023-11-23 | Experimental node-based software for procedural content generation |
 | 25 | [blackears/cyclopsLevelBuilder](https://github.com/blackears/cyclopsLevelBuilder) | 1,682 | 67 | 84 | MIT | 2026-12-22 | A Godot plugin to let you block in levels inside the Godot editor. |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **278,339** total repositories matching `languag
 | 28 | [derkork/godot-statecharts](https://github.com/derkork/godot-statecharts) | 1,641 | 84 | 14 | MIT | 2026-06-26 | A state charts extension for Godot 4 |
 | 29 | [KoBeWi/Metroidvania-System](https://github.com/KoBeWi/Metroidvania-System) | 1,624 | 91 | 15 | MIT | 2026-12-22 | General-purpose framework for creating metroidvania games in Godot. |
 | 30 | [GDQuest/godot-steering-ai-framework](https://github.com/GDQuest/godot-steering-ai-framework) | 1,606 | 87 | 12 | MIT | 2024-09-13 | A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D. |
-| 31 | [KenneyNL/Starter-Kit-City-Builder](https://github.com/KenneyNL/Starter-Kit-City-Builder) | 1,545 | 228 | 0 | MIT | 2026-03-12 |  |
+| 31 | [KenneyNL/Starter-Kit-City-Builder](https://github.com/KenneyNL/Starter-Kit-City-Builder) | 1,546 | 229 | 0 | MIT | 2026-03-12 |  |
 | 32 | [drwhut/tabletop-club](https://github.com/drwhut/tabletop-club) | 1,514 | 73 | 89 | MIT | 2026-12-21 | An open-source platform for playing tabletop games in a physics-based 3D environment for Windows, macOS, and Linux! M... |
 | 33 | [a-little-org-called-mario/a-little-game-called-mario](https://github.com/a-little-org-called-mario/a-little-game-called-mario) | 1,455 | 181 | 0 | NOASSERTION | 2025-03-30 | open source collective hell game |
 | 34 | [Ark2000/PankuConsole](https://github.com/Ark2000/PankuConsole) | 1,439 | 51 | 15 | MIT | 2026-12-26 | Feature-packed real-time debugging toolkit for Godot Engine. |
@@ -48,7 +48,7 @@ Ranked by stars. GitHub reports **278,339** total repositories matching `languag
 | 42 | [godot-gdunit-labs/gdUnit4](https://github.com/godot-gdunit-labs/gdUnit4) | 1,359 | 88 | 35 | MIT | 2026-12-20 | Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded te... |
 | 43 | [gdquest-demos/godot-visual-effects](https://github.com/gdquest-demos/godot-visual-effects) | 1,359 | 74 | 4 | NOASSERTION | 2026-05-16 | Open-source visual effects designed in Godot, from our VFX Secrets course. |
 | 44 | [popcar2/GodotOS](https://github.com/popcar2/GodotOS) | 1,355 | 78 | 9 | AGPL-3.0 | 2026-03-10 | A Fake Operating System Interface made in Godot! |
-| 45 | [pablogila/TileMapDual](https://github.com/pablogila/TileMapDual) | 1,349 | 62 | 15 | MIT | 2026-09-03 | An automatic, real-time dual-grid tileset system for Godot |
+| 45 | [pablogila/TileMapDual](https://github.com/pablogila/TileMapDual) | 1,350 | 62 | 15 | MIT | 2026-09-03 | An automatic, real-time dual-grid tileset system for Godot |
 | 46 | [dreadpon/godot_spatial_gardener](https://github.com/dreadpon/godot_spatial_gardener) | 1,335 | 69 | 29 | MIT | 2025-03-05 | A Godot plugin for painting plants and props on arbitrary 3D surfaces implemented in GDScript |
 | 47 | [TheDuckCow/godot-road-generator](https://github.com/TheDuckCow/godot-road-generator) | 1,316 | 83 | 75 | MIT | 2026-12-25 | A Godot plugin for creating 3D highways/streets and lane-following traffic |
 | 48 | [mirror-engine/the-mirror](https://github.com/mirror-engine/the-mirror) | 1,301 | 133 | 79 | NOASSERTION | 2025-08-28 | V1, Mirror Classic. V2, Mirror Engine: Join Discord for access. |
@@ -56,7 +56,7 @@ Ranked by stars. GitHub reports **278,339** total repositories matching `languag
 | 50 | [gdquest-demos/godot-make-pro-2d-games](https://github.com/gdquest-demos/godot-make-pro-2d-games) | 1,297 | 130 | 19 | MIT | 2021-04-26 | A-RPG demo made with Godot, MIT-licensed, from our Godot course |
 | 51 | [arkology/ShaderV](https://github.com/arkology/ShaderV) | 1,240 | 53 | 6 | MIT | 2026-07-18 | Godot Visual Shader Plugin |
 | 52 | [w84death/Tanks-of-Freedom](https://github.com/w84death/Tanks-of-Freedom) | 1,219 | 164 | 28 | NOASSERTION | 2025-02-03 | Indie Turn Based Strategy in Isometric Pixel Art |
-| 53 | [emergi-lab/anima](https://github.com/emergi-lab/anima) | 1,177 | 83 | 0 | NOASSERTION | 2026-11-27 | Emergi-PersonaOS: A Persona Agent Operating System for Situational Adaptation and Controllable Evolution |
+| 53 | [emergi-lab/anima](https://github.com/emergi-lab/anima) | 1,180 | 83 | 0 | NOASSERTION | 2026-11-27 | Emergi-PersonaOS: A Persona Agent Operating System for Situational Adaptation and Controllable Evolution |
 | 54 | [foxssake/netfox](https://github.com/foxssake/netfox) | 1,166 | 103 | 63 | MIT | 2026-12-11 | Addons for building multiplayer games with Godot |
 | 55 | [lampe-games/godot-open-rts](https://github.com/lampe-games/godot-open-rts) | 1,152 | 194 | 24 | MIT | 2025-01-07 | Open Source RTS game made in Godot 4 |
 | 56 | [bitbrain/pandora](https://github.com/bitbrain/pandora) | 1,148 | 43 | 44 | MIT | 2026-08-20 | Godot 4 addon for RPG data management such items, inventories, spells, mobs, quests and NPCs. |

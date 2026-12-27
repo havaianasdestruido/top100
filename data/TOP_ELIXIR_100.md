@@ -1,25 +1,25 @@
 # Top 100 Elixir repositories on GitHub
 
-Ranked by stars. GitHub reports **134,984** total repositories matching `language:Elixir`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **134,987** total repositories matching `language:Elixir`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [anoma/anoma](https://github.com/anoma/anoma) | 33,479 | 4,112 | 122 | MIT | 2026-06-15 | Reference implementation of Anoma |
-| 2 | [plausible/analytics](https://github.com/plausible/analytics) | 30,242 | 1,991 | 60 | AGPL-3.0 | 2026-12-25 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. |
-| 3 | [openai/symphony](https://github.com/openai/symphony) | 28,676 | 2,945 | 0 | Apache-2.0 | 2026-09-15 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of s... |
-| 4 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,840 | 3,573 | 26 | Apache-2.0 | 2026-12-23 | Simple from zero to scale |
+| 2 | [plausible/analytics](https://github.com/plausible/analytics) | 30,243 | 1,991 | 60 | AGPL-3.0 | 2026-12-25 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. |
+| 3 | [openai/symphony](https://github.com/openai/symphony) | 28,677 | 2,945 | 0 | Apache-2.0 | 2026-09-15 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of s... |
+| 4 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,837 | 3,573 | 26 | Apache-2.0 | 2026-12-23 | Simple from zero to scale |
 | 5 | [phoenixframework/phoenix](https://github.com/phoenixframework/phoenix) | 23,244 | 3,154 | 70 | MIT | 2026-12-22 | Peace of mind from prototype to production |
 | 6 | [h4cc/awesome-elixir](https://github.com/h4cc/awesome-elixir) | 13,156 | 1,198 | 57 | MIT | 2025-10-12 | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: |
-| 7 | [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) | 9,452 | 1,061 | 86 | AGPL-3.0 | 2026-12-26 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] |
-| 8 | [firezone/firezone](https://github.com/firezone/firezone) | 9,230 | 473 | 455 | Apache-2.0 | 2026-12-26 | Blazing-fast remote access |
+| 7 | [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) | 9,453 | 1,061 | 86 | AGPL-3.0 | 2026-12-26 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] |
+| 8 | [firezone/firezone](https://github.com/firezone/firezone) | 9,231 | 473 | 452 | Apache-2.0 | 2026-12-27 | Blazing-fast remote access |
 | 9 | [supabase/realtime](https://github.com/supabase/realtime) | 7,714 | 504 | 88 | Apache-2.0 | 2026-12-23 | Broadcast, Presence, and Postgres Changes via WebSockets |
 | 10 | [phoenixframework/phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6,844 | 1,080 | 37 | MIT | 2026-12-26 | Rich, real-time user experiences with server-rendered HTML |
 | 11 | [elixir-ecto/ecto](https://github.com/elixir-ecto/ecto) | 6,516 | 1,494 | 11 | Apache-2.0 | 2026-12-23 | A toolkit for data mapping and language integrated query. |
 | 12 | [papercups-io/papercups](https://github.com/papercups-io/papercups) | 6,123 | 578 | 176 | MIT | 2024-02-15 | Open-source live customer chat |
 | 13 | [livebook-dev/livebook](https://github.com/livebook-dev/livebook) | 6,112 | 550 | 22 | Apache-2.0 | 2026-12-23 | Automate code & data workflows with interactive Elixir notebooks |
-| 14 | [tuist/tuist](https://github.com/tuist/tuist) | 5,894 | 791 | 322 | NOASSERTION | 2026-12-26 | Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agen... |
+| 14 | [tuist/tuist](https://github.com/tuist/tuist) | 5,895 | 791 | 322 | NOASSERTION | 2026-12-27 | Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agen... |
 | 15 | [kieraneglin/pinchflat](https://github.com/kieraneglin/pinchflat) | 5,521 | 185 | 222 | AGPL-3.0 | 2025-12-16 | Your next YouTube media manager |
-| 16 | [rrrene/credo](https://github.com/rrrene/credo) | 5,243 | 468 | 41 | MIT | 2026-12-26 | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. |
+| 16 | [rrrene/credo](https://github.com/rrrene/credo) | 5,243 | 469 | 42 | MIT | 2026-12-26 | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. |
 | 17 | [blockscout/blockscout](https://github.com/blockscout/blockscout) | 4,802 | 3,249 | 132 | NOASSERTION | 2026-12-26 | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains. |
 | 18 | [christopheradams/elixir_style_guide](https://github.com/christopheradams/elixir_style_guide) | 4,425 | 299 | 8 | — | 2024-05-10 | A community driven style guide for Elixir |
 | 19 | [absinthe-graphql/absinthe](https://github.com/absinthe-graphql/absinthe) | 4,403 | 570 | 55 | NOASSERTION | 2026-12-11 | The GraphQL toolkit for Elixir |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **134,984** total repositories matching `languag
 | 24 | [seven1m/30-days-of-elixir](https://github.com/seven1m/30-days-of-elixir) | 3,066 | 419 | 0 | MIT | 2022-04-13 | A walk through the Elixir language in 30 exercises. |
 | 25 | [elixir-plug/plug](https://github.com/elixir-plug/plug) | 3,020 | 616 | 6 | NOASSERTION | 2026-12-22 | Compose web applications with functions |
 | 26 | [bitwalker/distillery](https://github.com/bitwalker/distillery) | 2,955 | 397 | 56 | MIT | 2024-08-04 | Simplify deployments in Elixir with OTP releases! |
-| 27 | [elixir-nx/nx](https://github.com/elixir-nx/nx) | 2,931 | 240 | 20 | — | 2026-12-26 | Multi-dimensional arrays (tensors) and numerical definitions for Elixir |
+| 27 | [elixir-nx/nx](https://github.com/elixir-nx/nx) | 2,931 | 240 | 18 | — | 2026-12-27 | Multi-dimensional arrays (tensors) and numerical definitions for Elixir |
 | 28 | [thechangelog/changelog.com](https://github.com/thechangelog/changelog.com) | 2,776 | 247 | 10 | NOASSERTION | 2026-12-24 | Changelog makes world-class developer pods. This is our open source platform. |
 | 29 | [elixir-broadway/broadway](https://github.com/elixir-broadway/broadway) | 2,707 | 182 | 4 | Apache-2.0 | 2026-11-06 | Concurrent and multi-stage data ingestion and data processing with Elixir |
 | 30 | [ash-project/ash](https://github.com/ash-project/ash) | 2,583 | 482 | 98 | — | 2026-12-26 | A declarative, extensible framework for building Elixir applications. |
@@ -46,13 +46,13 @@ Ranked by stars. GitHub reports **134,984** total repositories matching `languag
 | 40 | [bitwalker/libcluster](https://github.com/bitwalker/libcluster) | 2,163 | 201 | 15 | MIT | 2026-12-01 | Automatic cluster formation/healing for Elixir applications |
 | 41 | [philss/floki](https://github.com/philss/floki) | 2,153 | 178 | 34 | MIT | 2026-12-16 | Floki is a simple HTML parser that enables search for nodes using CSS selectors. |
 | 42 | [surface-ui/surface](https://github.com/surface-ui/surface) | 2,135 | 145 | 35 | MIT | 2026-03-25 | A server-side rendering component library for Phoenix |
-| 43 | [elixir-tesla/tesla](https://github.com/elixir-tesla/tesla) | 2,080 | 370 | 6 | MIT | 2026-12-20 | The flexible HTTP client library for Elixir, with support for middleware and multiple adapters. |
-| 44 | [expert-lsp/expert](https://github.com/expert-lsp/expert) | 2,075 | 129 | 53 | Apache-2.0 | 2026-12-26 | Official Elixir Language Server Protocol implementation |
+| 43 | [elixir-tesla/tesla](https://github.com/elixir-tesla/tesla) | 2,080 | 370 | 6 | MIT | 2026-12-27 | The flexible HTTP client library for Elixir, with support for middleware and multiple adapters. |
+| 44 | [expert-lsp/expert](https://github.com/expert-lsp/expert) | 2,075 | 129 | 53 | Apache-2.0 | 2026-12-27 | Official Elixir Language Server Protocol implementation |
 | 45 | [beam-community/ex_machina](https://github.com/beam-community/ex_machina) | 2,066 | 142 | 1 | MIT | 2026-12-22 | Create test data for Elixir applications |
 | 46 | [ScenicFramework/scenic](https://github.com/ScenicFramework/scenic) | 2,064 | 140 | 30 | Apache-2.0 | 2026-11-20 | Core Scenic library |
 | 47 | [commanded/commanded](https://github.com/commanded/commanded) | 2,037 | 260 | 14 | MIT | 2026-11-24 | Use Commanded to build Elixir CQRS/ES applications |
 | 48 | [devinus/poison](https://github.com/devinus/poison) | 2,028 | 216 | 44 | 0BSD | 2024-08-12 | An incredibly fast, pure Elixir JSON library |
-| 49 | [agentjido/jido](https://github.com/agentjido/jido) | 1,960 | 124 | 6 | Apache-2.0 | 2026-12-26 | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. |
+| 49 | [agentjido/jido](https://github.com/agentjido/jido) | 1,960 | 124 | 0 | Apache-2.0 | 2026-12-26 | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. |
 | 50 | [beam-community/bamboo](https://github.com/beam-community/bamboo) | 1,959 | 341 | 4 | MIT | 2026-12-22 | Testable, composable, and adapter based Elixir email library for devs that love piping. |
 | 51 | [mtrudel/bandit](https://github.com/mtrudel/bandit) | 1,943 | 139 | 15 | MIT | 2026-12-21 | Bandit is a pure Elixir HTTP server for Plug & WebSock applications |
 | 52 | [discord/manifold](https://github.com/discord/manifold) | 1,866 | 77 | 3 | MIT | 2026-07-07 | Fast batch message passing between nodes for Erlang/Elixir. |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **134,984** total repositories matching `languag
 | 68 | [woutdp/live_svelte](https://github.com/woutdp/live_svelte) | 1,660 | 77 | 19 | MIT | 2026-10-02 | Svelte inside Phoenix LiveView with seamless end-to-end reactivity |
 | 69 | [discord/sorted_set_nif](https://github.com/discord/sorted_set_nif) | 1,654 | 98 | 13 | MIT | 2026-05-13 | Elixir SortedSet backed by a Rust-based NIF |
 | 70 | [dashbitco/flow](https://github.com/dashbitco/flow) | 1,627 | 89 | 1 | — | 2026-11-27 | Computational parallel flows on top of GenStage |
-| 71 | [bartblast/hologram](https://github.com/bartblast/hologram) | 1,620 | 123 | 387 | Apache-2.0 | 2026-12-26 | Full-stack Elixir web framework that runs your Elixir code in the browser |
+| 71 | [bartblast/hologram](https://github.com/bartblast/hologram) | 1,620 | 123 | 394 | Apache-2.0 | 2026-12-27 | Full-stack Elixir web framework that runs your Elixir code in the browser |
 | 72 | [elixir-lang/ex_doc](https://github.com/elixir-lang/ex_doc) | 1,616 | 379 | 10 | NOASSERTION | 2026-12-17 | ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects |
 | 73 | [elixir-lang/gen_stage](https://github.com/elixir-lang/gen_stage) | 1,595 | 205 | 2 | — | 2026-12-01 | Producer and consumer actors with back-pressure for Elixir |
 | 74 | [elixirscript/elixirscript](https://github.com/elixirscript/elixirscript) | 1,567 | 68 | 19 | MIT | 2019-08-20 | Converts Elixir to JavaScript |

@@ -1,6 +1,6 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,218** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,216** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Ranked by stars. GitHub reports **41,218** total repositories matching `language
 | 11 | [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) | 397 | 35 | 2 | NOASSERTION | 2026-12-25 | A compact, efficient Prolog interpreter written in plain old C. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 389 | 51 | 65 | LGPL-2.1 | 2026-12-26 | Embeddable Lambda Prolog Interpreter |
 | 13 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
-| 14 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 36 | LGPL-3.0 | 2026-12-26 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
+| 14 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 356 | 24 | 38 | LGPL-3.0 | 2026-12-26 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |
 | 15 | [rollecode/weed](https://github.com/rollecode/weed) | 347 | 32 | 0 | — | 2025-11-08 | Heavily Xchat inspired beautiful irssi theme. |
 | 16 | [Seeker04/plwm](https://github.com/Seeker04/plwm) | 294 | 8 | 36 | MIT | 2026-04-13 | An X11 window manager written in Prolog |
 | 17 | [dragonwasrobot/learn-prolog-now-exercises](https://github.com/dragonwasrobot/learn-prolog-now-exercises) | 293 | 84 | 10 | — | 2023-07-11 | My solutions to the exercises and practical sessions of the book 'Learn Prolog Now!' by Patrick Blackburn, Johan Bos,... |

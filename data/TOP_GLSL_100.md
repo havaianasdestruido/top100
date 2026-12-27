@@ -1,24 +1,24 @@
 # Top 100 GLSL repositories on GitHub
 
-Ranked by stars. GitHub reports **27,211** total repositories matching `language:GLSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **27,219** total repositories matching `language:GLSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [SaschaWillems/Vulkan](https://github.com/SaschaWillems/Vulkan) | 12,257 | 2,244 | 17 | MIT | 2026-11-26 | C++ examples for the Vulkan graphics API |
+| 1 | [SaschaWillems/Vulkan](https://github.com/SaschaWillems/Vulkan) | 12,257 | 2,245 | 17 | MIT | 2026-11-26 | C++ examples for the Vulkan graphics API |
 | 2 | [hooke007/mpv_PlayKit](https://github.com/hooke007/mpv_PlayKit) | 7,955 | 244 | 1 | NOASSERTION | 2026-12-22 | 🔄 mpv player 播放器折腾记录 Windows conf \| 中文注释配置 汉化文档 快速帮助入门 \| mpv-lazy 懒人包 Win11 x64 config \| 着色器 shader 滤镜 filter 整合方案 |
 | 3 | [patriciogonzalezvivo/thebookofshaders](https://github.com/patriciogonzalezvivo/thebookofshaders) | 7,118 | 762 | 73 | NOASSERTION | 2026-02-28 | Step-by-step guide through the abstract and complex universe of Fragment Shaders. |
 | 4 | [Richasy/Bili.Copilot](https://github.com/Richasy/Bili.Copilot) | 5,222 | 157 | 270 | GPL-3.0 | 2026-11-29 | B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用 |
 | 5 | [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | 3,681 | 240 | 25 | NOASSERTION | 2026-12-19 | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for perf... |
 | 6 | [KhronosGroup/SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) | 2,576 | 787 | 182 | Apache-2.0 | 2026-12-15 | SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high... |
-| 7 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2,367 | 256 | 0 | MIT | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and a... |
+| 7 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2,368 | 256 | 0 | MIT | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and a... |
 | 8 | [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) | 2,321 | 341 | 9 | NOASSERTION | 2026-12-26 | The open collection of GL Transitions |
-| 9 | [erichlof/THREE.js-PathTracing-Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) | 2,287 | 203 | 46 | CC0-1.0 | 2026-11-18 | Real-time PathTracing with global illumination and progressive rendering, all on top of the Three.js WebGL framework.... |
+| 9 | [erichlof/THREE.js-PathTracing-Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) | 2,290 | 204 | 46 | CC0-1.0 | 2026-11-18 | Real-time PathTracing with global illumination and progressive rendering, all on top of the Three.js WebGL framework.... |
 | 10 | [ekzhang/graphics-workshop](https://github.com/ekzhang/graphics-workshop) | 2,180 | 209 | 0 | MIT | 2021-10-25 | Learn computer graphics by writing GPU shaders! |
 | 11 | [dyphire/mpv-config](https://github.com/dyphire/mpv-config) | 1,988 | 94 | 7 | NOASSERTION | 2026-12-25 | 本项目为 windows 下 mpv 播放器的配置文件 (This project is the configuration file of mpv player on Windows) |
-| 12 | [sixthsurge/photon](https://github.com/sixthsurge/photon) | 1,971 | 361 | 452 | NOASSERTION | 2026-12-12 | A gameplay-focused shader pack for Minecraft |
+| 12 | [sixthsurge/photon](https://github.com/sixthsurge/photon) | 1,972 | 361 | 452 | NOASSERTION | 2026-12-12 | A gameplay-focused shader pack for Minecraft |
 | 13 | [s0xDk/ghostty-blackhole](https://github.com/s0xDk/ghostty-blackhole) | 1,718 | 158 | 10 | MIT | 2026-06-11 | Ghostty Blackhole puts a real, ray-traced black hole inside your terminal. It grows as Claude Code's context window f... |
 | 14 | [hackrdotsh/ghostty-shaders](https://github.com/hackrdotsh/ghostty-shaders) | 1,601 | 105 | 12 | — | 2026-11-03 | A repository containing many free shaders to use with ghostty (the terminal) |
-| 15 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 1,567 | 115 | 0 | MIT | 2026-12-14 | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an e... |
+| 15 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 1,569 | 115 | 0 | MIT | 2026-12-14 | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an e... |
 | 16 | [smkplus/ShaderMan](https://github.com/smkplus/ShaderMan) | 1,499 | 198 | 33 | MIT | 2021-02-07 | Convert ShaderToy to Unity  HLSL/CG |
 | 17 | [higan-emu/higan](https://github.com/higan-emu/higan) | 1,362 | 121 | 76 | NOASSERTION | 2025-09-01 | higan is a multi-system emulator focused on accuracy, preservation, and configurability. |
 | 18 | [sparklinlabs/superpowers-asset-packs](https://github.com/sparklinlabs/superpowers-asset-packs) | 1,339 | 286 | 6 | CC0-1.0 | 2019-09-21 | CC0-licensed asset packs for your games |
@@ -34,12 +34,12 @@ Ranked by stars. GitHub reports **27,211** total repositories matching `language
 | 28 | [QianMo/GPU-Pro-Books-Source-Code](https://github.com/QianMo/GPU-Pro-Books-Source-Code) | 714 | 354 | 2 | — | 2019-12-17 | :cd: Source Code Collection of Book <GPU Pro> 1~ 7  \| 《GPU Pro》1~ 7 书本源代码珍藏 |
 | 29 | [DerKoun/bsnes-hd](https://github.com/DerKoun/bsnes-hd) | 711 | 61 | 79 | GPL-3.0 | 2025-12-05 | bsnes fork that adds HD video features |
 | 30 | [twostraws/ShaderKit](https://github.com/twostraws/ShaderKit) | 709 | 46 | 1 | MIT | 2023-05-10 | A library of fragment shaders you can use in any SpriteKit project. |
-| 31 | [HaringPro/Revelation](https://github.com/HaringPro/Revelation) | 684 | 41 | 28 | Apache-2.0 | 2026-12-26 | An explorative shaderpack for Minecraft: Java Edition |
+| 31 | [HaringPro/Revelation](https://github.com/HaringPro/Revelation) | 685 | 41 | 28 | Apache-2.0 | 2026-12-26 | An explorative shaderpack for Minecraft: Java Edition |
 | 32 | [keijiro/ShaderSketches](https://github.com/keijiro/ShaderSketches) | 646 | 65 | 0 | — | 2018-11-17 | KodeLife shader sketches I wrote while commuting |
 | 33 | [leonhartyao/gazebo_models_worlds_collection](https://github.com/leonhartyao/gazebo_models_worlds_collection) | 636 | 130 | 3 | GPL-3.0 | 2023-05-29 | collection of gazebo models and worlds |
 | 34 | [wwwtyro/glsl-atmosphere](https://github.com/wwwtyro/glsl-atmosphere) | 635 | 48 | 4 | Unlicense | 2020-05-20 | Renders sky colors with Rayleigh and Mie scattering. |
 | 35 | [blurbusters/crt-beam-simulator](https://github.com/blurbusters/crt-beam-simulator) | 631 | 11 | 13 | MIT | 2025-12-30 | A shader that simulates a CRT electron beam in real time. |
-| 36 | [akFace/mpv.config](https://github.com/akFace/mpv.config) | 624 | 16 | 3 | LGPL-2.1 | 2026-12-12 | The configuration file of the mpv player with a modern UI, supports Windows, macOS, Linux. Anime4K/FSRCNNX/CuNNy/ArtC... |
+| 36 | [akFace/mpv.config](https://github.com/akFace/mpv.config) | 626 | 16 | 3 | LGPL-2.1 | 2026-12-12 | The configuration file of the mpv player with a modern UI, supports Windows, macOS, Linux. Anime4K/FSRCNNX/CuNNy/ArtC... |
 | 37 | [kuwacom/ray](https://github.com/kuwacom/ray) | 613 | 12 | 14 | NOASSERTION | 2026-12-19 | すべての光源から影を計算する撮影用Minecraft影MOD \| Minecraft Shader for cinema that calculates shadows from all light sources |
 | 38 | [laurentlb/shader-minifier](https://github.com/laurentlb/shader-minifier) | 589 | 52 | 87 | Apache-2.0 | 2026-12-23 | Minify and obfuscate GLSL or HLSL code |
 | 39 | [Zabooby/mpv-config](https://github.com/Zabooby/mpv-config) | 588 | 40 | 0 | — | 2026-08-13 | Personal mpv config files aiming to get the best quality and viewing experience |
@@ -50,13 +50,13 @@ Ranked by stars. GitHub reports **27,211** total repositories matching `language
 | 44 | [vcync/modV](https://github.com/vcync/modV) | 498 | 33 | 93 | MIT | 2026-02-17 | modular audio visualisation powered by JavaScript |
 | 45 | [y4my4my4m/kde-shader-wallpaper](https://github.com/y4my4my4m/kde-shader-wallpaper) | 487 | 43 | 18 | GPL-3.0 | 2026-11-25 | KDE / Plasma - Shader Wallpaper plugin |
 | 46 | [scratchapixel/scratchapixel-code](https://github.com/scratchapixel/scratchapixel-code) | 465 | 97 | 5 | — | 2024-10-16 |  |
-| 47 | [Gaxil/Unity-InteriorMapping](https://github.com/Gaxil/Unity-InteriorMapping) | 444 | 45 | 0 | MIT | 2018-10-04 | Interior mapping shader for Unity with a sample scene. This is provided as is, for learning purpose. You can use it f... |
+| 47 | [Gaxil/Unity-InteriorMapping](https://github.com/Gaxil/Unity-InteriorMapping) | 445 | 45 | 0 | MIT | 2018-10-04 | Interior mapping shader for Unity with a sample scene. This is provided as is, for learning purpose. You can use it f... |
 | 48 | [Aerthas/UNITY-Arc-system-Works-Shader](https://github.com/Aerthas/UNITY-Arc-system-Works-Shader) | 438 | 66 | 1 | GPL-3.0 | 2022-08-23 | Shader created to emulate the design style of Arc System Works games such as Guilty Gear and Dragon Ball FighterZ. Cr... |
 | 49 | [SnapdragonGameStudios/snapdragon-gsr](https://github.com/SnapdragonGameStudios/snapdragon-gsr) | 430 | 57 | 8 | NOASSERTION | 2025-10-16 |  |
 | 50 | [colin3dmax/CocosCreator](https://github.com/colin3dmax/CocosCreator) | 428 | 162 | 4 | — | 2017-08-18 | EffectOnLine |
 | 51 | [jsulpis/realtime-planet-shader](https://github.com/jsulpis/realtime-planet-shader) | 413 | 28 | 3 | GPL-3.0 | 2023-11-27 | Realtime planet shader in WebGL |
 | 52 | [JNNGL/vanilla-shaders](https://github.com/JNNGL/vanilla-shaders) | 409 | 29 | 7 | MIT | 2025-05-14 | A collection of my vanilla shaders. |
-| 53 | [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) | 406 | 10 | 2 | MIT | 2026-10-22 | Simple CNNs aimed at anime content |
+| 53 | [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) | 407 | 10 | 2 | MIT | 2026-10-22 | Simple CNNs aimed at anime content |
 | 54 | [hughsk/glsl-noise](https://github.com/hughsk/glsl-noise) | 404 | 25 | 3 | MIT | 2015-12-27 | webgl-noise shaders ported to work with glslify |
 | 55 | [kode80/kode80SSR](https://github.com/kode80/kode80SSR) | 383 | 91 | 7 | BSD-2-Clause | 2017-07-20 | An open source screen space reflections implementation for Unity3D 5. |
 | 56 | [Unity-Technologies/BatchBreakingCause](https://github.com/Unity-Technologies/BatchBreakingCause) | 383 | 82 | 5 | — | 2017-03-20 | This project demonstrates different cases when Unity has to break a batch while rendering. |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **27,211** total repositories matching `language
 | 68 | [wolf96/shader_for_unity](https://github.com/wolf96/shader_for_unity) | 341 | 172 | 3 | — | 2015-08-07 | some shaders for unity,such as Post processing,brdf,rendering and so on |
 | 69 | [chiuhans111/fluidglass](https://github.com/chiuhans111/fluidglass) | 340 | 24 | 2 | — | 2025-09-30 | An interactive liquid glass experience. |
 | 70 | [classicjazz/mpv-config](https://github.com/classicjazz/mpv-config) | 338 | 25 | 0 | — | 2026-05-30 | MPV configuration files for high quality rendering of traditional live TV and video disc formats |
-| 71 | [Stink-O/orbital-laser](https://github.com/Stink-O/orbital-laser) | 336 | 33 | 5 | NOASSERTION | 2026-12-25 | Orbital laser strikes for Minecraft Java, on Fabric and NeoForge. Also on Horizon. |
+| 71 | [Stink-O/orbital-laser](https://github.com/Stink-O/orbital-laser) | 337 | 33 | 5 | NOASSERTION | 2026-12-25 | Orbital laser strikes for Minecraft Java, on Fabric and NeoForge. Also on Horizon. |
 | 72 | [ClusterM/retroarch-clover](https://github.com/ClusterM/retroarch-clover) | 322 | 48 | 101 | GPL-3.0 | 2024-02-20 |  |
 | 73 | [noelsimbolon/mpv-config](https://github.com/noelsimbolon/mpv-config) | 313 | 27 | 1 | MIT | 2026-04-30 | 🎥 High-quality configuration for mpv media player |
 | 74 | [hiulit/Godot-3-2D-CRT-Shader](https://github.com/hiulit/Godot-3-2D-CRT-Shader) | 309 | 17 | 2 | MIT | 2020-10-20 | A 2D shader for Godot 3 simulating a CRT |

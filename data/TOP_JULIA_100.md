@@ -1,16 +1,16 @@
 # Top 100 Julia repositories on GitHub
 
-Ranked by stars. GitHub reports **97,787** total repositories matching `language:Julia`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **97,789** total repositories matching `language:Julia`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,350 | 5,932 | 4,158 | MIT | 2026-12-26 | The Julia Programming Language |
+| 1 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,351 | 5,932 | 4,170 | MIT | 2026-12-27 | The Julia Programming Language |
 | 2 | [FluxML/Flux.jl](https://github.com/FluxML/Flux.jl) | 4,756 | 637 | 63 | NOASSERTION | 2026-12-26 | Relax! Flux is the ML library that doesn't make you tensor |
 | 3 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3,196 | 259 | 119 | NOASSERTION | 2026-12-26 | Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) c... |
 | 4 | [JuliaLang/IJulia.jl](https://github.com/JuliaLang/IJulia.jl) | 2,909 | 428 | 39 | MIT | 2026-12-03 | Julia kernel for Jupyter |
 | 5 | [mitmath/computational-thinking](https://github.com/mitmath/computational-thinking) | 2,859 | 505 | 6 | NOASSERTION | 2026-08-12 | Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia |
 | 6 | [MakieOrg/Makie.jl](https://github.com/MakieOrg/Makie.jl) | 2,849 | 412 | 957 | MIT | 2026-12-26 | Interactive data visualizations and plotting in Julia |
-| 7 | [jump-dev/JuMP.jl](https://github.com/jump-dev/JuMP.jl) | 2,502 | 429 | 13 | NOASSERTION | 2026-12-21 | Modeling language for Mathematical Optimization (linear, mixed-integer, conic, semidefinite, nonlinear) |
+| 7 | [jump-dev/JuMP.jl](https://github.com/jump-dev/JuMP.jl) | 2,503 | 429 | 13 | NOASSERTION | 2026-12-21 | Modeling language for Mathematical Optimization (linear, mixed-integer, conic, semidefinite, nonlinear) |
 | 8 | [GenieFramework/Genie.jl](https://github.com/GenieFramework/Genie.jl) | 2,424 | 188 | 111 | MIT | 2026-12-18 | 🧞The highly productive Julia web framework |
 | 9 | [TuringLang/Turing.jl](https://github.com/TuringLang/Turing.jl) | 2,267 | 253 | 11 | MIT | 2026-12-24 | Bayesian inference with probabilistic programming. |
 | 10 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 1,968 | 397 | 48 | — | 2026-12-26 | Powerful convenience for Julia visualizations and data analysis |
@@ -18,24 +18,24 @@ Ranked by stars. GitHub reports **97,787** total repositories matching `language
 | 12 | [GiovineItalia/Gadfly.jl](https://github.com/GiovineItalia/Gadfly.jl) | 1,933 | 247 | 276 | NOASSERTION | 2025-10-04 | Crafty statistical graphics for Julia. |
 | 13 | [probcomp/Gen.jl](https://github.com/probcomp/Gen.jl) | 1,856 | 163 | 168 | Apache-2.0 | 2026-11-20 | A general-purpose probabilistic programming system with programmable inference |
 | 14 | [JuliaData/DataFrames.jl](https://github.com/JuliaData/DataFrames.jl) | 1,848 | 373 | 155 | NOASSERTION | 2026-11-22 | In-memory tabular data in Julia |
-| 15 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1,714 | 288 | 817 | NOASSERTION | 2026-12-26 | An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer... |
+| 15 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1,715 | 288 | 817 | NOASSERTION | 2026-12-27 | An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer... |
 | 16 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1,589 | 230 | 152 | NOASSERTION | 2026-12-26 | 21st century AD |
 | 17 | [JuliaLang/PackageCompiler.jl](https://github.com/JuliaLang/PackageCompiler.jl) | 1,567 | 210 | 161 | MIT | 2026-12-21 | Compile your Julia Package |
 | 18 | [JuliaPlots/UnicodePlots.jl](https://github.com/JuliaPlots/UnicodePlots.jl) | 1,555 | 87 | 14 | NOASSERTION | 2026-12-20 | Unicode-based scientific plotting for working in the terminal |
 | 19 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1,549 | 203 | 538 | NOASSERTION | 2026-12-26 | Symbolic programming for the next generation of numerical software |
 | 20 | [svaksha/Julia.jl](https://github.com/svaksha/Julia.jl) | 1,523 | 209 | 25 | NOASSERTION | 2023-12-07 | Curated decibans of Julia programming language. |
 | 21 | [JuliaPy/PyCall.jl](https://github.com/JuliaPy/PyCall.jl) | 1,515 | 187 | 284 | MIT | 2026-12-18 | Package to call Python functions from the Julia language |
-| 22 | [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) | 1,481 | 323 | 491 | MIT | 2026-12-26 | 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs |
+| 22 | [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) | 1,481 | 323 | 492 | MIT | 2026-12-27 | 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs |
 | 23 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1,444 | 290 | 155 | NOASSERTION | 2026-12-25 | CUDA programming in Julia. |
 | 24 | [mossr/BeautifulAlgorithms.jl](https://github.com/mossr/BeautifulAlgorithms.jl) | 1,432 | 96 | 3 | — | 2025-03-04 | Concise and beautiful algorithms written in Julia |
 | 25 | [nealmckee/penumbra](https://github.com/nealmckee/penumbra) | 1,429 | 33 | 2 | NOASSERTION | 2026-12-09 | Penumbra Color Theme |
-| 26 | [timholy/Revise.jl](https://github.com/timholy/Revise.jl) | 1,367 | 124 | 19 | NOASSERTION | 2026-12-26 | Automatically update function definitions in a running Julia session |
+| 26 | [timholy/Revise.jl](https://github.com/timholy/Revise.jl) | 1,367 | 124 | 19 | NOASSERTION | 2026-12-27 | Automatically update function definitions in a running Julia session |
 | 27 | [jonathan-laurent/AlphaZero.jl](https://github.com/jonathan-laurent/AlphaZero.jl) | 1,342 | 150 | 18 | MIT | 2026-09-09 | A generic, simple and fast implementation of Deepmind's AlphaZero algorithm. |
 | 28 | [pluskid/Mocha.jl](https://github.com/pluskid/Mocha.jl) | 1,284 | 245 | 37 | NOASSERTION | 2018-12-06 | Deep Learning framework for Julia |
 | 29 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1,244 | 262 | 186 | NOASSERTION | 2026-12-26 | Physics-Informed Neural Networks (PINN) Solvers of (Partial) Differential Equations for Scientific Machine Learning (... |
 | 30 | [caseykneale/VIMKiller](https://github.com/caseykneale/VIMKiller) | 1,238 | 13 | 15 | MIT | 2025-02-07 | Exiting VIM is hard; sometimes we need to take drastic measures |
 | 31 | [JuliaNLSolvers/Optim.jl](https://github.com/JuliaNLSolvers/Optim.jl) | 1,209 | 243 | 114 | NOASSERTION | 2026-12-21 | Optimization functions for Julia |
-| 32 | [JuliaStats/Distributions.jl](https://github.com/JuliaStats/Distributions.jl) | 1,207 | 458 | 503 | NOASSERTION | 2026-12-26 | A Julia package for probability distributions and associated functions. |
+| 32 | [JuliaStats/Distributions.jl](https://github.com/JuliaStats/Distributions.jl) | 1,207 | 459 | 503 | NOASSERTION | 2026-12-27 | A Julia package for probability distributions and associated functions. |
 | 33 | [h-Klok/StatsWithJuliaBook](https://github.com/h-Klok/StatsWithJuliaBook) | 1,087 | 271 | 16 | MIT | 2023-03-27 |  |
 | 34 | [JuliaPy/PythonCall.jl](https://github.com/JuliaPy/PythonCall.jl) | 1,085 | 91 | 213 | MIT | 2026-12-25 | Python and Julia in harmony. |
 | 35 | [JuliaDocs/Franklin.jl](https://github.com/JuliaDocs/Franklin.jl) | 1,082 | 119 | 192 | MIT | 2026-10-16 | (yet another) static site generator. Simple, customisable, fast, maths with KaTeX, code evaluation, optional pre-rend... |
@@ -69,16 +69,16 @@ Ranked by stars. GitHub reports **97,787** total repositories matching `language
 | 63 | [JuliaInterop/Cxx.jl](https://github.com/JuliaInterop/Cxx.jl) | 761 | 105 | 115 | NOASSERTION | 2024-05-12 | The Julia C++ Interface |
 | 64 | [LuxDL/Lux.jl](https://github.com/LuxDL/Lux.jl) | 748 | 100 | 108 | MIT | 2026-12-26 | Elegant and Performant Deep Learning |
 | 65 | [JuliaCollections/DataStructures.jl](https://github.com/JuliaCollections/DataStructures.jl) | 747 | 267 | 192 | MIT | 2026-12-16 | Julia implementation of Data structures |
-| 66 | [JuliaRegistries/General](https://github.com/JuliaRegistries/General) | 746 | 647 | 194 | MIT | 2026-12-26 | The official registry of general Julia packages |
-| 67 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 745 | 178 | 434 | MIT | 2026-12-26 | Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia |
+| 66 | [JuliaRegistries/General](https://github.com/JuliaRegistries/General) | 746 | 647 | 195 | MIT | 2026-12-27 | The official registry of general Julia packages |
+| 67 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 745 | 178 | 433 | MIT | 2026-12-27 | Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia |
 | 68 | [AlgebraicJulia/Catlab.jl](https://github.com/AlgebraicJulia/Catlab.jl) | 741 | 75 | 175 | MIT | 2026-11-24 | A framework for applied category theory in the Julia language |
 | 69 | [JuliaParallel/Dagger.jl](https://github.com/JuliaParallel/Dagger.jl) | 735 | 98 | 185 | NOASSERTION | 2026-12-22 | A framework for out-of-core and parallel execution |
 | 70 | [KristofferC/TimerOutputs.jl](https://github.com/KristofferC/TimerOutputs.jl) | 725 | 59 | 17 | NOASSERTION | 2026-12-21 | Formatted output of timed sections in Julia |
 | 71 | [JuliaDebug/Cthulhu.jl](https://github.com/JuliaDebug/Cthulhu.jl) | 715 | 49 | 114 | MIT | 2026-12-15 | The slow descent into madness |
-| 72 | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 313 | 807 | NOASSERTION | 2026-12-26 | High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including ne... |
-| 73 | [JuliaCI/PkgTemplates.jl](https://github.com/JuliaCI/PkgTemplates.jl) | 704 | 115 | 108 | MIT | 2026-12-26 | Create new Julia packages, the easy way |
+| 72 | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 708 | 313 | 808 | NOASSERTION | 2026-12-27 | High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including ne... |
+| 73 | [JuliaCI/PkgTemplates.jl](https://github.com/JuliaCI/PkgTemplates.jl) | 704 | 115 | 108 | MIT | 2026-12-27 | Create new Julia packages, the easy way |
 | 74 | [adambom/dictionary](https://github.com/adambom/dictionary) | 697 | 172 | 6 | NOASSERTION | 2021-04-23 | A JSON representation of Webster's Unabridged Dictionary |
-| 75 | [JuliaWeb/HTTP.jl](https://github.com/JuliaWeb/HTTP.jl) | 694 | 196 | 8 | NOASSERTION | 2026-12-26 | HTTP for Julia |
+| 75 | [JuliaWeb/HTTP.jl](https://github.com/JuliaWeb/HTTP.jl) | 694 | 196 | 8 | NOASSERTION | 2026-12-27 | HTTP for Julia |
 | 76 | [ITensor/ITensors.jl](https://github.com/ITensor/ITensors.jl) | 691 | 149 | 92 | Apache-2.0 | 2026-12-24 | A Julia library for efficient tensor computations and tensor network calculations. ITensors.jl is supported by the Si... |
 | 77 | [JuliaCI/BenchmarkTools.jl](https://github.com/JuliaCI/BenchmarkTools.jl) | 689 | 112 | 85 | NOASSERTION | 2026-12-23 | A benchmarking framework for the Julia language |
 | 78 | [JuliaLang/Pkg.jl](https://github.com/JuliaLang/Pkg.jl) | 682 | 308 | 288 | NOASSERTION | 2026-12-26 | Pkg - Package manager for the Julia programming language |
@@ -96,7 +96,7 @@ Ranked by stars. GitHub reports **97,787** total repositories matching `language
 | 90 | [TidierOrg/Tidier.jl](https://github.com/TidierOrg/Tidier.jl) | 607 | 15 | 8 | MIT | 2025-12-17 | Meta-package for data analysis in Julia, modeled after the R tidyverse. |
 | 91 | [jump-dev/Convex.jl](https://github.com/jump-dev/Convex.jl) | 601 | 122 | 12 | NOASSERTION | 2026-11-17 | A Julia package for disciplined convex programming |
 | 92 | [korsbo/Latexify.jl](https://github.com/korsbo/Latexify.jl) | 600 | 59 | 40 | MIT | 2026-12-11 | Convert julia objects to LaTeX equations, arrays or other environments. |
-| 93 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 120 | 734 | MIT | 2026-12-26 | Julia bindings for the Enzyme automatic differentiator |
+| 93 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 120 | 735 | MIT | 2026-12-27 | Julia bindings for the Enzyme automatic differentiator |
 | 94 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 67 | 6 | MIT | 2026-12-17 | An extensible framework for geospatial data science and geostatistical modeling fully written in Julia |
 | 95 | [FluxML/FastAI.jl](https://github.com/FluxML/FastAI.jl) | 593 | 49 | 32 | MIT | 2025-08-26 | Repository of best practices for deep learning in Julia, inspired by fastai |
 | 96 | [fredrikekre/Literate.jl](https://github.com/fredrikekre/Literate.jl) | 593 | 71 | 47 | NOASSERTION | 2026-11-11 | Simple package for literate programming in Julia |

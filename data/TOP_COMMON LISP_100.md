@@ -1,12 +1,12 @@
 # Top 100 Common Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **34,594** total repositories matching `language:Common Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **34,593** total repositories matching `language:Common Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) | 11,116 | 479 | 84 | — | 2026-12-24 | Nyxt - the hacker's browser. |
+| 1 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) | 11,117 | 479 | 84 | — | 2026-12-24 | Nyxt - the hacker's browser. |
 | 2 | [kanaka/mal](https://github.com/kanaka/mal) | 10,795 | 2,717 | 62 | NOASSERTION | 2025-10-22 | mal - Make a Lisp |
-| 3 | [lk-geimfari/awesomo](https://github.com/lk-geimfari/awesomo) | 9,998 | 687 | 10 | CC0-1.0 | 2026-10-26 | Cool open source projects. Choose your project and get involved in Open Source development now. |
+| 3 | [lk-geimfari/awesomo](https://github.com/lk-geimfari/awesomo) | 9,999 | 687 | 10 | CC0-1.0 | 2026-10-26 | Cool open source projects. Choose your project and get involved in Open Source development now. |
 | 4 | [norvig/paip-lisp](https://github.com/norvig/paip-lisp) | 7,548 | 719 | 35 | MIT | 2024-10-15 | Lisp code for the textbook "Paradigms of Artificial Intelligence Programming" |
 | 5 | [oldratlee/translations](https://github.com/oldratlee/translations) | 6,908 | 1,524 | 27 | NOASSERTION | 2026-12-26 | 🐼  Chinese translations for classic software development resources |
 | 6 | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6,142 | 193 | 170 | Apache-2.0 | 2026-12-21 | A statically typed lisp, without a GC, for real-time applications. |
@@ -29,9 +29,9 @@ Ranked by stars. GitHub reports **34,594** total repositories matching `language
 | 23 | [cosmos72/gomacro](https://github.com/cosmos72/gomacro) | 2,304 | 102 | 49 | MPL-2.0 | 2026-12-13 | Interactive Go interpreter and debugger with REPL, Eval, generics and Lisp-like macros |
 | 24 | [huyubing/books-pdf](https://github.com/huyubing/books-pdf) | 2,257 | 667 | 1 | — | 2016-02-12 | books pdf |
 | 25 | [programming-nu/nu](https://github.com/programming-nu/nu) | 2,189 | 231 | 19 | Apache-2.0 | 2023-07-11 | Nu is an interpreted Lisp that builds on the Objective-C runtime and Foundation framework. |
-| 26 | [sbcl/sbcl](https://github.com/sbcl/sbcl) | 2,173 | 370 | 23 | NOASSERTION | 2026-12-26 | Mirror of Steel Bank Common Lisp (SBCL)'s official repository |
+| 26 | [sbcl/sbcl](https://github.com/sbcl/sbcl) | 2,173 | 370 | 23 | NOASSERTION | 2026-12-27 | Mirror of Steel Bank Common Lisp (SBCL)'s official repository |
 | 27 | [slime/slime](https://github.com/slime/slime) | 2,101 | 357 | 296 | — | 2026-12-22 | The Superior Lisp Interaction Mode for Emacs |
-| 28 | [eval-exec/neomacs](https://github.com/eval-exec/neomacs) | 2,014 | 94 | 24 | GPL-3.0 | 2026-12-26 | NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-thr... |
+| 28 | [eval-exec/neomacs](https://github.com/eval-exec/neomacs) | 2,014 | 94 | 23 | GPL-3.0 | 2026-12-27 | NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-thr... |
 | 29 | [illacceptanything/illacceptanything](https://github.com/illacceptanything/illacceptanything) | 1,963 | 587 | 25 | MIT | 2026-04-20 | The project where literally anything* goes. |
 | 30 | [Fuco1/smartparens](https://github.com/Fuco1/smartparens) | 1,943 | 202 | 255 | GPL-3.0 | 2026-01-29 | Minor mode for Emacs that deals with parens pairs and tries to be smart about it. |
 | 31 | [roswell/roswell](https://github.com/roswell/roswell) | 1,913 | 135 | 150 | MIT | 2026-12-22 | intended to be a launcher for a major lisp environment that just works. |
@@ -64,7 +64,7 @@ Ranked by stars. GitHub reports **34,594** total repositories matching `language
 | 58 | [LispCookbook/cl-cookbook](https://github.com/LispCookbook/cl-cookbook) | 1,071 | 156 | 68 | NOASSERTION | 2026-12-24 | The Common Lisp Cookbook |
 | 59 | [tomhrr/dale](https://github.com/tomhrr/dale) | 1,052 | 52 | 28 | BSD-3-Clause | 2025-04-20 | Lisp-flavoured C |
 | 60 | [marcpaq/b1fipl](https://github.com/marcpaq/b1fipl) | 1,042 | 43 | 0 | — | 2026-02-05 | A Bestiary of Single-File Implementations of Programming Languages |
-| 61 | [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith) | 1,032 | 84 | 28 | ISC | 2026-12-26 | Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent |
+| 61 | [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith) | 1,033 | 84 | 28 | ISC | 2026-12-27 | Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent |
 | 62 | [robpike/lisp](https://github.com/robpike/lisp) | 1,007 | 52 | 0 | BSD-3-Clause | 2026-10-11 | Toy Lisp 1.5 interpreter |
 | 63 | [wisp-lang/wisp](https://github.com/wisp-lang/wisp) | 985 | 68 | 59 | NOASSERTION | 2021-02-07 | A little Clojure-like LISP in JavaScript |
 | 64 | [emacs-tw/awesome-elisp](https://github.com/emacs-tw/awesome-elisp) | 977 | 40 | 5 | Unlicense | 2026-07-17 | 🏵️ A curated list of Emacs Lisp development resources |

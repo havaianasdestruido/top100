@@ -1,6 +1,6 @@
 # Top 100 Emacs Lisp repositories on GitHub
 
-Ranked by stars. GitHub reports **1,798** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,799** total repositories matching `language:Emacs Lisp`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

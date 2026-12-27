@@ -1,21 +1,21 @@
 # Top 100 Pascal repositories on GitHub
 
-Ranked by stars. GitHub reports **81,413** total repositories matching `language:Pascal`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **81,416** total repositories matching `language:Pascal`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [cheat-engine/cheat-engine](https://github.com/cheat-engine/cheat-engine) | 19,707 | 2,909 | 1,321 | — | 2025-04-19 | Cheat Engine. A development environment focused on modding |
-| 2 | [stascorp/rdpwrap](https://github.com/stascorp/rdpwrap) | 17,090 | 4,076 | 772 | Apache-2.0 | 2024-06-18 | RDP Wrapper Library |
-| 3 | [peazip/PeaZip](https://github.com/peazip/PeaZip) | 8,347 | 437 | 17 | LGPL-3.0 | 2026-12-23 | Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, ... |
+| 2 | [stascorp/rdpwrap](https://github.com/stascorp/rdpwrap) | 17,089 | 4,076 | 772 | Apache-2.0 | 2024-06-18 | RDP Wrapper Library |
+| 3 | [peazip/PeaZip](https://github.com/peazip/PeaZip) | 8,348 | 437 | 17 | LGPL-3.0 | 2026-12-23 | Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, ... |
 | 4 | [HeidiSQL/HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) | 6,368 | 612 | 256 | GPL-2.0 | 2026-12-22 | A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interbase and Firebird, written in ... |
-| 5 | [jrsoftware/issrc](https://github.com/jrsoftware/issrc) | 5,838 | 1,109 | 30 | NOASSERTION | 2026-12-25 | Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since ... |
-| 6 | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | 4,978 | 428 | 665 | GPL-2.0 | 2026-12-26 | Double Commander is a free cross platform open source file manager with two panels side by side. |
+| 5 | [jrsoftware/issrc](https://github.com/jrsoftware/issrc) | 5,837 | 1,109 | 30 | NOASSERTION | 2026-12-25 | Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since ... |
+| 6 | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | 4,978 | 428 | 666 | GPL-2.0 | 2026-12-27 | Double Commander is a free cross platform open source file manager with two panels side by side. |
 | 7 | [transmission-remote-gui/transgui](https://github.com/transmission-remote-gui/transgui) | 3,479 | 326 | 465 | GPL-2.0 | 2026-12-26 | 🧲 A feature rich cross platform Transmission BitTorrent client. Faster and has more functionality than the built-in w... |
 | 8 | [Embarcadero/Dev-Cpp](https://github.com/Embarcadero/Dev-Cpp) | 3,066 | 335 | 227 | GPL-2.0 | 2024-06-17 | A fast, portable, simple, and free C/C++ IDE |
 | 9 | [nodemcu/nodemcu-flasher](https://github.com/nodemcu/nodemcu-flasher) | 2,222 | 808 | 46 | MIT | 2017-08-08 | A firmware Flash tool for nodemcu |
 | 10 | [red-prig/fpPS4](https://github.com/red-prig/fpPS4) | 2,126 | 151 | 11 | LGPL-2.1 | 2026-12-12 | PS4 compatibility layer (emulator) on Free Pascal |
 | 11 | [Fr0sT-Brutal/awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal) | 2,109 | 414 | 27 | CC0-1.0 | 2026-02-27 | A curated list of awesome Delphi/FreePascal/(any)Pascal frameworks, libraries, resources, and shiny things. Inspired ... |
-| 12 | [benjamimgois/goverlay](https://github.com/benjamimgois/goverlay) | 1,688 | 78 | 94 | GPL-3.0 | 2026-12-26 | Goverlay is an easy graphical interface to configure linux gaming applications |
+| 12 | [benjamimgois/goverlay](https://github.com/benjamimgois/goverlay) | 1,689 | 78 | 93 | GPL-3.0 | 2026-12-27 | Goverlay is an easy graphical interface to configure linux gaming applications |
 | 13 | [0xsp-SRD/mortar](https://github.com/0xsp-SRD/mortar) | 1,516 | 234 | 0 | MIT | 2023-12-21 | evasion technique to defeat and divert detection and prevention of security products (AV/EDR/XDR) |
 | 14 | [robhagemans/hoard-of-bitfonts](https://github.com/robhagemans/hoard-of-bitfonts) | 1,504 | 58 | 6 | NOASSERTION | 2026-09-15 | turns out I like bitmap fonts |
 | 15 | [opensoldat/opensoldat](https://github.com/opensoldat/opensoldat) | 1,475 | 101 | 29 | MIT | 2026-10-18 | OpenSoldat is a unique 2D (side-view) multiplayer action game |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **81,413** total repositories matching `language
 | 24 | [chaosforgeorg/drl](https://github.com/chaosforgeorg/drl) | 1,193 | 146 | 19 | GPL-2.0 | 2026-12-22 | D, the Roguelike |
 | 25 | [DarkCoderSc/win-brute-logon](https://github.com/DarkCoderSc/win-brute-logon) | 1,172 | 183 | 2 | — | 2023-11-09 | Crack any Microsoft Windows users password without any privilege (Guest account included) |
 | 26 | [MagicFoundation/Alcinoe](https://github.com/MagicFoundation/Alcinoe) | 1,135 | 245 | 42 | Apache-2.0 | 2026-12-24 | Alcinoe empowers developers to build fast, modern apps without the usual complexity or performance bottlenecks. It ke... |
-| 27 | [FrankBijnen/ExifToolGui](https://github.com/FrankBijnen/ExifToolGui) | 1,097 | 54 | 14 | GPL-3.0 | 2026-12-25 | A GUI for ExifTool |
+| 27 | [FrankBijnen/ExifToolGui](https://github.com/FrankBijnen/ExifToolGui) | 1,098 | 54 | 14 | GPL-3.0 | 2026-12-25 | A GUI for ExifTool |
 | 28 | [lmbelo/python4delphi](https://github.com/lmbelo/python4delphi) | 1,065 | 336 | 10 | MIT | 2025-11-26 | Free components that wrap up Python into Delphi and Lazarus (FPC) |
 | 29 | [prof7bit/TorChat](https://github.com/prof7bit/TorChat) | 1,003 | 273 | 68 | — | 2018-10-22 | Decentralized anonymous instant messenger on top of Tor Hidden Services |
 | 30 | [vhanla/winxcorners](https://github.com/vhanla/winxcorners) | 962 | 48 | 57 | MIT | 2026-12-24 | Hot corners for Windows 10 & 11 |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **81,413** total repositories matching `language
 | 40 | [t-d-k/LibreCrypt](https://github.com/t-d-k/LibreCrypt) | 774 | 70 | 51 | — | 2020-03-04 | LibreCrypt: Transparent on-the-fly disk encryption for Windows. LUKS compatible. |
 | 41 | [malwares/Remote-Access-Trojan](https://github.com/malwares/Remote-Access-Trojan) | 768 | 327 | 4 | — | 2016-12-28 | Windows Remote-Access-Trojan |
 | 42 | [viniciussanchez/dataset-serialize](https://github.com/viniciussanchez/dataset-serialize) | 751 | 182 | 0 | MIT | 2026-12-17 | JSON to DataSet and DataSet to JSON converter for Delphi and Lazarus (FPC) |
-| 43 | [synopse/mORMot2](https://github.com/synopse/mORMot2) | 749 | 200 | 49 | NOASSERTION | 2026-12-26 | The Ultimate OpenSource RTL / ToolBox for Delphi and FreePascal |
+| 43 | [synopse/mORMot2](https://github.com/synopse/mORMot2) | 749 | 200 | 51 | NOASSERTION | 2026-12-26 | The Ultimate OpenSource RTL / ToolBox for Delphi and FreePascal |
 | 44 | [Kisspeace/NsfwBox](https://github.com/Kisspeace/NsfwBox) | 746 | 47 | 22 | MIT | 2025-11-01 | Cross-platform app for search and download porn |
 | 45 | [JAM-Software/Virtual-TreeView](https://github.com/JAM-Software/Virtual-TreeView) | 744 | 291 | 17 | — | 2026-12-22 | Virtual Treeview is a Delphi treeview control |
 | 46 | [riderkick/FMD](https://github.com/riderkick/FMD) | 741 | 273 | 524 | GPL-2.0 | 2020-10-31 | Forked from https://sf.net/p/fmd/ |
@@ -55,8 +55,8 @@ Ranked by stars. GitHub reports **81,413** total repositories matching `language
 | 49 | [RRUZ/delphi-ide-theme-editor](https://github.com/RRUZ/delphi-ide-theme-editor) | 699 | 91 | 27 | — | 2026-06-05 | Custom color highlighting for Object Pascal IDE's |
 | 50 | [me2d13/luamacros](https://github.com/me2d13/luamacros) | 692 | 93 | 8 | — | 2020-10-19 |  |
 | 51 | [project-jedi/jvcl](https://github.com/project-jedi/jvcl) | 676 | 348 | 15 | NOASSERTION | 2026-05-29 | JEDI Visual Component Library |
-| 52 | [cnpack/cnwizards](https://github.com/cnpack/cnwizards) | 672 | 147 | 74 | — | 2026-12-23 | CnPack IDE Wizards |
-| 53 | [diversenok/TokenUniverse](https://github.com/diversenok/TokenUniverse) | 672 | 69 | 1 | MIT | 2026-11-11 | An advanced tool for working with access tokens and Windows security policy. |
+| 52 | [diversenok/TokenUniverse](https://github.com/diversenok/TokenUniverse) | 673 | 69 | 1 | MIT | 2026-11-11 | An advanced tool for working with access tokens and Windows security policy. |
+| 53 | [cnpack/cnwizards](https://github.com/cnpack/cnwizards) | 672 | 147 | 74 | — | 2026-12-23 | CnPack IDE Wizards |
 | 54 | [rejetto/hfs2](https://github.com/rejetto/hfs2) | 666 | 143 | 24 | GPL-3.0 | 2026-10-12 | web based file server |
 | 55 | [DarkCoderSc/SubSeven](https://github.com/DarkCoderSc/SubSeven) | 660 | 97 | 2 | Apache-2.0 | 2023-11-09 | SubSeven Legacy Official Source Code Repository |
 | 56 | [LongDirtyAnimAlf/fpcupdeluxe](https://github.com/LongDirtyAnimAlf/fpcupdeluxe) | 659 | 121 | 31 | — | 2026-12-17 | A GUI based installer for FPC and Lazarus |
@@ -66,9 +66,9 @@ Ranked by stars. GitHub reports **81,413** total repositories matching `language
 | 60 | [Altium-Designer-addons/scripts-libraries](https://github.com/Altium-Designer-addons/scripts-libraries) | 600 | 257 | 6 | — | 2025-08-27 | Set of community add-ons for Altium Designer |
 | 61 | [alliedmodders/metamod-source](https://github.com/alliedmodders/metamod-source) | 588 | 124 | 22 | NOASSERTION | 2026-11-30 | Metamod:Source - C++ Plugin Environment and Detour Library for the Source Engine |
 | 62 | [GerryFerdinandus/bittorrent-tracker-editor](https://github.com/GerryFerdinandus/bittorrent-tracker-editor) | 577 | 68 | 11 | MIT | 2026-12-06 | Software for add or remove tracker from torrent files. |
-| 63 | [bgrabitmap/lazpaint](https://github.com/bgrabitmap/lazpaint) | 562 | 70 | 153 | GPL-3.0 | 2026-12-22 | 🎨 Cross-platform image editor with raster and vector layers similar to Paint.Net written in Lazarus (Free Pascal) |
+| 63 | [bgrabitmap/lazpaint](https://github.com/bgrabitmap/lazpaint) | 563 | 70 | 153 | GPL-3.0 | 2026-12-22 | 🎨 Cross-platform image editor with raster and vector layers similar to Paint.Net written in Lazarus (Free Pascal) |
 | 64 | [IndySockets/Indy](https://github.com/IndySockets/Indy) | 560 | 175 | 332 | NOASSERTION | 2026-12-23 | Indy - Internet Direct |
-| 65 | [keymanapp/keyman](https://github.com/keymanapp/keyman) | 556 | 157 | 1,198 | NOASSERTION | 2026-12-24 | Keyman cross platform input methods system running on Android, iOS, Linux, macOS, Windows and mobile and desktop web |
+| 65 | [keymanapp/keyman](https://github.com/keymanapp/keyman) | 557 | 157 | 1,198 | NOASSERTION | 2026-12-24 | Keyman cross platform input methods system running on Android, iOS, Linux, macOS, Windows and mobile and desktop web |
 | 66 | [syhunt/sandcat](https://github.com/syhunt/sandcat) | 551 | 78 | 6 | NOASSERTION | 2023-12-21 | An open-source, pentest and developer-oriented web browser, using the power of Lua |
 | 67 | [Laex/Delphi-OpenCV](https://github.com/Laex/Delphi-OpenCV) | 543 | 233 | 27 | — | 2026-06-17 | Project Delphi-OpenCV. Translation of OpenCV library header files in Delphi |
 | 68 | [zux0x3a/0xsp-Mongoose](https://github.com/zux0x3a/0xsp-Mongoose) | 533 | 117 | 3 | GPL-3.0 | 2022-03-27 | a unique framework for cybersecurity simulation and red teaming operations, windows auditing for newer vulnerabilitie... |
@@ -89,7 +89,7 @@ Ranked by stars. GitHub reports **81,413** total repositories matching `language
 | 83 | [graphics32/graphics32](https://github.com/graphics32/graphics32) | 467 | 141 | 6 | LGPL-2.1 | 2026-12-26 | Graphics32 is a high performance graphics library for Delphi and Lazarus. Optimized for 32-bit pixel formats, it prov... |
 | 84 | [SynEdit/SynEdit](https://github.com/SynEdit/SynEdit) | 464 | 191 | 78 | — | 2026-08-01 | SynEdit main project |
 | 85 | [ahausladen/JsonDataObjects](https://github.com/ahausladen/JsonDataObjects) | 461 | 173 | 17 | MIT | 2026-12-26 | JSON parser for Delphi 2009 and newer |
-| 86 | [tomboy-notes/tomboy-ng](https://github.com/tomboy-notes/tomboy-ng) | 459 | 46 | 37 | MIT | 2026-12-13 | Next generation of Tomboy |
+| 86 | [tomboy-notes/tomboy-ng](https://github.com/tomboy-notes/tomboy-ng) | 459 | 46 | 32 | MIT | 2026-12-13 | Next generation of Tomboy |
 | 87 | [tedsmith/quickhash](https://github.com/tedsmith/quickhash) | 454 | 43 | 23 | GPL-2.0 | 2026-05-20 | Graphical cross platform data hashing tool for Linux, Windows and Mac |
 | 88 | [exilon/QuickLogger](https://github.com/exilon/QuickLogger) | 454 | 91 | 22 | Apache-2.0 | 2026-10-05 | Powerful and flexible library for logging on files, console, memory, email, rest, eventlog, syslog, slack, telegram, ... |
 | 89 | [BerndGabriel/HtmlViewer](https://github.com/BerndGabriel/HtmlViewer) | 446 | 159 | 94 | NOASSERTION | 2026-07-19 | The well-known Delphi/Lazarus HtmlViewer/FrameViewer |

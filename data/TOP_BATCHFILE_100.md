@@ -1,13 +1,13 @@
 # Top 100 Batchfile repositories on GitHub
 
-Ranked by stars. GitHub reports **178,464** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **178,479** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,657 | 19,133 | 9 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
-| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,979 | 5,867 | 50 | NOASSERTION | 2026-12-25 | Python best practices guidebook, written for humans. |
-| 3 | [AveYo/MediaCreationTool.bat](https://github.com/AveYo/MediaCreationTool.bat) | 10,344 | 3,138 | 113 | MIT | 2024-08-15 | Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2! |
-| 4 | [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) | 8,908 | 554 | 25 | — | 2026-11-11 | A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11. |
+| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,664 | 19,134 | 9 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
+| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,978 | 5,866 | 50 | NOASSERTION | 2026-12-25 | Python best practices guidebook, written for humans. |
+| 3 | [AveYo/MediaCreationTool.bat](https://github.com/AveYo/MediaCreationTool.bat) | 10,343 | 3,138 | 113 | MIT | 2024-08-15 | Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2! |
+| 4 | [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) | 8,910 | 554 | 25 | — | 2026-11-11 | A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11. |
 | 5 | [ntriver-org/IDM-Activation-Script](https://github.com/ntriver-org/IDM-Activation-Script) | 7,628 | 968 | 0 | — | 2024-04-09 | An open source tool to activate and reset trial of Internet Download Manager |
 | 6 | [bmrf/tron](https://github.com/bmrf/tron) | 6,633 | 423 | 2 | MIT | 2026-10-30 | Tron |
 | 7 | [enhorse/java-interview](https://github.com/enhorse/java-interview) | 6,238 | 2,034 | 21 | — | 2026-09-01 | Вопросы и ответы к интервью Java разработчика |
@@ -26,14 +26,14 @@ Ranked by stars. GitHub reports **178,464** total repositories matching `languag
 | 20 | [tsgrgo/windows-update-disabler](https://github.com/tsgrgo/windows-update-disabler) | 2,503 | 226 | 16 | — | 2026-11-01 | Disable/Enable Windows update with a lightweight batch tool. |
 | 21 | [VirtualHotBar/HotPEToolBox](https://github.com/VirtualHotBar/HotPEToolBox) | 2,425 | 166 | 44 | MIT | 2026-12-25 | 一个纯净、强大、优雅的WinPE |
 | 22 | [xinggsf/Adblock-Plus-Rule](https://github.com/xinggsf/Adblock-Plus-Rule) | 2,416 | 287 | 81 | — | 2026-03-20 | uBlock Origin 乘风广告过滤规则 |
-| 23 | [zkteco-home/redis-windows](https://github.com/zkteco-home/redis-windows) | 2,413 | 222 | 2 | MIT | 2026-12-23 | Native port of Redis for Windows,it can be installed as service,It is by far the fastest and most stable Windows vers... |
+| 23 | [zkteco-home/redis-windows](https://github.com/zkteco-home/redis-windows) | 2,413 | 222 | 3 | MIT | 2026-12-27 | Native port of Redis for Windows,it can be installed as service,It is by far the fastest and most stable Windows vers... |
 | 24 | [RockBlack-VPN/ip-address](https://github.com/RockBlack-VPN/ip-address) | 2,395 | 211 | 82 | MIT | 2026-12-22 | ip address - Youtube, Instagtam, Twitter, Netflix |
-| 25 | [shorthorn-project/One-Core-API-Binaries](https://github.com/shorthorn-project/One-Core-API-Binaries) | 2,347 | 102 | 145 | — | 2026-08-15 |  |
+| 25 | [shorthorn-project/One-Core-API-Binaries](https://github.com/shorthorn-project/One-Core-API-Binaries) | 2,347 | 103 | 145 | — | 2026-08-15 |  |
 | 26 | [dockur/windows-arm](https://github.com/dockur/windows-arm) | 2,285 | 242 | 4 | MIT | 2026-10-05 | Windows for ARM in a Docker container. |
 | 27 | [ckjbug/Hacking](https://github.com/ckjbug/Hacking) | 2,209 | 443 | 27 | GPL-3.0 | 2023-10-05 | 🌐Collate and develop network security, Hackers technical documentation and tools, code. |
 | 28 | [sagishahar/lpeworkshop](https://github.com/sagishahar/lpeworkshop) | 2,164 | 478 | 0 | MIT | 2022-10-09 | Windows / Linux Local Privilege Escalation Workshop |
 | 29 | [cmontage/mas-cn](https://github.com/cmontage/mas-cn) | 1,773 | 153 | 0 | GPL-3.0 | 2026-11-13 | Windows 和 Office 激活脚本 MAS (Microsoft-Activation-Scripts) 的中文汉化版 |
-| 30 | [cyberhavik/IDM-Activation-Script](https://github.com/cyberhavik/IDM-Activation-Script) | 1,755 | 228 | 6 | MIT | 2026-12-24 | Open-source Windows Batch and Registry automation utility for managing IDM activation and trial states, including tri... |
+| 30 | [cyberhavik/IDM-Activation-Script](https://github.com/cyberhavik/IDM-Activation-Script) | 1,756 | 228 | 6 | MIT | 2026-12-24 | Open-source Windows Batch and Registry automation utility for managing IDM activation and trial states, including tri... |
 | 31 | [shuhongfan/NavicatCracker](https://github.com/shuhongfan/NavicatCracker) | 1,684 | 371 | 5 | — | 2023-10-03 | navicat 激活 Navicat所有版本破解 A keygen for Navicat 16 Navicat16破解 Navicat Keygen Navicat 16 Keygen注册机(NavicatCracker)  Nav... |
 | 32 | [GreatScottyMac/roo-code-memory-bank](https://github.com/GreatScottyMac/roo-code-memory-bank) | 1,665 | 178 | 11 | Apache-2.0 | 2025-05-15 | 🧠 Roo Code Memory Bank: Seamless project context in Roo Code.  No more repetition, just continuous development! |
 | 33 | [kellwinr/galaxybook_mask](https://github.com/kellwinr/galaxybook_mask) | 1,658 | 133 | 0 | NOASSERTION | 2025-05-18 | Samsung Notes is now supported on any Windows device already!! This script will allow you to mimic your windows pc as... |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **178,464** total repositories matching `languag
 | 38 | [LordOfMice/hidusbf](https://github.com/LordOfMice/hidusbf) | 1,422 | 269 | 4 | — | 2026-10-03 | USB Mice Overclocking Software (for Windows) |
 | 39 | [YanWenKun/Hunyuan3D-2-WinPortable](https://github.com/YanWenKun/Hunyuan3D-2-WinPortable) | 1,414 | 127 | 52 | GPL-3.0 | 2025-11-19 | 📦Portable package for running Hunyuan3D 2.0/2.1 on Windows. \| 混元 3D 2.0/2.1 整合包 |
 | 40 | [nodemcu/nodemcu-devkit-v1.0](https://github.com/nodemcu/nodemcu-devkit-v1.0) | 1,404 | 375 | 30 | MIT | 2018-01-10 |  |
-| 41 | [jaredrhod/fullstack-agent](https://github.com/jaredrhod/fullstack-agent) | 1,318 | 427 | 12 | AGPL-3.0 | 2026-08-30 | Give your AI a full stack: memory, voice, face, and hands. This is the "I want an AI agent" shortcut. It sets up the ... |
+| 41 | [jaredrhod/fullstack-agent](https://github.com/jaredrhod/fullstack-agent) | 1,319 | 427 | 12 | AGPL-3.0 | 2026-08-30 | Give your AI a full stack: memory, voice, face, and hands. This is the "I want an AI agent" shortcut. It sets up the ... |
 | 42 | [moshowgame/Navicat_Keygen_Patch](https://github.com/moshowgame/Navicat_Keygen_Patch) | 1,297 | 231 | 1 | — | 2026-10-04 | Navicat Keygen Patch/Navicat Cracker for 17 , warning , its for trial only ,please delete it within 12 hours. |
 | 43 | [alwsl/alwsl](https://github.com/alwsl/alwsl) | 1,295 | 64 | 17 | MIT | 2017-11-21 | Install archlinux as the WSL (Windows Subsystem for Linux) host. |
 | 44 | [isc30/ryzen-gpu-passthrough-proxmox](https://github.com/isc30/ryzen-gpu-passthrough-proxmox) | 1,293 | 124 | 63 | — | 2026-10-29 | Get the Ryzen processors with AMD Radeon 680M/780M integrated graphics or RDNA2/RDNA3 GPUs running with Proxmox, GPU ... |
@@ -84,7 +84,7 @@ Ranked by stars. GitHub reports **178,464** total repositories matching `languag
 | 78 | [matiffeder/3DS-stuff](https://github.com/matiffeder/3DS-stuff) | 654 | 166 | 10 | MIT | 2020-11-12 |  |
 | 79 | [WindowsLies/BlockWindows](https://github.com/WindowsLies/BlockWindows) | 634 | 94 | 22 | — | 2020-04-11 | Stop Windows 10 Nagging and Spying. Works with Win7-10 |
 | 80 | [slorelee/wimbuilder2](https://github.com/slorelee/wimbuilder2) | 632 | 127 | 28 | — | 2026-12-19 | wimbuilder with new UI & new syntax (hta+bat+vbs+js) |
-| 81 | [brokyz/Win10_LTSC_2021_FixPacks](https://github.com/brokyz/Win10_LTSC_2021_FixPacks) | 621 | 44 | 5 | — | 2022-05-28 | 一键修复win10 ltsc 2021官方镜像的CPU占用问题，输入法显示问题，激活系统并添加微软应用商店。 |
+| 81 | [brokyz/Win10_LTSC_2021_FixPacks](https://github.com/brokyz/Win10_LTSC_2021_FixPacks) | 622 | 44 | 5 | — | 2022-05-28 | 一键修复win10 ltsc 2021官方镜像的CPU占用问题，输入法显示问题，激活系统并添加微软应用商店。 |
 | 82 | [rhwong/qsign-onekey](https://github.com/rhwong/qsign-onekey) | 620 | 71 | 3 | — | 2025-08-27 | Quickly start the Qsign service on Windows |
 | 83 | [SillyTavern/SillyTavern-Launcher](https://github.com/SillyTavern/SillyTavern-Launcher) | 613 | 126 | 41 | MIT | 2026-08-04 | Launcher scripts for SillyTavern and ST-Extras. |
 | 84 | [kkkgo/LTSB-Add-MicrosoftStore](https://github.com/kkkgo/LTSB-Add-MicrosoftStore) | 601 | 131 | 15 | — | 2019-12-29 | Add Windows Store for LTSB |

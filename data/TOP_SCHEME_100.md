@@ -1,6 +1,6 @@
 # Top 100 Scheme repositories on GitHub
 
-Ranked by stars. GitHub reports **22,419** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **22,422** total repositories matching `language:Scheme`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,15 +10,15 @@ Ranked by stars. GitHub reports **22,419** total repositories matching `language
 | 4 | [addy-dclxvi/i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack) | 1,665 | 167 | 12 | — | 2026-11-23 | A simple guide (and example of configuration) about how to install i3 & its and essentials packages, then make them l... |
 | 5 | [gambit/gambit](https://github.com/gambit/gambit) | 1,444 | 206 | 301 | — | 2026-12-21 | Gambit is an efficient implementation of the Scheme programming language. |
 | 6 | [part-cw/lambdanative](https://github.com/part-cw/lambdanative) | 1,430 | 91 | 53 | NOASSERTION | 2026-12-09 | LambdaNative is a cross-platform development environment written in Scheme, supporting Android, iOS, macOS, Linux, an... |
-| 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,416 | 171 | 102 | NOASSERTION | 2026-12-26 | Official chibi-scheme repository |
+| 7 | [ashinn/chibi-scheme](https://github.com/ashinn/chibi-scheme) | 1,416 | 172 | 103 | NOASSERTION | 2026-12-26 | Official chibi-scheme repository |
 | 8 | [google/schism](https://github.com/google/schism) | 1,275 | 66 | 24 | Apache-2.0 | 2021-08-30 | A self-hosting Scheme to WebAssembly compiler |
-| 9 | [mighty-gerbils/gerbil](https://github.com/mighty-gerbils/gerbil) | 1,270 | 118 | 168 | LGPL-2.1 | 2026-12-26 | Gerbil Scheme public release mirror; development happens at https://gerbil.cons.io |
+| 9 | [mighty-gerbils/gerbil](https://github.com/mighty-gerbils/gerbil) | 1,271 | 118 | 168 | LGPL-2.1 | 2026-12-26 | Gerbil Scheme public release mirror; development happens at https://gerbil.cons.io |
 | 10 | [jiacai2050/sicp](https://github.com/jiacai2050/sicp) | 1,234 | 178 | 13 | — | 2020-01-03 | 📖 SICP 读书笔记，习题解答 |
 | 11 | [mwand/eopl3](https://github.com/mwand/eopl3) | 1,211 | 280 | 7 | NOASSERTION | 2023-03-13 | Code from the book "Essentials of Programming Languages", 3rd ed. by Friedman and Wand |
 | 12 | [eholk/harlan](https://github.com/eholk/harlan) | 1,189 | 81 | 68 | NOASSERTION | 2015-11-04 | A language for GPU computing. |
 | 13 | [webyrd/Barliman](https://github.com/webyrd/Barliman) | 1,086 | 31 | 4 | MIT | 2026-08-16 | Prototype smart text editor |
 | 14 | [namin/inc](https://github.com/namin/inc) | 980 | 115 | 1 | MIT | 2019-10-09 | an incremental approach to compiler construction |
-| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 915 | 91 | 178 | NOASSERTION | 2026-12-26 | Scheme Scripting Engine |
+| 15 | [shirok/Gauche](https://github.com/shirok/Gauche) | 915 | 91 | 179 | NOASSERTION | 2026-12-26 | Scheme Scripting Engine |
 | 16 | [justinethier/cyclone](https://github.com/justinethier/cyclone) | 887 | 47 | 82 | MIT | 2026-03-13 | :cyclone: A brand-new compiler that allows practical application development using R7RS Scheme. We provide modern fea... |
 | 17 | [huangzworks/SICP-answers](https://github.com/huangzworks/SICP-answers) | 877 | 182 | 55 | — | 2022-04-01 | 我的 SICP 解题集 |
 | 18 | [Phantas0s/.dotfiles](https://github.com/Phantas0s/.dotfiles) | 742 | 75 | 1 | — | 2026-10-16 | :fireworks: Arch Linux with i3 / nvim / tmux / urxvt / zsh / ... |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **22,419** total repositories matching `language
 | 24 | [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) | 475 | 41 | 6 | Apache-2.0 | 2022-07-05 | Simple statusline component that shows what scope you are working inside |
 | 25 | [evilbinary/scheme-lib](https://github.com/evilbinary/scheme-lib) | 474 | 45 | 0 | MIT | 2024-02-27 | 鸭库 duck lib scheme for gui gles gl slib openal socket web mongodb box2d game glfw mysql libevent  libuv uv json http ... |
 | 26 | [ChrisTitusTech/Debian-titus](https://github.com/ChrisTitusTech/Debian-titus) | 471 | 151 | 27 | GPL-3.0 | 2024-04-21 | Debian customizations from Chris Titus Tech |
-| 27 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 450 | 37 | 32 | EPL-2.0 | 2026-12-26 | A Clojure compiler implemented on top of Chez Scheme |
+| 27 | [jolt-lang/jolt](https://github.com/jolt-lang/jolt) | 450 | 37 | 33 | EPL-2.0 | 2026-12-26 | A Clojure compiler implemented on top of Chez Scheme |
 | 28 | [bintracker/bintracker](https://github.com/bintracker/bintracker) | 445 | 10 | 4 | MIT | 2025-05-25 | A hackable Chiptune Audio Workstation. https://bintracker.org |
 | 29 | [the-little-prover/j-bob](https://github.com/the-little-prover/j-bob) | 438 | 69 | 5 | BSD-2-Clause | 2024-02-08 |  |
 | 30 | [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) | 437 | 20 | 6 | Apache-2.0 | 2026-12-25 | Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS... |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **22,419** total repositories matching `language
 | 46 | [ufo5260987423/scheme-langserver](https://github.com/ufo5260987423/scheme-langserver) | 300 | 21 | 6 | NOASSERTION | 2026-12-24 | Scheme language server |
 | 47 | [Calysto/calysto_scheme](https://github.com/Calysto/calysto_scheme) | 299 | 27 | 1 | BSD-3-Clause | 2026-07-25 | A Scheme kernel for Jupyter that can use Python libraries |
 | 48 | [SystemCrafters/guix-installer](https://github.com/SystemCrafters/guix-installer) | 293 | 43 | 18 | GPL-3.0 | 2026-03-25 | A GNU Guix installer image with the full Linux kernel! |
-| 49 | [uim/uim](https://github.com/uim/uim) | 286 | 79 | 31 | NOASSERTION | 2026-12-20 | A multilingual input method framework |
+| 49 | [uim/uim](https://github.com/uim/uim) | 286 | 79 | 32 | NOASSERTION | 2026-12-20 | A multilingual input method framework |
 | 50 | [yuriy-chumak/ol](https://github.com/yuriy-chumak/ol) | 285 | 14 | 9 | NOASSERTION | 2026-12-26 | Otus Lisp (Ol) is a purely functional multi-platform Scheme dialect with built-in FFI and infix math. |
 | 51 | [crosswire/xiphos](https://github.com/crosswire/xiphos) | 275 | 71 | 16 | GPL-2.0 | 2026-12-24 | Xiphos is a Bible study tool written for Linux, UNIX, and Windows using GTK, offering a rich and featureful environme... |
 | 52 | [NalaGinrut/artanis](https://github.com/NalaGinrut/artanis) | 269 | 36 | 12 | LGPL-3.0 | 2026-12-25 | Mirror only, please visit https://gitlab.com/NalaGinrut/artanis |

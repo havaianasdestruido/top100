@@ -6,12 +6,12 @@ Ranked by stars. GitHub reports **356,114** total repositories matching `languag
 |---|---|---|---|---|---|---|---|
 | 1 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 45,721 | 18,048 | 2 | MIT | 2026-12-10 | AdminLTE - Free admin dashboard template based on Bootstrap 5 |
 | 2 | [HubSpot/youmightnotneedjquery](https://github.com/HubSpot/youmightnotneedjquery) | 14,126 | 515 | 15 | MIT | 2024-07-12 |  |
-| 3 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) | 10,236 | 753 | 11 | CC0-1.0 | 2026-12-19 | 🦄  A curated list of privacy & security-focused software and services |
-| 4 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | 8,293 | 1,179 | 33 | NOASSERTION | 2026-12-26 | 🚨 Collection of Prometheus alerting rules |
+| 3 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) | 10,239 | 753 | 11 | CC0-1.0 | 2026-12-19 | 🦄  A curated list of privacy & security-focused software and services |
+| 4 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | 8,294 | 1,179 | 33 | NOASSERTION | 2026-12-26 | 🚨 Collection of Prometheus alerting rules |
 | 5 | [twbs/icons](https://github.com/twbs/icons) | 8,207 | 1,125 | 509 | MIT | 2026-12-07 | Official open source SVG icon library for Bootstrap. |
-| 6 | [midudev/preguntas-entrevista-react](https://github.com/midudev/preguntas-entrevista-react) | 7,838 | 742 | 0 | MIT | 2026-12-26 | Preguntas típicas sobre React para entrevistas de trabajo ⚛️ |
+| 6 | [midudev/preguntas-entrevista-react](https://github.com/midudev/preguntas-entrevista-react) | 7,838 | 743 | 1 | MIT | 2026-12-26 | Preguntas típicas sobre React para entrevistas de trabajo ⚛️ |
 | 7 | [andrew--r/frontend-case-studies](https://github.com/andrew--r/frontend-case-studies) | 7,436 | 422 | 16 | — | 2026-12-21 | 💼 A curated list of talks and articles about real world frontend development |
-| 8 | [faridrashidi/kaggle-solutions](https://github.com/faridrashidi/kaggle-solutions) | 6,585 | 2,338 | 0 | MIT | 2026-12-11 | 🏅 Collection of Kaggle Solutions and Ideas 🏅 |
+| 8 | [faridrashidi/kaggle-solutions](https://github.com/faridrashidi/kaggle-solutions) | 6,585 | 2,337 | 0 | MIT | 2026-12-11 | 🏅 Collection of Kaggle Solutions and Ideas 🏅 |
 | 9 | [arthelokyo/astrowind](https://github.com/arthelokyo/astrowind) | 6,223 | 1,717 | 7 | MIT | 2026-09-12 | ⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme. |
 | 10 | [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) | 5,429 | 938 | 20 | CC0-1.0 | 2026-12-09 | Long list of geospatial tools and resources |
 | 11 | [satnaing/astro-paper](https://github.com/satnaing/astro-paper) | 5,267 | 1,149 | 10 | MIT | 2026-12-25 | A minimal, accessible and SEO-friendly Astro blog theme. |
@@ -19,14 +19,14 @@ Ranked by stars. GitHub reports **356,114** total repositories matching `languag
 | 13 | [RyanFitzgerald/devportfolio](https://github.com/RyanFitzgerald/devportfolio) | 5,013 | 4,145 | 21 | MIT | 2026-05-14 | A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase... |
 | 14 | [tortuvshin/open-apps](https://github.com/tortuvshin/open-apps) | 4,533 | 931 | 10 | NOASSERTION | 2026-12-26 | A curated, self-refreshing directory of real open-source application codebases - built for developers who want to lea... |
 | 15 | [nas5w/interview-guide](https://github.com/nas5w/interview-guide) | 4,319 | 160 | 7 | — | 2026-12-14 | An opinionated, actionable guide for software engineering interviews. |
-| 16 | [NixOS/nix.dev](https://github.com/NixOS/nix.dev) | 4,102 | 351 | 158 | CC-BY-SA-4.0 | 2026-12-26 | Official documentation for getting things done with Nix. |
-| 17 | [caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) | 3,733 | 330 | 7 | — | 2026-12-21 | AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/ |
+| 16 | [NixOS/nix.dev](https://github.com/NixOS/nix.dev) | 4,103 | 351 | 158 | CC-BY-SA-4.0 | 2026-12-26 | Official documentation for getting things done with Nix. |
+| 17 | [caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) | 3,735 | 330 | 7 | — | 2026-12-21 | AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/ |
 | 18 | [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) | 3,675 | 279 | 0 | CC0-1.0 | 2026-09-28 | A curated list of awesome minimalist frameworks (simple and lightweight). |
 | 19 | [Keycapsss/awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) | 3,350 | 212 | 24 | — | 2026-09-07 | ⌨️ A curated list of Open Source Mechanical Keyboard resources. |
-| 20 | [flick9000/winscript](https://github.com/flick9000/winscript) | 3,180 | 195 | 8 | GPL-3.0 | 2026-12-20 | Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installin... |
-| 21 | [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 2,609 | 2,037 | 67 | MIT | 2026-12-25 | 🍀Firefly, fresh and aesthetic Astro blog theme template. |
+| 20 | [flick9000/winscript](https://github.com/flick9000/winscript) | 3,178 | 195 | 8 | GPL-3.0 | 2026-12-20 | Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installin... |
+| 21 | [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 2,609 | 2,038 | 67 | MIT | 2026-12-25 | 🍀Firefly, fresh and aesthetic Astro blog theme template. |
 | 22 | [surjithctly/astroship](https://github.com/surjithctly/astroship) | 2,007 | 476 | 5 | GPL-3.0 | 2026-10-05 | Astroship is a starter template for startups, marketing websites, landing pages & blog. Built with Astro & TailwindCSS |
-| 23 | [hilmanski/freeStuffDev](https://github.com/hilmanski/freeStuffDev) | 1,987 | 1,439 | 722 | — | 2026-09-13 | Complete list of free stuff for developer |
+| 23 | [hilmanski/freeStuffDev](https://github.com/hilmanski/freeStuffDev) | 1,987 | 1,441 | 724 | — | 2026-09-13 | Complete list of free stuff for developer |
 | 24 | [LyraVoid/Mizuki](https://github.com/LyraVoid/Mizuki) | 1,871 | 528 | 16 | Apache-2.0 | 2026-11-02 | Next-Gen Material Design 3 Blog Theme (Astro Powered) |
 | 25 | [mishamyrt/Lilex](https://github.com/mishamyrt/Lilex) | 1,849 | 26 | 9 | OFL-1.1 | 2026-10-12 | 🤘Open source programming font |
 | 26 | [changh95/visual-slam-roadmap](https://github.com/changh95/visual-slam-roadmap) | 1,847 | 183 | 6 | MIT | 2026-12-08 | Roadmap to become a Visual-SLAM developer in 2026 |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **356,114** total repositories matching `languag
 | 40 | [bestofjs/javascript-risingstars](https://github.com/bestofjs/javascript-risingstars) | 1,186 | 72 | 5 | — | 2026-12-26 | :stars: An overview of the JavaScript landscape in 2025: trends about frontend, Node.js, fullstack frameworks, build ... |
 | 41 | [chantastic/sites](https://github.com/chantastic/sites) | 1,156 | 104 | 66 | — | 2026-12-22 | Personal sites. chan.dev production source and deployment moved to chantastic/chan-services (apps/chan); other sites ... |
 | 42 | [cworld1/astro-theme-pure](https://github.com/cworld1/astro-theme-pure) | 1,151 | 279 | 13 | Apache-2.0 | 2026-12-05 | ⭐ A simple, fast and powerful blog & document theme built by Astro |
-| 43 | [bbylw/rea-cn](https://github.com/bbylw/rea-cn) | 1,139 | 315 | 0 | — | 2026-12-17 | REA：逆向一切 通过一个 MCP 服务，逆向分析二进制文件、应用程序和运行时行为。 看到喜欢的功能，弄清它的工作原理，深入到二进制层面。 |
+| 43 | [bbylw/rea-cn](https://github.com/bbylw/rea-cn) | 1,140 | 315 | 0 | — | 2026-12-17 | REA：逆向一切 通过一个 MCP 服务，逆向分析二进制文件、应用程序和运行时行为。 看到喜欢的功能，弄清它的工作原理，深入到二进制层面。 |
 | 44 | [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 1,122 | 86 | 6 | MIT | 2026-11-12 | A verified, community-maintained catalog of 997 open-source projects built with Jev. |
 | 45 | [digitalknk/openclaw-runbook](https://github.com/digitalknk/openclaw-runbook) | 1,111 | 92 | 0 | MIT | 2026-05-26 | Unofficial OpenClaw runbook for running agents day to day without burning money, exposing your gateway, or trusting r... |
 | 46 | [danielcgilibert/blog-template](https://github.com/danielcgilibert/blog-template) | 1,022 | 306 | 29 | GPL-3.0 | 2025-01-14 | 📚 Openblog is an elegant, simple, and user-friendly blog. Focused on accessibility, SEO and performance. |
@@ -97,9 +97,9 @@ Ranked by stars. GitHub reports **356,114** total repositories matching `languag
 | 91 | [Ladvace/astro-bento-portfolio](https://github.com/Ladvace/astro-bento-portfolio) | 405 | 136 | 0 | MIT | 2026-12-19 | Astro-bento-portfolio is a minimal bento-like (almost) single page portfolio website made in Astro |
 | 92 | [NixOS/nixos-homepage](https://github.com/NixOS/nixos-homepage) | 401 | 386 | 82 | — | 2026-12-26 | Sources for nixos.org |
 | 93 | [midudev/landing-gta-vi](https://github.com/midudev/landing-gta-vi) | 401 | 54 | 0 | — | 2026-10-20 | Landing page de GTA VI para fines educativos |
-| 94 | [elie222/botdirectory.ai](https://github.com/elie222/botdirectory.ai) | 399 | 155 | 72 | MIT | 2026-12-26 | Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai |
+| 94 | [elie222/botdirectory.ai](https://github.com/elie222/botdirectory.ai) | 399 | 156 | 72 | MIT | 2026-12-26 | Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai |
 | 95 | [themefisher/bookworm-light-astro](https://github.com/themefisher/bookworm-light-astro) | 394 | 130 | 7 | MIT | 2026-06-27 | Bookworm Light is a feature-rich, minimal, highly customizable, easy-to-use Astro blog theme. |
-| 96 | [RoboStack/robostack.github.io](https://github.com/RoboStack/robostack.github.io) | 390 | 37 | 2 | MIT | 2026-12-26 | Documentation webpage for the RoboStack channels |
+| 96 | [RoboStack/robostack.github.io](https://github.com/RoboStack/robostack.github.io) | 390 | 37 | 2 | MIT | 2026-12-27 | Documentation webpage for the RoboStack channels |
 | 97 | [miantiao-me/astro-aria](https://github.com/miantiao-me/astro-aria) | 380 | 122 | 0 | Apache-2.0 | 2026-12-11 | A personal blog, portfolio, or blog template |
 | 98 | [elixir-lang/elixir-lang.github.com](https://github.com/elixir-lang/elixir-lang.github.com) | 369 | 830 | 2 | — | 2026-12-21 | Website for Elixir |
 | 99 | [martrapp/astro-vtbot](https://github.com/martrapp/astro-vtbot) | 365 | 8 | 6 | ISC | 2026-09-09 | The 👜 Bag of Tricks ✨ for Astro's View Transitions. ⭐️ Please star to support this work! |

@@ -1,22 +1,22 @@
 # Top 100 Groovy repositories on GitHub
 
-Ranked by stars. GitHub reports **112,291** total repositories matching `language:Groovy`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **112,292** total repositories matching `language:Groovy`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [gradle/gradle](https://github.com/gradle/gradle) | 18,991 | 5,210 | 3,501 | Apache-2.0 | 2026-12-26 | Adaptable, fast automation for all |
+| 1 | [gradle/gradle](https://github.com/gradle/gradle) | 18,990 | 5,210 | 3,501 | Apache-2.0 | 2026-12-26 | Adaptable, fast automation for all |
 | 2 | [bregman-arie/devops-resources](https://github.com/bregman-arie/devops-resources) | 9,760 | 2,422 | 33 | — | 2024-07-12 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenSta... |
 | 3 | [rundeck/rundeck](https://github.com/rundeck/rundeck) | 6,403 | 992 | 55 | Apache-2.0 | 2026-12-24 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts |
-| 4 | [apache/groovy](https://github.com/apache/groovy) | 5,507 | 1,919 | 21 | Apache-2.0 | 2026-12-26 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform |
+| 4 | [apache/groovy](https://github.com/apache/groovy) | 5,507 | 1,919 | 27 | Apache-2.0 | 2026-12-27 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform |
 | 5 | [jenkinsci/pipeline-examples](https://github.com/jenkinsci/pipeline-examples) | 4,276 | 3,555 | 15 | MIT | 2023-08-31 | A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin |
 | 6 | [ben-manes/gradle-versions-plugin](https://github.com/ben-manes/gradle-versions-plugin) | 4,091 | 203 | 58 | Apache-2.0 | 2026-11-21 | Gradle plugin to discover dependency updates |
 | 7 | [HujiangTechnology/gradle_plugin_android_aspectjx](https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx) | 3,945 | 566 | 153 | Apache-2.0 | 2021-09-15 | A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file. |
 | 8 | [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | 3,559 | 836 | 445 | Apache-2.0 | 2026-12-24 | A workflow language for data-driven computational pipelines |
 | 9 | [kezong/fat-aar-android](https://github.com/kezong/fat-aar-android) | 3,281 | 703 | 166 | MIT | 2024-07-25 | A gradle plugin that merge dependencies into the final aar file works with AGP 3.+ |
-| 10 | [apache/grails-core](https://github.com/apache/grails-core) | 2,939 | 978 | 1,066 | Apache-2.0 | 2026-12-26 | Grails - the Web Application Framework |
+| 10 | [apache/grails-core](https://github.com/apache/grails-core) | 2,939 | 978 | 1,068 | Apache-2.0 | 2026-12-27 | Grails - the Web Application Framework |
 | 11 | [SmartThingsCommunity/SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2,673 | 85,512 | 2,503 | — | 2023-07-18 | SmartThings open-source DeviceType Handlers and SmartApps code |
 | 12 | [Netflix/asgard](https://github.com/Netflix/asgard) | 2,220 | 388 | 15 | Apache-2.0 | 2023-04-10 | [Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments a... |
-| 13 | [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin) | 1,925 | 821 | 165 | Apache-2.0 | 2026-12-26 | A Groovy DSL for Jenkins Jobs |
+| 13 | [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin) | 1,925 | 821 | 166 | Apache-2.0 | 2026-12-27 | A Groovy DSL for Jenkins Jobs |
 | 14 | [google/protobuf-gradle-plugin](https://github.com/google/protobuf-gradle-plugin) | 1,834 | 295 | 99 | NOASSERTION | 2026-11-26 | Protobuf Plugin for Gradle |
 | 15 | [novoda/bintray-release](https://github.com/novoda/bintray-release) | 1,831 | 208 | 0 | NOASSERTION | 2022-02-11 | A helper for releasing from gradle up to bintray |
 | 16 | [jenkinsci/JenkinsPipelineUnit](https://github.com/jenkinsci/JenkinsPipelineUnit) | 1,588 | 390 | 114 | MIT | 2026-12-18 | Framework for unit testing Jenkins pipelines |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **112,291** total repositories matching `languag
 | 28 | [dorongold/gradle-task-tree](https://github.com/dorongold/gradle-task-tree) | 894 | 58 | 7 | Apache-2.0 | 2026-08-08 | Gradle plugin that adds a 'taskTree' task that prints task dependency tree |
 | 29 | [atcol/docker-registry-ui](https://github.com/atcol/docker-registry-ui) | 891 | 145 | 37 | GPL-3.0 | 2023-01-17 | A web frontend/UI for easy private/local Docker Registry integration |
 | 30 | [researchgate/gradle-release](https://github.com/researchgate/gradle-release) | 890 | 219 | 137 | MIT | 2026-12-23 | gradle-release is a plugin for providing a Maven-like release process for projects using Gradle |
-| 31 | [radarsh/gradle-test-logger-plugin](https://github.com/radarsh/gradle-test-logger-plugin) | 884 | 41 | 34 | Apache-2.0 | 2026-12-26 | A Gradle plugin for printing beautiful logs on the console while running tests |
+| 31 | [radarsh/gradle-test-logger-plugin](https://github.com/radarsh/gradle-test-logger-plugin) | 884 | 41 | 24 | Apache-2.0 | 2026-12-27 | A Gradle plugin for printing beautiful logs on the console while running tests |
 | 32 | [docToolchain/docToolchain](https://github.com/docToolchain/docToolchain) | 878 | 242 | 336 | MIT | 2026-12-14 | a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation |
 | 33 | [srs/gradle-node-plugin](https://github.com/srs/gradle-node-plugin) | 862 | 202 | 187 | Apache-2.0 | 2021-03-25 | Gradle plugin for integrating NodeJS in your build. :rocket: |
 | 34 | [geerlingguy/ansible-role-jenkins](https://github.com/geerlingguy/ansible-role-jenkins) | 851 | 756 | 2 | MIT | 2026-12-09 | Ansible Role - Jenkins CI |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **112,291** total repositories matching `languag
 | 40 | [airbnb/okreplay](https://github.com/airbnb/okreplay) | 781 | 70 | 23 | Apache-2.0 | 2022-08-29 | 📼 Record and replay OkHttp network interaction in your tests. |
 | 41 | [gogradle/gogradle](https://github.com/gogradle/gogradle) | 768 | 90 | 95 | Apache-2.0 | 2021-10-11 | A Gradle Plugin Providing Full Support for Go |
 | 42 | [PrototypeZ/AppJoint](https://github.com/PrototypeZ/AppJoint) | 761 | 118 | 15 | — | 2019-08-20 | 🔧 Cross module Android development made easy! |
-| 43 | [palantir/gradle-docker](https://github.com/palantir/gradle-docker) | 756 | 159 | 118 | Apache-2.0 | 2026-12-26 | a Gradle plugin for orchestrating docker builds and pushes. |
+| 43 | [palantir/gradle-docker](https://github.com/palantir/gradle-docker) | 756 | 159 | 118 | Apache-2.0 | 2026-12-27 | a Gradle plugin for orchestrating docker builds and pushes. |
 | 44 | [kdabir/awesome-groovy](https://github.com/kdabir/awesome-groovy) | 746 | 100 | 2 | MIT | 2024-10-26 | A curated list of awesome groovy libraries, frameworks and resources |
 | 45 | [ultraq/thymeleaf-layout-dialect](https://github.com/ultraq/thymeleaf-layout-dialect) | 743 | 109 | 9 | Apache-2.0 | 2026-03-25 | A dialect for Thymeleaf that lets you build layouts and reusable templates in order to improve code reuse |
 | 46 | [melix/jmh-gradle-plugin](https://github.com/melix/jmh-gradle-plugin) | 725 | 86 | 80 | Apache-2.0 | 2026-12-16 | Integrates the JMH benchmarking framework with Gradle |

@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **2,745** total repositories matching `language:
 | 34 | [cirosantilli/ralf-brown-interrupt-list](https://github.com/cirosantilli/ralf-brown-interrupt-list) | 33 | 13 | 0 | — | 2015-08-27 |  |
 | 35 | [clarkzjw/one-two-three...infinity](https://github.com/clarkzjw/one-two-three...infinity) | 33 | 16 | 0 | Unlicense | 2025-10-23 | :straight_ruler: Calculating the sum from one to a billion in different programming languages, inspired by https://gi... |
 | 36 | [Truttle1/bf-compiler](https://github.com/Truttle1/bf-compiler) | 33 | 2 | 1 | — | 2025-03-22 | A brainf--k compiler, written in brainf--k itself |
-| 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 31 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
+| 37 | [MrxSiN/TwitterHideAds](https://github.com/MrxSiN/TwitterHideAds) | 32 | 3 | 0 | GPL-3.0 | 2026-11-13 | A focused Xposed module for removing promoted posts from the X Android app |
 | 38 | [viktorsec/brainfuck-game](https://github.com/viktorsec/brainfuck-game) | 31 | 4 | 1 | MIT | 2016-11-08 | 👳 A Brainfuck game. Try it, it's free2play! |
 | 39 | [howistart/howistart.org](https://github.com/howistart/howistart.org) | 29 | 4 | 2 | — | 2024-06-15 | HowIStart.org Hugo Site |
 | 40 | [IDouble/Brainfuck-Code-Samples](https://github.com/IDouble/Brainfuck-Code-Samples) | 28 | 3 | 2 | MIT | 2024-02-29 | 🗄 Some Brainfuck Code Samples for my Brainfuck Interpreter ⚙️ |
@@ -51,8 +51,8 @@ Ranked by stars. GitHub reports **2,745** total repositories matching `language:
 | 45 | [nixpulvis/brainfuck](https://github.com/nixpulvis/brainfuck) | 23 | 2 | 9 | — | 2026-10-08 | A simple brainfuck interpreter in Rust. |
 | 46 | [project-aki/Hello-World](https://github.com/project-aki/Hello-World) | 23 | 10 | 1 | MIT | 2021-08-13 | "Hello World" Programming languages list |
 | 47 | [VU-Programming/sypp-skeleton](https://github.com/VU-Programming/sypp-skeleton) | 23 | 51 | 0 | NOASSERTION | 2026-06-18 | Systems Programming Project skeleton for C |
-| 48 | [luigibonati/data-driven-CVs](https://github.com/luigibonati/data-driven-CVs) | 22 | 5 | 0 | — | 2024-06-06 | Supporting material for the paper "Data driven collective variables for enhanced sampling" |
-| 49 | [MrxSiN/ThreadsHideAds](https://github.com/MrxSiN/ThreadsHideAds) | 21 | 1 | 1 | GPL-3.0 | 2026-12-10 | A focused Xposed module for removing sponsored feed items from Threads, for LSPosed or LSPatch |
+| 48 | [MrxSiN/ThreadsHideAds](https://github.com/MrxSiN/ThreadsHideAds) | 22 | 1 | 1 | GPL-3.0 | 2026-12-10 | A focused Xposed module for removing sponsored feed items from Threads, for LSPosed or LSPatch |
+| 49 | [luigibonati/data-driven-CVs](https://github.com/luigibonati/data-driven-CVs) | 22 | 5 | 0 | — | 2024-06-06 | Supporting material for the paper "Data driven collective variables for enhanced sampling" |
 | 50 | [AllAlgorithms/brainfuck](https://github.com/AllAlgorithms/brainfuck) | 21 | 4 | 0 | MIT | 2022-12-23 | Implementation of All ▲lgorithms in Brainfuck Programming Language |
 | 51 | [segiddins/BF](https://github.com/segiddins/BF) | 20 | 0 | 0 | — | 2015-08-14 | A threaded brainfuck interpreter written in Swift |
 | 52 | [dougaak/Brainfuck-Calculator](https://github.com/dougaak/Brainfuck-Calculator) | 20 | 7 | 0 | Unlicense | 2024-07-01 | A very simple calculator written in Brainfuck. |

@@ -1,6 +1,6 @@
 # Top 100 Gleam repositories on GitHub
 
-Ranked by stars. GitHub reports **5,617** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,616** total repositories matching `language:Gleam`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **5,617** total repositories matching `language:
 | 13 | [alii/arc](https://github.com/alii/arc) | 237 | 8 | 0 | MPL-2.0 | 2026-11-15 | ⌒ JavaScript on the BEAM |
 | 14 | [glimr-org/glimr](https://github.com/glimr-org/glimr) | 232 | 3 | 6 | — | 2026-10-27 | ✨ A batteries-included web framework for Gleam. |
 | 15 | [midas-framework/midas](https://github.com/midas-framework/midas) | 219 | 5 | 0 | — | 2026-08-10 | A framework for Gleam, Midas makes shiny things. |
-| 16 | [daniellionel01/parrot](https://github.com/daniellionel01/parrot) | 218 | 11 | 11 | Apache-2.0 | 2026-12-24 | 🦜 type-safe SQL in gleam |
+| 16 | [daniellionel01/parrot](https://github.com/daniellionel01/parrot) | 218 | 12 | 12 | Apache-2.0 | 2026-12-24 | 🦜 type-safe SQL in gleam |
 | 17 | [giacomocavalieri/birdie](https://github.com/giacomocavalieri/birdie) | 211 | 15 | 1 | Apache-2.0 | 2026-12-02 | 🐦‍⬛ Snapshot testing in Gleam |
 | 18 | [lustre-labs/ui](https://github.com/lustre-labs/ui) | 178 | 19 | 7 | MIT | 2026-11-25 | A collection of components and design tokens for building Lustre apps. |
 | 19 | [gleam-lang/httpc](https://github.com/gleam-lang/httpc) | 176 | 32 | 13 | Apache-2.0 | 2026-12-06 | 📡 Make requests to HTTP servers with httpc |

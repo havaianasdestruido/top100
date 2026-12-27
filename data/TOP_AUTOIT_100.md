@@ -4,9 +4,9 @@ Ranked by stars. GitHub reports **5,782** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,365 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,366 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
 | 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,965 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,371 | 327 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,372 | 327 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
 | 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,517 | 394 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
 | 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,269 | 811 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
 | 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,513 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |

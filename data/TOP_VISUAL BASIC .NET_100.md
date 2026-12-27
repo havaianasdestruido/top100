@@ -4,8 +4,8 @@ Ranked by stars. GitHub reports **25,892** total repositories matching `language
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,916 | 2,563 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
-| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,818 | 4,414 | 6,864 | MIT | 2026-12-26 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
+| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 27,919 | 2,562 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
+| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,818 | 4,414 | 6,865 | MIT | 2026-12-27 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
 | 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,683 | 312 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
 | 4 | [NiclasOlofsson/MiNET](https://github.com/NiclasOlofsson/MiNET) | 881 | 193 | 23 | NOASSERTION | 2026-10-21 | A (not so) basic Minecraft Pocket Edition server written in C# |
 | 5 | [NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle) | 840 | 106 | 23 | MIT | 2026-12-15 | NetSparkle is a C#, cross-platform, highly-configurable software update framework with pre-built UI for .NET develope... |

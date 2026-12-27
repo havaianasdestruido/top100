@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 57 | [f/omelette](https://github.com/f/omelette) | 1,404 | 41 | 25 | MIT | 2022-01-21 | Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Z... |
 | 58 | [t9md/atom-vim-mode-plus](https://github.com/t9md/atom-vim-mode-plus) | 1,387 | 107 | 127 | MIT | 2021-10-07 | vim-mode improved |
 | 59 | [osscafe/gulp-cheatsheet](https://github.com/osscafe/gulp-cheatsheet) | 1,360 | 80 | 4 | — | 2016-08-28 | A cheatsheet for gulp.js |
-| 60 | [replit-archive/repl.it](https://github.com/replit-archive/repl.it) | 1,346 | 226 | 1 | — | 2016-04-11 | https://repl.it/feedback Online REPL for 15+ languages. |
+| 60 | [replit-archive/repl.it](https://github.com/replit-archive/repl.it) | 1,346 | 225 | 1 | — | 2016-04-11 | https://repl.it/feedback Online REPL for 15+ languages. |
 | 61 | [bevry/cson](https://github.com/bevry/cson) | 1,340 | 55 | 4 | NOASSERTION | 2026-12-22 | CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects. |
 | 62 | [chinakids/atom-simplified-chinese-menu](https://github.com/chinakids/atom-simplified-chinese-menu) | 1,323 | 134 | 25 | MIT | 2018-08-06 | Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化 |
 | 63 | [dansinker/tacofancy](https://github.com/dansinker/tacofancy) | 1,305 | 432 | 15 | Unlicense | 2024-04-20 | community-driven taco repo. stars stars stars. |

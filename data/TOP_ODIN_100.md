@@ -1,14 +1,14 @@
 # Top 100 Odin repositories on GitHub
 
-Ranked by stars. GitHub reports **9,554** total repositories matching `language:Odin`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **9,553** total repositories matching `language:Odin`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [odin-lang/Odin](https://github.com/odin-lang/Odin) | 12,621 | 1,212 | 733 | Zlib | 2026-12-26 | Odin Programming Language |
+| 1 | [odin-lang/Odin](https://github.com/odin-lang/Odin) | 12,622 | 1,212 | 733 | Zlib | 2026-12-26 | Odin Programming Language |
 | 2 | [pluk-inc/markdown-preview](https://github.com/pluk-inc/markdown-preview) | 3,208 | 159 | 51 | MIT | 2026-12-25 | A simple Markdown viewer for reading .md files |
-| 3 | [DanielGavin/ols](https://github.com/DanielGavin/ols) | 1,270 | 216 | 136 | MIT | 2026-12-25 | Language server for Odin |
+| 3 | [DanielGavin/ols](https://github.com/DanielGavin/ols) | 1,270 | 217 | 137 | MIT | 2026-12-25 | Language server for Odin |
 | 4 | [jakubtomsu/awesome-odin](https://github.com/jakubtomsu/awesome-odin) | 1,104 | 59 | 10 | — | 2026-10-11 | A collection of Odin libraries, bindings, software and resources |
-| 5 | [odin-lang/examples](https://github.com/odin-lang/examples) | 800 | 115 | 32 | — | 2026-12-15 | Examples of idiomatic Odin code |
+| 5 | [odin-lang/examples](https://github.com/odin-lang/examples) | 800 | 115 | 31 | — | 2026-12-27 | Examples of idiomatic Odin code |
 | 6 | [karl-zylinski/karl2d](https://github.com/karl-zylinski/karl2d) | 755 | 67 | 38 | Zlib | 2026-12-21 | Odin 2D game library. Beginner friendly and easy to modify. |
 | 7 | [cristicretu/diri](https://github.com/cristicretu/diri) | 644 | 48 | 18 | AGPL-3.0 | 2026-12-26 | The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms. |
 | 8 | [karl-zylinski/odin-raylib-hot-reload-game-template](https://github.com/karl-zylinski/odin-raylib-hot-reload-game-template) | 639 | 79 | 2 | Zlib | 2026-08-08 | An Odin + Raylib game template with Hot Reloading pre-setup |

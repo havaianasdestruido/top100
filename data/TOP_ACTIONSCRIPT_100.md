@@ -1,10 +1,10 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,672** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,673** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,074 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
+| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,075 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
 | 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,144 | 811 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,506 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **25,672** total repositories matching `language
 | 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,060 | 197 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
 | 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,038 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 960 | 251 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
-| 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 945 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
+| 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 946 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
 | 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 912 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
 | 14 | [mangui/flashls](https://github.com/mangui/flashls) | 743 | 257 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
 | 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 717 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |

@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **3,345** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,772 | 2,052 | 204 | Apache-2.0 | 2026-12-21 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
+| 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,771 | 2,052 | 204 | Apache-2.0 | 2026-12-21 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
 | 2 | [google/jsonnet](https://github.com/google/jsonnet) | 7,614 | 488 | 234 | Apache-2.0 | 2026-03-30 | Jsonnet - The data templating language |
 | 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,505 | 680 | 36 | Apache-2.0 | 2026-12-23 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
 | 4 | [monitoringartist/grafana-aws-cloudwatch-dashboards](https://github.com/monitoringartist/grafana-aws-cloudwatch-dashboards) | 2,271 | 794 | 5 | GPL-3.0 | 2026-08-28 | :cloud: 40+ Grafana dashboards for AWS CloudWatch metrics: EC2, Lambda, S3, ELB, EMR, EBS, SNS, SES, SQS, RDS, EFS, E... |

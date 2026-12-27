@@ -1,13 +1,13 @@
 # Top 100 Perl repositories on GitHub
 
-Ranked by stars. GitHub reports **189,938** total repositories matching `language:Perl`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **189,937** total repositories matching `language:Perl`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,736 | 1,133 | 30 | GPL-2.0 | 2026-12-22 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. |
+| 1 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,736 | 1,133 | 31 | GPL-2.0 | 2026-12-22 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. |
 | 2 | [brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph) | 19,886 | 2,108 | 173 | — | 2024-10-20 | Stack trace visualizer |
 | 3 | [so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) | 18,137 | 358 | 2 | MIT | 2026-12-25 | Make your diffs human readable for improved code quality and faster defect detection. :tada: |
-| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,940 | 1,498 | 0 | NOASSERTION | 2026-12-15 | Nikto web server scanner |
+| 4 | [sullo/nikto](https://github.com/sullo/nikto) | 10,941 | 1,498 | 0 | NOASSERTION | 2026-12-15 | Nikto web server scanner |
 | 5 | [major/MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9,482 | 1,276 | 5 | GPL-3.0 | 2026-12-23 | MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations fo... |
 | 6 | [sitaramc/gitolite](https://github.com/sitaramc/gitolite) | 8,599 | 997 | 6 | GPL-2.0 | 2026-12-22 | Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained acce... |
 | 7 | [astrid-runtime/book](https://github.com/astrid-runtime/book) | 7,442 | 32 | 1 | Apache-2.0 | 2026-11-16 | The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model. |
@@ -16,9 +16,9 @@ Ranked by stars. GitHub reports **189,938** total repositories matching `languag
 | 10 | [Jack000/Expose](https://github.com/Jack000/Expose) | 4,419 | 257 | 22 | MIT | 2022-03-16 | A simple static site generator for photoessays |
 | 11 | [sarabander/sicp-pdf](https://github.com/sarabander/sicp-pdf) | 4,418 | 554 | 21 | — | 2024-06-27 | SICP PDF with Texinfo and LaTeX source |
 | 12 | [x0rz/EQGRP](https://github.com/x0rz/EQGRP) | 4,205 | 2,065 | 19 | — | 2017-05-24 | Decrypted content of eqgrp-auction-file.tar.xz |
-| 13 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,113 | 247 | 663 | BSD-3-Clause | 2026-12-25 | A terminal for iOS, with multiple windows |
+| 13 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4,114 | 248 | 663 | BSD-3-Clause | 2026-12-25 | A terminal for iOS, with multiple windows |
 | 14 | [darold/pgbadger](https://github.com/darold/pgbadger) | 4,086 | 381 | 1 | PostgreSQL | 2026-12-26 | A fast PostgreSQL Log Analyzer |
-| 15 | [jimsalterjrs/sanoid](https://github.com/jimsalterjrs/sanoid) | 3,937 | 351 | 169 | GPL-3.0 | 2026-06-05 | These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. ... |
+| 15 | [jimsalterjrs/sanoid](https://github.com/jimsalterjrs/sanoid) | 3,937 | 352 | 169 | GPL-3.0 | 2026-06-05 | These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. ... |
 | 16 | [rsnapshot/rsnapshot](https://github.com/rsnapshot/rsnapshot) | 3,696 | 272 | 55 | GPL-2.0 | 2026-10-10 | a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinf... |
 | 17 | [ddclient/ddclient](https://github.com/ddclient/ddclient) | 3,606 | 402 | 148 | GPL-2.0 | 2026-06-22 | ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services. |
 | 18 | [ThePrimeagen/.dotfiles](https://github.com/ThePrimeagen/.dotfiles) | 3,470 | 306 | 36 | — | 2024-04-24 |  |
@@ -38,7 +38,7 @@ Ranked by stars. GitHub reports **189,938** total repositories matching `languag
 | 32 | [CNSRE/ABTestingGateway](https://github.com/CNSRE/ABTestingGateway) | 2,343 | 750 | 75 | MIT | 2018-10-14 |  |
 | 33 | [curl/everything-curl](https://github.com/curl/everything-curl) | 2,281 | 346 | 9 | CC-BY-4.0 | 2026-12-21 | The book documenting the curl project, the curl tool, libcurl and more. Simply put: everything curl. |
 | 34 | [ovh/the-bastion](https://github.com/ovh/the-bastion) | 2,216 | 136 | 50 | NOASSERTION | 2026-11-24 | Authentication, authorization, traceability and auditability for SSH accesses. |
-| 35 | [digint/btrbk](https://github.com/digint/btrbk) | 2,200 | 140 | 281 | GPL-3.0 | 2026-07-19 | Tool for creating snapshots and remote backups of btrfs subvolumes |
+| 35 | [digint/btrbk](https://github.com/digint/btrbk) | 2,201 | 140 | 281 | GPL-3.0 | 2026-07-19 | Tool for creating snapshots and remote backups of btrfs subvolumes |
 | 36 | [munin-monitoring/munin](https://github.com/munin-monitoring/munin) | 2,152 | 488 | 217 | NOASSERTION | 2026-12-24 | Main repository for munin master / node / plugins |
 | 37 | [YabataDesign/afterglow-theme](https://github.com/YabataDesign/afterglow-theme) | 2,081 | 134 | 47 | — | 2023-07-11 | [DEPRECATED] A minimal dark Theme for Sublime Text 2 and 3 |
 | 38 | [Meliox/PVE-mods](https://github.com/Meliox/PVE-mods) | 2,075 | 117 | 10 | MIT | 2026-12-26 | PVE-mods is a Debian package that extends the Proxmox Virtual Environment (PVE) web interface with mods. |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **189,938** total repositories matching `languag
 | 54 | [backuppc/backuppc](https://github.com/backuppc/backuppc) | 1,633 | 204 | 51 | GPL-3.0 | 2026-05-31 | BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk. |
 | 55 | [AlisamTechnology/ATSCAN](https://github.com/AlisamTechnology/ATSCAN) | 1,601 | 346 | 7 | MIT | 2024-08-10 | Advanced dork Search & Mass Exploit Scanner |
 | 56 | [percona/percona-toolkit](https://github.com/percona/percona-toolkit) | 1,574 | 382 | 22 | GPL-2.0 | 2026-12-23 | Percona Toolkit: a collection of advanced open source command-line tools. |
-| 57 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,571 | 1,234 | 44 | NOASSERTION | 2026-12-24 | A free/open source client and automation tool for Ragnarok Online |
+| 57 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | 1,571 | 1,234 | 48 | NOASSERTION | 2026-12-24 | A free/open source client and automation tool for Ragnarok Online |
 | 58 | [mrash/fwknop](https://github.com/mrash/fwknop) | 1,521 | 260 | 126 | GPL-2.0 | 2026-06-01 | Single Packet Authorization > Port Knocking |
 | 59 | [yoshinorim/mha4mysql-manager](https://github.com/yoshinorim/mha4mysql-manager) | 1,507 | 505 | 73 | GPL-2.0 | 2026-11-23 | Development tree of Master High Availability Manager and tools for MySQL (MHA), Manager part |
 | 60 | [beyondgrep/ack2](https://github.com/beyondgrep/ack2) | 1,461 | 138 | 9 | NOASSERTION | 2019-03-19 | **ack 2 is no longer being maintained.  ack 3 is the latest version.** |
@@ -78,7 +78,7 @@ Ranked by stars. GitHub reports **189,938** total repositories matching `languag
 | 72 | [pasky/speedread](https://github.com/pasky/speedread) | 1,266 | 105 | 13 | MIT | 2024-06-11 | A simple terminal-based open source Spritz-alike (per-word RSVP aligned on optimal reading points) |
 | 73 | [alx-tools/Betty](https://github.com/alx-tools/Betty) | 1,258 | 1,732 | 30 | GPL-3.0 | 2023-12-01 | Holberton-style C code checker written in Perl |
 | 74 | [hexsum/Mojo-Weixin](https://github.com/hexsum/Mojo-Weixin) | 1,250 | 253 | 19 | NOASSERTION | 2023-09-19 | 使用Perl语言（不会没关系）编写的个人账号微信/weixin/wechat客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其他语言或系统调用 |
-| 75 | [darold/ora2pg](https://github.com/darold/ora2pg) | 1,249 | 390 | 99 | GPL-3.0 | 2026-12-25 | Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle d... |
+| 75 | [darold/ora2pg](https://github.com/darold/ora2pg) | 1,249 | 391 | 100 | GPL-3.0 | 2026-12-25 | Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle d... |
 | 76 | [sbwml/halflife-list](https://github.com/sbwml/halflife-list) | 1,222 | 102 | 0 | — | 2026-12-21 | ABP/ublock 广告过滤规则（每周一早上 8 点更新） |
 | 77 | [mikaku/Monitorix](https://github.com/mikaku/Monitorix) | 1,213 | 170 | 44 | GPL-2.0 | 2026-11-26 | Monitorix is a free, open source, lightweight system monitoring tool. |
 | 78 | [hamishcoleman/thinkpad-ec](https://github.com/hamishcoleman/thinkpad-ec) | 1,212 | 128 | 107 | GPL-2.0 | 2025-05-11 | Infrastructure for examining and patching Thinkpad embedded controller firmware |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **189,938** total repositories matching `languag
 | 81 | [aspiers/stow](https://github.com/aspiers/stow) | 1,180 | 60 | 48 | GPL-3.0 | 2026-11-05 | GNU Stow - mirror of savannah git repository occasionally with more bleeding-edge branches |
 | 82 | [lm-sensors/lm-sensors](https://github.com/lm-sensors/lm-sensors) | 1,172 | 311 | 276 | GPL-2.0 | 2026-05-06 | lm-sensors repository |
 | 83 | [StefanSchroeder/Golang-Regex-Tutorial](https://github.com/StefanSchroeder/Golang-Regex-Tutorial) | 1,136 | 136 | 1 | — | 2023-02-01 | Golang - Regular Expression Tutorial |
-| 84 | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | 1,134 | 359 | 126 | NOASSERTION | 2026-12-24 | Server for the MusicBrainz project (website, API, database tools) |
+| 84 | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | 1,134 | 359 | 126 | NOASSERTION | 2026-12-27 | Server for the MusicBrainz project (website, API, database tools) |
 | 85 | [wireghoul/dotdotpwn](https://github.com/wireghoul/dotdotpwn) | 1,126 | 180 | 3 | GPL-3.0 | 2022-09-28 | DotDotPwn - The Directory Traversal Fuzzer |
 | 86 | [k4rthik/git-cal](https://github.com/k4rthik/git-cal) | 1,124 | 62 | 18 | MIT | 2017-02-01 | github like contributions calendar on terminal |
 | 87 | [andrewning/sortphotos](https://github.com/andrewning/sortphotos) | 1,107 | 316 | 61 | MIT | 2026-03-06 | SortPhotos is a Python script that organizes photos and videos into folders using date/time information |

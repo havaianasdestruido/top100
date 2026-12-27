@@ -1,14 +1,14 @@
 # Top 100 MATLAB repositories on GitHub
 
-Ranked by stars. GitHub reports **516,307** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **516,317** total repositories matching `language:MATLAB`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18,925 | 1,787 | 1 | — | 2026-12-01 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
+| 1 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18,932 | 1,789 | 1 | — | 2026-12-01 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
 | 2 | [luanfujun/deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9,966 | 1,358 | 34 | — | 2021-08-02 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511 |
 | 3 | [TadasBaltrusaitis/OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) | 7,845 | 1,917 | 361 | NOASSERTION | 2024-06-01 | OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit r... |
 | 4 | [PRML/PRMLT](https://github.com/PRML/PRMLT) | 6,199 | 2,117 | 1 | MIT | 2020-03-04 | Matlab code of machine learning algorithms in book PRML |
-| 5 | [personqianduixue/Math_Model](https://github.com/personqianduixue/Math_Model) | 5,448 | 786 | 2 | — | 2023-12-01 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学... |
+| 5 | [personqianduixue/Math_Model](https://github.com/personqianduixue/Math_Model) | 5,449 | 786 | 2 | — | 2023-12-01 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学... |
 | 6 | [AaronJackson/vrn](https://github.com/AaronJackson/vrn) | 4,517 | 736 | 7 | MIT | 2022-07-26 | :man:  Code for "Large Pose 3D Face Reconstruction from a Single Image via Direct Volumetric CNN Regression" |
 | 7 | [rasmusbergpalm/DeepLearnToolbox](https://github.com/rasmusbergpalm/DeepLearnToolbox) | 3,871 | 2,250 | 83 | BSD-2-Clause | 2018-10-13 | Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, ... |
 | 8 | [cycleuser/Stanford-CS-229](https://github.com/cycleuser/Stanford-CS-229) | 3,466 | 847 | 5 | NOASSERTION | 2026-12-22 | A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译 |
@@ -62,7 +62,7 @@ Ranked by stars. GitHub reports **516,307** total repositories matching `languag
 | 56 | [pdollar/edges](https://github.com/pdollar/edges) | 838 | 359 | 18 | NOASSERTION | 2019-12-02 | Structured Edge Detection Toolbox |
 | 57 | [schneems/Octave](https://github.com/schneems/Octave) | 832 | 490 | 16 | NOASSERTION | 2021-07-02 | my octave exercises for 2011 stanford machine learning class, posted after the due date of course |
 | 58 | [piermorel/gramm](https://github.com/piermorel/gramm) | 829 | 221 | 9 | MIT | 2026-11-26 | Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to pro... |
-| 59 | [sccn/eeglab](https://github.com/sccn/eeglab) | 822 | 282 | 210 | NOASSERTION | 2026-12-26 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and develop... |
+| 59 | [sccn/eeglab](https://github.com/sccn/eeglab) | 822 | 282 | 209 | NOASSERTION | 2026-12-27 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and develop... |
 | 60 | [bcmi/Image-Harmonization-Dataset-iHarmony4](https://github.com/bcmi/Image-Harmonization-Dataset-iHarmony4) | 814 | 96 | 0 | MIT | 2026-11-10 | [CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper "DoveN... |
 | 61 | [cybergalactic/MSS](https://github.com/cybergalactic/MSS) | 802 | 212 | 0 | MIT | 2026-12-25 | The Marine Systems Simulator (MSS) is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics ... |
 | 62 | [vkosuri/CourseraMachineLearning](https://github.com/vkosuri/CourseraMachineLearning) | 799 | 310 | 0 | MIT | 2019-08-28 | Coursera Machine Learning By Prof. Andrew Ng |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **516,307** total repositories matching `languag
 | 88 | [VincentWong3/automatic-driving-decision-and-planning-for-matlab](https://github.com/VincentWong3/automatic-driving-decision-and-planning-for-matlab) | 622 | 247 | 4 | — | 2022-08-06 |  |
 | 89 | [HiroIshida/robust-tube-mpc](https://github.com/HiroIshida/robust-tube-mpc) | 618 | 110 | 10 | MIT | 2021-01-29 | Example implementation for robust model predictive control using tube |
 | 90 | [Relja/netvlad](https://github.com/Relja/netvlad) | 614 | 117 | 0 | MIT | 2017-07-22 | NetVLAD: CNN architecture for weakly supervised place recognition |
-| 91 | [MATPOWER/matpower](https://github.com/MATPOWER/matpower) | 613 | 186 | 18 | NOASSERTION | 2026-12-12 | MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave |
+| 91 | [MATPOWER/matpower](https://github.com/MATPOWER/matpower) | 613 | 187 | 19 | NOASSERTION | 2026-12-12 | MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave |
 | 92 | [cszn/IRCNN](https://github.com/cszn/IRCNN) | 611 | 170 | 11 | — | 2021-10-09 | Learning Deep CNN Denoiser Prior for Image Restoration (CVPR, 2017) (Matlab) |
 | 93 | [hszhao/ICNet](https://github.com/hszhao/ICNet) | 609 | 192 | 27 | — | 2022-04-15 | ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018 |
 | 94 | [guosheng/refinenet](https://github.com/guosheng/refinenet) | 607 | 157 | 0 | NOASSERTION | 2019-06-01 | RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation |

@@ -1,19 +1,19 @@
 # Top 100 Cuda repositories on GitHub
 
-Ranked by stars. GitHub reports **45,623** total repositories matching `language:Cuda`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **45,625** total repositories matching `language:Cuda`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [karpathy/llm.c](https://github.com/karpathy/llm.c) | 31,787 | 3,864 | 238 | MIT | 2025-06-26 | LLM training in simple, raw C/CUDA |
+| 1 | [karpathy/llm.c](https://github.com/karpathy/llm.c) | 31,787 | 3,865 | 238 | MIT | 2025-06-26 | LLM training in simple, raw C/CUDA |
 | 2 | [NVlabs/instant-ngp](https://github.com/NVlabs/instant-ngp) | 17,647 | 2,066 | 507 | NOASSERTION | 2026-02-02 | Instant neural graphics primitives: lightning fast NeRF and more |
 | 3 | [HigherOrderCO/HVM1](https://github.com/HigherOrderCO/HVM1) | 11,379 | 437 | 0 | MIT | 2026-09-16 | HVM1 (2022): a massively parallel, optimal functional runtime in Rust |
-| 4 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | 10,556 | 1,594 | 347 | MIT | 2026-12-14 | DeepEP: an efficient expert-parallel communication library |
+| 4 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | 10,557 | 1,594 | 346 | MIT | 2026-12-14 | DeepEP: an efficient expert-parallel communication library |
 | 5 | [deepseek-ai/DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) | 9,300 | 1,628 | 250 | MIT | 2026-11-26 | DeepGEMM: clean and efficient BLAS kernel library on GPU |
-| 6 | [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 7,886 | 983 | 16 | Apache-2.0 | 2026-11-30 | Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and N... |
-| 7 | [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,183 | 2,039 | 2,094 | Apache-2.0 | 2026-12-26 | FlashInfer: Kernel Library for LLM Serving |
+| 6 | [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 7,886 | 984 | 16 | Apache-2.0 | 2026-11-30 | Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and N... |
+| 7 | [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,182 | 2,041 | 2,105 | Apache-2.0 | 2026-12-26 | FlashInfer: Kernel Library for LLM Serving |
 | 8 | [luanfujun/deep-painterly-harmonization](https://github.com/luanfujun/deep-painterly-harmonization) | 6,029 | 600 | 34 | — | 2021-08-02 | Code and data for paper "Deep Painterly Harmonization": https://arxiv.org/abs/1804.03189 |
 | 9 | [leoxiaobin/deep-high-resolution-net.pytorch](https://github.com/leoxiaobin/deep-high-resolution-net.pytorch) | 4,481 | 918 | 209 | MIT | 2024-08-30 | The project is an official implementation of our CVPR2019 paper "Deep High-Resolution Representation Learning for Hum... |
-| 10 | [Infatoshi/cuda-course](https://github.com/Infatoshi/cuda-course) | 4,234 | 727 | 1 | — | 2026-03-11 |  |
+| 10 | [Infatoshi/cuda-course](https://github.com/Infatoshi/cuda-course) | 4,235 | 727 | 1 | — | 2026-03-11 |  |
 | 11 | [baidu-research/warp-ctc](https://github.com/baidu-research/warp-ctc) | 4,061 | 1,019 | 89 | Apache-2.0 | 2024-03-04 | Fast parallel CTC. |
 | 12 | [thu-ml/SageAttention](https://github.com/thu-ml/SageAttention) | 4,057 | 590 | 227 | Apache-2.0 | 2026-12-04 | [ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, ... |
 | 13 | [HazyResearch/ThunderKittens](https://github.com/HazyResearch/ThunderKittens) | 3,847 | 351 | 101 | MIT | 2026-12-22 | Tile primitives for speedy kernels |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **45,623** total repositories matching `language
 | 40 | [antonmks/Alenka](https://github.com/antonmks/Alenka) | 1,165 | 118 | 12 | NOASSERTION | 2017-01-30 | GPU database engine |
 | 41 | [Tongkaio/CUDA_Kernel_Samples](https://github.com/Tongkaio/CUDA_Kernel_Samples) | 1,164 | 123 | 0 | MIT | 2025-08-23 | CUDA 算子手撕与面试指南 |
 | 42 | [openai/blocksparse](https://github.com/openai/blocksparse) | 1,068 | 199 | 37 | MIT | 2023-06-08 | Efficient GPU kernels for block-sparse matrix multiplication and convolution |
-| 43 | [olcf/cuda-training-series](https://github.com/olcf/cuda-training-series) | 1,066 | 377 | 1 | — | 2024-08-19 | Training materials associated with NVIDIA's CUDA Training Series (www.olcf.ornl.gov/cuda-training-series/) |
+| 43 | [olcf/cuda-training-series](https://github.com/olcf/cuda-training-series) | 1,067 | 377 | 1 | — | 2024-08-19 | Training materials associated with NVIDIA's CUDA Training Series (www.olcf.ornl.gov/cuda-training-series/) |
 | 44 | [NVIDIA/raft](https://github.com/NVIDIA/raft) | 1,060 | 266 | 455 | Apache-2.0 | 2026-12-18 | RAFT contains fundamental widely-used algorithms and primitives for machine learning and information retrieval. The a... |
 | 45 | [nv-tlabs/NKSR](https://github.com/nv-tlabs/NKSR) | 1,016 | 75 | 37 | NOASSERTION | 2026-08-25 | [CVPR 2023 Highlight] Neural Kernel Surface Reconstruction |
 | 46 | [CoffeeBeforeArch/cuda_programming](https://github.com/CoffeeBeforeArch/cuda_programming) | 1,000 | 191 | 9 | GPL-3.0 | 2023-07-19 | Code from the "CUDA Crash Course" YouTube series by CoffeeBeforeArch |

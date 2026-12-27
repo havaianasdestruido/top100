@@ -1,10 +1,10 @@
 {
  "schema": "top100.webmcp-context/1",
- "generated_at": "2026-12-27T00:02:22Z",
+ "generated_at": "2026-12-27T03:05:48Z",
  "faq": [
   {
    "q": "What are the top GitHub repositories by stars right now?",
-   "a": "As of 27 December 2026, the most-starred repositories on GitHub are morluto/rea with 511,721 stars, public-apis/public-apis with 506,481, freeCodeCamp/freeCodeCamp with 460,612, EbookFoundation/free-programming-books with 404,392 and openclaw/openclaw with 396,873. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
+   "a": "As of 27 December 2026, the most-starred repositories on GitHub are morluto/rea with 511,804 stars, public-apis/public-apis with 506,489, freeCodeCamp/freeCodeCamp with 460,610, EbookFoundation/free-programming-books with 404,402 and openclaw/openclaw with 396,877. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
   },
   {
    "q": "Where can I find a top 100 GitHub repositories list?",
@@ -32,7 +32,7 @@
   },
   {
    "q": "What is the average number of GitHub stars and how do repos rank by stars?",
-   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 546 stars and the mean is 8,401, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,513 for Python. See the statistics table for the per-language thresholds."
+   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 546 stars and the mean is 8,402, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,511 for Python. See the statistics table for the per-language thresholds."
   },
   {
    "q": "Is the Top100 dataset free to use?",

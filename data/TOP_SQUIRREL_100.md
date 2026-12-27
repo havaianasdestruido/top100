@@ -49,8 +49,8 @@ Ranked by stars. GitHub reports **2,857** total repositories matching `language:
 | 43 | [Syampuuh/TitanfallApexLegends](https://github.com/Syampuuh/TitanfallApexLegends) | 27 | 4 | 2 | — | 2022-08-10 | Apex Legends client tracking |
 | 44 | [p2r3/sinswap](https://github.com/p2r3/sinswap) | 26 | 1 | 0 | GPL-3.0 | 2025-02-16 | https://youtu.be/mSAMITDO4jQ |
 | 45 | [taskinoz/Enhanced-Menu-Mod](https://github.com/taskinoz/Enhanced-Menu-Mod) | 25 | 8 | 1 | — | 2026-10-08 | Adds more options to the settings menu, such as extra keybinds, cheats, hud enhancements and cleaner interface |
-| 46 | [mikangogo/JRTrainPack](https://github.com/mikangogo/JRTrainPack) | 24 | 9 | 7 | — | 2022-10-18 | Bve trainsim用アドオンの「JR線車両パック」です。 |
-| 47 | [etsmit/sp_levels](https://github.com/etsmit/sp_levels) | 24 | 2 | 0 | — | 2023-09-17 | Unpacked level scripts and map data for Titanfall 2's single player campaign |
+| 46 | [etsmit/sp_levels](https://github.com/etsmit/sp_levels) | 25 | 2 | 0 | — | 2023-09-17 | Unpacked level scripts and map data for Titanfall 2's single player campaign |
+| 47 | [mikangogo/JRTrainPack](https://github.com/mikangogo/JRTrainPack) | 24 | 9 | 7 | — | 2022-10-18 | Bve trainsim用アドオンの「JR線車両パック」です。 |
 | 48 | [s-ol/csgo-vscripts](https://github.com/s-ol/csgo-vscripts) | 24 | 11 | 0 | — | 2018-02-19 | Collection of (squirrel) vScripts for CS:GO |
 | 49 | [NiDE-gg/ZE-Configs](https://github.com/NiDE-gg/ZE-Configs) | 24 | 9 | 1 | — | 2026-12-26 | CSS ZE Configs |
 | 50 | [newrelic/futurestack14_badge](https://github.com/newrelic/futurestack14_badge) | 24 | 20 | 1 | MIT | 2020-04-02 | Source code for the badges from New Relic's FutureStack 2014 conference |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **2,857** total repositories matching `language:
 | 59 | [OtherMythos/ProceduralExplorationGame](https://github.com/OtherMythos/ProceduralExplorationGame) | 18 | 3 | 2 | MIT | 2026-09-02 | A work in progress procedurally generated game |
 | 60 | [ficool2/vscript_gamemovement](https://github.com/ficool2/vscript_gamemovement) | 18 | 1 | 0 | — | 2023-08-30 | Source gamemovement ported to VScript |
 | 61 | [ersatzavian/ei-fw-tom](https://github.com/ersatzavian/ei-fw-tom) | 18 | 4 | 1 | — | 2018-02-02 | Electric Imp Firmware by Tom. EI firmware is written in squirrel. |
-| 62 | [RogoShum/l4d2-Advanced-Bot-AI](https://github.com/RogoShum/l4d2-Advanced-Bot-AI) | 17 | 1 | 0 | MIT | 2026-12-11 |  |
+| 62 | [RogoShum/l4d2-Advanced-Bot-AI](https://github.com/RogoShum/l4d2-Advanced-Bot-AI) | 17 | 2 | 0 | MIT | 2026-12-11 |  |
 | 63 | [electricimp/LIS3DH](https://github.com/electricimp/LIS3DH) | 16 | 8 | 0 | NOASSERTION | 2019-10-08 | Driver library for the LIS3DH MEMS Accelerometer |
 | 64 | [heihuo000/86nut](https://github.com/heihuo000/86nut) | 16 | 5 | 0 | MIT | 2025-10-10 |  |
 | 65 | [smilz0/Left4Lib](https://github.com/smilz0/Left4Lib) | 16 | 1 | 1 | — | 2026-02-25 | VScript library used by my addons |

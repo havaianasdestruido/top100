@@ -70,7 +70,7 @@ Ranked by stars. GitHub reports **3,634** total repositories matching `language:
 | 64 | [kroger/humdrum](https://github.com/kroger/humdrum) | 31 | 4 | 0 | — | 2020-02-18 | The Humdrum Toolkit provides a set of free software tools intended to assist in music research |
 | 65 | [jtsiomb/gbs-cgaega](https://github.com/jtsiomb/gbs-cgaega) | 30 | 10 | 0 | GPL-3.0 | 2021-07-28 | CGA/EGA input board for the GBS-8200 VGA converter |
 | 66 | [Pab0/album_splitter](https://github.com/Pab0/album_splitter) | 30 | 4 | 0 | GPL-3.0 | 2025-11-29 | Awk/bash script to split an album from YouTube into separate tracks. Depends on youtube-dl |
-| 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-12-17 | Framework of tools and libraries for building and running bots on Wikipedia |
+| 67 | [greencardamom/BotWikiAwk](https://github.com/greencardamom/BotWikiAwk) | 29 | 10 | 0 | MIT | 2026-12-27 | Framework of tools and libraries for building and running bots on Wikipedia |
 | 68 | [JohnNilsson/awk-sublime](https://github.com/JohnNilsson/awk-sublime) | 29 | 11 | 5 | MIT | 2020-11-29 | Awk syntax highlighting in Sublime Text |
 | 69 | [pete/awki](https://github.com/pete/awki) | 28 | 2 | 0 | MIT | 2023-12-01 | Awki is a lightweight wiki written in awk. These are my patches, original here:  http://awkiawki.bogosoft.com/ |
 | 70 | [sstephenson/bashprof](https://github.com/sstephenson/bashprof) | 27 | 1 | 0 | — | 2013-11-20 | Bash profiler |

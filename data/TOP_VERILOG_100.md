@@ -1,12 +1,12 @@
 # Top 100 Verilog repositories on GitHub
 
-Ranked by stars. GitHub reports **184,657** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **184,660** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32) | 4,397 | 1,051 | 86 | ISC | 2026-09-07 | PicoRV32 - A Size-Optimized RISC-V CPU |
-| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,822 | 695 | 231 | GPL-2.0 | 2026-12-26 | Icarus Verilog |
-| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,440 | 1,137 | 294 | BSD-3-Clause | 2026-12-26 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
+| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,822 | 696 | 231 | GPL-2.0 | 2026-12-26 | Icarus Verilog |
+| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,441 | 1,138 | 294 | BSD-3-Clause | 2026-12-26 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
 | 4 | [alexforencich/verilog-ethernet](https://github.com/alexforencich/verilog-ethernet) | 3,194 | 870 | 140 | MIT | 2025-02-27 | Verilog Ethernet components for FPGA implementation |
 | 5 | [SI-RISCV/e200_opensource](https://github.com/SI-RISCV/e200_opensource) | 2,849 | 1,042 | 33 | Apache-2.0 | 2021-03-24 | Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/riscv-mcu/e203_hbirdv2 |
 | 6 | [darklife/darkriscv](https://github.com/darklife/darkriscv) | 2,656 | 334 | 5 | BSD-3-Clause | 2026-12-25 | opensouce RISC-V cpu core implemented in Verilog from scratch in one night! |
@@ -71,7 +71,7 @@ Ranked by stars. GitHub reports **184,657** total repositories matching `languag
 | 65 | [google/CFU-Playground](https://github.com/google/CFU-Playground) | 575 | 165 | 142 | Apache-2.0 | 2026-02-26 | Want a faster ML processor? Do it yourself! -- A framework for playing with custom opcodes to accelerate TensorFlow L... |
 | 66 | [adki/AMBA_AXI_AHB_APB](https://github.com/adki/AMBA_AXI_AHB_APB) | 564 | 146 | 0 | — | 2020-01-21 | AMBA bus lecture material |
 | 67 | [zephray/VerilogBoy](https://github.com/zephray/VerilogBoy) | 553 | 67 | 5 | NOASSERTION | 2022-12-10 | A Pi emulating a GameBoy sounds cheap. What about an FPGA? |
-| 68 | [vicharak-in/shrike](https://github.com/vicharak-in/shrike) | 552 | 107 | 7 | GPL-2.0 | 2026-12-18 | Low cost microcontroller + FPGA board for makers , hobbyist and student for endless possibility. |
+| 68 | [vicharak-in/shrike](https://github.com/vicharak-in/shrike) | 552 | 107 | 8 | GPL-2.0 | 2026-12-18 | Low cost microcontroller + FPGA board for makers , hobbyist and student for endless possibility. |
 | 69 | [danfoisy/vdatp](https://github.com/danfoisy/vdatp) | 528 | 52 | 1 | NOASSERTION | 2024-11-26 | Volumetric Display using an Acoustically Trapped Particle |
 | 70 | [MoonbaseOtago/vroom](https://github.com/MoonbaseOtago/vroom) | 524 | 30 | 8 | GPL-3.0 | 2024-09-02 | VRoom! RISC-V CPU |
 | 71 | [AngeloJacobo/UberDDR3](https://github.com/AngeloJacobo/UberDDR3) | 499 | 85 | 3 | GPL-3.0 | 2026-12-02 | Opensource DDR3 Controller |

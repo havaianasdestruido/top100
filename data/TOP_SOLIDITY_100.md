@@ -1,14 +1,14 @@
 # Top 100 Solidity repositories on GitHub
 
-Ranked by stars. GitHub reports **303,946** total repositories matching `language:Solidity`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **303,954** total repositories matching `language:Solidity`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,401 | 12,435 | 384 | MIT | 2026-12-25 | OpenZeppelin Contracts is a library for secure smart contract development. |
+| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,401 | 12,435 | 385 | MIT | 2026-12-25 | OpenZeppelin Contracts is a library for secure smart contract development. |
 | 2 | [AmazingAng/WTF-Solidity](https://github.com/AmazingAng/WTF-Solidity) | 14,080 | 2,427 | 27 | NOASSERTION | 2026-11-25 | WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy |
 | 3 | [QuipNetwork/ethereum-sdk](https://github.com/QuipNetwork/ethereum-sdk) | 11,316 | 74 | 4 | AGPL-3.0 | 2026-12-15 |  |
 | 4 | [QuipNetwork/hashsigs-solidity](https://github.com/QuipNetwork/hashsigs-solidity) | 11,192 | 34 | 1 | AGPL-3.0 | 2026-12-14 | Solidity contracts implementing hash based post quantum signatures |
-| 5 | [SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | 6,899 | 1,500 | 8 | Apache-2.0 | 2026-12-26 | Reproduce DeFi hacked incidents using Foundry. |
+| 5 | [SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | 6,898 | 1,500 | 8 | Apache-2.0 | 2026-12-26 | Reproduce DeFi hacked incidents using Foundry. |
 | 6 | [Dapp-Learning-DAO/Dapp-Learning](https://github.com/Dapp-Learning-DAO/Dapp-Learning) | 5,821 | 1,449 | 30 | MIT | 2026-03-30 | Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organiz... |
 | 7 | [transmissions11/solmate](https://github.com/transmissions11/solmate) | 4,290 | 701 | 130 | NOASSERTION | 2025-07-21 | Modern, opinionated, and gas optimized building blocks for smart contract development. |
 | 8 | [Vectorized/solady](https://github.com/Vectorized/solady) | 3,401 | 507 | 46 | MIT | 2026-12-25 | Optimized Solidity snippets. |
@@ -22,8 +22,8 @@ Ranked by stars. GitHub reports **303,946** total repositories matching `languag
 | 16 | [crytic/not-so-smart-contracts](https://github.com/crytic/not-so-smart-contracts) | 2,221 | 362 | 10 | Apache-2.0 | 2023-02-24 | Examples of Solidity security issues |
 | 17 | [libevm/subway](https://github.com/libevm/subway) | 2,204 | 520 | 6 | MIT | 2023-08-02 | A practical example on how to perform sandwich attacks on Ethereum |
 | 18 | [willitscale/learning-solidity](https://github.com/willitscale/learning-solidity) | 2,052 | 595 | 13 | — | 2023-10-15 | The companion to the Youtube tutorials |
-| 19 | [Cyfrin/security-and-auditing-full-course-s23](https://github.com/Cyfrin/security-and-auditing-full-course-s23) | 1,987 | 458 | 6 | GPL-3.0 | 2026-07-08 | The ultimate, most advanced, security, DeFi, assembly, web3 auditor course ever created. |
-| 20 | [SunWeb3Sec/DeFiVulnLabs](https://github.com/SunWeb3Sec/DeFiVulnLabs) | 1,987 | 340 | 2 | — | 2025-04-24 | To learn common smart contract vulnerabilities using Foundry! |
+| 19 | [SunWeb3Sec/DeFiVulnLabs](https://github.com/SunWeb3Sec/DeFiVulnLabs) | 1,988 | 340 | 2 | — | 2025-04-24 | To learn common smart contract vulnerabilities using Foundry! |
+| 20 | [Cyfrin/security-and-auditing-full-course-s23](https://github.com/Cyfrin/security-and-auditing-full-course-s23) | 1,987 | 458 | 6 | GPL-3.0 | 2026-07-08 | The ultimate, most advanced, security, DeFi, assembly, web3 auditor course ever created. |
 | 21 | [paco0x/amm-arbitrageur](https://github.com/paco0x/amm-arbitrageur) | 1,987 | 805 | 24 | WTFPL | 2022-12-07 | An arbitrage bot between Uniswap AMMs |
 | 22 | [LayerZero-Labs/LayerZero-v1](https://github.com/LayerZero-Labs/LayerZero-v1) | 1,948 | 1,240 | 67 | NOASSERTION | 2024-06-18 | An Omnichain Interoperability Protocol |
 | 23 | [ZhangZhuoSJTU/Web3Bugs](https://github.com/ZhangZhuoSJTU/Web3Bugs) | 1,823 | 242 | 10 | MIT | 2025-06-19 | Demystifying Exploitable Bugs in Smart Contracts |
@@ -91,8 +91,8 @@ Ranked by stars. GitHub reports **303,946** total repositories matching `languag
 | 85 | [pcaversaccio/createx](https://github.com/pcaversaccio/createx) | 579 | 87 | 0 | AGPL-3.0 | 2026-12-23 | Factory smart contract to make easier and safer usage of the `CREATE` and `CREATE2` EVM opcodes as well as of `CREATE... |
 | 86 | [Anish-Agnihotri/flashside](https://github.com/Anish-Agnihotri/flashside) | 575 | 107 | 0 | Unlicense | 2022-05-01 | Long-tail MEV contracts to claim Otherside land NFTs |
 | 87 | [ethereum/solidity-examples](https://github.com/ethereum/solidity-examples) | 571 | 159 | 21 | MIT | 2023-01-03 | Loose collection of Solidity example code |
-| 88 | [Vectorized/dn404](https://github.com/Vectorized/dn404) | 563 | 158 | 18 | MIT | 2025-02-19 | Implementation of a co-joined ERC20 and ERC721 pair. |
-| 89 | [enzymefinance/protocol](https://github.com/enzymefinance/protocol) | 563 | 238 | 6 | NOASSERTION | 2026-09-25 | Enzyme Protocol Implementation |
+| 88 | [enzymefinance/protocol](https://github.com/enzymefinance/protocol) | 564 | 238 | 6 | NOASSERTION | 2026-09-25 | Enzyme Protocol Implementation |
+| 89 | [Vectorized/dn404](https://github.com/Vectorized/dn404) | 563 | 158 | 18 | MIT | 2025-02-19 | Implementation of a co-joined ERC20 and ERC721 pair. |
 | 90 | [GNSPS/solidity-bytes-utils](https://github.com/GNSPS/solidity-bytes-utils) | 561 | 112 | 17 | Unlicense | 2025-05-22 | Utility Solidity library composed of basic operations for tightly packed bytes arrays |
 | 91 | [stakewithus/defi-by-example](https://github.com/stakewithus/defi-by-example) | 552 | 214 | 9 | — | 2024-03-17 |  |
 | 92 | [mevcheb/optimal-sandwich](https://github.com/mevcheb/optimal-sandwich) | 549 | 128 | 1 | — | 2022-01-15 | we do a little bit of mathematics to make a little bit of money |

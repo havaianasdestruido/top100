@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **3,597** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vlang/v](https://github.com/vlang/v) | 38,316 | 2,337 | 1,403 | MIT | 2026-12-26 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
+| 1 | [vlang/v](https://github.com/vlang/v) | 38,316 | 2,337 | 1,417 | MIT | 2026-12-26 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
 | 2 | [vinixorg/vinix](https://github.com/vinixorg/vinix) | 2,741 | 163 | 27 | GPL-2.0 | 2026-12-24 | Vinix is an effort to write a modern, fast, and useful operating system in the V programming language |
 | 3 | [vlang/ui](https://github.com/vlang/ui) | 2,555 | 158 | 61 | MIT | 2026-12-26 | A cross-platform UI library written in V |
 | 4 | [gitlylabs/gitly](https://github.com/gitlylabs/gitly) | 1,554 | 85 | 57 | GPL-3.0 | 2026-12-05 | Light and fast GitHub/GitLab alternative written in V |
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **3,597** total repositories matching `language:
 | 8 | [vlang-science/vsl](https://github.com/vlang-science/vsl) | 412 | 54 | 24 | MIT | 2026-12-26 | V Scientific Library — high-performance linear algebra, numerical methods, classical ML, and CUDA/Vulkan/OpenCL compu... |
 | 9 | [vox-browser/vox](https://github.com/vox-browser/vox) | 383 | 13 | 47 | NOASSERTION | 2026-12-18 | A new browser engine written 100% in V + UI2 |
 | 10 | [vlang/vls](https://github.com/vlang/vls) | 381 | 67 | 16 | GPL-2.0 | 2026-12-16 | V language server |
-| 11 | [elliotchance/vsql](https://github.com/elliotchance/vsql) | 369 | 22 | 253 | MIT | 2026-12-26 | ✌️ Single-file or PostgreSQL-server compatible transactional SQL database written in pure V. |
+| 11 | [elliotchance/vsql](https://github.com/elliotchance/vsql) | 370 | 22 | 252 | MIT | 2026-12-27 | ✌️ Single-file or PostgreSQL-server compatible transactional SQL database written in pure V. |
 | 12 | [vlang/vab](https://github.com/vlang/vab) | 349 | 33 | 30 | MIT | 2026-12-08 | V Android Bootstrapper |
 | 13 | [nedpals/vex](https://github.com/nedpals/vex) | 341 | 29 | 8 | MIT | 2024-02-03 | Easy-to-use, modular web framework built for V |
 | 14 | [ZetloStudio/ZeQLplus](https://github.com/ZetloStudio/ZeQLplus) | 335 | 3 | 1 | MIT | 2025-07-01 | Open Source Terminal SQLite Database Browser |

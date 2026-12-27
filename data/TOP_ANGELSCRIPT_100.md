@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **2,560** total repositories matching `language:
 | 88 | [Skeletonxf/star-ruler-2-mod-ce](https://github.com/Skeletonxf/star-ruler-2-mod-ce) | 10 | 3 | 0 | MIT | 2026-11-21 | Colonisation Expansion - Star Ruler 2 mod |
 | 89 | [GreepTheSheep/openplanet-maniaexchange-menu](https://github.com/GreepTheSheep/openplanet-maniaexchange-menu) | 10 | 10 | 3 | MIT | 2026-12-24 | TrackmaniaExchange directly on your TrackMania! For TM2020 and MP4 |
 | 90 | [XertroV/tm-ghosts-plus-plus](https://github.com/XertroV/tm-ghosts-plus-plus) | 10 | 14 | 14 | Unlicense | 2026-12-21 |  |
-| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 3 | 11 | — | 2026-12-26 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
+| 91 | [apexearth/bar-ai](https://github.com/apexearth/bar-ai) | 10 | 3 | 10 | — | 2026-12-27 | Apex: a skirmish AI for Beyond All Reason. To play against it, download the INSTALL zip from the latest release. |
 | 92 | [mengchunm/PotPlayer_Ollama_RealTimeTranslate](https://github.com/mengchunm/PotPlayer_Ollama_RealTimeTranslate) | 9 | 0 | 1 | — | 2025-11-17 | potplayer插件，用于翻译实时生成字幕为指定语言 |
 | 93 | [G-Paris/kawapai](https://github.com/G-Paris/kawapai) | 9 | 7 | 3 | — | 2020-10-08 | Python library for interfacing with Kawasaki D, E and F series controllers |
 | 94 | [ArchivesML/north-korean-flash-games](https://github.com/ArchivesML/north-korean-flash-games) | 9 | 2 | 0 | — | 2019-01-08 | Decompiled sourcecode of Flash games from the government websites of the Democratic People's Republic of Korea (North... |

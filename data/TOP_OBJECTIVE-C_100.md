@@ -1,24 +1,24 @@
 # Top 100 Objective-C repositories on GitHub
 
-Ranked by stars. GitHub reports **546,135** total repositories matching `language:Objective-C`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **546,150** total repositories matching `language:Objective-C`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [AFNetworking/AFNetworking](https://github.com/AFNetworking/AFNetworking) | 33,298 | 10,579 | 101 | MIT | 2023-01-17 | A delightful networking framework for iOS, macOS, watchOS, and tvOS. |
 | 2 | [SDWebImage/SDWebImage](https://github.com/SDWebImage/SDWebImage) | 25,608 | 5,953 | 150 | MIT | 2026-04-15 | Asynchronous image downloader with cache support as a UIImageView category |
-| 3 | [opa334/TrollStore](https://github.com/opa334/TrollStore) | 23,041 | 1,756 | 55 | NOASSERTION | 2026-04-01 | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple |
+| 3 | [opa334/TrollStore](https://github.com/opa334/TrollStore) | 23,042 | 1,756 | 55 | NOASSERTION | 2026-04-01 | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple |
 | 4 | [MustangYM/WeChatExtension-ForMac](https://github.com/MustangYM/WeChatExtension-ForMac) | 22,460 | 3,508 | 905 | MIT | 2026-12-21 | A plugin for Mac WeChat |
 | 5 | [BradLarson/GPUImage](https://github.com/BradLarson/GPUImage) | 20,275 | 4,541 | 1,000 | BSD-3-Clause | 2024-02-16 | An open source iOS framework for GPU-based image and video processing |
-| 6 | [seedds/nxnative](https://github.com/seedds/nxnative) | 18,234 | 3,375 | 267 | MIT | 2026-12-26 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon H... |
+| 6 | [seedds/nxnative](https://github.com/seedds/nxnative) | 18,237 | 3,375 | 264 | MIT | 2026-12-27 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon H... |
 | 7 | [SnapKit/Masonry](https://github.com/SnapKit/Masonry) | 18,107 | 3,140 | 150 | MIT | 2023-04-13 | Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable and expressive syntax. Supports iOS ... |
-| 8 | [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) | 16,618 | 741 | 715 | MIT | 2026-12-24 | Staggeringly powerful macOS desktop automation with Lua |
+| 8 | [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) | 16,619 | 741 | 715 | MIT | 2026-12-24 | Staggeringly powerful macOS desktop automation with Lua |
 | 9 | [realm/realm-swift](https://github.com/realm/realm-swift) | 16,610 | 2,228 | 501 | Apache-2.0 | 2026-12-24 | Realm is a mobile database: a replacement for Core Data & SQLite |
 | 10 | [jdg/MBProgressHUD](https://github.com/jdg/MBProgressHUD) | 15,882 | 3,546 | 2 | MIT | 2026-12-21 | MBProgressHUD + Customizations |
 | 11 | [keycastr/keycastr](https://github.com/keycastr/keycastr) | 15,237 | 586 | 97 | BSD-3-Clause | 2026-09-07 | KeyCastr, an open-source keystroke visualizer |
 | 12 | [FLEXTool/FLEX](https://github.com/FLEXTool/FLEX) | 14,662 | 1,798 | 52 | NOASSERTION | 2026-10-18 | An in-app debugging and exploration tool for iOS |
 | 13 | [marcuswestin/WebViewJavascriptBridge](https://github.com/marcuswestin/WebViewJavascriptBridge) | 14,286 | 2,940 | 105 | MIT | 2024-08-01 | An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebViews/WebViews |
 | 14 | [TKkk-iOSer/WeChatPlugin-MacOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS) | 14,277 | 2,419 | 152 | MIT | 2024-06-09 | 微信小助手 |
-| 15 | [darlinghq/darling](https://github.com/darlinghq/darling) | 14,113 | 609 | 655 | GPL-3.0 | 2026-12-26 | Darwin/macOS emulation layer for Linux |
+| 15 | [darlinghq/darling](https://github.com/darlinghq/darling) | 14,113 | 609 | 668 | GPL-3.0 | 2026-12-27 | Darwin/macOS emulation layer for Linux |
 | 16 | [objective-see/LuLu](https://github.com/objective-see/LuLu) | 13,959 | 654 | 565 | GPL-3.0 | 2026-12-04 | LuLu is the free open-source macOS firewall |
 | 17 | [ibireme/YYKit](https://github.com/ibireme/YYKit) | 13,948 | 3,696 | 309 | MIT | 2024-06-25 | A collection of iOS components. |
 | 18 | [ccgus/fmdb](https://github.com/ccgus/fmdb) | 13,813 | 2,729 | 270 | NOASSERTION | 2026-10-29 | A Cocoa / Objective-C wrapper around SQLite |
@@ -29,16 +29,16 @@ Ranked by stars. GitHub reports **546,135** total repositories matching `languag
 | 23 | [robbiehanson/CocoaAsyncSocket](https://github.com/robbiehanson/CocoaAsyncSocket) | 12,434 | 2,979 | 0 | NOASSERTION | 2026-08-30 | Asynchronous socket networking library for Mac and iOS |
 | 24 | [SVProgressHUD/SVProgressHUD](https://github.com/SVProgressHUD/SVProgressHUD) | 12,433 | 2,660 | 90 | MIT | 2026-02-27 | A clean and lightweight progress HUD for your iOS and tvOS app. |
 | 25 | [vicc/chameleon](https://github.com/vicc/chameleon) | 12,279 | 1,275 | 66 | NOASSERTION | 2021-05-03 | Color framework for Swift & Objective-C (Gradient colors, hexcode support, colors from images & more). |
-| 26 | [git-up/GitUp](https://github.com/git-up/GitUp) | 12,202 | 1,525 | 374 | GPL-3.0 | 2026-12-07 | The Git interface you've been missing all your life has finally arrived. |
+| 26 | [git-up/GitUp](https://github.com/git-up/GitUp) | 12,202 | 1,524 | 374 | GPL-3.0 | 2026-12-07 | The Git interface you've been missing all your life has finally arrived. |
 | 27 | [nicklockwood/iCarousel](https://github.com/nicklockwood/iCarousel) | 12,077 | 2,514 | 400 | NOASSERTION | 2024-06-27 | A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS |
 | 28 | [dzenbot/DZNEmptyDataSet](https://github.com/dzenbot/DZNEmptyDataSet) | 11,986 | 1,700 | 190 | MIT | 2022-07-06 | A drop-in UITableView/UICollectionView superclass category for showing empty datasets whenever the view has no conten... |
-| 29 | [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) | 11,394 | 493 | 1,339 | NOASSERTION | 2026-12-26 | Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad! |
+| 29 | [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) | 11,394 | 493 | 1,339 | NOASSERTION | 2026-12-27 | Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad! |
 | 30 | [bang590/JSPatch](https://github.com/bang590/JSPatch) | 11,302 | 2,205 | 106 | MIT | 2020-12-01 | JSPatch bridge Objective-C and Javascript using the Objective-C runtime. You can call any Objective-C class and metho... |
 | 31 | [Mantle/Mantle](https://github.com/Mantle/Mantle) | 11,230 | 1,461 | 0 | NOASSERTION | 2022-10-18 | Model framework for Cocoa and Cocoa Touch |
 | 32 | [jessesquires/JSQMessagesViewController](https://github.com/jessesquires/JSQMessagesViewController) | 11,050 | 2,739 | 0 | NOASSERTION | 2018-12-12 | An elegant messages UI library for iOS |
 | 33 | [magicalpanda/MagicalRecord](https://github.com/magicalpanda/MagicalRecord) | 10,684 | 1,753 | 242 | NOASSERTION | 2021-04-27 | Super Awesome Easy Fetching for Core Data! |
 | 34 | [WenchaoD/FSCalendar](https://github.com/WenchaoD/FSCalendar) | 10,622 | 1,937 | 503 | MIT | 2024-08-10 | A fully customizable iOS calendar library, compatible with Objective-C and Swift |
-| 35 | [sparkle-project/Sparkle](https://github.com/sparkle-project/Sparkle) | 10,112 | 1,166 | 19 | NOASSERTION | 2026-12-26 | A software update framework for macOS |
+| 35 | [sparkle-project/Sparkle](https://github.com/sparkle-project/Sparkle) | 10,113 | 1,166 | 15 | NOASSERTION | 2026-12-27 | A software update framework for macOS |
 | 36 | [RestKit/RestKit](https://github.com/RestKit/RestKit) | 10,064 | 2,055 | 364 | Apache-2.0 | 2022-08-27 | RestKit is a framework for consuming and modeling RESTful web resources on iOS and OS X |
 | 37 | [forkingdog/UITableView-FDTemplateLayoutCell](https://github.com/forkingdog/UITableView-FDTemplateLayoutCell) | 9,842 | 1,982 | 128 | MIT | 2022-03-07 | Template auto layout cell for automatically UITableViewCell height calculating |
 | 38 | [alcatraz/Alcatraz](https://github.com/alcatraz/Alcatraz) | 9,767 | 1,117 | 39 | MIT | 2017-09-28 | Package manager for Xcode |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **546,135** total repositories matching `languag
 | 40 | [facebookincubator/SocketRocket](https://github.com/facebookincubator/SocketRocket) | 9,595 | 2,003 | 190 | NOASSERTION | 2026-11-25 | A conforming Objective-C WebSocket client library. |
 | 41 | [facebookarchive/Shimmer](https://github.com/facebookarchive/Shimmer) | 9,303 | 1,111 | 21 | NOASSERTION | 2021-02-06 | An easy way to add a simple, shimmering effect to any view in an iOS app. |
 | 42 | [sequelpro/sequelpro](https://github.com/sequelpro/sequelpro) | 9,180 | 840 | 530 | NOASSERTION | 2023-02-25 | MySQL/MariaDB database management for macOS |
-| 43 | [sveinbjornt/Sloth](https://github.com/sveinbjornt/Sloth) | 9,018 | 177 | 2 | BSD-3-Clause | 2026-12-18 | Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI ... |
+| 43 | [sveinbjornt/Sloth](https://github.com/sveinbjornt/Sloth) | 9,019 | 177 | 2 | BSD-3-Clause | 2026-12-18 | Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI ... |
 | 44 | [CodeTips/BaiduNetdiskPlugin-macOS](https://github.com/CodeTips/BaiduNetdiskPlugin-macOS) | 8,915 | 1,731 | 66 | MIT | 2020-10-17 | For macOS.百度网盘 破解SVIP、下载速度限制~ |
 | 45 | [ibireme/YYText](https://github.com/ibireme/YYText) | 8,856 | 1,855 | 516 | MIT | 2024-07-16 | Powerful text framework for iOS to display and edit rich text. |
 | 46 | [mwaterfall/MWPhotoBrowser](https://github.com/mwaterfall/MWPhotoBrowser) | 8,687 | 2,632 | 334 | MIT | 2024-06-27 | A simple iOS photo and video browser with grid view, captions and selections. |
@@ -56,7 +56,7 @@ Ranked by stars. GitHub reports **546,135** total repositories matching `languag
 | 50 | [slackhq/SlackTextViewController](https://github.com/slackhq/SlackTextViewController) | 8,233 | 1,060 | 79 | MIT | 2018-10-29 | ⛔️**DEPRECATED** ⛔️ A drop-in UIViewController subclass with a growing text input view and other useful messaging fea... |
 | 51 | [onevcat/VVDocumenter-Xcode](https://github.com/onevcat/VVDocumenter-Xcode) | 8,224 | 1,508 | 63 | MIT | 2017-04-19 | Xcode plug-in which helps you write documentation comment easier, for both Objective-C and Swift. |
 | 52 | [banchichen/TZImagePickerController](https://github.com/banchichen/TZImagePickerController) | 8,135 | 1,882 | 67 | MIT | 2026-12-26 | 一个支持多选、选原图和视频的图片选择器，同时有预览、裁剪功能，支持iOS6+。  A clone of UIImagePickerController, support picking multiple photos、original... |
-| 53 | [shadowsocks/shadowsocks-iOS](https://github.com/shadowsocks/shadowsocks-iOS) | 8,105 | 3,350 | 178 | — | 2022-05-17 | Removed according to regulations. |
+| 53 | [shadowsocks/shadowsocks-iOS](https://github.com/shadowsocks/shadowsocks-iOS) | 8,104 | 3,349 | 178 | — | 2022-05-17 | Removed according to regulations. |
 | 54 | [draveness/analyze](https://github.com/draveness/analyze) | 8,064 | 1,929 | 11 | — | 2021-11-14 | Draven's Blog |
 | 55 | [path/FastImageCache](https://github.com/path/FastImageCache) | 8,041 | 913 | 40 | MIT | 2023-07-12 | iOS library for quickly displaying images while scrolling |
 | 56 | [nst/iOS-Runtime-Headers](https://github.com/nst/iOS-Runtime-Headers) | 7,967 | 1,586 | 59 | — | 2022-05-17 | iOS Objective-C headers as derived from runtime introspection |
@@ -68,7 +68,7 @@ Ranked by stars. GitHub reports **546,135** total repositories matching `languag
 | 62 | [Sequel-Ace/Sequel-Ace](https://github.com/Sequel-Ace/Sequel-Ace) | 7,574 | 351 | 204 | NOASSERTION | 2026-12-21 | MySQL/MariaDB database management for macOS |
 | 63 | [PureLayout/PureLayout](https://github.com/PureLayout/PureLayout) | 7,570 | 726 | 46 | NOASSERTION | 2023-03-16 | The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely powerful. Objective-C and Swift compatible. |
 | 64 | [julienXX/terminal-notifier](https://github.com/julienXX/terminal-notifier) | 7,406 | 365 | 18 | NOASSERTION | 2026-08-30 | Send User Notifications on macOS from the command-line. |
-| 65 | [maderix/ANE](https://github.com/maderix/ANE) | 7,344 | 950 | 31 | MIT | 2026-03-10 | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
+| 65 | [maderix/ANE](https://github.com/maderix/ANE) | 7,345 | 950 | 31 | MIT | 2026-03-10 | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
 | 66 | [facebookarchive/KVOController](https://github.com/facebookarchive/KVOController) | 7,271 | 912 | 15 | NOASSERTION | 2020-01-25 | Simple, modern, thread-safe key-value observing for iOS and OS X. |
 | 67 | [Tencent/QMUI_iOS](https://github.com/Tencent/QMUI_iOS) | 7,191 | 1,444 | 211 | NOASSERTION | 2026-11-30 | QMUI iOS——致力于提高项目 UI 开发效率的解决方案 |
 | 68 | [MatthewYork/DateTools](https://github.com/MatthewYork/DateTools) | 7,163 | 933 | 108 | MIT | 2026-10-27 | Dates and times made easy in iOS |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **546,135** total repositories matching `languag
 | 81 | [jsonmodel/jsonmodel](https://github.com/jsonmodel/jsonmodel) | 6,796 | 1,044 | 35 | MIT | 2021-11-06 | Magical Data Modeling Framework for JSON - allows rapid creation of smart data models. You can use it in your iOS, ma... |
 | 82 | [griddynamics-archive/MMDrawerController](https://github.com/griddynamics-archive/MMDrawerController) | 6,685 | 1,345 | 188 | MIT | 2023-01-09 | A lightweight, easy to use, Side Drawer Navigation Controller |
 | 83 | [swisspol/GCDWebServer](https://github.com/swisspol/GCDWebServer) | 6,619 | 1,318 | 42 | NOASSERTION | 2022-10-05 | The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & WebDAV server) |
-| 84 | [iodefog/VipVideo](https://github.com/iodefog/VipVideo) | 6,581 | 747 | 36 | MIT | 2026-12-15 | 这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、... |
+| 84 | [iodefog/VipVideo](https://github.com/iodefog/VipVideo) | 6,582 | 748 | 36 | MIT | 2026-12-15 | 这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、... |
 | 85 | [mamaral/Onboard](https://github.com/mamaral/Onboard) | 6,543 | 749 | 45 | MIT | 2025-01-01 | An iOS framework to easily create a beautiful and engaging onboarding experience with only a few lines of code. |
 | 86 | [johnno1962/injectionforxcode](https://github.com/johnno1962/injectionforxcode) | 6,525 | 562 | 76 | MIT | 2022-08-04 | Runtime Code Injection for Objective-C & Swift |
 | 87 | [kanyun-inc/YTKNetwork](https://github.com/kanyun-inc/YTKNetwork) | 6,514 | 1,624 | 127 | MIT | 2021-04-22 | YTKNetwork is a high level request util based on AFNetworking. |

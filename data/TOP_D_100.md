@@ -1,13 +1,13 @@
 # Top 100 D repositories on GitHub
 
-Ranked by stars. GitHub reports **16,783** total repositories matching `language:D`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **16,784** total repositories matching `language:D`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abraunegg/onedrive](https://github.com/abraunegg/onedrive) | 13,116 | 922 | 15 | GPL-3.0 | 2026-12-26 | OneDrive Client for Linux |
+| 1 | [abraunegg/onedrive](https://github.com/abraunegg/onedrive) | 13,116 | 922 | 15 | GPL-3.0 | 2026-12-27 | OneDrive Client for Linux |
 | 2 | [gnunn1/tilix](https://github.com/gnunn1/tilix) | 5,749 | 330 | 460 | MPL-2.0 | 2026-07-01 | A tiling terminal emulator for Linux using GTK+ 3 |
 | 3 | [skilion/onedrive](https://github.com/skilion/onedrive) | 3,938 | 324 | 0 | GPL-3.0 | 2021-11-04 | Free Client for OneDrive on Linux |
-| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,360 | 734 | 3,852 | BSL-1.0 | 2026-12-26 | dmd D Programming Language compiler |
+| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,360 | 734 | 3,851 | BSL-1.0 | 2026-12-27 | dmd D Programming Language compiler |
 | 5 | [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | 1,944 | 87 | 14 | BSD-2-Clause | 2026-11-25 | Inochi2D SDK - Bring your characters to life |
 | 6 | [eBay/tsv-utils](https://github.com/eBay/tsv-utils) | 1,486 | 84 | 24 | BSL-1.0 | 2022-09-14 | eBay's TSV Utilities: Command line tools for large, tabular data files. Filtering, statistics, sampling, joins and more. |
 | 7 | [ldc-developers/ldc](https://github.com/ldc-developers/ldc) | 1,389 | 303 | 603 | NOASSERTION | 2026-12-26 | The LLVM-based D Compiler. |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **16,783** total repositories matching `language
 | 17 | [dlang/dub](https://github.com/dlang/dub) | 745 | 251 | 441 | MIT | 2026-12-26 | Package and build management system for D |
 | 18 | [Dadoum/Provision](https://github.com/Dadoum/Provision) | 702 | 2,888 | 8 | NOASSERTION | 2025-06-23 | Set of tools interracting with Apple servers. Don't hesitate to leave a star if you appreciate it. |
 | 19 | [CyberShadow/btdu](https://github.com/CyberShadow/btdu) | 699 | 11 | 4 | GPL-2.0 | 2026-12-16 | sampling disk usage profiler for btrfs |
-| 20 | [Dadoum/anisette-v3-server](https://github.com/Dadoum/anisette-v3-server) | 693 | 3,015 | 21 | — | 2026-11-26 | sidestore's anisette-v3 compatible server |
+| 20 | [Dadoum/anisette-v3-server](https://github.com/Dadoum/anisette-v3-server) | 693 | 3,016 | 21 | — | 2026-11-26 | sidestore's anisette-v3 compatible server |
 | 21 | [silq-lang/silq](https://github.com/silq-lang/silq) | 661 | 56 | 11 | BSL-1.0 | 2026-12-26 | Silq quantum programming language type checker, compiler, and experimental interpreter. |
 | 22 | [dlang/druntime](https://github.com/dlang/druntime) | 649 | 406 | 25 | BSL-1.0 | 2022-10-12 | Low level runtime library for the D programming language |
 | 23 | [facebookarchive/flint](https://github.com/facebookarchive/flint) | 618 | 66 | 14 | BSL-1.0 | 2020-04-16 | An open-source lint program for C++ developed by, and formerly used at Facebook. |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **16,783** total repositories matching `language
 | 40 | [D-Programming-GDC/gdc](https://github.com/D-Programming-GDC/gdc) | 358 | 46 | 12 | — | 2018-12-25 | GNU D Compiler |
 | 41 | [xomboverlord/xomb-legacy](https://github.com/xomboverlord/xomb-legacy) | 350 | 79 | 3 | NOASSERTION | 2013-05-31 | An exokernel operating system written in D |
 | 42 | [nijigenerate/nijigenerate](https://github.com/nijigenerate/nijigenerate) | 349 | 13 | 22 | BSD-2-Clause | 2026-12-26 | nijigenerate is an open source editor for the nijilive puppet format, which is derived from Inochi2D (v0.8) technolog... |
-| 43 | [DigitalMars/Compiler](https://github.com/DigitalMars/Compiler) | 338 | 24 | 13 | NOASSERTION | 2022-05-14 |  |
+| 43 | [DigitalMars/Compiler](https://github.com/DigitalMars/Compiler) | 339 | 24 | 13 | NOASSERTION | 2022-05-14 |  |
 | 44 | [intellij-dlanguage/intellij-dlanguage](https://github.com/intellij-dlanguage/intellij-dlanguage) | 332 | 56 | 161 | MIT | 2026-12-18 | Intellij Plugin for the D Programming Language |
 | 45 | [gtkd-developers/GtkD](https://github.com/gtkd-developers/GtkD) | 325 | 73 | 56 | NOASSERTION | 2025-11-01 | GtkD is a D binding and OO wrapper of GTK+ originally created by Antonio Monteiro |
 | 46 | [dlang/visuald](https://github.com/dlang/visuald) | 310 | 71 | 37 | BSL-1.0 | 2026-12-08 | Visual D - Visual Studio extension for the D programming language |
@@ -54,7 +54,7 @@ Ranked by stars. GitHub reports **16,783** total repositories matching `language
 | 48 | [vk-cli/vk](https://github.com/vk-cli/vk) | 289 | 34 | 0 | Apache-2.0 | 2018-07-13 | A console client for vk.com |
 | 49 | [CyberShadow/trimcheck](https://github.com/CyberShadow/trimcheck) | 283 | 25 | 5 | — | 2016-06-12 | SSD TRIM check tool for Windows |
 | 50 | [Pure-D/serve-d](https://github.com/Pure-D/serve-d) | 279 | 71 | 157 | MIT | 2026-11-29 | D LSP server (dlang language server protocol server) |
-| 51 | [snazzy-d/sdc](https://github.com/snazzy-d/sdc) | 273 | 57 | 95 | MIT | 2026-12-26 | The Snazzy D Compiler |
+| 51 | [snazzy-d/sdc](https://github.com/snazzy-d/sdc) | 273 | 57 | 95 | MIT | 2026-12-27 | The Snazzy D Compiler |
 | 52 | [dlang-community/D-Scanner](https://github.com/dlang-community/D-Scanner) | 261 | 85 | 135 | BSL-1.0 | 2026-02-18 | Swiss-army knife for D source code |
 | 53 | [atilaneves/dpp](https://github.com/atilaneves/dpp) | 245 | 32 | 86 | BSL-1.0 | 2024-06-11 | Directly include C headers in D source code |
 | 54 | [gecko0307/dlib](https://github.com/gecko0307/dlib) | 231 | 32 | 3 | BSL-1.0 | 2026-12-26 | Allocators, I/O streams, math, geometry, image and audio processing for D |
@@ -98,7 +98,7 @@ Ranked by stars. GitHub reports **16,783** total repositories matching `language
 | 92 | [MrSmith33/voxelman](https://github.com/MrSmith33/voxelman) | 128 | 10 | 3 | BSL-1.0 | 2022-05-10 | Plugin-based client-server voxel game engine written in D language |
 | 93 | [CodeMyst/pastemyst](https://github.com/CodeMyst/pastemyst) | 127 | 10 | 10 | MPL-2.0 | 2026-07-09 | a powerful website for storing and sharing text and code snippets. completely free and open source. |
 | 94 | [dlang-community/SDLang-D](https://github.com/dlang-community/SDLang-D) | 126 | 20 | 34 | NOASSERTION | 2023-04-30 | An SDLang (Simple Declarative Language) library for D |
-| 95 | [dlang-community/libdparse](https://github.com/dlang-community/libdparse) | 125 | 65 | 28 | BSL-1.0 | 2026-05-10 | Library for lexing and parsing D source code |
+| 95 | [dlang-community/libdparse](https://github.com/dlang-community/libdparse) | 125 | 65 | 29 | BSL-1.0 | 2026-05-10 | Library for lexing and parsing D source code |
 | 96 | [atilaneves/unit-threaded](https://github.com/atilaneves/unit-threaded) | 124 | 39 | 4 | BSD-3-Clause | 2026-11-02 | Advanced unit test framework for D |
 | 97 | [gdtk-uq/gdtk](https://github.com/gdtk-uq/gdtk) | 124 | 40 | 25 | NOASSERTION | 2026-12-23 | The Gas Dynamics Toolkit (GDTk) is a set of software tools for simulating high speed fluid flow, maintained at The Un... |
 | 98 | [dlang-community/D-YAML](https://github.com/dlang-community/D-YAML) | 123 | 46 | 25 | BSL-1.0 | 2026-11-25 | YAML parser and emitter for the D programming language |

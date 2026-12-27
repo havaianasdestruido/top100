@@ -1,6 +1,6 @@
 # Top 100 WebAssembly repositories on GitHub
 
-Ranked by stars. GitHub reports **2,900** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,901** total repositories matching `language:WebAssembly`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **2,900** total repositories matching `language:
 | 24 | [mbebenita/WasmExplorer](https://github.com/mbebenita/WasmExplorer) | 338 | 50 | 8 | — | 2018-03-02 |  |
 | 25 | [FastVM/Web49](https://github.com/FastVM/Web49) | 331 | 18 | 8 | MIT | 2025-11-10 | Web49: WebAssembly Interpeter |
 | 26 | [AssemblyScript/examples](https://github.com/AssemblyScript/examples) | 312 | 51 | 13 | MIT | 2022-08-22 | A collection of AssemblyScript examples. |
-| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 38 | NOASSERTION | 2026-12-25 | WebAssembly AoT compiler for your favorite Operating System |
+| 27 | [mewz-project/wasker](https://github.com/mewz-project/wasker) | 303 | 22 | 38 | NOASSERTION | 2026-12-27 | WebAssembly AoT compiler for your favorite Operating System |
 | 28 | [iRath96/webNBT](https://github.com/iRath96/webNBT) | 285 | 52 | 24 | — | 2022-04-29 | An HTML5 NBT-editor based on emscripten |
 | 29 | [WebAssembly/memory64](https://github.com/WebAssembly/memory64) | 271 | 20 | 0 | NOASSERTION | 2025-01-15 | Memory with 64-bit indexes |
 | 30 | [athre0z/wasm](https://github.com/athre0z/wasm) | 268 | 44 | 2 | MIT | 2021-07-20 | WebAssembly decoder & disassembler library |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **2,900** total repositories matching `language:
 | 88 | [battlelinegames/ArtOfWasm](https://github.com/battlelinegames/ArtOfWasm) | 69 | 9 | 1 | MIT | 2022-02-15 | Code repo for "The Art of WebAssembly" by Rick Battagline |
 | 89 | [acieroid/wassail](https://github.com/acieroid/wassail) | 68 | 13 | 2 | NOASSERTION | 2026-12-17 | wassail (WebAssembly static analyzer and inspection library) is a toolkit to perform both lightweight and heavyweight... |
 | 90 | [mtharrison/wasm-raytracer](https://github.com/mtharrison/wasm-raytracer) | 66 | 9 | 1 | NOASSERTION | 2022-08-08 | Raytracing: WebAssembly vs JavaScript |
-| 91 | [HerringtonDarkholme/hd-lang](https://github.com/HerringtonDarkholme/hd-lang) | 65 | 3 | 30 | — | 2026-12-26 | Rustic Effects on Pythonic Goland |
+| 91 | [HerringtonDarkholme/hd-lang](https://github.com/HerringtonDarkholme/hd-lang) | 65 | 3 | 25 | — | 2026-12-27 | Rustic Effects on Pythonic Goland |
 | 92 | [WebAssembly/memory-control](https://github.com/WebAssembly/memory-control) | 65 | 5 | 20 | NOASSERTION | 2025-09-09 | A proposal to introduce finer grained control of WebAssembly memory. |
 | 93 | [ColinEberhardt/wasm-game-of-life](https://github.com/ColinEberhardt/wasm-game-of-life) | 62 | 1 | 6 | — | 2023-02-28 | Conway's Game of Life - hand written in WebAssembly |
 | 94 | [WebAssembly/flexible-vectors](https://github.com/WebAssembly/flexible-vectors) | 61 | 6 | 24 | NOASSERTION | 2025-09-15 | Vector operations for WebAssembly |
