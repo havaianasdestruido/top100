@@ -1,11 +1,11 @@
 # Top 100 CSS repositories on GitHub
 
-Ranked by stars. GitHub reports **11,730,719** total repositories matching `language:CSS`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,730,720** total repositories matching `language:CSS`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,176 | 15,826 | 96 | NOASSERTION | 2024-07-29 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. |
-| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 72,939 | 4,249 | 102 | MIT | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 72,941 | 4,249 | 102 | MIT | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
 | 3 | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65,583 | 3,986 | 41 | NOASSERTION | 2026-10-17 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph co... |
 | 4 | [necolas/normalize.css](https://github.com/necolas/normalize.css) | 53,466 | 10,214 | 87 | MIT | 2024-06-12 | A modern alternative to CSS resets |
 | 5 | [jgthms/bulma](https://github.com/jgthms/bulma) | 50,010 | 3,845 | 528 | MIT | 2026-11-24 | Modern CSS framework based on Flexbox |

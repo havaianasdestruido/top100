@@ -38,7 +38,7 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 32 | [bergie/hallo](https://github.com/bergie/hallo) | 2,433 | 302 | 97 | MIT | 2020-09-03 | Simple rich text editor (contentEditable) for jQuery UI |
 | 33 | [dmotz/oriDomi](https://github.com/dmotz/oriDomi) | 2,420 | 198 | 9 | MIT | 2026-11-23 | 🪭 Fold up DOM elements like paper |
 | 34 | [node-cache/node-cache](https://github.com/node-cache/node-cache) | 2,372 | 146 | 76 | MIT | 2024-06-04 | a node internal (in-memory) caching module |
-| 35 | [slackapi/hubot-slack](https://github.com/slackapi/hubot-slack) | 2,314 | 629 | 23 | MIT | 2024-08-12 | Slack Developer Kit for Hubot |
+| 35 | [slackapi/hubot-slack](https://github.com/slackapi/hubot-slack) | 2,313 | 629 | 23 | MIT | 2024-08-12 | Slack Developer Kit for Hubot |
 | 36 | [js2coffee/js2coffee](https://github.com/js2coffee/js2coffee) | 2,076 | 195 | 99 | MIT | 2023-11-13 | Compile JavaScript to CoffeeScript |
 | 37 | [soyjavi/QuoJS](https://github.com/soyjavi/QuoJS) | 2,044 | 230 | 23 | MIT | 2018-09-03 | Micro #JavaScript Library for Mobile Devices |
 | 38 | [shadowsocks/shadowsocks-gui](https://github.com/shadowsocks/shadowsocks-gui) | 1,988 | 1,117 | 2 | NOASSERTION | 2018-09-24 | Shadowsocks GUI client |
@@ -77,7 +77,7 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 71 | [andreyvit/json-diff](https://github.com/andreyvit/json-diff) | 1,203 | 135 | 32 | MIT | 2026-11-08 | Structural diff for JSON files |
 | 72 | [boennemann/badges](https://github.com/boennemann/badges) | 1,200 | 717 | 9 | — | 2019-04-05 | :flower_playing_cards: Readme Badges – Gotta catch 'em all |
 | 73 | [pksunkara/octonode](https://github.com/pksunkara/octonode) | 1,181 | 232 | 25 | MIT | 2022-12-06 | github api v3 in nodejs |
-| 74 | [ccd0/4chan-x](https://github.com/ccd0/4chan-x) | 1,170 | 158 | 1,015 | NOASSERTION | 2026-08-27 | Adds various features to anonymous imageboards. |
+| 74 | [ccd0/4chan-x](https://github.com/ccd0/4chan-x) | 1,169 | 158 | 1,015 | NOASSERTION | 2026-08-27 | Adds various features to anonymous imageboards. |
 | 75 | [linemanjs/lineman](https://github.com/linemanjs/lineman) | 1,166 | 78 | 28 | MIT | 2021-11-12 | Lineman helps you build fat-client JavaScript apps. It produces happiness by building assets, mocking servers, runnin... |
 | 76 | [rs/pushd](https://github.com/rs/pushd) | 1,151 | 216 | 60 | MIT | 2020-07-15 | Blazing fast multi-protocol mobile and web push notification service |
 | 77 | [literallycanvas/literallycanvas](https://github.com/literallycanvas/literallycanvas) | 1,111 | 313 | 94 | BSD-2-Clause | 2020-05-29 | A canvas in your browser. Literally. |

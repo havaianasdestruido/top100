@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **47,516** total repositories matching `language
 | 25 | [libprima/prima](https://github.com/libprima/prima) | 423 | 55 | 70 | BSD-3-Clause | 2026-12-26 | PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the ref... |
 | 26 | [scivision/fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 421 | 72 | 1 | MIT | 2026-11-02 | Fortran 2018 standard examples with broad applications |
 | 27 | [MITgcm/MITgcm](https://github.com/MITgcm/MITgcm) | 416 | 300 | 154 | MIT | 2026-12-26 | M.I.T General Circulation Model master code and documentation repository |
-| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 411 | 826 | 364 | NOASSERTION | 2026-12-26 | Collection of builder repositories for BinaryBuilder.jl |
+| 28 | [JuliaPackaging/Yggdrasil](https://github.com/JuliaPackaging/Yggdrasil) | 411 | 826 | 363 | NOASSERTION | 2026-12-26 | Collection of builder repositories for BinaryBuilder.jl |
 | 29 | [libAtoms/QUIP](https://github.com/libAtoms/QUIP) | 406 | 132 | 119 | — | 2026-08-22 | libAtoms/QUIP molecular dynamics framework: https://libatoms.github.io |
 | 30 | [MODFLOW-ORG/modflow6](https://github.com/MODFLOW-ORG/modflow6) | 396 | 177 | 144 | NOASSERTION | 2026-12-26 | USGS Modular Hydrologic Model |
 | 31 | [FluidityProject/fluidity](https://github.com/FluidityProject/fluidity) | 389 | 120 | 33 | NOASSERTION | 2026-12-21 | Fluidity |
@@ -69,7 +69,7 @@ Ranked by stars. GitHub reports **47,516** total repositories matching `language
 | 63 | [wrf-model/WPS](https://github.com/wrf-model/WPS) | 267 | 207 | 53 | — | 2026-07-06 | The official repository for the WRF Preprocessing System (WPS) |
 | 64 | [epochpic/epoch](https://github.com/epochpic/epoch) | 267 | 85 | 79 | GPL-3.0 | 2026-12-19 | Particle-in-cell code for plasma physics simulations |
 | 65 | [pierrehirel/atomsk](https://github.com/pierrehirel/atomsk) | 261 | 83 | 4 | GPL-3.0 | 2026-12-17 | Atomsk: A Tool For Manipulating And Converting Atomic Data Files - |
-| 66 | [flame/libflame](https://github.com/flame/libflame) | 256 | 95 | 30 | NOASSERTION | 2026-12-16 | High-performance object-based library for DLA computations |
+| 66 | [flame/libflame](https://github.com/flame/libflame) | 256 | 96 | 31 | NOASSERTION | 2026-12-16 | High-performance object-based library for DLA computations |
 | 67 | [ExtremeFLOW/neko](https://github.com/ExtremeFLOW/neko) | 256 | 64 | 143 | NOASSERTION | 2026-12-26 | /ᐠ. ｡.ᐟ\ᵐᵉᵒʷˎˊ˗ |
 | 68 | [sundmanbo/opencalphad](https://github.com/sundmanbo/opencalphad) | 255 | 86 | 1 | — | 2026-12-17 | Open Calphad, thermodynamic calculation code |
 | 69 | [NCAR/wrf_hydro_nwm_public](https://github.com/NCAR/wrf_hydro_nwm_public) | 252 | 157 | 140 | NOASSERTION | 2026-12-11 | WRF-Hydro model code |

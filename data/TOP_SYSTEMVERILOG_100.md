@@ -95,7 +95,7 @@ Ranked by stars. GitHub reports **59,255** total repositories matching `language
 | 89 | [chipsalliance/caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) | 173 | 113 | 165 | Apache-2.0 | 2026-12-26 | HW Design Collateral  for Caliptra RoT IP |
 | 90 | [riscv-verification/RVVI](https://github.com/riscv-verification/RVVI) | 173 | 24 | 1 | — | 2026-11-11 | RISC-V Verification Interface |
 | 91 | [ijor/fx68k](https://github.com/ijor/fx68k) | 172 | 40 | 4 | GPL-3.0 | 2021-06-01 | FX68K 68000 cycle accurate SystemVerilog core |
-| 92 | [zeroasiccorp/umi](https://github.com/zeroasiccorp/umi) | 172 | 24 | 33 | Apache-2.0 | 2026-12-22 | Universal Memory Interface (UMI) |
+| 92 | [zeroasiccorp/umi](https://github.com/zeroasiccorp/umi) | 172 | 24 | 34 | Apache-2.0 | 2026-12-22 | Universal Memory Interface (UMI) |
 | 93 | [mayurkubavat/DV-Libraries](https://github.com/mayurkubavat/DV-Libraries) | 170 | 74 | 1 | Apache-2.0 | 2026-12-20 | Public Design Verification knowledge base, OOP/UVM pattern catalog, 13 reusable SV-2012/UVM/C11 libraries, and classi... |
 | 94 | [srg320/Saturn_MiSTer](https://github.com/srg320/Saturn_MiSTer) | 166 | 16 | 18 | — | 2023-10-04 |  |
 | 95 | [iammituraj/pequeno_riscv](https://github.com/iammituraj/pequeno_riscv) | 165 | 15 | 0 | Apache-2.0 | 2026-08-21 | Pequeno R5 (PQR5) is a 5-stage pipelined in-order RISC-V CPU Core compliant with RV32IM ISA. |

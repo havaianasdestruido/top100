@@ -1,27 +1,27 @@
 # Top 100 Dart repositories on GitHub
 
-Ranked by stars. GitHub reports **2,285,249** total repositories matching `language:Dart`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,285,255** total repositories matching `language:Dart`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [flutter/flutter](https://github.com/flutter/flutter) | 181,853 | 31,537 | 13,867 | BSD-3-Clause | 2026-12-25 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
-| 2 | [localsend/localsend](https://github.com/localsend/localsend) | 106,522 | 6,269 | 1,210 | Apache-2.0 | 2026-12-25 | An open-source cross-platform alternative to AirDrop |
+| 1 | [flutter/flutter](https://github.com/flutter/flutter) | 181,853 | 31,537 | 13,866 | BSD-3-Clause | 2026-12-25 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
+| 2 | [localsend/localsend](https://github.com/localsend/localsend) | 106,524 | 6,269 | 1,210 | Apache-2.0 | 2026-12-25 | An open-source cross-platform alternative to AirDrop |
 | 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80,952 | 6,539 | 817 | AGPL-3.0 | 2026-12-23 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more ... |
-| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 79,898 | 3,334 | 2,200 | AGPL-3.0 | 2026-12-26 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 5 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 73,438 | 4,894 | 211 | GPL-3.0 | 2026-12-23 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 79,912 | 3,334 | 2,200 | AGPL-3.0 | 2026-12-26 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 5 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 73,440 | 4,894 | 211 | GPL-3.0 | 2026-12-23 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. |
 | 6 | [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | 62,341 | 6,953 | 62 | — | 2026-09-03 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. |
-| 7 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 47,062 | 1,636 | 723 | GPL-3.0 | 2026-12-26 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 |
+| 7 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 47,063 | 1,636 | 723 | GPL-3.0 | 2026-12-26 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 |
 | 8 | [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) | 35,456 | 3,382 | 68 | GPL-3.0 | 2026-12-26 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-... |
-| 9 | [ente/ente](https://github.com/ente/ente) | 31,380 | 2,038 | 200 | AGPL-3.0 | 2026-12-25 | 💚 End-to-end encrypted cloud for everything. |
+| 9 | [ente/ente](https://github.com/ente/ente) | 31,381 | 2,038 | 200 | AGPL-3.0 | 2026-12-25 | 💚 End-to-end encrypted cloud for everything. |
 | 10 | [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | 23,585 | 3,729 | 193 | NOASSERTION | 2023-12-11 | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 |
-| 11 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 23,120 | 792 | 426 | GPL-3.0 | 2026-12-23 | Get Android app updates straight from the source. |
+| 11 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 23,121 | 792 | 426 | GPL-3.0 | 2026-12-23 | Get Android app updates straight from the source. |
 | 12 | [mitesh77/Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | 22,864 | 4,756 | 15 | NOASSERTION | 2025-12-16 | completely free for everyone. Its build-in Flutter Dart. |
-| 13 | [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 22,750 | 1,992 | 596 | GPL-3.0 | 2026-12-26 | PiliPlus |
+| 13 | [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 22,750 | 1,992 | 597 | GPL-3.0 | 2026-12-26 | PiliPlus |
 | 14 | [iampawan/FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps) | 21,480 | 3,744 | 41 | — | 2024-08-09 | [Example APPS] Basic Flutter apps, for flutter devs. |
 | 15 | [flutter/samples](https://github.com/flutter/samples) | 19,305 | 7,811 | 14 | NOASSERTION | 2026-12-07 | A collection of Flutter examples and demos |
 | 16 | [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) | 17,698 | 9,531 | 1 | BSD-3-Clause | 2023-02-22 | Plugins for Flutter maintained by the Flutter team |
 | 17 | [getlantern/lantern](https://github.com/getlantern/lantern) | 17,356 | 11,035 | 30 | GPL-3.0 | 2026-12-24 | Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, a... |
-| 18 | [KaringX/karing](https://github.com/KaringX/karing) | 16,824 | 1,402 | 228 | NOASSERTION | 2026-12-25 | Simple & Powerful proxy utility, Support routing rules for clash/sing-box |
+| 18 | [KaringX/karing](https://github.com/KaringX/karing) | 16,824 | 1,402 | 231 | NOASSERTION | 2026-12-25 | Simple & Powerful proxy utility, Support routing rules for clash/sing-box |
 | 19 | [xiaoyaocz/dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) | 16,313 | 3,279 | 259 | GPL-3.0 | 2026-12-24 | 简简单单的看直播 |
 | 20 | [bagisto/opensource-ecommerce-mobile-app](https://github.com/bagisto/opensource-ecommerce-mobile-app) | 16,256 | 342 | 2 | — | 2026-11-27 | This open-source mobile ecommerce app seamlessly transforms your Bagisto store into a powerful mobile platform, provi... |
 | 21 | [CarGuo/gsy_github_app_flutter](https://github.com/CarGuo/gsy_github_app_flutter) | 15,520 | 2,615 | 5 | Apache-2.0 | 2026-12-26 | Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。GSYGithubApp 系列的优势：我们目前已经拥有 Flutter、Weex、ReactNative、Kotlin View、Kotlin Jetpack Compo... |
@@ -36,11 +36,11 @@ Ranked by stars. GitHub reports **2,285,249** total repositories matching `langu
 | 30 | [jonataslaw/getx](https://github.com/jonataslaw/getx) | 11,196 | 1,847 | 1,191 | MIT | 2026-10-31 | Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get. |
 | 31 | [flame-engine/flame](https://github.com/flame-engine/flame) | 10,846 | 1,079 | 81 | MIT | 2026-12-25 | A Flutter based game engine. |
 | 32 | [Sle2p/AniCh](https://github.com/Sle2p/AniCh) | 9,666 | 201 | 86 | — | 2026-12-19 | 一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。 |
-| 33 | [Anxcye/anx-reader](https://github.com/Anxcye/anx-reader) | 9,545 | 716 | 112 | MIT | 2026-12-26 | Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused. |
-| 34 | [lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox) | 9,431 | 628 | 19 | AGPL-3.0 | 2026-12-26 | 💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agen... |
+| 33 | [Anxcye/anx-reader](https://github.com/Anxcye/anx-reader) | 9,545 | 717 | 112 | MIT | 2026-12-26 | Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused. |
+| 34 | [lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox) | 9,432 | 628 | 19 | AGPL-3.0 | 2026-12-26 | 💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agen... |
 | 35 | [firebase/flutterfire](https://github.com/firebase/flutterfire) | 9,285 | 4,138 | 105 | BSD-3-Clause | 2026-12-23 | 🔥 A collection of Firebase plugins for Flutter apps. |
 | 36 | [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) | 9,085 | 1,858 | 52 | — | 2024-03-20 | 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。 |
-| 37 | [mornyeapp/Mornye](https://github.com/mornyeapp/Mornye) | 8,925 | 534 | 503 | LGPL-3.0 | 2026-12-24 | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open sourc... |
+| 37 | [mornyeapp/Mornye](https://github.com/mornyeapp/Mornye) | 8,926 | 534 | 503 | LGPL-3.0 | 2026-12-24 | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open sourc... |
 | 38 | [brianegan/flutter_architecture_samples](https://github.com/brianegan/flutter_architecture_samples) | 8,918 | 1,702 | 49 | BSD-3-Clause | 2025-11-06 | TodoMVC for Flutter |
 | 39 | [toly1994328/FlutterUnit](https://github.com/toly1994328/FlutterUnit) | 8,844 | 1,402 | 73 | GPL-3.0 | 2026-12-21 | All Platform Flutter Experience App |
 | 40 | [wgh136/PicaComic](https://github.com/wgh136/PicaComic) | 8,658 | 1,115 | 56 | MIT | 2024-12-21 | A comic app built with Flutter, supporting multiple comic sources. |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **2,285,249** total repositories matching `langu
 | 68 | [flutter/packages](https://github.com/flutter/packages) | 5,365 | 4,193 | 403 | BSD-3-Clause | 2026-12-26 | A collection of useful packages maintained by the Flutter team |
 | 69 | [echo-loop/Echo-Loop](https://github.com/echo-loop/Echo-Loop) | 5,328 | 545 | 50 | NOASSERTION | 2026-12-26 | Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。 |
 | 70 | [rrousselGit/provider](https://github.com/rrousselGit/provider) | 5,243 | 527 | 44 | MIT | 2026-12-10 | InheritedWidgets, but simple |
-| 71 | [saber-notes/saber](https://github.com/saber-notes/saber) | 5,225 | 474 | 437 | GPL-3.0 | 2026-12-22 | The cross-platform open-source app built for handwriting |
+| 71 | [saber-notes/saber](https://github.com/saber-notes/saber) | 5,226 | 474 | 437 | GPL-3.0 | 2026-12-22 | The cross-platform open-source app built for handwriting |
 | 72 | [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | 5,203 | 616 | 777 | AGPL-3.0 | 2026-12-26 | A Flutter LLM Chat Client. Support Mobile & Desktop. |
 | 73 | [Xanerix/guoapp](https://github.com/Xanerix/guoapp) | 5,126 | 648 | 30 | GPL-3.0 | 2026-12-26 | Flutter 多端独立影视应用 |
 | 74 | [bepass-org/oblivion](https://github.com/bepass-org/oblivion) | 4,934 | 653 | 35 | MIT | 2026-12-20 | Unofficial warp client for android |
@@ -86,9 +86,9 @@ Ranked by stars. GitHub reports **2,285,249** total repositories matching `langu
 | 80 | [gskinnerTeam/flutter_vignettes](https://github.com/gskinnerTeam/flutter_vignettes) | 4,734 | 999 | 5 | MIT | 2024-04-30 | A collection of fun Flutter experiments, created by gskinner, in partnership with Google. |
 | 81 | [lohanidamodar/flutter_ui_challenges](https://github.com/lohanidamodar/flutter_ui_challenges) | 4,733 | 1,373 | 1 | MIT | 2024-08-18 | Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linu... |
 | 82 | [finamp-app/finamp](https://github.com/finamp-app/finamp) | 4,714 | 368 | 458 | MPL-2.0 | 2026-12-25 | An open source music player made for Jellyfin |
-| 83 | [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4,621 | 461 | 91 | GPL-3.0 | 2026-12-26 | Unlock the full potential of music: Stream effortlessly with one app! |
+| 83 | [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4,622 | 462 | 91 | GPL-3.0 | 2026-12-26 | Unlock the full potential of music: Stream effortlessly with one app! |
 | 84 | [gskinnerTeam/flutter-wonderous-app](https://github.com/gskinnerTeam/flutter-wonderous-app) | 4,524 | 1,046 | 36 | MIT | 2026-12-15 | A showcase app for the Flutter SDK. Wonderous will educate and entertain as you uncover information about some of the... |
-| 85 | [edde746/plezy](https://github.com/edde746/plezy) | 4,491 | 582 | 363 | GPL-3.0 | 2026-12-26 | Modern cross-platform media server client built with Flutter |
+| 85 | [edde746/plezy](https://github.com/edde746/plezy) | 4,491 | 582 | 364 | GPL-3.0 | 2026-12-26 | Modern cross-platform media server client built with Flutter |
 | 86 | [isar/hive](https://github.com/isar/hive) | 4,383 | 445 | 569 | Apache-2.0 | 2024-06-28 | Lightweight and blazing fast key-value database written in pure Dart. |
 | 87 | [GitJournal/GitJournal](https://github.com/GitJournal/GitJournal) | 4,261 | 320 | 135 | AGPL-3.0 | 2026-05-26 | Mobile first Note Taking integrated with Git |
 | 88 | [sass/dart-sass](https://github.com/sass/dart-sass) | 4,252 | 449 | 73 | MIT | 2026-12-22 | The reference implementation of Sass, written in Dart. |
@@ -98,7 +98,7 @@ Ranked by stars. GitHub reports **2,285,249** total repositories matching `langu
 | 92 | [xuelongqy/flutter_easy_refresh](https://github.com/xuelongqy/flutter_easy_refresh) | 4,067 | 647 | 5 | MIT | 2026-10-23 | A flutter widget that provides pull-down refresh and pull-up load. |
 | 93 | [OpenFlutter/flutter_screenutil](https://github.com/OpenFlutter/flutter_screenutil) | 4,016 | 510 | 35 | Apache-2.0 | 2025-06-23 | Flutter screen adaptation, font adaptation, get screen information |
 | 94 | [isar/isar](https://github.com/isar/isar) | 4,006 | 592 | 185 | Apache-2.0 | 2025-06-14 | Extremely fast, easy to use, and fully async NoSQL database for Flutter |
-| 95 | [TomBursch/kitchenowl](https://github.com/TomBursch/kitchenowl) | 3,963 | 311 | 405 | AGPL-3.0 | 2026-11-30 | KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flu... |
+| 95 | [TomBursch/kitchenowl](https://github.com/TomBursch/kitchenowl) | 3,963 | 311 | 406 | AGPL-3.0 | 2026-11-30 | KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flu... |
 | 96 | [gskinnerTeam/flutter-folio](https://github.com/gskinnerTeam/flutter-folio) | 3,924 | 771 | 42 | MIT | 2022-08-30 | A platform adaptive Flutter app for desktop, mobile and web. |
 | 97 | [crazycodeboy/awesome-flutter-cn](https://github.com/crazycodeboy/awesome-flutter-cn) | 3,826 | 451 | 1 | — | 2026-12-14 | 一个很棒的Flutter学习资源，官方教程，插件，工具，文章，App，视频教程等的资源列表 |
 | 98 | [pichillilorenzo/flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) | 3,801 | 2,192 | 231 | Apache-2.0 | 2026-02-10 | A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser w... |

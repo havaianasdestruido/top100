@@ -1,6 +1,6 @@
 # Top 100 Assembly repositories on GitHub
 
-Ranked by stars. GitHub reports **225,407** total repositories matching `language:Assembly`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **225,408** total repositories matching `language:Assembly`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Ranked by stars. GitHub reports **225,407** total repositories matching `languag
 | 5 | [leachim6/hello-world](https://github.com/leachim6/hello-world) | 12,083 | 2,125 | 123 | MIT | 2026-01-19 | Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md... |
 | 6 | [corkami/pics](https://github.com/corkami/pics) | 11,531 | 794 | 5 | — | 2024-02-18 | File formats dissections and more... |
 | 7 | [kanaka/mal](https://github.com/kanaka/mal) | 10,795 | 2,717 | 62 | NOASSERTION | 2025-10-22 | mal - Make a Lisp |
-| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 9,637 | 1,427 | 68 | NOASSERTION | 2026-12-26 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090... |
+| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 9,639 | 1,427 | 68 | NOASSERTION | 2026-12-26 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090... |
 | 9 | [dspinellis/unix-history-repo](https://github.com/dspinellis/unix-history-repo) | 7,333 | 506 | 0 | NOASSERTION | 2026-01-05 | Continuous Unix commit history from 1970 until today |
 | 10 | [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II) | 6,936 | 750 | 6 | NOASSERTION | 2024-09-27 | A running-jumping-swordfighting game I made on the Apple II from 1985-89 |
 | 11 | [BLAKE3-team/BLAKE3](https://github.com/BLAKE3-team/BLAKE3) | 6,591 | 510 | 217 | Apache-2.0 | 2026-12-22 | the official Rust and C implementations of the BLAKE3 cryptographic hash function |
@@ -63,7 +63,7 @@ Ranked by stars. GitHub reports **225,407** total repositories matching `languag
 | 57 | [RandalLinden/DOOM-FX](https://github.com/RandalLinden/DOOM-FX) | 1,254 | 121 | 1 | GPL-3.0 | 2022-06-19 | Doom/FX for Super Nintendo with SuperFX GSU2A |
 | 58 | [alvin-tosh/Malware-Exhibit](https://github.com/alvin-tosh/Malware-Exhibit) | 1,208 | 196 | 0 | MIT | 2024-01-12 | 🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have  Compiled & analysed by researchers🔥 to understand more about... |
 | 59 | [ROCm/MIOpen](https://github.com/ROCm/MIOpen) | 1,196 | 269 | 14 | NOASSERTION | 2026-11-13 | [DEPRECATED] Moved to ROCm/rocm-libraries repo |
-| 60 | [z88dk/z88dk](https://github.com/z88dk/z88dk) | 1,171 | 217 | 102 | NOASSERTION | 2026-12-26 | The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries. |
+| 60 | [z88dk/z88dk](https://github.com/z88dk/z88dk) | 1,171 | 217 | 103 | NOASSERTION | 2026-12-26 | The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries. |
 | 61 | [nornagon/jonesforth](https://github.com/nornagon/jonesforth) | 1,144 | 160 | 4 | — | 2023-04-04 | Mirror of JONESFORTH |
 | 62 | [DOS-History/Paterson-Listings](https://github.com/DOS-History/Paterson-Listings) | 1,141 | 136 | 1 | MIT | 2026-09-06 | Transcription of Tim Paterson's DOS printouts. |
 | 63 | [adriancable/8086tiny](https://github.com/adriancable/8086tiny) | 1,132 | 222 | 13 | MIT | 2022-09-07 | Official repository for 8086tiny: a tiny PC emulator/virtual machine |

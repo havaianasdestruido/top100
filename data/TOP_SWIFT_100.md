@@ -1,24 +1,24 @@
 # Top 100 Swift repositories on GitHub
 
-Ranked by stars. GitHub reports **1,832,761** total repositories matching `language:Swift`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,832,775** total repositories matching `language:Swift`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121,825 | 11,894 | 3,671 | CC0-1.0 | 2026-12-26 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different... |
+| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121,827 | 11,894 | 3,671 | CC0-1.0 | 2026-12-26 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different... |
 | 2 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,769 | 10,969 | 9,766 | Apache-2.0 | 2026-12-25 | The Swift Programming Language |
 | 3 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 54,439 | 7,032 | 39 | MIT | 2026-08-27 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects |
 | 4 | [apple/container](https://github.com/apple/container) | 52,824 | 1,820 | 629 | Apache-2.0 | 2026-12-23 | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift,... |
-| 5 | [iina/iina](https://github.com/iina/iina) | 47,707 | 3,048 | 2,049 | GPL-3.0 | 2026-12-26 | The modern video player for macOS. |
+| 5 | [iina/iina](https://github.com/iina/iina) | 47,708 | 3,048 | 2,049 | GPL-3.0 | 2026-12-26 | The modern video player for macOS. |
 | 6 | [exelban/stats](https://github.com/exelban/stats) | 44,255 | 1,729 | 30 | MIT | 2026-12-26 | macOS system monitor in your menu bar |
 | 7 | [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | 42,392 | 7,636 | 48 | MIT | 2026-12-06 | Elegant HTTP Networking in Swift |
-| 8 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,109 | 2,277 | 2,431 | GPL-3.0 | 2026-12-21 | Free and open-source macOS menu bar toolkit. |
-| 9 | [utmapp/UTM](https://github.com/utmapp/UTM) | 37,633 | 1,960 | 1,084 | Apache-2.0 | 2026-11-18 | Virtual machines for iOS and macOS |
+| 8 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,109 | 2,278 | 2,431 | GPL-3.0 | 2026-12-21 | Free and open-source macOS menu bar toolkit. |
+| 9 | [utmapp/UTM](https://github.com/utmapp/UTM) | 37,635 | 1,960 | 1,084 | Apache-2.0 | 2026-11-18 | Virtual machines for iOS and macOS |
 | 10 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,425 | 5,911 | 440 | Unlicense | 2026-12-26 | bluetooth mesh chat, IRC vibes |
-| 11 | [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) | 35,102 | 1,070 | 36 | MIT | 2026-12-20 | 🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys... |
+| 11 | [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) | 35,103 | 1,070 | 36 | MIT | 2026-12-20 | 🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys... |
 | 12 | [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | 32,863 | 7,665 | 3 | GPL-3.0 | 2026-12-24 | Shadowsocks GUI client for mac OS |
 | 13 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | 30,568 | 1,083 | 33 | NOASSERTION | 2026-12-22 | Move and resize windows on macOS with keyboard shortcuts and snap areas |
 | 14 | [jordanbaird/Ice](https://github.com/jordanbaird/Ice) | 30,291 | 1,098 | 460 | GPL-3.0 | 2026-10-06 | Powerful menu bar manager for macOS |
-| 15 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,330 | 2,790 | 16,527 | NOASSERTION | 2026-12-26 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multita... |
+| 15 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,330 | 2,790 | 16,532 | NOASSERTION | 2026-12-26 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multita... |
 | 16 | [kodecocodes/swift-algorithm-club](https://github.com/kodecocodes/swift-algorithm-club) | 29,038 | 4,907 | 62 | MIT | 2024-12-06 | Algorithms and data structures in Swift, with explanations! |
 | 17 | [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) | 27,953 | 5,959 | 978 | Apache-2.0 | 2026-03-07 | Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart. |
 | 18 | [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) | 26,993 | 3,856 | 48 | Apache-2.0 | 2026-12-26 | An iOS library to natively render After Effects vector animations |
@@ -35,7 +35,7 @@ Ranked by stars. GitHub reports **1,832,761** total repositories matching `langu
 | 29 | [Caldis/Mos](https://github.com/Caldis/Mos) | 22,232 | 732 | 458 | NOASSERTION | 2026-12-24 | 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  \|  A lightweight tool used to smooth scrolling and set scroll dire... |
 | 30 | [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) | 21,367 | 1,059 | 17 | MIT | 2026-05-16 | Apple TV Aerial Screensaver for Mac |
 | 31 | [SnapKit/SnapKit](https://github.com/SnapKit/SnapKit) | 20,340 | 2,042 | 12 | MIT | 2026-07-13 | A Swift Autolayout DSL for iOS & OS X |
-| 32 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 19,841 | 1,436 | 171 | MIT | 2026-12-26 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
+| 32 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 19,843 | 1,436 | 171 | MIT | 2026-12-26 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
 | 33 | [realm/SwiftLint](https://github.com/realm/SwiftLint) | 19,829 | 2,371 | 560 | MIT | 2026-12-25 | A tool to enforce Swift style and conventions. |
 | 34 | [ReactiveCocoa/ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) | 19,767 | 3,403 | 12 | MIT | 2025-09-12 | Cocoa framework and Obj-C dynamism bindings for ReactiveSwift. |
 | 35 | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 19,458 | 1,941 | 14 | MIT | 2026-12-25 | The Photoshop alternative for Mac |
@@ -64,7 +64,7 @@ Ranked by stars. GitHub reports **1,832,761** total repositories matching `langu
 | 58 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13,826 | 1,071 | 190 | GPL-3.0 | 2026-12-26 | Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, i... |
 | 59 | [sunnyyoung/WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | 13,826 | 1,675 | 118 | AGPL-3.0 | 2026-02-08 | A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨 |
 | 60 | [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) | 13,752 | 1,614 | 131 | MIT | 2026-09-09 | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
-| 61 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 13,419 | 413 | 26 | GPL-3.0 | 2026-12-26 | The open source menu bar manager. Home of Thaw and Punkto |
+| 61 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 13,421 | 413 | 25 | GPL-3.0 | 2026-12-26 | The open source menu bar manager. Home of Thaw and Punkto |
 | 62 | [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | 13,347 | 1,566 | 100 | Apache-2.0 | 2026-12-26 | Agent S: the state-of-the-art open source computer use agents |
 | 63 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | 13,090 | 3,322 | 1,389 | MPL-2.0 | 2026-12-24 | Firefox for iOS |
 | 64 | [Juanpe/SkeletonView](https://github.com/Juanpe/SkeletonView) | 12,898 | 1,122 | 98 | MIT | 2026-06-23 | ☠️ An elegant way to show users that something is happening and also prepare them to which contents they are awaiting |
@@ -81,7 +81,7 @@ Ranked by stars. GitHub reports **1,832,761** total repositories matching `langu
 | 75 | [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | 11,084 | 740 | 3 | NOASSERTION | 2026-12-23 | A native macOS launcher built for productivity. Fast, lightweight, and open source. |
 | 76 | [Ramotion/animated-tab-bar](https://github.com/Ramotion/animated-tab-bar) | 11,077 | 1,298 | 18 | MIT | 2022-01-26 | :octocat: RAMAnimatedTabBarController is a Swift UI module library for adding animation to iOS tabbar items and icons... |
 | 77 | [Sjj1024/PakePlus-iOS](https://github.com/Sjj1024/PakePlus-iOS) | 11,060 | 8,041 | 3 | MIT | 2026-07-12 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
-| 78 | [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 11,019 | 1,291 | 109 | MIT | 2026-12-26 | Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. \| 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。... |
+| 78 | [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 11,021 | 1,291 | 109 | MIT | 2026-12-26 | Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. \| 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。... |
 | 79 | [ninjaprox/NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) | 10,704 | 1,151 | 1 | MIT | 2026-03-18 | A collection of awesome loading animations |
 | 80 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 10,644 | 802 | 615 | MIT | 2026-12-26 | RSS reader for macOS and iOS. |
 | 81 | [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) | 10,591 | 468 | 264 | GPL-3.0 | 2026-07-09 | FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free a... |

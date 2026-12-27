@@ -1,13 +1,13 @@
 # Top 100 Dockerfile repositories on GitHub
 
-Ranked by stars. GitHub reports **714,863** total repositories matching `language:Dockerfile`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **714,860** total repositories matching `language:Dockerfile`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,819 | 10,684 | 145 | CC-BY-SA-4.0 | 2026-06-15 | ✅ The Node.js best practices list (July 2026) |
 | 2 | [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | 66,311 | 4,818 | 4,736 | Apache-2.0 | 2024-08-07 | The best way to write secure and reliable applications. Write nothing; deploy nowhere. |
 | 3 | [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23,889 | 1,184 | 80 | — | 2025-06-27 | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applic... |
-| 4 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | 21,675 | 4,836 | 54 | MIT | 2026-12-23 | Pre-Built Vulnerable Environments Based on Docker-Compose |
+| 4 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | 21,676 | 4,836 | 54 | MIT | 2026-12-23 | Pre-Built Vulnerable Environments Based on Docker-Compose |
 | 5 | [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) | 15,386 | 1,142 | 18 | NOASSERTION | 2026-09-07 | Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖 |
 | 6 | [jaywcjlove/reference](https://github.com/jaywcjlove/reference) | 15,251 | 2,216 | 195 | MIT | 2026-12-26 | 面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。 |
 | 7 | [jessfraz/dockerfiles](https://github.com/jessfraz/dockerfiles) | 13,937 | 2,481 | 76 | MIT | 2024-07-06 | Various Dockerfiles I use on the desktop and on servers. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **714,863** total repositories matching `languag
 | 34 | [nginx-boilerplate/nginx-boilerplate](https://github.com/nginx-boilerplate/nginx-boilerplate) | 2,428 | 187 | 1 | MIT | 2018-07-26 | Awesome Nginx configuration template |
 | 35 | [Urigo/angular-meteor](https://github.com/Urigo/angular-meteor) | 2,329 | 599 | 25 | MIT | 2023-05-02 | Angular and Meteor - The perfect stack |
 | 36 | [11notes/docker-kms](https://github.com/11notes/docker-kms) | 2,298 | 203 | 2 | MIT | 2026-12-10 | Activate any version of Windows and Office, forever |
-| 37 | [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) | 2,160 | 1,448 | 203 | Apache-2.0 | 2026-12-26 |  |
+| 37 | [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) | 2,161 | 1,448 | 203 | Apache-2.0 | 2026-12-26 |  |
 | 38 | [AndreRH/hangover](https://github.com/AndreRH/hangover) | 2,094 | 142 | 24 | LGPL-2.1 | 2026-12-24 | Hangover runs Win64 and Win32 applications on arm64 Linux |
 | 39 | [sherifabdlnaby/elastdocker](https://github.com/sherifabdlnaby/elastdocker) | 2,067 | 339 | 4 | MIT | 2026-12-26 | 🐳  Elastic Stack (ELK) v9+ on Docker with Compose. Pre-configured out of the box to enable Logging, Metrics, APM, Ale... |
 | 40 | [lukechilds/dockerpi](https://github.com/lukechilds/dockerpi) | 2,045 | 215 | 47 | MIT | 2023-12-21 | A Virtualised Raspberry Pi inside a Docker image |

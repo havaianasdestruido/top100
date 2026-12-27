@@ -1,6 +1,6 @@
 # Top 100 Objective-C repositories on GitHub
 
-Ranked by stars. GitHub reports **546,134** total repositories matching `language:Objective-C`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **546,135** total repositories matching `language:Objective-C`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -18,8 +18,8 @@ Ranked by stars. GitHub reports **546,134** total repositories matching `languag
 | 12 | [FLEXTool/FLEX](https://github.com/FLEXTool/FLEX) | 14,662 | 1,798 | 52 | NOASSERTION | 2026-10-18 | An in-app debugging and exploration tool for iOS |
 | 13 | [marcuswestin/WebViewJavascriptBridge](https://github.com/marcuswestin/WebViewJavascriptBridge) | 14,286 | 2,940 | 105 | MIT | 2024-08-01 | An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebViews/WebViews |
 | 14 | [TKkk-iOSer/WeChatPlugin-MacOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS) | 14,277 | 2,419 | 152 | MIT | 2024-06-09 | 微信小助手 |
-| 15 | [darlinghq/darling](https://github.com/darlinghq/darling) | 14,113 | 609 | 654 | GPL-3.0 | 2026-12-26 | Darwin/macOS emulation layer for Linux |
-| 16 | [objective-see/LuLu](https://github.com/objective-see/LuLu) | 13,958 | 654 | 565 | GPL-3.0 | 2026-12-04 | LuLu is the free open-source macOS firewall |
+| 15 | [darlinghq/darling](https://github.com/darlinghq/darling) | 14,113 | 609 | 655 | GPL-3.0 | 2026-12-26 | Darwin/macOS emulation layer for Linux |
+| 16 | [objective-see/LuLu](https://github.com/objective-see/LuLu) | 13,959 | 654 | 565 | GPL-3.0 | 2026-12-04 | LuLu is the free open-source macOS firewall |
 | 17 | [ibireme/YYKit](https://github.com/ibireme/YYKit) | 13,948 | 3,696 | 309 | MIT | 2024-06-25 | A collection of iOS components. |
 | 18 | [ccgus/fmdb](https://github.com/ccgus/fmdb) | 13,813 | 2,729 | 270 | NOASSERTION | 2026-10-29 | A Cocoa / Objective-C wrapper around SQLite |
 | 19 | [CoderMJLee/MJRefresh](https://github.com/CoderMJLee/MJRefresh) | 13,791 | 3,509 | 57 | MIT | 2025-11-11 | An easy way to use pull-to-refresh. |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **546,134** total repositories matching `languag
 | 67 | [Tencent/QMUI_iOS](https://github.com/Tencent/QMUI_iOS) | 7,191 | 1,444 | 211 | NOASSERTION | 2026-11-30 | QMUI iOS——致力于提高项目 UI 开发效率的解决方案 |
 | 68 | [MatthewYork/DateTools](https://github.com/MatthewYork/DateTools) | 7,163 | 933 | 108 | MIT | 2026-10-27 | Dates and times made easy in iOS |
 | 69 | [facebookarchive/three20](https://github.com/facebookarchive/three20) | 7,147 | 1,447 | 204 | NOASSERTION | 2017-05-02 | Three20 is an Objective-C library for iPhone developers |
-| 70 | [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) | 7,143 | 289 | 32 | MIT | 2026-12-23 | Prevents your Mac from going to sleep. |
+| 70 | [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) | 7,144 | 289 | 32 | MIT | 2026-12-23 | Prevents your Mac from going to sleep. |
 | 71 | [jverdi/JVFloatLabeledTextField](https://github.com/jverdi/JVFloatLabeledTextField) | 7,125 | 717 | 28 | MIT | 2023-04-17 | UITextField subclass with floating labels - inspired by Matt D. Smith's design: http://dribbble.com/shots/1254439--GI... |
 | 72 | [renzifeng/ZFPlayer](https://github.com/renzifeng/ZFPlayer) | 7,124 | 1,767 | 255 | MIT | 2024-05-24 | Support customization of any player SDK and control layer(支持定制任何播放器SDK和控制层) |
 | 73 | [Kapeli/Dash-iOS](https://github.com/Kapeli/Dash-iOS) | 7,086 | 903 | 38 | NOASSERTION | 2021-03-28 | Dash for iOS was discontinued. Please check out Dash for macOS instead. |

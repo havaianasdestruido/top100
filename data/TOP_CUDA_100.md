@@ -1,6 +1,6 @@
 # Top 100 Cuda repositories on GitHub
 
-Ranked by stars. GitHub reports **45,621** total repositories matching `language:Cuda`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **45,623** total repositories matching `language:Cuda`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|

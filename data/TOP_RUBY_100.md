@@ -1,36 +1,36 @@
 # Top 100 Ruby repositories on GitHub
 
-Ranked by stars. GitHub reports **2,977,451** total repositories matching `language:Ruby`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,977,454** total repositories matching `language:Ruby`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rails/rails](https://github.com/rails/rails) | 59,268 | 22,390 | 1,655 | MIT | 2026-12-26 | Ruby on Rails |
+| 1 | [rails/rails](https://github.com/rails/rails) | 59,269 | 22,390 | 1,656 | MIT | 2026-12-26 | Ruby on Rails |
 | 2 | [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | 54,136 | 5,649 | 0 | AGPL-3.0 | 2025-07-24 | The personal finance app for everyone |
 | 3 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51,848 | 10,318 | 328 | MIT | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
 | 4 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | 50,931 | 7,592 | 4,758 | AGPL-3.0 | 2026-12-26 | Your self-hosted, globally interconnected microblogging community |
 | 5 | [huginn/huginn](https://github.com/huginn/huginn) | 50,918 | 4,401 | 686 | MIT | 2026-12-26 | Create agents that monitor and act on your behalf.  Your agents are standing by! |
-| 6 | [Homebrew/brew](https://github.com/Homebrew/brew) | 50,647 | 11,478 | 13 | BSD-2-Clause | 2026-12-26 | 🍺 The Package Manager for Everywhere |
-| 7 | [discourse/discourse](https://github.com/discourse/discourse) | 48,231 | 9,068 | 366 | GPL-2.0 | 2026-12-26 | A platform for community discussion. Free, open, simple. |
+| 6 | [Homebrew/brew](https://github.com/Homebrew/brew) | 50,647 | 11,478 | 14 | BSD-2-Clause | 2026-12-26 | 🍺 The Package Manager for Everywhere |
+| 7 | [discourse/discourse](https://github.com/discourse/discourse) | 48,231 | 9,068 | 365 | GPL-2.0 | 2026-12-26 | A platform for community discussion. Free, open, simple. |
 | 8 | [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,710 | 6,093 | 569 | MIT | 2026-12-26 | 🚀 The easiest way to automate building and releasing your iOS and Android apps |
-| 9 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,968 | 10,249 | 1,749 | NOASSERTION | 2026-12-25 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Clou... |
+| 9 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,969 | 10,249 | 1,749 | NOASSERTION | 2026-12-25 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Clou... |
 | 10 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39,899 | 15,132 | 721 | NOASSERTION | 2026-12-24 | Metasploit Framework |
 | 11 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39,759 | 2,673 | 180 | MPL-2.0 | 2026-12-26 | API Documentation Browser |
 | 12 | [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs) | 39,158 | 2,082 | 154 | — | 2024-08-21 | A curated list of engineering blogs |
 | 13 | [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 33,855 | 3,590 | 66 | — | 2024-06-02 | A curated list of awesome awesomeness |
 | 14 | [hashicorp/vagrant](https://github.com/hashicorp/vagrant) | 27,248 | 4,410 | 763 | MIT | 2026-12-14 | Vagrant is a tool for building and distributing development environments. |
-| 15 | [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,447 | 3,171 | 50 | CC0-1.0 | 2026-11-11 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
+| 15 | [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,447 | 3,172 | 51 | CC0-1.0 | 2026-11-11 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
 | 16 | [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) | 24,539 | 5,847 | 42 | NOASSERTION | 2026-10-23 | GitLab CE Mirror \| Please open new issues in our issue tracker on GitLab.com |
 | 17 | [heartcombo/devise](https://github.com/heartcombo/devise) | 24,336 | 5,448 | 254 | MIT | 2026-10-06 | Flexible authentication solution for Rails with Warden. |
-| 18 | [ruby/ruby](https://github.com/ruby/ruby) | 23,948 | 5,750 | 904 | NOASSERTION | 2026-12-26 | The Ruby Programming Language |
-| 19 | [forem/forem](https://github.com/forem/forem) | 22,861 | 4,190 | 220 | AGPL-3.0 | 2026-12-26 | For empowering community 🌱 |
-| 20 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 22,364 | 12,325 | 51 | BSD-2-Clause | 2026-12-26 | 🍻 Default casks (upstream binary packages) for the package manager for everywhere |
-| 21 | [we-promise/sure](https://github.com/we-promise/sure) | 19,757 | 1,759 | 1,228 | AGPL-3.0 | 2026-12-26 | The personal finance app for everyone (by everyone) |
+| 18 | [ruby/ruby](https://github.com/ruby/ruby) | 23,949 | 5,750 | 904 | NOASSERTION | 2026-12-26 | The Ruby Programming Language |
+| 19 | [forem/forem](https://github.com/forem/forem) | 22,860 | 4,190 | 219 | AGPL-3.0 | 2026-12-26 | For empowering community 🌱 |
+| 20 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 22,364 | 12,325 | 30 | BSD-2-Clause | 2026-12-26 | 🍻 Default casks (upstream binary packages) for the package manager for everywhere |
+| 21 | [we-promise/sure](https://github.com/we-promise/sure) | 19,757 | 1,760 | 1,228 | AGPL-3.0 | 2026-12-26 | The personal finance app for everyone (by everyone) |
 | 22 | [lewagon/setup](https://github.com/lewagon/setup) | 19,662 | 1,557 | 2 | — | 2026-11-23 | Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp |
 | 23 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | 19,414 | 2,030 | 137 | AGPL-3.0 | 2026-12-21 | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
 | 24 | [opf/openproject](https://github.com/opf/openproject) | 18,603 | 4,014 | 381 | GPL-3.0 | 2026-12-26 | OpenProject is the leading open source project management software for product, project and portfolio management. A p... |
 | 25 | [postalserver/postal](https://github.com/postalserver/postal) | 17,044 | 1,355 | 115 | MIT | 2026-12-18 | 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail |
 | 26 | [spree/spree](https://github.com/spree/spree) | 15,905 | 5,342 | 246 | BSD-3-Clause | 2026-12-26 | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-re... |
-| 27 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | 15,743 | 14,032 | 271 | BSD-2-Clause | 2026-12-26 | 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere |
+| 27 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | 15,743 | 14,032 | 266 | BSD-2-Clause | 2026-12-26 | 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere |
 | 28 | [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | 14,958 | 865 | 171 | CC0-1.0 | 2026-02-11 | :city_sunrise: A collection of links for free stock photography, video and Illustration websites |
 | 29 | [basecamp/kamal](https://github.com/basecamp/kamal) | 14,830 | 785 | 180 | MIT | 2026-12-23 | Deploy web apps anywhere. |
 | 30 | [CocoaPods/CocoaPods](https://github.com/CocoaPods/CocoaPods) | 14,828 | 2,679 | 818 | NOASSERTION | 2026-11-15 | The Cocoa Dependency Manager. |
@@ -42,7 +42,7 @@ Ranked by stars. GitHub reports **2,977,451** total repositories matching `langu
 | 36 | [diaspora/diaspora](https://github.com/diaspora/diaspora) | 13,651 | 2,866 | 426 | AGPL-3.0 | 2026-11-18 | A privacy-aware, distributed, open source social network. |
 | 37 | [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq) | 13,575 | 2,477 | 23 | NOASSERTION | 2026-12-26 | Simple, efficient background processing for Ruby |
 | 38 | [capistrano/capistrano](https://github.com/capistrano/capistrano) | 13,009 | 1,735 | 76 | MIT | 2026-11-02 | A deployment automation tool built on Ruby, Rake, and SSH. |
-| 39 | [rubocop/rubocop](https://github.com/rubocop/rubocop) | 12,935 | 3,190 | 255 | MIT | 2026-12-26 | A Ruby static code analyzer and formatter, based on the community Ruby style guide. |
+| 39 | [rubocop/rubocop](https://github.com/rubocop/rubocop) | 12,935 | 3,191 | 257 | MIT | 2026-12-26 | A Ruby static code analyzer and formatter, based on the community Ruby style guide. |
 | 40 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | 12,487 | 603 | 173 | AGPL-3.0 | 2026-12-26 | Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed ... |
 | 41 | [sinatra/sinatra](https://github.com/sinatra/sinatra) | 12,463 | 2,084 | 72 | MIT | 2026-11-18 | Classy web-development dressed in a DSL (official / canonical repo) |
 | 42 | [Shopify/liquid](https://github.com/Shopify/liquid) | 11,988 | 1,563 | 456 | MIT | 2026-12-23 | Liquid markup language. Safe, customer facing template language for flexible web apps. |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **2,977,451** total repositories matching `langu
 | 54 | [resque/resque](https://github.com/resque/resque) | 9,462 | 1,663 | 62 | MIT | 2026-12-23 | Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing t... |
 | 55 | [freeCodeCamp/how-to-contribute-to-open-source](https://github.com/freeCodeCamp/how-to-contribute-to-open-source) | 9,353 | 1,866 | 101 | CC-BY-SA-4.0 | 2025-05-30 | A guide to contributing to open source |
 | 56 | [imathis/octopress](https://github.com/imathis/octopress) | 9,226 | 2,536 | 241 | — | 2024-03-29 | Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet ... |
-| 57 | [community/community](https://github.com/community/community) | 9,050 | 4,958 | 5 | CC-BY-4.0 | 2026-11-30 | Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues... |
+| 57 | [community/community](https://github.com/community/community) | 9,050 | 4,959 | 5 | CC-BY-4.0 | 2026-11-30 | Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues... |
 | 58 | [thoughtbot/paperclip](https://github.com/thoughtbot/paperclip) | 9,010 | 2,398 | 53 | NOASSERTION | 2023-07-13 | Easy file attachment management for ActiveRecord |
 | 59 | [thoughtbot/bourbon](https://github.com/thoughtbot/bourbon) | 8,978 | 851 | 0 | MIT | 2024-09-13 | A Lightweight Sass Tool Set |
 | 60 | [ankane/pghero](https://github.com/ankane/pghero) | 8,964 | 485 | 7 | MIT | 2026-12-26 | A performance dashboard for Postgres |
@@ -76,7 +76,7 @@ Ranked by stars. GitHub reports **2,977,451** total repositories matching `langu
 | 70 | [puppetlabs/puppet](https://github.com/puppetlabs/puppet) | 7,993 | 2,195 | 94 | Apache-2.0 | 2026-08-06 | Server automation framework and application |
 | 71 | [railsadminteam/rails_admin](https://github.com/railsadminteam/rails_admin) | 7,952 | 2,214 | 86 | MIT | 2026-12-26 | RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data |
 | 72 | [puma/puma](https://github.com/puma/puma) | 7,941 | 1,530 | 34 | BSD-3-Clause | 2026-12-25 | A Ruby/Rack web server built for parallelism |
-| 73 | [github/scientist](https://github.com/github/scientist) | 7,814 | 511 | 19 | MIT | 2026-12-18 | :microscope: A Ruby library for carefully refactoring critical paths. |
+| 73 | [github/scientist](https://github.com/github/scientist) | 7,815 | 511 | 19 | MIT | 2026-12-18 | :microscope: A Ruby library for carefully refactoring critical paths. |
 | 74 | [github-changelog-generator/github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator) | 7,534 | 843 | 44 | MIT | 2026-12-26 | Automatically generate change log from your tags, issues, labels and pull requests on GitHub. |
 | 75 | [realm/jazzy](https://github.com/realm/jazzy) | 7,384 | 413 | 75 | MIT | 2026-10-01 | Soulful docs for Swift & Objective-C |
 | 76 | [flyerhzm/bullet](https://github.com/flyerhzm/bullet) | 7,346 | 457 | 3 | MIT | 2026-10-27 | help to kill N+1 queries and unused eager loading |

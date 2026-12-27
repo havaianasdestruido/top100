@@ -1,12 +1,12 @@
 # Top 100 Verilog repositories on GitHub
 
-Ranked by stars. GitHub reports **184,652** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **184,657** total repositories matching `language:Verilog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32) | 4,397 | 1,051 | 86 | ISC | 2026-09-07 | PicoRV32 - A Size-Optimized RISC-V CPU |
-| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,822 | 695 | 232 | GPL-2.0 | 2026-12-26 | Icarus Verilog |
-| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,440 | 1,137 | 293 | BSD-3-Clause | 2026-12-26 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
+| 2 | [steveicarus/iverilog](https://github.com/steveicarus/iverilog) | 3,822 | 695 | 231 | GPL-2.0 | 2026-12-26 | Icarus Verilog |
+| 3 | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,440 | 1,137 | 294 | BSD-3-Clause | 2026-12-26 | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/l... |
 | 4 | [alexforencich/verilog-ethernet](https://github.com/alexforencich/verilog-ethernet) | 3,194 | 870 | 140 | MIT | 2025-02-27 | Verilog Ethernet components for FPGA implementation |
 | 5 | [SI-RISCV/e200_opensource](https://github.com/SI-RISCV/e200_opensource) | 2,849 | 1,042 | 33 | Apache-2.0 | 2021-03-24 | Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/riscv-mcu/e203_hbirdv2 |
 | 6 | [darklife/darkriscv](https://github.com/darklife/darkriscv) | 2,656 | 334 | 5 | BSD-3-Clause | 2026-12-25 | opensouce RISC-V cpu core implemented in Verilog from scratch in one night! |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **184,652** total repositories matching `languag
 | 45 | [antonblanchard/microwatt](https://github.com/antonblanchard/microwatt) | 733 | 123 | 47 | NOASSERTION | 2026-12-05 | A tiny Open POWER ISA softcore written in VHDL 2008 |
 | 46 | [alexforencich/verilog-i2c](https://github.com/alexforencich/verilog-i2c) | 733 | 196 | 13 | MIT | 2025-02-27 | Verilog I2C interface for FPGA implementation |
 | 47 | [OpenTimer/OpenTimer](https://github.com/OpenTimer/OpenTimer) | 727 | 180 | 66 | NOASSERTION | 2025-12-26 | A High-performance Timing Analysis Tool for VLSI Systems |
-| 48 | [ZipCPU/wb2axip](https://github.com/ZipCPU/wb2axip) | 724 | 128 | 10 | — | 2026-09-11 | Bus bridges and other odds and ends |
+| 48 | [ZipCPU/wb2axip](https://github.com/ZipCPU/wb2axip) | 725 | 128 | 10 | — | 2026-09-11 | Bus bridges and other odds and ends |
 | 49 | [fguzman82/gateGPT](https://github.com/fguzman82/gateGPT) | 669 | 107 | 2 | — | 2026-06-25 | Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second. |
 | 50 | [The-OpenROAD-Project/OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) | 668 | 308 | 48 | GPL-3.0 | 2026-12-24 | OpenSTA engine |
 | 51 | [jmahler/mips-cpu](https://github.com/jmahler/mips-cpu) | 663 | 190 | 1 | GPL-3.0 | 2017-10-03 | MIPS CPU implemented in Verilog |

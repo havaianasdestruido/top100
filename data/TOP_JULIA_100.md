@@ -96,7 +96,7 @@ Ranked by stars. GitHub reports **97,787** total repositories matching `language
 | 90 | [TidierOrg/Tidier.jl](https://github.com/TidierOrg/Tidier.jl) | 607 | 15 | 8 | MIT | 2025-12-17 | Meta-package for data analysis in Julia, modeled after the R tidyverse. |
 | 91 | [jump-dev/Convex.jl](https://github.com/jump-dev/Convex.jl) | 601 | 122 | 12 | NOASSERTION | 2026-11-17 | A Julia package for disciplined convex programming |
 | 92 | [korsbo/Latexify.jl](https://github.com/korsbo/Latexify.jl) | 600 | 59 | 40 | MIT | 2026-12-11 | Convert julia objects to LaTeX equations, arrays or other environments. |
-| 93 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 119 | 734 | MIT | 2026-12-26 | Julia bindings for the Enzyme automatic differentiator |
+| 93 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 120 | 734 | MIT | 2026-12-26 | Julia bindings for the Enzyme automatic differentiator |
 | 94 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 67 | 6 | MIT | 2026-12-17 | An extensible framework for geospatial data science and geostatistical modeling fully written in Julia |
 | 95 | [FluxML/FastAI.jl](https://github.com/FluxML/FastAI.jl) | 593 | 49 | 32 | MIT | 2025-08-26 | Repository of best practices for deep learning in Julia, inspired by fastai |
 | 96 | [fredrikekre/Literate.jl](https://github.com/fredrikekre/Literate.jl) | 593 | 71 | 47 | NOASSERTION | 2026-11-11 | Simple package for literate programming in Julia |

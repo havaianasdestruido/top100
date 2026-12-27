@@ -1,6 +1,6 @@
 # Top 100 Pascal repositories on GitHub
 
-Ranked by stars. GitHub reports **81,412** total repositories matching `language:Pascal`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **81,413** total repositories matching `language:Pascal`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Ranked by stars. GitHub reports **81,412** total repositories matching `language
 | 5 | [jrsoftware/issrc](https://github.com/jrsoftware/issrc) | 5,838 | 1,109 | 30 | NOASSERTION | 2026-12-25 | Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since ... |
 | 6 | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | 4,978 | 428 | 665 | GPL-2.0 | 2026-12-26 | Double Commander is a free cross platform open source file manager with two panels side by side. |
 | 7 | [transmission-remote-gui/transgui](https://github.com/transmission-remote-gui/transgui) | 3,479 | 326 | 465 | GPL-2.0 | 2026-12-26 | 🧲 A feature rich cross platform Transmission BitTorrent client. Faster and has more functionality than the built-in w... |
-| 8 | [Embarcadero/Dev-Cpp](https://github.com/Embarcadero/Dev-Cpp) | 3,066 | 335 | 226 | GPL-2.0 | 2024-06-17 | A fast, portable, simple, and free C/C++ IDE |
+| 8 | [Embarcadero/Dev-Cpp](https://github.com/Embarcadero/Dev-Cpp) | 3,066 | 335 | 227 | GPL-2.0 | 2024-06-17 | A fast, portable, simple, and free C/C++ IDE |
 | 9 | [nodemcu/nodemcu-flasher](https://github.com/nodemcu/nodemcu-flasher) | 2,222 | 808 | 46 | MIT | 2017-08-08 | A firmware Flash tool for nodemcu |
 | 10 | [red-prig/fpPS4](https://github.com/red-prig/fpPS4) | 2,126 | 151 | 11 | LGPL-2.1 | 2026-12-12 | PS4 compatibility layer (emulator) on Free Pascal |
 | 11 | [Fr0sT-Brutal/awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal) | 2,109 | 414 | 27 | CC0-1.0 | 2026-02-27 | A curated list of awesome Delphi/FreePascal/(any)Pascal frameworks, libraries, resources, and shiny things. Inspired ... |

@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **3,597** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [vlang/v](https://github.com/vlang/v) | 38,316 | 2,337 | 1,401 | MIT | 2026-12-26 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
+| 1 | [vlang/v](https://github.com/vlang/v) | 38,316 | 2,337 | 1,403 | MIT | 2026-12-26 | Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library ... |
 | 2 | [vinixorg/vinix](https://github.com/vinixorg/vinix) | 2,741 | 163 | 27 | GPL-2.0 | 2026-12-24 | Vinix is an effort to write a modern, fast, and useful operating system in the V programming language |
 | 3 | [vlang/ui](https://github.com/vlang/ui) | 2,555 | 158 | 61 | MIT | 2026-12-26 | A cross-platform UI library written in V |
 | 4 | [gitlylabs/gitly](https://github.com/gitlylabs/gitly) | 1,554 | 85 | 57 | GPL-3.0 | 2026-12-05 | Light and fast GitHub/GitLab alternative written in V |

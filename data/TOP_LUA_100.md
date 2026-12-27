@@ -1,12 +1,12 @@
 # Top 100 Lua repositories on GitHub
 
-Ranked by stars. GitHub reports **815,264** total repositories matching `language:Lua`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **815,274** total repositories matching `language:Lua`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [Kong/kong](https://github.com/Kong/kong) | 44,557 | 5,262 | 254 | Apache-2.0 | 2026-12-25 | 🦍 The API and AI Gateway |
-| 2 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 38,291 | 2,812 | 777 | NOASSERTION | 2026-12-25 |  |
-| 3 | [koreader/koreader](https://github.com/koreader/koreader) | 32,071 | 2,144 | 1,434 | AGPL-3.0 | 2026-12-26 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo... |
+| 2 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 38,292 | 2,812 | 778 | NOASSERTION | 2026-12-25 |  |
+| 3 | [koreader/koreader](https://github.com/koreader/koreader) | 32,071 | 2,144 | 1,435 | AGPL-3.0 | 2026-12-26 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo... |
 | 4 | [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31,776 | 45,992 | 20 | MIT | 2026-12-21 | A launch point for your personal nvim configuration |
 | 5 | [NvChad/NvChad](https://github.com/NvChad/NvChad) | 28,595 | 2,199 | 3 | GPL-3.0 | 2026-12-24 | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. |
 | 6 | [nagadomi/waifu2x](https://github.com/nagadomi/waifu2x) | 28,258 | 2,641 | 154 | MIT | 2023-05-04 | Image Super-Resolution for Anime-Style Art |
@@ -58,7 +58,7 @@ Ranked by stars. GitHub reports **815,264** total repositories matching `languag
 | 52 | [alexazhou/VeryNginx](https://github.com/alexazhou/VeryNginx) | 5,964 | 932 | 111 | LGPL-3.0 | 2020-06-30 | A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashb... |
 | 53 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | 5,911 | 198 | 130 | NOASSERTION | 2024-08-02 | Single tabpage interface for easily cycling through diffs for all modified files for any git rev. |
 | 54 | [folke/noice.nvim](https://github.com/folke/noice.nvim) | 5,835 | 187 | 47 | Apache-2.0 | 2025-11-03 | 💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu. |
-| 55 | [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit) | 5,688 | 386 | 215 | MIT | 2026-12-26 | An interactive and powerful Git interface for Neovim, inspired by Magit |
+| 55 | [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit) | 5,688 | 386 | 216 | MIT | 2026-12-26 | An interactive and powerful Git interface for Neovim, inspired by Magit |
 | 56 | [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | 5,676 | 329 | 190 | MIT | 2026-12-14 | Neovim plugin to manage the file system and other tree like structures. |
 | 57 | [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | 5,633 | 2,510 | 1,114 | NOASSERTION | 2026-12-25 | Offline build planner for Path of Exile. |
 | 58 | [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) | 5,627 | 206 | 94 | GPL-3.0 | 2025-03-09 | A neovim lua plugin to help easily manage multiple terminal windows |
@@ -78,7 +78,7 @@ Ranked by stars. GitHub reports **815,264** total repositories matching `languag
 | 72 | [LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server) | 4,440 | 464 | 739 | NOASSERTION | 2026-12-25 | A language server that offers Lua language support - programmed in Lua |
 | 73 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | 4,406 | 240 | 103 | GPL-3.0 | 2025-01-14 | A snazzy bufferline for Neovim |
 | 74 | [jdhao/nvim-config](https://github.com/jdhao/nvim-config) | 4,406 | 605 | 10 | MIT | 2026-12-18 | A modern Neovim configuration with full battery for Python, Lua, golang, Markdown, LaTeX, and more... |
-| 75 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4,395 | 724 | 829 | NOASSERTION | 2026-12-26 | Main game repository for Beyond All Reason. |
+| 75 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4,395 | 725 | 830 | NOASSERTION | 2026-12-26 | Main game repository for Beyond All Reason. |
 | 76 | [jcjohnson/fast-neural-style](https://github.com/jcjohnson/fast-neural-style) | 4,359 | 801 | 136 | — | 2023-10-03 | Feedforward style transfer |
 | 77 | [kylechui/nvim-surround](https://github.com/kylechui/nvim-surround) | 4,321 | 82 | 11 | MIT | 2026-06-08 | Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua. |
 | 78 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) | 4,313 | 391 | 12 | NOASSERTION | 2026-12-23 | Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke |

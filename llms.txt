@@ -11,21 +11,21 @@ Top100 answers "what are the top GitHub repositories by stars right now?" for 99
 
 ## Top 100 lists by language
 
-- [Top 100 TypeScript repositories](https://pato.is-a.dev/top100/languages/typescript.html): led by morluto/rea with 511,716 stars
+- [Top 100 TypeScript repositories](https://pato.is-a.dev/top100/languages/typescript.html): led by morluto/rea with 511,721 stars
 - [Top 100 Python repositories](https://pato.is-a.dev/top100/languages/python.html): led by public-apis/public-apis with 506,481 stars
-- [Top 100 JavaScript repositories](https://pato.is-a.dev/top100/languages/javascript.html): led by affaan-m/ECC with 329,731 stars
-- [Top 100 Java repositories](https://pato.is-a.dev/top100/languages/java.html): led by NationalSecurityAgency/ghidra with 104,090 stars
-- [Top 100 C# repositories](https://pato.is-a.dev/top100/languages/csharp.html): led by 2dust/v2rayN with 123,814 stars
+- [Top 100 JavaScript repositories](https://pato.is-a.dev/top100/languages/javascript.html): led by affaan-m/ECC with 329,749 stars
+- [Top 100 Java repositories](https://pato.is-a.dev/top100/languages/java.html): led by NationalSecurityAgency/ghidra with 104,092 stars
+- [Top 100 C# repositories](https://pato.is-a.dev/top100/languages/csharp.html): led by 2dust/v2rayN with 123,815 stars
 - [Top 100 Visual Basic .NET repositories](https://pato.is-a.dev/top100/languages/visual-basic-net.html): led by Dujltqzv/Some-Many-Books with 27,916 stars
 - [Top 100 C++ repositories](https://pato.is-a.dev/top100/languages/cpp.html): led by tensorflow/tensorflow with 200,344 stars
 - [Top 100 PHP repositories](https://pato.is-a.dev/top100/languages/php.html): led by danielmiessler/SecLists with 75,556 stars
-- [Top 100 Shell repositories](https://pato.is-a.dev/top100/languages/shell.html): led by mattpocock/skills with 358,044 stars
-- [Top 100 C repositories](https://pato.is-a.dev/top100/languages/c.html): led by torvalds/linux with 258,014 stars
-- [Top 100 Go repositories](https://pato.is-a.dev/top100/languages/go.html): led by avelino/awesome-go with 202,054 stars
-- [Top 100 Rust repositories](https://pato.is-a.dev/top100/languages/rust.html): led by anomalyco/opencode with 236,624 stars
-- [Top 100 Ruby repositories](https://pato.is-a.dev/top100/languages/ruby.html): led by rails/rails with 59,268 stars
-- [Top 100 Kotlin repositories](https://pato.is-a.dev/top100/languages/kotlin.html): led by 2dust/v2rayNG with 68,572 stars
-- [Top 100 Swift repositories](https://pato.is-a.dev/top100/languages/swift.html): led by jaywcjlove/awesome-mac with 121,825 stars
+- [Top 100 Shell repositories](https://pato.is-a.dev/top100/languages/shell.html): led by mattpocock/skills with 358,049 stars
+- [Top 100 C repositories](https://pato.is-a.dev/top100/languages/c.html): led by torvalds/linux with 258,016 stars
+- [Top 100 Go repositories](https://pato.is-a.dev/top100/languages/go.html): led by avelino/awesome-go with 202,061 stars
+- [Top 100 Rust repositories](https://pato.is-a.dev/top100/languages/rust.html): led by anomalyco/opencode with 236,625 stars
+- [Top 100 Ruby repositories](https://pato.is-a.dev/top100/languages/ruby.html): led by rails/rails with 59,269 stars
+- [Top 100 Kotlin repositories](https://pato.is-a.dev/top100/languages/kotlin.html): led by 2dust/v2rayNG with 68,573 stars
+- [Top 100 Swift repositories](https://pato.is-a.dev/top100/languages/swift.html): led by jaywcjlove/awesome-mac with 121,827 stars
 - [Top 100 Dart repositories](https://pato.is-a.dev/top100/languages/dart.html): led by flutter/flutter with 181,853 stars
 - [Top 100 HTML repositories](https://pato.is-a.dev/top100/languages/html.html): led by ossu/computer-science with 214,042 stars
 - [Top 100 CSS repositories](https://pato.is-a.dev/top100/languages/css.html): led by animate-css/animate.css with 83,176 stars
@@ -40,9 +40,9 @@ Top100 answers "what are the top GitHub repositories by stars right now?" for 99
 - [Top 100 R repositories](https://pato.is-a.dev/top100/languages/r.html): led by cxli233/FriendsDontLetFriends with 7,236 stars
 - [Top 100 Julia repositories](https://pato.is-a.dev/top100/languages/julia.html): led by JuliaLang/julia with 49,350 stars
 - [Top 100 Elixir repositories](https://pato.is-a.dev/top100/languages/elixir.html): led by anoma/anoma with 33,479 stars
-- [Top 100 PowerShell repositories](https://pato.is-a.dev/top100/languages/powershell.html): led by ChrisTitusTech/winutil with 69,160 stars
+- [Top 100 PowerShell repositories](https://pato.is-a.dev/top100/languages/powershell.html): led by ChrisTitusTech/winutil with 69,162 stars
 - [Top 100 Nix repositories](https://pato.is-a.dev/top100/languages/nix.html): led by NixOS/nixpkgs with 27,394 stars
-- [Top 100 Zig repositories](https://pato.is-a.dev/top100/languages/zig.html): led by ghostty-org/ghostty with 65,486 stars
+- [Top 100 Zig repositories](https://pato.is-a.dev/top100/languages/zig.html): led by ghostty-org/ghostty with 65,487 stars
 - [Top 100 Clojure repositories](https://pato.is-a.dev/top100/languages/clojure.html): led by tonsky/FiraCode with 82,257 stars
 - [Top 100 Erlang repositories](https://pato.is-a.dev/top100/languages/erlang.html): led by emqx/emqx with 17,031 stars
 - [Top 100 OCaml repositories](https://pato.is-a.dev/top100/languages/ocaml.html): led by meta/infer with 15,802 stars
@@ -69,7 +69,7 @@ Top100 answers "what are the top GitHub repositories by stars right now?" for 99
 - [Top 100 Awk repositories](https://pato.is-a.dev/top100/languages/awk.html): led by soimort/translate-shell with 7,547 stars
 - [Top 100 Ballerina repositories](https://pato.is-a.dev/top100/languages/ballerina.html): led by ballerina-platform/ballerina-lang with 3,884 stars
 - [Top 100 BASIC repositories](https://pato.is-a.dev/top100/languages/basic.html): led by maurymarkowitz/101-BASIC-Computer-Games with 371 stars
-- [Top 100 Batchfile repositories](https://pato.is-a.dev/top100/languages/batchfile.html): led by massgravel/Microsoft-Activation-Scripts with 204,658 stars
+- [Top 100 Batchfile repositories](https://pato.is-a.dev/top100/languages/batchfile.html): led by massgravel/Microsoft-Activation-Scripts with 204,657 stars
 - [Top 100 Brainfuck repositories](https://pato.is-a.dev/top100/languages/brainfuck.html): led by HexHive/printbf with 701 stars
 - [Top 100 CoffeeScript repositories](https://pato.is-a.dev/top100/languages/coffeescript.html): led by FelisCatus/SwitchyOmega with 22,596 stars
 - [Top 100 Cuda repositories](https://pato.is-a.dev/top100/languages/cuda.html): led by karpathy/llm.c with 31,787 stars

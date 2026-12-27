@@ -1,6 +1,6 @@
 # Top 100 Astro repositories on GitHub
 
-Ranked by stars. GitHub reports **356,102** total repositories matching `language:Astro`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **356,114** total repositories matching `language:Astro`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **356,102** total repositories matching `languag
 | 17 | [caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) | 3,733 | 330 | 7 | — | 2026-12-21 | AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/ |
 | 18 | [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) | 3,675 | 279 | 0 | CC0-1.0 | 2026-09-28 | A curated list of awesome minimalist frameworks (simple and lightweight). |
 | 19 | [Keycapsss/awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) | 3,350 | 212 | 24 | — | 2026-09-07 | ⌨️ A curated list of Open Source Mechanical Keyboard resources. |
-| 20 | [flick9000/winscript](https://github.com/flick9000/winscript) | 3,179 | 195 | 8 | GPL-3.0 | 2026-12-20 | Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installin... |
+| 20 | [flick9000/winscript](https://github.com/flick9000/winscript) | 3,180 | 195 | 8 | GPL-3.0 | 2026-12-20 | Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installin... |
 | 21 | [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 2,609 | 2,037 | 67 | MIT | 2026-12-25 | 🍀Firefly, fresh and aesthetic Astro blog theme template. |
 | 22 | [surjithctly/astroship](https://github.com/surjithctly/astroship) | 2,007 | 476 | 5 | GPL-3.0 | 2026-10-05 | Astroship is a starter template for startups, marketing websites, landing pages & blog. Built with Astro & TailwindCSS |
 | 23 | [hilmanski/freeStuffDev](https://github.com/hilmanski/freeStuffDev) | 1,987 | 1,439 | 722 | — | 2026-09-13 | Complete list of free stuff for developer |

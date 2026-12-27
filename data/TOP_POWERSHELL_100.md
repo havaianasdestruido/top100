@@ -1,11 +1,11 @@
 # Top 100 PowerShell repositories on GitHub
 
-Ranked by stars. GitHub reports **421,825** total repositories matching `language:PowerShell`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **421,832** total repositories matching `language:PowerShell`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 69,160 | 4,019 | 31 | MIT | 2026-12-23 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
-| 2 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 66,823 | 2,992 | 17 | MIT | 2026-12-26 | A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinst... |
+| 1 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 69,162 | 4,019 | 31 | MIT | 2026-12-23 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
+| 2 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 66,824 | 2,992 | 17 | MIT | 2026-12-26 | A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinst... |
 | 3 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,895 | 7,071 | 131 | MIT | 2026-12-20 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-de... |
 | 4 | [cmderdev/cmder](https://github.com/cmderdev/cmder) | 27,034 | 2,074 | 82 | MIT | 2026-12-24 | Lovely console emulator package for Windows |
 | 5 | [ScoopInstaller/Scoop](https://github.com/ScoopInstaller/Scoop) | 24,926 | 1,559 | 531 | NOASSERTION | 2026-12-20 | A command-line installer for Windows. |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **421,825** total repositories matching `languag
 | 9 | [Sycnex/Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | 18,789 | 2,039 | 299 | MIT | 2023-03-10 | Script to remove Windows 10 bloatware. |
 | 10 | [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool) | 15,018 | 1,107 | 1 | MIT | 2026-12-15 | Office Tool Plus localization projects. |
 | 11 | [zoicware/RemoveWindowsAI](https://github.com/zoicware/RemoveWindowsAI) | 13,680 | 489 | 6 | MIT | 2026-12-24 | Force Remove Copilot, Recall and More in Windows 11 |
-| 12 | [actions/runner-images](https://github.com/actions/runner-images) | 13,672 | 4,011 | 225 | MIT | 2026-12-25 | GitHub Actions runner images |
+| 12 | [actions/runner-images](https://github.com/actions/runner-images) | 13,672 | 4,012 | 225 | MIT | 2026-12-25 | GitHub Actions runner images |
 | 13 | [PowerShellMafia/PowerSploit](https://github.com/PowerShellMafia/PowerSploit) | 13,065 | 4,704 | 102 | NOASSERTION | 2020-08-17 | PowerSploit - A PowerShell Post-Exploitation Framework |
 | 14 | [microsoft/sql-server-samples](https://github.com/microsoft/sql-server-samples) | 11,342 | 9,054 | 284 | NOASSERTION | 2026-12-24 | Azure Data SQL Samples - Official Microsoft GitHub Repository containing code samples for SQL Server, Azure SQL, Azur... |
 | 15 | [SpecterOps/BloodHound-Legacy](https://github.com/SpecterOps/BloodHound-Legacy) | 10,654 | 1,776 | 93 | GPL-3.0 | 2026-03-02 | Six Degrees of Domain Admin |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **421,825** total repositories matching `languag
 | 18 | [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) | 9,468 | 459 | 2 | MIT | 2026-12-26 | Claude Desktop Chinese Patch (macOS & Windows & Linux) |
 | 19 | [mandiant/flare-vm](https://github.com/mandiant/flare-vm) | 9,460 | 1,142 | 30 | Apache-2.0 | 2026-10-07 | A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a rev... |
 | 20 | [dotnet/blazor](https://github.com/dotnet/blazor) | 9,231 | 635 | 0 | Apache-2.0 | 2021-02-23 | Blazor moved to https://github.com/dotnet/aspnetcore |
-| 21 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | 8,923 | 1,223 | 159 | GPL-3.0 | 2026-10-23 | game of active directory |
+| 21 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | 8,924 | 1,223 | 159 | GPL-3.0 | 2026-10-23 | game of active directory |
 | 22 | [dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) | 8,290 | 816 | 118 | MIT | 2024-09-02 | A PowerShell environment for Git |
 | 23 | [mandiant/commando-vm](https://github.com/mandiant/commando-vm) | 7,855 | 1,371 | 13 | Apache-2.0 | 2025-10-16 | Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual machine distribut... |
 | 24 | [EmpireProject/Empire](https://github.com/EmpireProject/Empire) | 7,852 | 2,931 | 101 | BSD-3-Clause | 2020-01-19 | Empire is a PowerShell and Python post-exploitation agent. |
@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **421,825** total repositories matching `languag
 | 27 | [LeDragoX/Win-Debloat-Tools](https://github.com/LeDragoX/Win-Debloat-Tools) | 6,329 | 319 | 24 | MIT | 2026-10-29 | Re-imagining Windows like a minimal OS install, already debloated with minimal impact for most functionality. |
 | 28 | [hak5/usbrubberducky-payloads](https://github.com/hak5/usbrubberducky-payloads) | 6,270 | 1,700 | 57 | — | 2026-09-01 | The Official USB Rubber Ducky Payload Repository |
 | 29 | [k8gege/K8tools](https://github.com/k8gege/K8tools) | 6,264 | 2,043 | 10 | MIT | 2026-11-25 | K8工具集(内网渗透/提权工具/远程溢出/漏洞利用/端口扫描/密码破解/免杀/Exploit/RCE/LPE/0day/Shellcode/Payload/BypassUAC/OverFlow/WebShell/PenTest/hac... |
-| 30 | [W4RH4WK/Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10) | 6,127 | 775 | 43 | NOASSERTION | 2025-09-23 | A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps |
+| 30 | [W4RH4WK/Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10) | 6,126 | 775 | 43 | NOASSERTION | 2025-09-23 | A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps |
 | 31 | [jamesstringer90/Easy-GPU-PV](https://github.com/jamesstringer90/Easy-GPU-PV) | 5,566 | 575 | 13 | — | 2026-11-17 | A Project dedicated to making GPU Partitioning on Windows easier! |
 | 32 | [janikvonrotz/awesome-powershell](https://github.com/janikvonrotz/awesome-powershell) | 5,429 | 447 | 13 | AGPL-3.0 | 2025-04-14 | This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powershell. Please visit the new location... |
 | 33 | [farag2/SophiApp-for-Windows](https://github.com/farag2/SophiApp-for-Windows) | 5,269 | 220 | 0 | — | 2026-12-26 | :zap: The most advanced GUI tweaker on GitHub for fine-tuning Windows 11 |
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **421,825** total repositories matching `languag
 | 35 | [denverdino/k8s-for-docker-desktop](https://github.com/denverdino/k8s-for-docker-desktop) | 5,022 | 1,099 | 36 | — | 2026-05-19 | 为Docker Desktop for Mac/Windows开启Kubernetes和Istio。 |
 | 36 | [mantvydasb/RedTeaming-Tactics-and-Techniques](https://github.com/mantvydasb/RedTeaming-Tactics-and-Techniques) | 4,777 | 1,149 | 12 | — | 2026-06-13 | Red Teaming Tactics and Techniques |
 | 37 | [dotnet/machinelearning-samples](https://github.com/dotnet/machinelearning-samples) | 4,688 | 2,649 | 210 | MIT | 2026-09-03 | Samples for ML.NET, an open source and cross-platform machine learning framework for .NET. |
-| 38 | [Disassembler0/Win10-Initial-Setup-Script](https://github.com/Disassembler0/Win10-Initial-Setup-Script) | 4,615 | 1,004 | 37 | MIT | 2021-05-28 | PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server... |
+| 38 | [Disassembler0/Win10-Initial-Setup-Script](https://github.com/Disassembler0/Win10-Initial-Setup-Script) | 4,614 | 1,004 | 37 | MIT | 2021-05-28 | PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server... |
 | 39 | [love2d-community/awesome-love2d](https://github.com/love2d-community/awesome-love2d) | 4,595 | 249 | 0 | CC0-1.0 | 2026-12-13 | A curated list of amazingly awesome LÖVE libraries, resources and shiny things. |
 | 40 | [danielbohannon/Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation) | 4,361 | 814 | 13 | Apache-2.0 | 2023-08-10 | PowerShell Obfuscator |
 | 41 | [itm4n/PrivescCheck](https://github.com/itm4n/PrivescCheck) | 4,053 | 514 | 2 | BSD-3-Clause | 2026-12-24 | Privilege Escalation Enumeration Script for Windows |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **421,825** total repositories matching `languag
 | 68 | [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) | 2,602 | 1,742 | 155 | NOASSERTION | 2026-12-17 | The official PowerShell documentation sources |
 | 69 | [Cloud-Architekt/AzureAD-Attack-Defense](https://github.com/Cloud-Architekt/AzureAD-Attack-Defense) | 2,597 | 371 | 11 | MIT | 2026-10-26 | This publication is a collection of various common attack scenarios on Microsoft Entra ID (formerly known as Azure Ac... |
 | 70 | [monoxgas/sRDI](https://github.com/monoxgas/sRDI) | 2,572 | 489 | 16 | NOASSERTION | 2023-11-15 | Shellcode implementation of Reflective DLL Injection. Convert DLLs to position independent shellcode |
-| 71 | [Microsoft365DSC/Microsoft365DSC](https://github.com/Microsoft365DSC/Microsoft365DSC) | 2,504 | 690 | 52 | MIT | 2026-12-26 | Manages, configures, extracts and monitors Microsoft 365 tenant configurations |
+| 71 | [Microsoft365DSC/Microsoft365DSC](https://github.com/Microsoft365DSC/Microsoft365DSC) | 2,504 | 690 | 51 | MIT | 2026-12-26 | Manages, configures, extracts and monitors Microsoft 365 tenant configurations |
 | 72 | [NetSPI/MicroBurst](https://github.com/NetSPI/MicroBurst) | 2,479 | 345 | 5 | BSD-3-Clause | 2026-06-29 | A collection of scripts for assessing Microsoft Azure security |
 | 73 | [sans-blue-team/DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) | 2,466 | 374 | 13 | GPL-3.0 | 2023-10-14 |  |
 | 74 | [besimorhino/powercat](https://github.com/besimorhino/powercat) | 2,404 | 476 | 13 | Apache-2.0 | 2024-03-05 | netshell features all in version 2 powershell |

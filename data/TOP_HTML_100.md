@@ -1,15 +1,15 @@
 # Top 100 HTML repositories on GitHub
 
-Ranked by stars. GitHub reports **53,170,509** total repositories matching `language:HTML`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **53,171,114** total repositories matching `language:HTML`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [ossu/computer-science](https://github.com/ossu/computer-science) | 214,042 | 26,595 | 43 | MIT | 2026-12-09 | 🎓 Path to a free self-taught education in Computer Science! |
-| 2 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,557 | 15,984 | 24 | — | 2026-12-24 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
-| 3 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,193 | 5,686 | 39 | MIT | 2026-12-26 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram typ... |
-| 4 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 80,166 | 7,101 | 15 | CC-BY-4.0 | 2026-12-26 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
+| 2 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,558 | 15,984 | 24 | — | 2026-12-24 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
+| 3 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,195 | 5,686 | 39 | MIT | 2026-12-26 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram typ... |
+| 4 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 80,166 | 7,102 | 15 | CC-BY-4.0 | 2026-12-26 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
 | 5 | [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 77,175 | 8,024 | 169 | MIT | 2026-12-09 | 计算机自学指南 |
-| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 76,151 | 7,353 | 84 | MIT | 2026-12-26 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 76,152 | 7,353 | 84 | MIT | 2026-12-26 | from vibe coding to agentic engineering - practice makes claude perfect |
 | 7 | [docker/awesome-compose](https://github.com/docker/awesome-compose) | 46,914 | 8,365 | 442 | CC0-1.0 | 2026-12-22 | Awesome Docker Compose samples |
 | 8 | [QSCTech/zju-icicles](https://github.com/QSCTech/zju-icicles) | 41,602 | 9,573 | 12 | — | 2026-09-07 | 浙江大学课程攻略共享计划 |
 | 9 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,420 | 5,534 | 1,018 | AGPL-3.0 | 2026-12-25 | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, busines... |
@@ -36,7 +36,7 @@ Ranked by stars. GitHub reports **53,170,509** total repositories matching `lang
 | 30 | [TeamStuQ/skill-map](https://github.com/TeamStuQ/skill-map) | 22,094 | 4,375 | 80 | — | 2023-01-20 | 程序员技能图谱 |
 | 31 | [Polymer/polymer](https://github.com/Polymer/polymer) | 21,994 | 1,951 | 92 | BSD-3-Clause | 2026-04-02 | Our original Web Component library. |
 | 32 | [harvesthq/chosen](https://github.com/harvesthq/chosen) | 21,887 | 3,973 | 304 | NOASSERTION | 2024-12-02 | Deprecated - Chosen is a library for making long, unwieldy select boxes more friendly. |
-| 33 | [rough-stuff/rough](https://github.com/rough-stuff/rough) | 21,691 | 705 | 45 | MIT | 2026-12-15 | Create graphics with a hand-drawn, sketchy, appearance |
+| 33 | [rough-stuff/rough](https://github.com/rough-stuff/rough) | 21,693 | 705 | 45 | MIT | 2026-12-15 | Create graphics with a hand-drawn, sketchy, appearance |
 | 34 | [ColorlibHQ/gentelella](https://github.com/ColorlibHQ/gentelella) | 21,609 | 6,809 | 5 | MIT | 2026-12-18 | Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery. |
 | 35 | [fengdu78/deeplearning_ai_books](https://github.com/fengdu78/deeplearning_ai_books) | 21,330 | 6,136 | 55 | — | 2026-10-05 | deeplearning.ai（吴恩达老师的深度学习课程笔记及资源） |
 | 36 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 20,999 | 1,252 | 337 | MIT | 2026-10-09 | Dism++ Multi-language Support & BUG Report |
@@ -55,10 +55,10 @@ Ranked by stars. GitHub reports **53,170,509** total repositories matching `lang
 | 49 | [Sjj1024/PakePlus](https://github.com/Sjj1024/PakePlus) | 16,786 | 8,601 | 17 | MIT | 2026-09-01 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
 | 50 | [gustavoguanabara/html-css](https://github.com/gustavoguanabara/html-css) | 16,771 | 3,897 | 558 | MIT | 2025-08-11 | Curso de HTML5 e CSS3 |
 | 51 | [desandro/masonry](https://github.com/desandro/masonry) | 16,664 | 2,056 | 85 | — | 2024-06-07 | :love_hotel: Cascading grid layout plugin |
-| 52 | [emilwallner/Screenshot-to-code](https://github.com/emilwallner/Screenshot-to-code) | 16,537 | 1,535 | 22 | NOASSERTION | 2024-08-16 | A neural network that transforms a design mock-up into a static website. |
+| 52 | [emilwallner/Screenshot-to-code](https://github.com/emilwallner/Screenshot-to-code) | 16,536 | 1,535 | 22 | NOASSERTION | 2024-08-16 | A neural network that transforms a design mock-up into a static website. |
 | 53 | [alshedivat/al-folio](https://github.com/alshedivat/al-folio) | 16,447 | 12,964 | 17 | MIT | 2026-12-21 | A beautiful, simple, clean, and responsive Jekyll theme for academics |
 | 54 | [federico-busato/Modern-CPP-Programming](https://github.com/federico-busato/Modern-CPP-Programming) | 16,399 | 1,135 | 9 | CC-BY-SA-4.0 | 2026-04-19 | Modern C++ Programming Course (C++03/11/14/17/20/23/26) |
-| 55 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 16,033 | 1,488 | 344 | Apache-2.0 | 2026-12-26 | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex ... |
+| 55 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 16,034 | 1,488 | 345 | Apache-2.0 | 2026-12-26 | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex ... |
 | 56 | [keiyoushi/extensions](https://github.com/keiyoushi/extensions) | 15,979 | 1,384 | 0 | — | 2026-12-26 | Extension repository for Mihon and variants |
 | 57 | [github/opensource.guide](https://github.com/github/opensource.guide) | 15,894 | 15,617 | 1 | CC-BY-4.0 | 2026-12-23 | 📚 Community guides for open source creators |
 | 58 | [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) | 15,779 | 1,049 | 57 | — | 2026-07-21 | Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. |
@@ -75,7 +75,7 @@ Ranked by stars. GitHub reports **53,170,509** total repositories matching `lang
 | 69 | [graphql/graphql-spec](https://github.com/graphql/graphql-spec) | 14,592 | 1,154 | 196 | NOASSERTION | 2026-12-17 | GraphQL is a query language and execution engine tied to any backend service. |
 | 70 | [octocat/Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14,388 | 162,639 | 22,119 | — | 2024-08-21 | This repo is for demonstration purposes only. |
 | 71 | [cobiwave/simplefolio](https://github.com/cobiwave/simplefolio) | 14,246 | 6,074 | 0 | MIT | 2026-12-18 | ⚡️ A minimal portfolio template for Developers |
-| 72 | [MengTo/Skills](https://github.com/MengTo/Skills) | 14,186 | 1,470 | 25 | MIT | 2026-12-21 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I tea... |
+| 72 | [MengTo/Skills](https://github.com/MengTo/Skills) | 14,188 | 1,470 | 25 | MIT | 2026-12-21 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I tea... |
 | 73 | [microsoft/ai-edu](https://github.com/microsoft/ai-edu) | 14,150 | 2,924 | 102 | NOASSERTION | 2024-05-16 | AI education materials for Chinese students, teachers and IT professionals. |
 | 74 | [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod) | 14,097 | 3,414 | 11 | MIT | 2026-12-20 | A fast, clean, responsive Hugo theme. |
 | 75 | [leemunroe/responsive-html-email-template](https://github.com/leemunroe/responsive-html-email-template) | 13,713 | 4,232 | 9 | MIT | 2024-08-20 | A free simple responsive HTML email template |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **53,170,509** total repositories matching `lang
 | 96 | [chiphuyen/machine-learning-systems-design](https://github.com/chiphuyen/machine-learning-systems-design) | 10,782 | 1,651 | 11 | — | 2023-04-15 | A booklet on machine learning systems design with exercises. NOT the repo for the book "Designing Machine Learning Sy... |
 | 97 | [wwmm/easyeffects](https://github.com/wwmm/easyeffects) | 10,660 | 417 | 299 | GPL-3.0 | 2026-12-26 | Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications |
 | 98 | [coolwanglu/pdf2htmlEX](https://github.com/coolwanglu/pdf2htmlEX) | 10,594 | 1,827 | 243 | NOASSERTION | 2023-06-02 | Convert PDF to HTML without losing text or format. |
-| 99 | [sovereign/sovereign](https://github.com/sovereign/sovereign) | 10,583 | 830 | 2 | NOASSERTION | 2026-12-26 | A set of Ansible playbooks to build and maintain your own private cloud: email, calendar, contacts, file sync, IRC bo... |
+| 99 | [sovereign/sovereign](https://github.com/sovereign/sovereign) | 10,584 | 830 | 2 | NOASSERTION | 2026-12-26 | A set of Ansible playbooks to build and maintain your own private cloud: email, calendar, contacts, file sync, IRC bo... |
 | 100 | [home-assistant/home-assistant.io](https://github.com/home-assistant/home-assistant.io) | 10,473 | 8,958 | 556 | NOASSERTION | 2026-12-26 | :blue_book: Home Assistant User documentation |

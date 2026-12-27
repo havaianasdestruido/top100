@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **36,014** total repositories matching `language
 | 37 | [fsprojects/SQLProvider](https://github.com/fsprojects/SQLProvider) | 626 | 148 | 55 | NOASSERTION | 2026-12-03 | A general F# SQL database erasing type provider, supporting LINQ queries, schema exploration, individuals, CRUD opera... |
 | 38 | [DiffSharp/DiffSharp](https://github.com/DiffSharp/DiffSharp) | 617 | 72 | 35 | BSD-2-Clause | 2026-10-13 | DiffSharp: Differentiable Functional Programming |
 | 39 | [fable-hub/Feliz](https://github.com/fable-hub/Feliz) | 613 | 92 | 2 | MIT | 2026-11-23 | A fresh retake of the React API in Fable and a collection of high-quality components to build React applications in F... |
-| 40 | [ScottArbeit/Grace](https://github.com/ScottArbeit/Grace) | 588 | 19 | 382 | MIT | 2026-12-26 | Grace Version Control System |
+| 40 | [ScottArbeit/Grace](https://github.com/ScottArbeit/Grace) | 588 | 19 | 381 | MIT | 2026-12-26 | Grace Version Control System |
 | 41 | [fsharp/fslang-design](https://github.com/fsharp/fslang-design) | 564 | 149 | 52 | — | 2026-11-05 | RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit i... |
 | 42 | [stephan-tolksdorf/fparsec](https://github.com/stephan-tolksdorf/fparsec) | 563 | 47 | 31 | — | 2023-11-13 | A parser combinator library for F# |
 | 43 | [B2R2-org/B2R2](https://github.com/B2R2-org/B2R2) | 559 | 70 | 7 | MIT | 2026-12-26 | B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and... |
@@ -73,7 +73,7 @@ Ranked by stars. GitHub reports **36,014** total repositories matching `language
 | 67 | [Lanayx/Oxpecker](https://github.com/Lanayx/Oxpecker) | 437 | 24 | 6 | MIT | 2026-11-24 | Backend and Frontend F# frameworks |
 | 68 | [AshleyF/VimSpeak](https://github.com/AshleyF/VimSpeak) | 415 | 30 | 4 | MIT | 2020-09-09 | Speak to your editor. |
 | 69 | [Dzoukr/Dapper.FSharp](https://github.com/Dzoukr/Dapper.FSharp) | 408 | 35 | 15 | MIT | 2026-04-01 | Lightweight F# extension for StackOverflow Dapper with support for MSSQL, MySQL, PostgreSQL, and SQLite |
-| 70 | [fsprojects/FSharp.Data.GraphQL](https://github.com/fsprojects/FSharp.Data.GraphQL) | 407 | 75 | 138 | MIT | 2026-12-26 | FSharp implementation of Facebook GraphQL query language. |
+| 70 | [fsprojects/FSharp.Data.GraphQL](https://github.com/fsprojects/FSharp.Data.GraphQL) | 407 | 75 | 133 | MIT | 2026-12-26 | FSharp implementation of Facebook GraphQL query language. |
 | 71 | [MoiraeSoftware/Myriad](https://github.com/MoiraeSoftware/Myriad) | 391 | 45 | 0 | Apache-2.0 | 2026-10-12 | Myriad is a code generator for F# |
 | 72 | [nessos/Streams](https://github.com/nessos/Streams) | 383 | 46 | 12 | NOASSERTION | 2020-05-22 | A lightweight F#/C# library for efficient functional-style pipelines on streams of data. |
 | 73 | [CompositionalIT/SAFE-Dojo](https://github.com/CompositionalIT/SAFE-Dojo) | 380 | 124 | 3 | MIT | 2025-04-17 | An introductory dojo to learn how to develop full stack web applications in F# |

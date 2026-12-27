@@ -1,10 +1,10 @@
 # Top 100 Nix repositories on GitHub
 
-Ranked by stars. GitHub reports **90,754** total repositories matching `language:Nix`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **90,759** total repositories matching `language:Nix`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,394 | 21,216 | 24,137 | MIT | 2026-12-26 | Nix Packages collection & NixOS |
+| 1 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,394 | 21,216 | 24,141 | MIT | 2026-12-26 | Nix Packages collection & NixOS |
 | 2 | [nix-community/home-manager](https://github.com/nix-community/home-manager) | 10,652 | 2,550 | 1,016 | MIT | 2026-12-26 | Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] |
 | 3 | [zardus/ctf-tools](https://github.com/zardus/ctf-tools) | 9,618 | 1,902 | 1 | BSD-3-Clause | 2026-12-04 | Some setup scripts for security research tools. |
 | 4 | [nix-darwin/nix-darwin](https://github.com/nix-darwin/nix-darwin) | 6,171 | 691 | 505 | MIT | 2026-12-24 | Manage your macOS using Nix |
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **90,754** total repositories matching `language
 | 8 | [NixOS/nixos-hardware](https://github.com/NixOS/nixos-hardware) | 3,399 | 1,023 | 347 | CC0-1.0 | 2026-12-26 | A collection of NixOS modules covering hardware quirks. |
 | 9 | [Mic92/sops-nix](https://github.com/Mic92/sops-nix) | 3,364 | 249 | 113 | MIT | 2026-12-20 | Atomic secret provisioning for NixOS based on sops |
 | 10 | [nix-community/NixOS-WSL](https://github.com/nix-community/NixOS-WSL) | 3,200 | 167 | 55 | Apache-2.0 | 2026-12-25 | NixOS on WSL [maintainer=@nzbr] |
-| 11 | [microvm-nix/microvm.nix](https://github.com/microvm-nix/microvm.nix) | 3,180 | 252 | 52 | MIT | 2026-12-24 | NixOS MicroVMs |
+| 11 | [microvm-nix/microvm.nix](https://github.com/microvm-nix/microvm.nix) | 3,181 | 252 | 52 | MIT | 2026-12-24 | NixOS MicroVMs |
 | 12 | [mitchellh/nixos-config](https://github.com/mitchellh/nixos-config) | 3,158 | 242 | 14 | MIT | 2026-12-11 | My NixOS configurations. |
 | 13 | [nix-community/nixvim](https://github.com/nix-community/nixvim) | 3,015 | 415 | 166 | MIT | 2026-12-26 | Configure Neovim with Nix! [maintainers=@GaetanLepage, @traxys, @mattsturgeon, @khaneliman] |
 | 14 | [ryantm/agenix](https://github.com/ryantm/agenix) | 2,576 | 165 | 123 | CC0-1.0 | 2026-12-04 | age-encrypted secrets for NixOS and Home manager |

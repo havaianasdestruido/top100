@@ -1,12 +1,12 @@
 # Top 100 GDScript repositories on GitHub
 
-Ranked by stars. GitHub reports **278,329** total repositories matching `language:GDScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **278,339** total repositories matching `language:GDScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | 11,592 | 652 | 87 | MIT | 2026-12-26 | Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want ... |
 | 2 | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 10,036 | 2,345 | 85 | MIT | 2026-12-11 | Demonstration and Template Projects |
-| 3 | [mbrlabs/Lorien](https://github.com/mbrlabs/Lorien) | 6,926 | 314 | 79 | MIT | 2025-09-22 | Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot. |
+| 3 | [mbrlabs/Lorien](https://github.com/mbrlabs/Lorien) | 6,927 | 314 | 79 | MIT | 2025-09-22 | Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot. |
 | 4 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | 6,737 | 498 | 309 | MIT | 2026-12-24 | A procedural textures authoring and 3D model painting tool based on the Godot game engine |
 | 5 | [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic) | 6,276 | 380 | 196 | MIT | 2026-12-19 | 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! |
 | 6 | [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | 4,370 | 243 | 32 | MIT | 2026-12-26 | Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun. |
@@ -72,7 +72,7 @@ Ranked by stars. GitHub reports **278,329** total repositories matching `languag
 | 66 | [don-tnowe/godot-resources-as-sheets-plugin](https://github.com/don-tnowe/godot-resources-as-sheets-plugin) | 1,043 | 48 | 31 | MIT | 2026-11-23 | I needed to edit many Resource files, so figured someone would too. |
 | 67 | [Quaint-Studios/Reia](https://github.com/Quaint-Studios/Reia) | 1,042 | 75 | 16 | AGPL-3.0 | 2026-12-03 | RPG game action-adventure MMO built with Godot and Rust. |
 | 68 | [KenneyNL/Starter-Kit-FPS](https://github.com/KenneyNL/Starter-Kit-FPS) | 1,040 | 150 | 0 | MIT | 2026-03-12 |  |
-| 69 | [ShadowBlip/OpenGamepadUI](https://github.com/ShadowBlip/OpenGamepadUI) | 1,028 | 56 | 118 | GPL-3.0 | 2026-12-26 | Open source gamepad-native game launcher and overlay |
+| 69 | [ShadowBlip/OpenGamepadUI](https://github.com/ShadowBlip/OpenGamepadUI) | 1,028 | 57 | 118 | GPL-3.0 | 2026-12-26 | Open source gamepad-native game launcher and overlay |
 | 70 | [TokisanGames/Sky3D](https://github.com/TokisanGames/Sky3D) | 1,006 | 76 | 17 | NOASSERTION | 2026-12-18 | Atmospheric Day/Night Cycle for Godot 4 |
 | 71 | [crystal-bit/godot-game-template](https://github.com/crystal-bit/godot-game-template) | 1,005 | 71 | 11 | MIT | 2026-12-14 | Generic template for Godot games |
 | 72 | [peter-kish/gloot](https://github.com/peter-kish/gloot) | 1,004 | 51 | 24 | MIT | 2026-07-14 | A universal inventory system for the Godot game engine. |

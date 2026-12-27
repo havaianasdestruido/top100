@@ -1,13 +1,13 @@
 # Top 100 Haskell repositories on GitHub
 
-Ranked by stars. GitHub reports **166,493** total repositories matching `language:Haskell`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **166,494** total repositories matching `language:Haskell`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,395 | 4,088 | 1,079 | GPL-2.0 | 2026-12-26 | Universal markup converter |
 | 2 | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | 40,597 | 2,008 | 1,082 | GPL-3.0 | 2026-12-09 | ShellCheck, a static analysis tool for shell scripts |
 | 3 | [PostgREST/postgrest](https://github.com/PostgREST/postgrest) | 27,805 | 1,251 | 399 | MIT | 2026-12-26 | REST API for any Postgres database |
-| 4 | [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19,961 | 1,288 | 1,098 | AGPL-3.0 | 2026-12-26 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, A... |
+| 4 | [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19,962 | 1,289 | 1,098 | AGPL-3.0 | 2026-12-26 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, A... |
 | 5 | [hadolint/hadolint](https://github.com/hadolint/hadolint) | 12,607 | 526 | 187 | GPL-3.0 | 2026-12-18 | Dockerfile linter, validate inline bash, written in Haskell |
 | 6 | [github/semantic](https://github.com/github/semantic) | 9,042 | 468 | 0 | — | 2025-04-01 | Parsing, analyzing, and comparing source code across many languages |
 | 7 | [purescript/purescript](https://github.com/purescript/purescript) | 8,943 | 577 | 309 | NOASSERTION | 2026-11-15 | A strongly-typed language that compiles to JavaScript |
@@ -45,7 +45,7 @@ Ranked by stars. GitHub reports **166,493** total repositories matching `languag
 | 39 | [nammayatri/nammayatri](https://github.com/nammayatri/nammayatri) | 2,607 | 420 | 1,481 | AGPL-3.0 | 2026-12-26 | A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India. |
 | 40 | [dmjio/miso](https://github.com/dmjio/miso) | 2,456 | 176 | 38 | BSD-3-Clause | 2026-12-26 | :ramen: A tasty Haskell web and mobile framework |
 | 41 | [haskell/haskell-ide-engine](https://github.com/haskell/haskell-ide-engine) | 2,347 | 203 | 301 | BSD-3-Clause | 2020-12-23 | The engine for haskell ide-integration. Not an IDE |
-| 42 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2,296 | 97 | 16 | AGPL-3.0 | 2026-12-26 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query i... |
+| 42 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2,296 | 97 | 17 | AGPL-3.0 | 2026-12-26 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query i... |
 | 43 | [jgm/gitit](https://github.com/jgm/gitit) | 2,285 | 232 | 204 | GPL-2.0 | 2026-11-14 | A wiki using HAppS, pandoc, and git |
 | 44 | [jameysharp/corrode](https://github.com/jameysharp/corrode) | 2,185 | 116 | 80 | GPL-2.0 | 2019-03-10 | C to Rust translator |
 | 45 | [dapphub/dapptools](https://github.com/dapphub/dapptools) | 2,118 | 319 | 171 | — | 2025-02-25 | Dapp, Seth, Hevm, and more |

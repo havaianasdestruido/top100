@@ -1,11 +1,11 @@
 # Top 100 Batchfile repositories on GitHub
 
-Ranked by stars. GitHub reports **178,462** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **178,464** total repositories matching `language:Batchfile`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,658 | 19,133 | 9 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
-| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,980 | 5,867 | 50 | NOASSERTION | 2026-12-25 | Python best practices guidebook, written for humans. |
+| 1 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,657 | 19,133 | 9 | GPL-3.0 | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along wit... |
+| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | 29,979 | 5,867 | 50 | NOASSERTION | 2026-12-25 | Python best practices guidebook, written for humans. |
 | 3 | [AveYo/MediaCreationTool.bat](https://github.com/AveYo/MediaCreationTool.bat) | 10,344 | 3,138 | 113 | MIT | 2024-08-15 | Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2! |
 | 4 | [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) | 8,908 | 554 | 25 | — | 2026-11-11 | A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11. |
 | 5 | [ntriver-org/IDM-Activation-Script](https://github.com/ntriver-org/IDM-Activation-Script) | 7,628 | 968 | 0 | — | 2024-04-09 | An open source tool to activate and reset trial of Internet Download Manager |
@@ -81,7 +81,7 @@ Ranked by stars. GitHub reports **178,462** total repositories matching `languag
 | 75 | [jakenicholls-io/wsa-toolbox](https://github.com/jakenicholls-io/wsa-toolbox) | 684 | 233 | 0 | GPL-3.0 | 2022-07-24 | A Windows 11 application to easily install and use the Windows Subsystem For Android™ package on your computer. |
 | 76 | [xchwarze/Cain](https://github.com/xchwarze/Cain) | 681 | 158 | 2 | — | 2026-12-01 | Password recovery tool for Microsoft Operating Systems. It allows easy recovery of various kind of passwords by sniff... |
 | 77 | [hakobera/nvmw](https://github.com/hakobera/nvmw) | 672 | 176 | 36 | — | 2017-06-06 | Simple Node Version Manager for Windows |
-| 78 | [matiffeder/3DS-stuff](https://github.com/matiffeder/3DS-stuff) | 653 | 165 | 10 | MIT | 2020-11-12 |  |
+| 78 | [matiffeder/3DS-stuff](https://github.com/matiffeder/3DS-stuff) | 654 | 166 | 10 | MIT | 2020-11-12 |  |
 | 79 | [WindowsLies/BlockWindows](https://github.com/WindowsLies/BlockWindows) | 634 | 94 | 22 | — | 2020-04-11 | Stop Windows 10 Nagging and Spying. Works with Win7-10 |
 | 80 | [slorelee/wimbuilder2](https://github.com/slorelee/wimbuilder2) | 632 | 127 | 28 | — | 2026-12-19 | wimbuilder with new UI & new syntax (hta+bat+vbs+js) |
 | 81 | [brokyz/Win10_LTSC_2021_FixPacks](https://github.com/brokyz/Win10_LTSC_2021_FixPacks) | 621 | 44 | 5 | — | 2022-05-28 | 一键修复win10 ltsc 2021官方镜像的CPU占用问题，输入法显示问题，激活系统并添加微软应用商店。 |

@@ -1,6 +1,6 @@
 # Top 100 Mojo repositories on GitHub
 
-Ranked by stars. GitHub reports **1,619** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,620** total repositories matching `language:Mojo`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Ranked by stars. GitHub reports **1,619** total repositories matching `language:
 | 36 | [leandrolcampos/specials](https://github.com/leandrolcampos/specials) | 37 | 0 | 0 | Apache-2.0 | 2026-11-07 | Accurate, Hardware Accelerated, Special Functions in Mojo 🔥 |
 | 37 | [unum-science/AffineGaps](https://github.com/unum-science/AffineGaps) | 35 | 1 | 0 | Apache-2.0 | 2026-12-19 | Exact biosequence alignment and folding on GPUs — Needleman-Wunsch, Smith-Waterman, Levenshtein, Zuker, and Sankoff w... |
 | 38 | [crisadamo/mojo-libc](https://github.com/crisadamo/mojo-libc) | 34 | 5 | 0 | NOASSERTION | 2024-11-17 | mojo-libc |
-| 39 | [forfudan/decimo](https://github.com/forfudan/decimo) | 34 | 4 | 2 | Apache-2.0 | 2026-12-26 | An arbitrary-precision arithmetic library for Mojo, written in pure Mojo, with a Pythonic interface. It provides big ... |
+| 39 | [forfudan/decimo](https://github.com/forfudan/decimo) | 34 | 4 | 1 | Apache-2.0 | 2026-12-26 | An arbitrary-precision arithmetic library for Mojo, written in pure Mojo, with a Pythonic interface. It provides big ... |
 | 40 | [ulmentflam/llm.mojo](https://github.com/ulmentflam/llm.mojo) | 34 | 6 | 0 | NOASSERTION | 2026-12-24 | GPT-2 training in pure Mojo with hand-written CUDA and Metal GPU kernels. llm.c parity in bf16 on NVIDIA, 1.72x faste... |
 | 41 | [thomas-gale/mo3d](https://github.com/thomas-gale/mo3d) | 33 | 3 | 11 | Apache-2.0 | 2026-02-03 | mojo 3d library |
 | 42 | [sbrunk/duckdb.mojo](https://github.com/sbrunk/duckdb.mojo) | 32 | 1 | 4 | MIT | 2026-12-25 | Mojo Bindings for DuckDB: queries, UDFs, extensions and portable GPU compute. |

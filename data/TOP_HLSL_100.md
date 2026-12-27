@@ -14,8 +14,8 @@ Ranked by stars. GitHub reports **7,361** total repositories matching `language:
 | 8 | [keijiro/NoiseShader](https://github.com/keijiro/NoiseShader) | 1,383 | 132 | 1 | MIT | 2025-12-04 | Noise shader library for Unity |
 | 9 | [GarrettGunnell/AcerolaFX](https://github.com/GarrettGunnell/AcerolaFX) | 1,291 | 52 | 6 | MIT | 2024-06-29 | A suite of GShade shaders for Final Fantasy XIV |
 | 10 | [crosire/reshade-shaders](https://github.com/crosire/reshade-shaders) | 1,222 | 424 | 4 | — | 2026-12-18 | A collection of post-processing shaders written for ReShade. |
-| 11 | [PavelDoGreat/Super-Blur](https://github.com/PavelDoGreat/Super-Blur) | 1,074 | 109 | 14 | MIT | 2020-03-12 | Screen and UI gaussian blur for Unity |
-| 12 | [recompdev/tequila](https://github.com/recompdev/tequila) | 1,073 | 65 | 95 | GPL-3.0 | 2026-12-26 | Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smoo... |
+| 11 | [recompdev/tequila](https://github.com/recompdev/tequila) | 1,079 | 66 | 97 | GPL-3.0 | 2026-12-26 | Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smoo... |
+| 12 | [PavelDoGreat/Super-Blur](https://github.com/PavelDoGreat/Super-Blur) | 1,074 | 109 | 14 | MIT | 2020-03-12 | Screen and UI gaussian blur for Unity |
 | 13 | [Filoppi/Luma-Framework](https://github.com/Filoppi/Luma-Framework) | 1,017 | 94 | 62 | NOASSERTION | 2026-12-25 | Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the big... |
 | 14 | [keijiro/HdrpVatExample](https://github.com/keijiro/HdrpVatExample) | 952 | 91 | 1 | Unlicense | 2021-12-15 | VAT (Vertex Animation Texture) with Unity Shader Graph and Visual Effect Graph |
 | 15 | [NVIDIA-RTX/NRD](https://github.com/NVIDIA-RTX/NRD) | 911 | 89 | 9 | NOASSERTION | 2026-12-22 | NVIDIA Real-time Denoising (NRD) library |
@@ -30,7 +30,7 @@ Ranked by stars. GitHub reports **7,361** total repositories matching `language:
 | 24 | [Hammster/windows-terminal-shaders](https://github.com/Hammster/windows-terminal-shaders) | 645 | 46 | 6 | CC0-1.0 | 2026-01-24 | A small collection of terminal shaders |
 | 25 | [AshenOneArt/HPWater](https://github.com/AshenOneArt/HPWater) | 643 | 94 | 0 | MPL-2.0 | 2026-03-13 | HPWater |
 | 26 | [tgjones/HlslTools](https://github.com/tgjones/HlslTools) | 640 | 105 | 66 | NOASSERTION | 2026-04-09 | A Visual Studio extension that provides enhanced support for editing High Level Shading Language (HLSL) files |
-| 27 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | 608 | 44 | 606 | GPL-3.0 | 2026-12-25 | Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0... |
+| 27 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | 608 | 44 | 608 | GPL-3.0 | 2026-12-25 | Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0... |
 | 28 | [martymcmodding/qUINT](https://github.com/martymcmodding/qUINT) | 596 | 247 | 13 | — | 2023-07-22 | Collection of general-purpose effects for the ReShade shader injector. |
 | 29 | [NVIDIA-RTX/RTXDI](https://github.com/NVIDIA-RTX/RTXDI) | 589 | 103 | 16 | NOASSERTION | 2026-11-13 |  |
 | 30 | [SpectrumQT/WWMI-Package](https://github.com/SpectrumQT/WWMI-Package) | 560 | 27 | 11 | GPL-3.0 | 2026-11-20 | XXMI Launcher package for Wuthering Waves |
@@ -55,7 +55,7 @@ Ranked by stars. GitHub reports **7,361** total repositories matching `language:
 | 49 | [Fewes/BakerBoy](https://github.com/Fewes/BakerBoy) | 366 | 31 | 2 | MIT | 2021-07-17 | A single-component, GPU-based universal ambient occlusion and bent normal baker for Unity. The successor to my BNAO r... |
 | 50 | [keijiro/VfxGraphTestbed](https://github.com/keijiro/VfxGraphTestbed) | 357 | 46 | 0 | Unlicense | 2021-02-19 | My testbed for Unity VFX Graph |
 | 51 | [MaxwellGengYF/Unity-Ground-Truth-Ambient-Occlusion](https://github.com/MaxwellGengYF/Unity-Ground-Truth-Ambient-Occlusion) | 351 | 44 | 6 | — | 2019-03-12 | A physically based screen space ambient occulsion post processing effect |
-| 52 | [MorizBrasco/amer](https://github.com/MorizBrasco/amer) | 349 | 33 | 56 | GPL-3.0 | 2026-12-26 | Custom D3D12 runtime fork & lightweight Windows launcher by Moriz Brasco. Tuned for 6 GB GPUs, faster on 8 GB+ too. |
+| 52 | [MorizBrasco/amer](https://github.com/MorizBrasco/amer) | 350 | 33 | 56 | GPL-3.0 | 2026-12-26 | Custom D3D12 runtime fork & lightweight Windows launcher by Moriz Brasco. Tuned for 6 GB GPUs, faster on 8 GB+ too. |
 | 53 | [stegu/psrdnoise](https://github.com/stegu/psrdnoise) | 335 | 18 | 0 | — | 2023-03-07 | Tiling simplex flow noise in 2-D and 3-D compatible with GLSL 1.20 (WebGL 1.0) and above. |
 | 54 | [tuxalin/water-shader](https://github.com/tuxalin/water-shader) | 334 | 31 | 1 | MIT | 2019-08-15 | Procedural water shader for general use. |
 | 55 | [keijiro/RDSystem](https://github.com/keijiro/RDSystem) | 325 | 28 | 0 | Unlicense | 2025-08-11 | Reaction-diffusion system with CustomRenderTexture. |

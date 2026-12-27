@@ -1,21 +1,21 @@
 # Top 100 PHP repositories on GitHub
 
-Ranked by stars. GitHub reports **6,615,788** total repositories matching `language:PHP`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,615,839** total repositories matching `language:PHP`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 75,556 | 25,206 | 16 | MIT | 2026-12-26 | SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assess... |
-| 2 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | 68,706 | 6,343 | 51 | Apache-2.0 | 2026-12-26 | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, ... |
-| 3 | [nextcloud/server](https://github.com/nextcloud/server) | 38,048 | 5,545 | 2,893 | AGPL-3.0 | 2026-12-26 | ☁️ Nextcloud server, a safe home for all your data |
-| 4 | [laravel/framework](https://github.com/laravel/framework) | 35,433 | 12,141 | 156 | MIT | 2026-12-23 | Laravel is a web application framework with expressive, elegant syntax. |
-| 5 | [filamentphp/filament](https://github.com/filamentphp/filament) | 32,788 | 4,282 | 19 | MIT | 2026-12-26 | An open-source framework for building polished, maintainable business software with Laravel. |
-| 6 | [symfony/symfony](https://github.com/symfony/symfony) | 31,521 | 10,048 | 381 | MIT | 2026-12-26 | The Symfony PHP framework |
+| 2 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | 68,707 | 6,343 | 52 | Apache-2.0 | 2026-12-26 | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, ... |
+| 3 | [nextcloud/server](https://github.com/nextcloud/server) | 38,049 | 5,545 | 2,893 | AGPL-3.0 | 2026-12-26 | ☁️ Nextcloud server, a safe home for all your data |
+| 4 | [laravel/framework](https://github.com/laravel/framework) | 35,434 | 12,141 | 156 | MIT | 2026-12-23 | Laravel is a web application framework with expressive, elegant syntax. |
+| 5 | [filamentphp/filament](https://github.com/filamentphp/filament) | 32,788 | 4,283 | 20 | MIT | 2026-12-26 | An open-source framework for building polished, maintainable business software with Laravel. |
+| 6 | [symfony/symfony](https://github.com/symfony/symfony) | 31,521 | 10,048 | 383 | MIT | 2026-12-26 | The Symfony PHP framework |
 | 7 | [blueimp/jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload) | 30,660 | 7,661 | 53 | MIT | 2026-04-08 | File Upload widget with multiple file selection, drag&drop support, progress bar, validation and preview images, audi... |
 | 8 | [composer/composer](https://github.com/composer/composer) | 29,602 | 4,894 | 213 | MIT | 2026-12-24 | Dependency Manager for PHP |
 | 9 | [bagisto/bagisto](https://github.com/bagisto/bagisto) | 28,664 | 3,455 | 44 | MIT | 2026-12-25 | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supportin... |
 | 10 | [fzaninotto/Faker](https://github.com/fzaninotto/Faker) | 26,589 | 3,543 | 219 | MIT | 2024-03-20 | Faker is a PHP library that generates fake data for you |
 | 11 | [monicahq/monica](https://github.com/monicahq/monica) | 26,155 | 2,689 | 426 | AGPL-3.0 | 2026-12-26 | Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships. |
-| 12 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | 25,586 | 2,421 | 157 | AGPL-3.0 | 2026-12-26 | Firefly III: a personal finances manager |
+| 12 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | 25,587 | 2,421 | 157 | AGPL-3.0 | 2026-12-26 | Firefly III: a personal finances manager |
 | 13 | [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24,434 | 1,729 | 137 | MIT | 2026-12-21 | Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. |
 | 14 | [livewire/livewire](https://github.com/livewire/livewire) | 23,582 | 1,772 | 166 | MIT | 2026-12-21 | A full-stack framework for Laravel that takes the pain out of building dynamic UIs. |
 | 15 | [guzzle/guzzle](https://github.com/guzzle/guzzle) | 23,446 | 2,396 | 0 | MIT | 2026-12-26 | Guzzle, an extensible PHP HTTP client |
@@ -32,8 +32,8 @@ Ranked by stars. GitHub reports **6,615,788** total repositories matching `langu
 | 26 | [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) | 17,477 | 1,152 | 95 | BSD-3-Clause | 2026-12-13 | A PHP parser written in PHP |
 | 27 | [koel/koel](https://github.com/koel/koel) | 17,399 | 2,132 | 19 | MIT | 2026-12-26 | Music streaming solution that works. |
 | 28 | [easychen/opc-methodology](https://github.com/easychen/opc-methodology) | 17,221 | 1,939 | 6 | NOASSERTION | 2026-04-23 | 《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。 |
-| 29 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16,885 | 1,448 | 717 | AGPL-3.0 | 2026-12-26 | A free, self-hostable news aggregator… |
-| 30 | [briannesbitt/Carbon](https://github.com/briannesbitt/Carbon) | 16,575 | 1,298 | 13 | MIT | 2026-12-26 | A simple PHP API extension for DateTime. |
+| 29 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16,885 | 1,449 | 719 | AGPL-3.0 | 2026-12-26 | A free, self-hostable news aggregator… |
+| 30 | [briannesbitt/Carbon](https://github.com/briannesbitt/Carbon) | 16,575 | 1,299 | 14 | MIT | 2026-12-26 | A simple PHP API extension for DateTime. |
 | 31 | [flarum/flarum](https://github.com/flarum/flarum) | 16,454 | 1,679 | 0 | MIT | 2026-12-24 | Simple forum software for building great communities. |
 | 32 | [getgrav/grav](https://github.com/getgrav/grav) | 15,754 | 1,435 | 427 | MIT | 2026-12-25 | Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, and Symfony |
 | 33 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | 15,432 | 4,144 | 925 | AGPL-3.0 | 2026-12-25 | A free open source IT asset/license management system |
@@ -45,7 +45,7 @@ Ranked by stars. GitHub reports **6,615,788** total repositories matching `langu
 | 39 | [yiisoft/yii2](https://github.com/yiisoft/yii2) | 14,272 | 6,742 | 304 | BSD-3-Clause | 2026-12-26 | Yii 2: The Fast, Secure and Professional PHP Framework |
 | 40 | [digininja/DVWA](https://github.com/digininja/DVWA) | 14,230 | 5,334 | 3 | GPL-3.0 | 2026-12-11 | Damn Vulnerable Web Application (DVWA) |
 | 41 | [phpstan/phpstan](https://github.com/phpstan/phpstan) | 14,186 | 974 | 1,013 | MIT | 2026-12-26 | PHP Static Analysis Tool - discover bugs in your code without running it! |
-| 42 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 14,016 | 3,681 | 177 | MIT | 2026-12-26 | A pure PHP library for reading and writing spreadsheet files |
+| 42 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 14,016 | 3,682 | 178 | MIT | 2026-12-26 | A pure PHP library for reading and writing spreadsheet files |
 | 43 | [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) | 13,989 | 1,903 | 459 | GPL-3.0 | 2026-12-23 | mailcow: dockerized - 🐮 + 🐋 = 💕 |
 | 44 | [thephpleague/flysystem](https://github.com/thephpleague/flysystem) | 13,590 | 873 | 118 | MIT | 2026-11-28 | Abstraction for local and remote filesystems |
 | 45 | [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) | 13,584 | 1,671 | 103 | MIT | 2026-12-26 | A tool to automatically fix PHP Coding Standards issues |
@@ -74,8 +74,8 @@ Ranked by stars. GitHub reports **6,615,788** total repositories matching `langu
 | 68 | [unopim/unopim](https://github.com/unopim/unopim) | 11,329 | 207 | 71 | MIT | 2026-12-24 | Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manag... |
 | 69 | [PHPOffice/PHPExcel](https://github.com/PHPOffice/PHPExcel) | 11,321 | 4,073 | 662 | NOASSERTION | 2019-01-02 | ARCHIVED |
 | 70 | [doctrine/inflector](https://github.com/doctrine/inflector) | 11,321 | 152 | 27 | MIT | 2026-12-19 | Doctrine Inflector is a small library that can perform string manipulations with regard to uppercase/lowercase and si... |
-| 71 | [mautic/mautic](https://github.com/mautic/mautic) | 11,288 | 3,633 | 441 | NOASSERTION | 2026-12-24 | Mautic: Open Source Marketing Automation Software. |
-| 72 | [dompdf/dompdf](https://github.com/dompdf/dompdf) | 11,223 | 1,873 | 585 | LGPL-2.1 | 2026-12-24 | HTML to PDF converter for PHP |
+| 71 | [mautic/mautic](https://github.com/mautic/mautic) | 11,288 | 3,634 | 442 | NOASSERTION | 2026-12-24 | Mautic: Open Source Marketing Automation Software. |
+| 72 | [dompdf/dompdf](https://github.com/dompdf/dompdf) | 11,223 | 1,874 | 585 | LGPL-2.1 | 2026-12-24 | HTML to PDF converter for PHP |
 | 73 | [octobercms/october](https://github.com/octobercms/october) | 11,146 | 2,192 | 12 | NOASSERTION | 2026-12-18 | Self-hosted CMS platform based on the Laravel PHP Framework. |
 | 74 | [deployphp/deployer](https://github.com/deployphp/deployer) | 11,141 | 1,509 | 30 | MIT | 2026-08-26 | The PHP deployment tool with support for popular frameworks out of the box |
 | 75 | [doctrine/lexer](https://github.com/doctrine/lexer) | 11,133 | 71 | 4 | MIT | 2026-11-29 | Base library for a lexer that can be used in Top-Down, Recursive Descent Parsers. |

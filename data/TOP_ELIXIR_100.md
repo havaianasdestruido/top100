@@ -1,6 +1,6 @@
 # Top 100 Elixir repositories on GitHub
 
-Ranked by stars. GitHub reports **134,983** total repositories matching `language:Elixir`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **134,984** total repositories matching `language:Elixir`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Ranked by stars. GitHub reports **134,983** total repositories matching `languag
 | 41 | [philss/floki](https://github.com/philss/floki) | 2,153 | 178 | 34 | MIT | 2026-12-16 | Floki is a simple HTML parser that enables search for nodes using CSS selectors. |
 | 42 | [surface-ui/surface](https://github.com/surface-ui/surface) | 2,135 | 145 | 35 | MIT | 2026-03-25 | A server-side rendering component library for Phoenix |
 | 43 | [elixir-tesla/tesla](https://github.com/elixir-tesla/tesla) | 2,080 | 370 | 6 | MIT | 2026-12-20 | The flexible HTTP client library for Elixir, with support for middleware and multiple adapters. |
-| 44 | [expert-lsp/expert](https://github.com/expert-lsp/expert) | 2,075 | 129 | 52 | Apache-2.0 | 2026-12-26 | Official Elixir Language Server Protocol implementation |
+| 44 | [expert-lsp/expert](https://github.com/expert-lsp/expert) | 2,075 | 129 | 53 | Apache-2.0 | 2026-12-26 | Official Elixir Language Server Protocol implementation |
 | 45 | [beam-community/ex_machina](https://github.com/beam-community/ex_machina) | 2,066 | 142 | 1 | MIT | 2026-12-22 | Create test data for Elixir applications |
 | 46 | [ScenicFramework/scenic](https://github.com/ScenicFramework/scenic) | 2,064 | 140 | 30 | Apache-2.0 | 2026-11-20 | Core Scenic library |
 | 47 | [commanded/commanded](https://github.com/commanded/commanded) | 2,037 | 260 | 14 | MIT | 2026-11-24 | Use Commanded to build Elixir CQRS/ES applications |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **134,983** total repositories matching `languag
 | 68 | [woutdp/live_svelte](https://github.com/woutdp/live_svelte) | 1,660 | 77 | 19 | MIT | 2026-10-02 | Svelte inside Phoenix LiveView with seamless end-to-end reactivity |
 | 69 | [discord/sorted_set_nif](https://github.com/discord/sorted_set_nif) | 1,654 | 98 | 13 | MIT | 2026-05-13 | Elixir SortedSet backed by a Rust-based NIF |
 | 70 | [dashbitco/flow](https://github.com/dashbitco/flow) | 1,627 | 89 | 1 | — | 2026-11-27 | Computational parallel flows on top of GenStage |
-| 71 | [bartblast/hologram](https://github.com/bartblast/hologram) | 1,620 | 123 | 389 | Apache-2.0 | 2026-12-26 | Full-stack Elixir web framework that runs your Elixir code in the browser |
+| 71 | [bartblast/hologram](https://github.com/bartblast/hologram) | 1,620 | 123 | 387 | Apache-2.0 | 2026-12-26 | Full-stack Elixir web framework that runs your Elixir code in the browser |
 | 72 | [elixir-lang/ex_doc](https://github.com/elixir-lang/ex_doc) | 1,616 | 379 | 10 | NOASSERTION | 2026-12-17 | ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects |
 | 73 | [elixir-lang/gen_stage](https://github.com/elixir-lang/gen_stage) | 1,595 | 205 | 2 | — | 2026-12-01 | Producer and consumer actors with back-pressure for Elixir |
 | 74 | [elixirscript/elixirscript](https://github.com/elixirscript/elixirscript) | 1,567 | 68 | 19 | MIT | 2019-08-20 | Converts Elixir to JavaScript |

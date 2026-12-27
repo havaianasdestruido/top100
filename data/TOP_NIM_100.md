@@ -1,12 +1,12 @@
 # Top 100 Nim repositories on GitHub
 
-Ranked by stars. GitHub reports **14,583** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **14,584** total repositories matching `language:Nim`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | 18,376 | 1,597 | 2,107 | NOASSERTION | 2026-12-26 | Nim is a statically typed compiled systems programming language. It combines successful concepts from mature language... |
 | 2 | [zedeus/nitter](https://github.com/zedeus/nitter) | 14,436 | 1,385 | 153 | AGPL-3.0 | 2026-10-09 | Alternative Twitter front-end |
-| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,622 | 864 | 0 | Unlicense | 2026-12-26 | Effort free video editing! |
+| 3 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,623 | 864 | 0 | Unlicense | 2026-12-26 | Effort free video editing! |
 | 4 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | 3,365 | 479 | 6 | BSD-3-Clause | 2026-12-26 | ﻿﻿Pythonic bindings for FFmpeg's libraries. |
 | 5 | [byt3bl33d3r/OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim) | 3,089 | 361 | 14 | BSD-2-Clause | 2024-05-13 | My experiments in weaponizing Nim (https://nim-lang.org/) |
 | 6 | [oakes/vim_cubed](https://github.com/oakes/vim_cubed) | 2,727 | 37 | 34 | Unlicense | 2022-04-15 | Vim rendered on a cube for no reason |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **14,583** total repositories matching `language
 | 88 | [mrgaturus/npainter](https://github.com/mrgaturus/npainter) | 326 | 7 | 7 | NOASSERTION | 2025-06-20 | fast and simple digital painting software |
 | 89 | [avahe-kellenberger/nimdow](https://github.com/avahe-kellenberger/nimdow) | 324 | 18 | 27 | GPL-2.0 | 2026-02-16 | A window manager written in Nim (In Development) |
 | 90 | [andreiverse/vaf](https://github.com/andreiverse/vaf) | 320 | 44 | 5 | GPL-3.0 | 2022-05-29 | Vaf is a cross-platform very advanced and fast web fuzzer written in nim |
-| 91 | [nim-lang/langserver](https://github.com/nim-lang/langserver) | 320 | 55 | 52 | MIT | 2026-12-24 | The Nim language server implementation (based on nimsuggest) |
+| 91 | [nim-lang/langserver](https://github.com/nim-lang/langserver) | 320 | 56 | 53 | MIT | 2026-12-24 | The Nim language server implementation (based on nimsuggest) |
 | 92 | [iinsertNameHere/catnap](https://github.com/iinsertNameHere/catnap) | 300 | 14 | 2 | MIT | 2026-11-03 | A small systemfetch written in nim |
 | 93 | [treeform/jsony](https://github.com/treeform/jsony) | 299 | 43 | 39 | MIT | 2026-10-28 | A loose, direct to object json parser with hooks. |
 | 94 | [StefanSalewski/gintro](https://github.com/StefanSalewski/gintro) | 298 | 20 | 103 | MIT | 2023-05-19 | High level GObject-Introspection based GTK3/GTK4 bindings for Nim language |

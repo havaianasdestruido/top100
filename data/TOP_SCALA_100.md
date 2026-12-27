@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **262,151** total repositories matching `languag
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [twitter/the-algorithm](https://github.com/twitter/the-algorithm) | 74,161 | 13,196 | 523 | AGPL-3.0 | 2025-09-08 | Source code for the X Recommendation Algorithm |
-| 2 | [apache/spark](https://github.com/apache/spark) | 44,858 | 29,587 | 1,042 | Apache-2.0 | 2026-12-26 | Apache Spark - A unified analytics engine for large-scale data processing |
+| 2 | [apache/spark](https://github.com/apache/spark) | 44,857 | 29,587 | 1,046 | Apache-2.0 | 2026-12-26 | Apache Spark - A unified analytics engine for large-scale data processing |
 | 3 | [lichess-org/lila](https://github.com/lichess-org/lila) | 19,206 | 2,882 | 1,326 | AGPL-3.0 | 2026-12-26 | ♞ lichess.org: the forever free, adless and open source chess server ♞ |
 | 4 | [prisma/prisma1](https://github.com/prisma/prisma1) | 16,354 | 835 | 2 | Apache-2.0 | 2022-09-01 | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated] |
 | 5 | [scala/scala](https://github.com/scala/scala) | 14,509 | 3,098 | 48 | Apache-2.0 | 2026-12-24 | Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/sc... |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **262,151** total repositories matching `languag
 | 26 | [sbt/sbt](https://github.com/sbt/sbt) | 4,961 | 1,053 | 495 | Apache-2.0 | 2026-12-24 | sbt, the interactive build tool |
 | 27 | [chipsalliance/chisel](https://github.com/chipsalliance/chisel) | 4,863 | 671 | 515 | Apache-2.0 | 2026-12-23 | Chisel: A Modern Hardware Design Language |
 | 28 | [airbnb/aerosolve](https://github.com/airbnb/aerosolve) | 4,806 | 556 | 10 | Apache-2.0 | 2026-12-03 | A machine learning package built for humans. |
-| 29 | [scala-native/scala-native](https://github.com/scala-native/scala-native) | 4,727 | 413 | 306 | NOASSERTION | 2026-12-26 | Your favorite language gets closer to bare metal. |
+| 29 | [scala-native/scala-native](https://github.com/scala-native/scala-native) | 4,727 | 413 | 304 | NOASSERTION | 2026-12-26 | Your favorite language gets closer to bare metal. |
 | 30 | [scala-js/scala-js](https://github.com/scala-js/scala-js) | 4,715 | 405 | 50 | Apache-2.0 | 2026-12-26 | Scala.js, the Scala to JavaScript compiler |
 | 31 | [scalaz/scalaz](https://github.com/scalaz/scalaz) | 4,670 | 695 | 160 | NOASSERTION | 2026-12-22 | Principled Functional Programming in Scala |
 | 32 | [zio/zio](https://github.com/zio/zio) | 4,449 | 1,606 | 355 | Apache-2.0 | 2026-12-26 | ZIO — A type-safe, composable library for async and concurrent programming in Scala |
@@ -72,7 +72,7 @@ Ranked by stars. GitHub reports **262,151** total repositories matching `languag
 | 66 | [metarank/metarank](https://github.com/metarank/metarank) | 2,472 | 115 | 94 | Apache-2.0 | 2026-12-24 | A low code Machine Learning personalized ranking service for articles, listings, search results, recommendations that... |
 | 67 | [geekyouth/SZT-bigdata](https://github.com/geekyouth/SZT-bigdata) | 2,469 | 607 | 4 | NOASSERTION | 2026-05-12 | 深圳地铁大数据客流分析系统🚇🚄🌟 |
 | 68 | [typelevel/fs2](https://github.com/typelevel/fs2) | 2,460 | 633 | 154 | NOASSERTION | 2026-12-21 | Compositional, streaming I/O library for Scala |
-| 69 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2,386 | 1,058 | 553 | Apache-2.0 | 2026-12-26 | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. |
+| 69 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2,386 | 1,058 | 555 | Apache-2.0 | 2026-12-26 | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. |
 | 70 | [scalameta/metals](https://github.com/scalameta/metals) | 2,351 | 466 | 301 | Apache-2.0 | 2026-12-22 | Scala language server with rich IDE features 🚀 |
 | 71 | [riscv-boom/riscv-boom](https://github.com/riscv-boom/riscv-boom) | 2,307 | 552 | 271 | BSD-3-Clause | 2026-12-13 | SonicBOOM: The Berkeley Out-of-Order Machine |
 | 72 | [twitter/algebird](https://github.com/twitter/algebird) | 2,297 | 344 | 117 | Apache-2.0 | 2025-11-21 | Abstract Algebra for Scala |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **262,151** total repositories matching `languag
 | 96 | [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API) | 1,748 | 488 | 212 | AGPL-3.0 | 2026-12-24 | An open source RESTful API platform for banks that supports Open Banking, XS2A, PSD2 and Open Finance through access ... |
 | 97 | [fthomas/refined](https://github.com/fthomas/refined) | 1,733 | 150 | 73 | MIT | 2026-12-09 | Refinement types for Scala |
 | 98 | [optics-dev/Monocle](https://github.com/optics-dev/Monocle) | 1,702 | 208 | 56 | MIT | 2026-12-07 | Optics library for Scala |
-| 99 | [apache/pekko](https://github.com/apache/pekko) | 1,689 | 222 | 212 | Apache-2.0 | 2026-12-26 | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala |
+| 99 | [apache/pekko](https://github.com/apache/pekko) | 1,688 | 222 | 212 | Apache-2.0 | 2026-12-26 | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala |
 | 100 | [typelevel/skunk](https://github.com/typelevel/skunk) | 1,666 | 176 | 111 | MIT | 2026-12-21 | A data access library for Scala + Postgres. |

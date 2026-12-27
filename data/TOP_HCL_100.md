@@ -1,6 +1,6 @@
 # Top 100 HCL repositories on GitHub
 
-Ranked by stars. GitHub reports **712,468** total repositories matching `language:HCL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **712,469** total repositories matching `language:HCL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **712,468** total repositories matching `languag
 | 31 | [hashicorp/best-practices](https://github.com/hashicorp/best-practices) | 1,466 | 397 | 16 | MPL-2.0 | 2018-12-29 |  |
 | 32 | [alijahnas/CKA-practice-exercises](https://github.com/alijahnas/CKA-practice-exercises) | 1,387 | 526 | 8 | GPL-3.0 | 2024-02-18 | This is a guide for passing the CNCF Certified Kubernetes Administrator (CKA) with practice exercises. Good luck! |
 | 33 | [GoogleCloudPlatform/kubernetes-engine-samples](https://github.com/GoogleCloudPlatform/kubernetes-engine-samples) | 1,366 | 1,295 | 121 | Apache-2.0 | 2026-12-26 | Sample applications for Google Kubernetes Engine (GKE) |
-| 34 | [semgrep/semgrep-rules](https://github.com/semgrep/semgrep-rules) | 1,344 | 658 | 366 | NOASSERTION | 2026-12-16 | Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License. |
+| 34 | [semgrep/semgrep-rules](https://github.com/semgrep/semgrep-rules) | 1,344 | 658 | 368 | NOASSERTION | 2026-12-16 | Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License. |
 | 35 | [bridgecrewio/terragoat](https://github.com/bridgecrewio/terragoat) | 1,330 | 6,031 | 62 | Apache-2.0 | 2025-07-13 | TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. TerraGoat is a learning and training project t... |
 | 36 | [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) | 1,287 | 1,298 | 74 | Apache-2.0 | 2026-12-23 | Configures opinionated GKE clusters |
 | 37 | [chime/terraform-aws-alternat](https://github.com/chime/terraform-aws-alternat) | 1,285 | 99 | 31 | MIT | 2026-04-16 | High availability implementation of AWS NAT instances. |

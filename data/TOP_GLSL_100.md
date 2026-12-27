@@ -1,6 +1,6 @@
 # Top 100 GLSL repositories on GitHub
 
-Ranked by stars. GitHub reports **27,209** total repositories matching `language:GLSL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **27,211** total repositories matching `language:GLSL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Ranked by stars. GitHub reports **27,209** total repositories matching `language
 | 4 | [Richasy/Bili.Copilot](https://github.com/Richasy/Bili.Copilot) | 5,222 | 157 | 270 | GPL-3.0 | 2026-11-29 | B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用 |
 | 5 | [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | 3,681 | 240 | 25 | NOASSERTION | 2026-12-19 | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for perf... |
 | 6 | [KhronosGroup/SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) | 2,576 | 787 | 182 | Apache-2.0 | 2026-12-15 | SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high... |
-| 7 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2,366 | 256 | 0 | MIT | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and a... |
+| 7 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2,367 | 256 | 0 | MIT | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and a... |
 | 8 | [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) | 2,321 | 341 | 9 | NOASSERTION | 2026-12-26 | The open collection of GL Transitions |
 | 9 | [erichlof/THREE.js-PathTracing-Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) | 2,287 | 203 | 46 | CC0-1.0 | 2026-11-18 | Real-time PathTracing with global illumination and progressive rendering, all on top of the Three.js WebGL framework.... |
 | 10 | [ekzhang/graphics-workshop](https://github.com/ekzhang/graphics-workshop) | 2,180 | 209 | 0 | MIT | 2021-10-25 | Learn computer graphics by writing GPU shaders! |

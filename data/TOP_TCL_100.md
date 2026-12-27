@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **32,391** total repositories matching `language
 |---|---|---|---|---|---|---|---|
 | 1 | [rdbende/Sun-Valley-ttk-theme](https://github.com/rdbende/Sun-Valley-ttk-theme) | 2,579 | 127 | 38 | MIT | 2025-06-08 | A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨ |
 | 2 | [analogdevicesinc/hdl](https://github.com/analogdevicesinc/hdl) | 2,087 | 1,709 | 101 | NOASSERTION | 2026-12-23 | HDL libraries and projects |
-| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,676 | 208 | NOASSERTION | 2026-12-26 | The MacPorts ports tree |
+| 3 | [macports/macports-ports](https://github.com/macports/macports-ports) | 1,897 | 1,676 | 207 | NOASSERTION | 2026-12-26 | The MacPorts ports tree |
 | 4 | [eloqdata/eloqkv](https://github.com/eloqdata/eloqkv) | 1,509 | 59 | 50 | NOASSERTION | 2026-12-26 | High Performance Redis-API Compatible Distributed Database with Persistency, Scalability, Full ACID Transactions, and... |
 | 5 | [blobject/agave](https://github.com/blobject/agave) | 1,132 | 17 | 19 | OFL-1.1 | 2026-09-15 | succulent monospace programming font |
 | 6 | [superpung/TJU-CourseSharing](https://github.com/superpung/TJU-CourseSharing) | 1,107 | 192 | 3 | CC-BY-SA-4.0 | 2026-11-22 | 天津大学课程共享计划 |

@@ -1,6 +1,6 @@
 # Top 100 Crystal repositories on GitHub
 
-Ranked by stars. GitHub reports **12,499** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **12,500** total repositories matching `language:Crystal`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Ranked by stars. GitHub reports **12,499** total repositories matching `language
 | 65 | [Axentro/Axentro](https://github.com/Axentro/Axentro) | 191 | 16 | 21 | MIT | 2021-06-03 | To be the go to platform for building dApps quickly and cheaply for business and gaming |
 | 66 | [waterlink/active_record.cr](https://github.com/waterlink/active_record.cr) | 187 | 16 | 15 | MIT | 2017-03-23 | Active Record pattern implementation for Crystal. |
 | 67 | [schovi/baked_file_system](https://github.com/schovi/baked_file_system) | 187 | 23 | 1 | MIT | 2026-08-01 | Virtual File System for Crystal language. Embedding your assets into final binary. |
-| 68 | [lfn-cnti/testsuite](https://github.com/lfn-cnti/testsuite) | 187 | 76 | 52 | Apache-2.0 | 2026-12-26 | 📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8... |
+| 68 | [lfn-cnti/testsuite](https://github.com/lfn-cnti/testsuite) | 187 | 76 | 54 | Apache-2.0 | 2026-12-26 | 📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8... |
 | 69 | [iyilang/iyi](https://github.com/iyilang/iyi) | 186 | 13 | 96 | Apache-2.0 | 2026-12-26 | A friendly, fast programming language for people and their agents. |
 | 70 | [hahwul/deadfinder](https://github.com/hahwul/deadfinder) | 186 | 13 | 0 | MIT | 2026-12-24 | 🏴‍☠️ Find dead-links (broken links) |
 | 71 | [watzon/marionette](https://github.com/watzon/marionette) | 183 | 16 | 2 | MIT | 2023-11-23 | Selenium alternative for Crystal. Browser manipulation without the Java overhead. |

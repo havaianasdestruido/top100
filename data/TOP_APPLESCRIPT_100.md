@@ -10,7 +10,7 @@ Ranked by stars. GitHub reports **4,574** total repositories matching `language:
 | 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,098 | 48 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
-| 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 598 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
+| 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 597 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
 | 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-26 | Privacy DNS |
@@ -102,5 +102,5 @@ Ranked by stars. GitHub reports **4,574** total repositories matching `language:
 | 96 | [aezell/mutemeet](https://github.com/aezell/mutemeet) | 59 | 13 | 0 | MIT | 2021-02-18 | Mute Google Hangout meetings using your keyboard regardless of where the damn browser tab is. |
 | 97 | [epochblue/annoy-a-tron](https://github.com/epochblue/annoy-a-tron) | 59 | 5 | 0 | Unlicense | 2017-01-31 | None of us is as annoying as all of us. |
 | 98 | [panicsteve/notes-import](https://github.com/panicsteve/notes-import) | 57 | 7 | 2 | MIT | 2016-03-25 | Import a folder of plaintext files into Apple Notes |
-| 99 | [surrealroad/alfred-notes](https://github.com/surrealroad/alfred-notes) | 57 | 10 | 4 | MIT | 2018-06-11 | Adds notes to Notes.app |
+| 99 | [surrealroad/alfred-notes](https://github.com/surrealroad/alfred-notes) | 56 | 10 | 4 | MIT | 2018-06-11 | Adds notes to Notes.app |
 | 100 | [leolabs/alfred-icloud-passwords](https://github.com/leolabs/alfred-icloud-passwords) | 55 | 8 | 4 | — | 2024-02-26 | Quickly find and copy iCloud passwords and OTPs to your clipboard |

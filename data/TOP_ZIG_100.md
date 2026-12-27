@@ -1,18 +1,18 @@
 # Top 100 Zig repositories on GitHub
 
-Ranked by stars. GitHub reports **43,614** total repositories matching `language:Zig`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **43,615** total repositories matching `language:Zig`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 65,486 | 4,123 | 310 | MIT | 2026-12-26 | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU accelera... |
-| 2 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 43,883 | 2,256 | 166 | AGPL-3.0 | 2026-12-26 | Lightpanda: the headless browser designed for AI and automation |
+| 1 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 65,487 | 4,123 | 310 | MIT | 2026-12-26 | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU accelera... |
+| 2 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 43,883 | 2,256 | 165 | AGPL-3.0 | 2026-12-26 | Lightpanda: the headless browser designed for AI and automation |
 | 3 | [ziglang/zig](https://github.com/ziglang/zig) | 43,387 | 3,058 | 2,510 | MIT | 2026-12-09 | Moved to Codeberg |
 | 4 | [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17,669 | 964 | 101 | Apache-2.0 | 2026-12-21 | The financial transactions database designed for mission critical safety and performance. |
 | 5 | [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | 13,175 | 394 | 155 | MIT | 2026-12-26 | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin. |
 | 6 | [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) | 8,268 | 970 | 124 | MIT | 2026-12-14 | Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig |
 | 7 | [vercel-labs/native](https://github.com/vercel-labs/native) | 7,896 | 337 | 251 | Apache-2.0 | 2026-12-26 | Toolkit for building native desktop apps |
 | 8 | [fairyglade/ly](https://github.com/fairyglade/ly) | 7,725 | 352 | 0 | WTFPL | 2026-12-24 | A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly). |
-| 9 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6,386 | 444 | 1,054 | UPL-1.0 | 2026-12-26 | A fast, friendly, functional language. |
+| 9 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6,386 | 444 | 1,055 | UPL-1.0 | 2026-12-26 | A fast, friendly, functional language. |
 | 10 | [zigtools/zls](https://github.com/zigtools/zls) | 5,444 | 489 | 169 | MIT | 2026-12-16 | A language server for Zig supporting developers with features like autocomplete and goto definition |
 | 11 | [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc) | 4,905 | 109 | 25 | GPL-3.0 | 2025-01-02 | container image to single executable compiler |
 | 12 | [hexops/mach](https://github.com/hexops/mach) | 4,869 | 206 | 165 | NOASSERTION | 2026-05-23 | zig game engine & graphics toolkit - mirror of https://code.hexops.com/hexops/mach |
@@ -27,7 +27,7 @@ Ranked by stars. GitHub reports **43,614** total repositories matching `language
 | 21 | [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) | 3,001 | 342 | 81 | NOASSERTION | 2026-12-26 | Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift front... |
 | 22 | [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) | 2,960 | 172 | 17 | MIT | 2026-12-03 | A CLI tool to switch and manage Codex accounts |
 | 23 | [zig-gamedev/zig-gamedev](https://github.com/zig-gamedev/zig-gamedev) | 2,886 | 187 | 37 | MIT | 2026-10-25 | Dev repo for @zig-gamedev libs and sample applications |
-| 24 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,881 | 616 | 347 | Apache-2.0 | 2026-12-26 | LLM Inference Engine for Metal, CUDA and Vulkan. |
+| 24 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,881 | 616 | 349 | Apache-2.0 | 2026-12-26 | LLM Inference Engine for Metal, CUDA and Vulkan. |
 | 25 | [pedropark99/zig-book](https://github.com/pedropark99/zig-book) | 2,759 | 174 | 29 | NOASSERTION | 2026-12-19 | An open, technical and introductory book for the Zig programming language 📚📖 |
 | 26 | [capy-ui/capy](https://github.com/capy-ui/capy) | 2,725 | 103 | 25 | MPL-2.0 | 2025-12-25 | 💻Build one codebase and get native UI on Windows, Linux and Web |
 | 27 | [neurocyte/flow](https://github.com/neurocyte/flow) | 2,602 | 137 | 62 | MIT | 2026-12-19 | Flow Control: a programmer's text editor |
@@ -41,7 +41,7 @@ Ranked by stars. GitHub reports **43,614** total repositories matching `language
 | 35 | [letoram/arcan](https://github.com/letoram/arcan) | 1,839 | 95 | 23 | NOASSERTION | 2026-07-29 | The owls are not what they seem. |
 | 36 | [david-vanderson/dvui](https://github.com/david-vanderson/dvui) | 1,811 | 163 | 95 | NOASSERTION | 2026-12-26 | Immediate Zig GUI for Apps and Games |
 | 37 | [kristoff-it/zine](https://github.com/kristoff-it/zine) | 1,669 | 111 | 72 | MIT | 2026-10-30 | Fast, Scalable, Flexible Static Site Generator (SSG) |
-| 38 | [karlseguin/http.zig](https://github.com/karlseguin/http.zig) | 1,658 | 145 | 16 | MIT | 2026-12-14 | An HTTP/1.1 server for zig |
+| 38 | [karlseguin/http.zig](https://github.com/karlseguin/http.zig) | 1,658 | 145 | 16 | MIT | 2026-12-26 | An HTTP/1.1 server for zig |
 | 39 | [Hejsil/zig-clap](https://github.com/Hejsil/zig-clap) | 1,656 | 101 | 8 | MIT | 2026-12-10 | Command line argument parsing library |
 | 40 | [nullclaw/nullhub](https://github.com/nullclaw/nullhub) | 1,569 | 71 | 13 | MIT | 2026-10-04 | Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task ... |
 | 41 | [buzz-language/buzz](https://github.com/buzz-language/buzz) | 1,561 | 39 | 79 | MIT | 2026-12-15 | 👨‍🚀  buzz, A small/lightweight statically typed scripting language |
@@ -85,7 +85,7 @@ Ranked by stars. GitHub reports **43,614** total repositories matching `language
 | 79 | [cztomsik/tokamak](https://github.com/cztomsik/tokamak) | 649 | 29 | 0 | MIT | 2026-11-10 | Web framework for Zig that leverages dependency injection for clean, modular application development. |
 | 80 | [ikskuh/zig-network](https://github.com/ikskuh/zig-network) | 646 | 74 | 17 | MIT | 2025-12-23 | A smallest-common-subset of socket functions for crossplatform networking, TCP & UDP |
 | 81 | [ziglibs/zgl](https://github.com/ziglibs/zgl) | 634 | 70 | 4 | MIT | 2026-05-26 | Zig OpenGL Wrapper |
-| 82 | [amanthanvi/noctty](https://github.com/amanthanvi/noctty) | 630 | 31 | 58 | MIT | 2026-12-26 | A fast, native terminal for Windows. Formerly winghostty. 🌙 |
+| 82 | [amanthanvi/noctty](https://github.com/amanthanvi/noctty) | 630 | 31 | 56 | MIT | 2026-12-26 | A fast, native terminal for Windows. Formerly winghostty. 🌙 |
 | 83 | [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 625 | 51 | 28 | MIT | 2026-10-28 | A data serialization language for expressing clear API messages, config files, etc. |
 | 84 | [natecraddock/zf](https://github.com/natecraddock/zf) | 618 | 26 | 11 | MIT | 2026-10-04 | a commandline fuzzy finder and zig module designed for filtering filepaths |
 | 85 | [Hejsil/mecha](https://github.com/Hejsil/mecha) | 617 | 32 | 5 | MIT | 2026-11-05 | A parser combinator library for Zig |

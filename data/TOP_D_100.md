@@ -7,7 +7,7 @@ Ranked by stars. GitHub reports **16,783** total repositories matching `language
 | 1 | [abraunegg/onedrive](https://github.com/abraunegg/onedrive) | 13,116 | 922 | 15 | GPL-3.0 | 2026-12-26 | OneDrive Client for Linux |
 | 2 | [gnunn1/tilix](https://github.com/gnunn1/tilix) | 5,749 | 330 | 460 | MPL-2.0 | 2026-07-01 | A tiling terminal emulator for Linux using GTK+ 3 |
 | 3 | [skilion/onedrive](https://github.com/skilion/onedrive) | 3,938 | 324 | 0 | GPL-3.0 | 2021-11-04 | Free Client for OneDrive on Linux |
-| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,360 | 734 | 3,851 | BSL-1.0 | 2026-12-26 | dmd D Programming Language compiler |
+| 4 | [dlang/dmd](https://github.com/dlang/dmd) | 3,360 | 734 | 3,852 | BSL-1.0 | 2026-12-26 | dmd D Programming Language compiler |
 | 5 | [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | 1,944 | 87 | 14 | BSD-2-Clause | 2026-11-25 | Inochi2D SDK - Bring your characters to life |
 | 6 | [eBay/tsv-utils](https://github.com/eBay/tsv-utils) | 1,486 | 84 | 24 | BSL-1.0 | 2022-09-14 | eBay's TSV Utilities: Command line tools for large, tabular data files. Filtering, statistics, sampling, joins and more. |
 | 7 | [ldc-developers/ldc](https://github.com/ldc-developers/ldc) | 1,389 | 303 | 603 | NOASSERTION | 2026-12-26 | The LLVM-based D Compiler. |
