@@ -1,12 +1,12 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,673** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,679** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,075 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
+| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,076 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
 | 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,144 | 811 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,145 | 811 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,506 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 451 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,381 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
@@ -93,7 +93,7 @@ Ranked by stars. GitHub reports **25,673** total repositories matching `language
 | 87 | [nodename/as3delaunay](https://github.com/nodename/as3delaunay) | 158 | 104 | 3 | MIT | 2015-06-26 | Delaunay triangulation and Voronoi diagram for Flash (Flash Builder 4 project) |
 | 88 | [st33d/red-rogue](https://github.com/st33d/red-rogue) | 151 | 17 | 3 | GPL-3.0 | 2019-01-15 | flex roguelike |
 | 89 | [wardi/django-filebrowser-no-grappelli](https://github.com/wardi/django-filebrowser-no-grappelli) | 149 | 109 | 26 | NOASSERTION | 2021-05-04 | django-filebrowser for default Django admin site.  Based on https://github.com/sehmaschine/django-filebrowser v3.1 (b... |
-| 90 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 148 | 60 | 38 | NOASSERTION | 2026-12-24 | The Backyard Monsters preservation project 🎮 |
+| 90 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 149 | 59 | 38 | NOASSERTION | 2026-12-24 | The Backyard Monsters preservation project 🎮 |
 | 91 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 148 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 142 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **25,673** total repositories matching `language
 | 95 | [treefortress/SoundAS](https://github.com/treefortress/SoundAS) | 139 | 43 | 11 | WTFPL | 2023-10-02 | A modern lightweight sound manager for AS3. |
 | 96 | [sephiroth74/purePDF](https://github.com/sephiroth74/purePDF) | 139 | 59 | 9 | — | 2019-04-29 | A complete actionscript PDF library |
 | 97 | [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | 6 | MIT | 2017-04-17 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D g... |
-| 98 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 136 | 31 | 1 | GPL-3.0 | 2026-12-23 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
+| 98 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 137 | 32 | 1 | GPL-3.0 | 2026-12-23 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
 | 99 | [WordPress/secure-swfupload](https://github.com/WordPress/secure-swfupload) | 136 | 45 | 2 | — | 2020-06-19 | A fork of the long-abandoned SWFUpload project, maintained by WordPress and others to ensure that a secure version of... |
 | 100 | [Esri/arcgis-viewer-flex](https://github.com/Esri/arcgis-viewer-flex) | 134 | 147 | 0 | Apache-2.0 | 2014-11-25 | Source code for ArcGIS Viewer for Flex - a great application framework for web applications. |

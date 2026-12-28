@@ -8,7 +8,7 @@ Ranked by stars. GitHub reports **593** total repositories matching `language:J`
 | 2 | [bugsbugsbux/understanding-j](https://github.com/bugsbugsbux/understanding-j) | 79 | 1 | 0 | — | 2025-12-06 | An introduction to the J programming language that gets to the point. |
 | 3 | [jonghough/jlearn](https://github.com/jonghough/jlearn) | 59 | 13 | 0 | MIT | 2023-11-29 | Machine Learning Library, written in J |
 | 4 | [wyc/snippets](https://github.com/wyc/snippets) | 52 | 8 | 0 | — | 2017-04-06 |  |
-| 5 | [jsoftware/base9](https://github.com/jsoftware/base9) | 30 | 12 | 1 | — | 2026-12-23 | J9 base library |
+| 5 | [jsoftware/base9](https://github.com/jsoftware/base9) | 30 | 12 | 1 | — | 2026-12-27 | J9 base library |
 | 6 | [dankilman/j-cheat-sheet](https://github.com/dankilman/j-cheat-sheet) | 26 | 3 | 0 | — | 2019-11-28 |  |
 | 7 | [tangentstorm/jprez](https://github.com/tangentstorm/jprez) | 21 | 1 | 0 | MIT | 2024-04-02 | A presentation tool written in J |
 | 8 | [Pascal-J/type-system-j](https://github.com/Pascal-J/type-system-j) | 21 | 1 | 0 | GPL-3.0 | 2016-02-07 | adds an optional type system to J language |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **593** total repositories matching `language:J`
 | 23 | [interregna/JArrow](https://github.com/interregna/JArrow) | 11 | 2 | 3 | MIT | 2026-05-17 | J add-on for Apache Arrow, Parquet, CSV, & JSON |
 | 24 | [Pascal-J/Jfire](https://github.com/Pascal-J/Jfire) | 10 | 5 | 0 | GPL-3.0 | 2017-09-18 | Arrayfire bindings for J language |
 | 25 | [DevonMcC/JUtilities](https://github.com/DevonMcC/JUtilities) | 10 | 1 | 0 | — | 2022-06-07 | Generally useful J verbs |
-| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 3 | MIT | 2026-12-19 | Exercism exercises in J. |
+| 26 | [exercism/j](https://github.com/exercism/j) | 10 | 11 | 4 | MIT | 2026-12-19 | Exercism exercises in J. |
 | 27 | [vmchale/perceptual-hash](https://github.com/vmchale/perceptual-hash) | 10 | 1 | 1 | BSD-3-Clause | 2020-10-05 | Perceptual Hash in J |
 | 28 | [PlanetAPL/j-language](https://github.com/PlanetAPL/j-language) | 9 | 3 | 0 | GPL-3.0 | 2017-01-28 | The J programming language from J Software |
 | 29 | [jonghough/PermuJ](https://github.com/jonghough/PermuJ) | 9 | 0 | 0 | BSD-2-Clause | 2016-03-09 | J scripts for calculating permutation groups |

@@ -1,14 +1,14 @@
 # Top 100 CoffeeScript repositories on GitHub
 
-Ranked by stars. GitHub reports **63,332** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **63,330** total repositories matching `language:CoffeeScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22,596 | 3,667 | 817 | GPL-3.0 | 2024-12-27 | No longer maintained, see pinned issues |
-| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 19,018 | 915 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
-| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,596 | 1,973 | 101 | MIT | 2026-10-25 | Unfancy JavaScript |
-| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,106 | 1,005 | 147 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
-| 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,531 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
+| 2 | [mojs/mojs](https://github.com/mojs/mojs) | 19,020 | 916 | 37 | MIT | 2026-07-30 | The motion graphics toolbelt for the web |
+| 3 | [jashkenas/coffeescript](https://github.com/jashkenas/coffeescript) | 16,597 | 1,974 | 104 | MIT | 2026-10-25 | Unfancy JavaScript |
+| 4 | [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | 16,108 | 1,005 | 147 | MIT | 2024-08-19 | Low-Budget Password Strength Estimation |
+| 5 | [michaelvillar/dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7,532 | 398 | 9 | — | 2019-02-26 | Javascript library to create physics-based animations |
 | 6 | [morrisjs/morris.js](https://github.com/morrisjs/morris.js) | 6,857 | 1,184 | 322 | — | 2021-10-07 | Pretty time-series line graphs |
 | 7 | [ichord/At.js](https://github.com/ichord/At.js) | 5,230 | 648 | 156 | MIT | 2021-11-18 | Add Github like mentions autocomplete to your application. |
 | 8 | [Leonidas-from-XIV/node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4,958 | 606 | 259 | MIT | 2026-04-30 | XML to JavaScript object converter. |
@@ -17,8 +17,8 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 11 | [nicolaskruchten/pivottable](https://github.com/nicolaskruchten/pivottable) | 4,433 | 1,070 | 390 | MIT | 2024-01-06 | Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop. |
 | 12 | [sorich87/bootstrap-tour](https://github.com/sorich87/bootstrap-tour) | 4,394 | 904 | 193 | MIT | 2023-10-09 | Quick and easy product tours with Twitter Bootstrap Popovers |
 | 13 | [yakyak/yakyak](https://github.com/yakyak/yakyak) | 3,739 | 301 | 108 | MIT | 2025-09-30 | Desktop chat client for Google Hangouts |
-| 14 | [for-GET/http-decision-diagram](https://github.com/for-GET/http-decision-diagram) | 3,723 | 196 | 16 | Apache-2.0 | 2026-10-15 | An activity diagram to describe the resolution of HTTP response status codes, given various headers. |
-| 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,554 | 410 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
+| 14 | [for-GET/http-decision-diagram](https://github.com/for-GET/http-decision-diagram) | 3,724 | 196 | 16 | Apache-2.0 | 2026-10-15 | An activity diagram to describe the resolution of HTTP response status codes, given various headers. |
+| 15 | [JoelBesada/activate-power-mode](https://github.com/JoelBesada/activate-power-mode) | 3,554 | 409 | 53 | MIT | 2019-05-24 | Atom package - Activate POWER MODE to write your code in style. |
 | 16 | [Pagedraw/pagedraw](https://github.com/Pagedraw/pagedraw) | 3,551 | 457 | 103 | MIT | 2023-01-12 | a UI builder for React web apps |
 | 17 | [github/hubot-scripts](https://github.com/github/hubot-scripts) | 3,519 | 1,792 | 0 | MIT | 2017-07-10 | DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in ... |
 | 18 | [turbolinks/turbolinks-classic](https://github.com/turbolinks/turbolinks-classic) | 3,512 | 416 | 45 | MIT | 2017-12-06 | Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5. |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 23 | [dmauro/Keypress](https://github.com/dmauro/Keypress) | 3,146 | 307 | 35 | Apache-2.0 | 2020-09-06 | A keyboard input capturing utility in which any key can be a modifier key. |
 | 24 | [docpad/docpad](https://github.com/docpad/docpad) | 3,047 | 235 | 37 | NOASSERTION | 2026-12-22 | Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials... |
 | 25 | [paradoxxxzero/butterfly](https://github.com/paradoxxxzero/butterfly) | 2,901 | 309 | 86 | NOASSERTION | 2020-05-25 | A web terminal based on websocket and tornado |
-| 26 | [leafo/sticky-kit](https://github.com/leafo/sticky-kit) | 2,866 | 492 | 155 | — | 2021-02-23 | A jQuery plugin for creating smart sticky elements |
+| 26 | [leafo/sticky-kit](https://github.com/leafo/sticky-kit) | 2,865 | 492 | 155 | — | 2021-02-23 | A jQuery plugin for creating smart sticky elements |
 | 27 | [gss/engine](https://github.com/gss/engine) | 2,847 | 99 | 114 | MIT | 2019-12-17 | GSS engine |
 | 28 | [chaplinjs/chaplin](https://github.com/chaplinjs/chaplin) | 2,819 | 219 | 45 | NOASSERTION | 2022-12-30 | HTML5 application architecture using Backbone.js |
 | 29 | [jianliaoim/talk-os](https://github.com/jianliaoim/talk-os) | 2,687 | 769 | 9 | MIT | 2017-09-05 | Open source version of jianliao.com |
@@ -56,11 +56,11 @@ Ranked by stars. GitHub reports **63,332** total repositories matching `language
 | 50 | [ExpediaGroup/cyclotron](https://github.com/ExpediaGroup/cyclotron) | 1,538 | 109 | 40 | MIT | 2024-03-05 | A web platform for constructing dashboards. |
 | 51 | [AriaMinaei/pretty-error](https://github.com/AriaMinaei/pretty-error) | 1,525 | 51 | 27 | MIT | 2024-06-16 | See node.js errors with less clutter |
 | 52 | [Glavin001/atom-beautify](https://github.com/Glavin001/atom-beautify) | 1,496 | 434 | 402 | MIT | 2026-02-14 | :mega: Help Wanted - Looking for Maintainer: https://github.com/Glavin001/atom-beautify/issues/2572 \| :lipstick: Uni... |
-| 53 | [kartograph/kartograph.js](https://github.com/kartograph/kartograph.js) | 1,493 | 219 | 34 | LGPL-3.0 | 2018-05-12 | UNMAINTAINED Open source JavaScript renderer for Kartograph SVG maps |
+| 53 | [kartograph/kartograph.js](https://github.com/kartograph/kartograph.js) | 1,493 | 218 | 34 | LGPL-3.0 | 2018-05-12 | UNMAINTAINED Open source JavaScript renderer for Kartograph SVG maps |
 | 54 | [jescalan/roots](https://github.com/jescalan/roots) | 1,443 | 120 | 55 | NOASSERTION | 2020-04-14 | a toolkit for rapid advanced front-end development |
-| 55 | [xhan/qqbot](https://github.com/xhan/qqbot) | 1,439 | 381 | 23 | MIT | 2016-02-15 | 基于WebQQ协议的QQ机器人。命令行工具，Hubot支持！ |
+| 55 | [xhan/qqbot](https://github.com/xhan/qqbot) | 1,440 | 381 | 23 | MIT | 2016-02-15 | 基于WebQQ协议的QQ机器人。命令行工具，Hubot支持！ |
 | 56 | [akhodakivskiy/VimFx](https://github.com/akhodakivskiy/VimFx) | 1,424 | 172 | 4 | NOASSERTION | 2026-12-11 | Vim keyboard shortcuts for Firefox |
-| 57 | [f/omelette](https://github.com/f/omelette) | 1,404 | 41 | 25 | MIT | 2022-01-21 | Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Z... |
+| 57 | [f/omelette](https://github.com/f/omelette) | 1,405 | 41 | 25 | MIT | 2022-01-21 | Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Z... |
 | 58 | [t9md/atom-vim-mode-plus](https://github.com/t9md/atom-vim-mode-plus) | 1,387 | 107 | 127 | MIT | 2021-10-07 | vim-mode improved |
 | 59 | [osscafe/gulp-cheatsheet](https://github.com/osscafe/gulp-cheatsheet) | 1,360 | 80 | 4 | — | 2016-08-28 | A cheatsheet for gulp.js |
 | 60 | [replit-archive/repl.it](https://github.com/replit-archive/repl.it) | 1,346 | 225 | 1 | — | 2016-04-11 | https://repl.it/feedback Online REPL for 15+ languages. |

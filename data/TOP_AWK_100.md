@@ -1,6 +1,6 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,634** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,639** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,11 +9,11 @@ Ranked by stars. GitHub reports **3,634** total repositories matching `language:
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
-| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 784 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
+| 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 786 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 451 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 304 | 125 | 14 | — | 2026-12-19 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 303 | 125 | 14 | — | 2026-12-19 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 2 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -86,9 +86,9 @@ Ranked by stars. GitHub reports **3,634** total repositories matching `language:
 | 80 | [jirutka/opensmtpd-filter-rewrite-from](https://github.com/jirutka/opensmtpd-filter-rewrite-from) | 25 | 6 | 0 | ISC | 2022-01-20 | OpenSMTPD 6.6+ filter for rewriting From address |
 | 81 | [phillbush/aoc](https://github.com/phillbush/aoc) | 24 | 0 | 0 | — | 2022-06-11 | solutions for advent of code in awk |
 | 82 | [patsie75/awk-chip8](https://github.com/patsie75/awk-chip8) | 24 | 0 | 0 | — | 2025-02-13 | CHIP-8 emulator in gawk |
-| 83 | [patsie75/awk-3d](https://github.com/patsie75/awk-3d) | 24 | 0 | 0 | — | 2020-04-07 | Draw 3D objects on your terminal with awk |
-| 84 | [sevoku/doxygen-vb-filter](https://github.com/sevoku/doxygen-vb-filter) | 23 | 10 | 1 | — | 2018-10-30 | Convert Classic VB (VB6) and VB.NET code syntax to a C#-like syntax, so it can be read and understood by Doxygen. |
-| 85 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 23 | 3 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 83 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 24 | 4 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 84 | [patsie75/awk-3d](https://github.com/patsie75/awk-3d) | 24 | 0 | 0 | — | 2020-04-07 | Draw 3D objects on your terminal with awk |
+| 85 | [sevoku/doxygen-vb-filter](https://github.com/sevoku/doxygen-vb-filter) | 23 | 10 | 1 | — | 2018-10-30 | Convert Classic VB (VB6) and VB.NET code syntax to a C#-like syntax, so it can be read and understood by Doxygen. |
 | 86 | [shane-kerr/AWK-base64decode](https://github.com/shane-kerr/AWK-base64decode) | 23 | 2 | 0 | AGPL-3.0 | 2017-03-10 | Sample code to decode Base64 strings in AWK |
 | 87 | [patsie75/awk-videoplayer](https://github.com/patsie75/awk-videoplayer) | 23 | 0 | 0 | — | 2022-05-31 | A console videoplayer in gawk |
 | 88 | [ericpruitt/wcwidth.awk](https://github.com/ericpruitt/wcwidth.awk) | 22 | 4 | 0 | MIT | 2026-11-25 | An implementation of wcwidth / wcswidth in pure AWK |
@@ -97,10 +97,10 @@ Ranked by stars. GitHub reports **3,634** total repositories matching `language:
 | 91 | [winogrona/awk-telegram-bot](https://github.com/winogrona/awk-telegram-bot) | 21 | 0 | 0 | — | 2025-12-10 | A simple telegram bot written in GNU Awk |
 | 92 | [filiphanes/awk-pta](https://github.com/filiphanes/awk-pta) | 21 | 0 | 0 | MIT | 2026-07-22 | Plain text accounting in awk |
 | 93 | [CachyOS/cachyos-repo-add-script](https://github.com/CachyOS/cachyos-repo-add-script) | 21 | 9 | 7 | GPL-2.0 | 2026-11-12 | Script to automatically add/remove our repos :) |
-| 94 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
-| 95 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
-| 96 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
-| 97 | [johshoff/snawk](https://github.com/johshoff/snawk) | 19 | 2 | 0 | — | 2018-03-03 | Snake implementation in awk |
-| 98 | [masuday/data](https://github.com/masuday/data) | 19 | 22 | 3 | Unlicense | 2026-08-04 | Data files useful for BLUPF90 programs |
+| 94 | [masuday/data](https://github.com/masuday/data) | 20 | 22 | 3 | Unlicense | 2026-08-04 | Data files useful for BLUPF90 programs |
+| 95 | [bihealth/bih-cluster](https://github.com/bihealth/bih-cluster) | 20 | 34 | 5 | NOASSERTION | 2026-12-15 | BIH Cluster Wiki |
+| 96 | [di0x7c5/fa5ad-free](https://github.com/di0x7c5/fa5ad-free) | 20 | 3 | 1 | — | 2021-01-12 | Android Drawable Vector Icons base on Font Awesome 5 Free |
+| 97 | [patsie75/awk-glib](https://github.com/patsie75/awk-glib) | 20 | 0 | 0 | — | 2018-07-13 | ANSI graphics library (in gawk) |
+| 98 | [johshoff/snawk](https://github.com/johshoff/snawk) | 19 | 2 | 0 | — | 2018-03-03 | Snake implementation in awk |
 | 99 | [babarot/manyawk](https://github.com/babarot/manyawk) | 19 | 0 | 0 | — | 2015-09-09 | :monkey: GNU AWK library |
 | 100 | [uwegeercken/awk_scripts](https://github.com/uwegeercken/awk_scripts) | 18 | 9 | 0 | — | 2019-08-04 | collection of awk scripts to process or analyze data/csv files |

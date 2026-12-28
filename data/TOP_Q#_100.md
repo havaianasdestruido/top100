@@ -1,6 +1,6 @@
 # Top 100 Q# repositories on GitHub
 
-Ranked by stars. GitHub reports **707** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **708** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Ranked by stars. GitHub reports **707** total repositories matching `language:Q#
 | 3 | [mikeroyal/Quantum-Computing-Guide](https://github.com/mikeroyal/Quantum-Computing-Guide) | 72 | 16 | 3 | — | 2024-02-28 | Quantum Computing Guide |
 | 4 | [qsharp-community/qram](https://github.com/qsharp-community/qram) | 58 | 14 | 16 | MIT | 2022-03-30 | Library for Q# implementing various qRAM proposals |
 | 5 | [microsoft/MLADS2018-QuantumML](https://github.com/microsoft/MLADS2018-QuantumML) | 56 | 32 | 0 | MIT | 2020-12-01 | Introduction to Quantum Machine Learning tutorial: Building a quantum perceptron using Microsoft Quantum Development Kit |
-| 6 | [0xpourya/Holographic-Memory](https://github.com/0xpourya/Holographic-Memory) | 52 | 1 | 1 | — | 2026-12-26 | Store a quantum state in five qubits. Destroy any two. Get it back perfectly. Look at any two, and you learn nothing ... |
+| 6 | [0xpourya/Holographic-Memory](https://github.com/0xpourya/Holographic-Memory) | 51 | 1 | 1 | — | 2026-12-26 | Store a quantum state in five qubits. Destroy any two. Get it back perfectly. Look at any two, and you learn nothing ... |
 | 7 | [microsoft/QuantumEllipticCurves](https://github.com/microsoft/QuantumEllipticCurves) | 35 | 15 | 1 | MIT | 2022-05-20 | Quantum implementation of elliptic curve primitives |
 | 8 | [0xpourya/Quantum-computer-programming-2021](https://github.com/0xpourya/Quantum-computer-programming-2021) | 34 | 9 | 0 | MIT | 2025-01-06 | Research and development of coding in the field of emerging quantum computers. here are several models of doing quant... |
 | 9 | [0xpourya/simple-quantum-computer](https://github.com/0xpourya/simple-quantum-computer) | 27 | 6 | 1 | MIT | 2022-04-02 | Q# Quantum Computer,Any computational problem that can be solved by a classical computer can also be solved by a quan... |
@@ -84,7 +84,7 @@ Ranked by stars. GitHub reports **707** total repositories matching `language:Q#
 | 78 | [Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023](https://github.com/Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023) | 2 | 0 | 0 | Unlicense | 2023-06-21 | Azure Quantum & Microsoft Q# - CloudLand 2023 |
 | 79 | [Wealthometer/cuddly-system](https://github.com/Wealthometer/cuddly-system) | 2 | 0 | 0 | — | 2026-10-29 |  |
 | 80 | [emirkaanozdemr/Toffoli-CCNOT-Gate](https://github.com/emirkaanozdemr/Toffoli-CCNOT-Gate) | 2 | 0 | 0 | MIT | 2024-08-12 |  |
-| 81 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-25 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
+| 81 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-27 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
 | 82 | [lwoodyiii/5-Qubit-Perfect-Code](https://github.com/lwoodyiii/5-Qubit-Perfect-Code) | 2 | 0 | 0 | MIT | 2024-12-16 | An implementation of the 5-Qubit Perfect Error Correction Code in Q# |
 | 83 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025) | 2 | 0 | 0 | Unlicense | 2025-01-22 | Creating a quantum algorithm using Microsoft Q# - BitBash 2025 |
 | 84 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |

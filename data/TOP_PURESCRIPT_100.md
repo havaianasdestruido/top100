@@ -1,12 +1,12 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,910** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,913** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 133 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
-| 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,604 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
+| 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,606 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
 | 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 139 | 44 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
@@ -32,15 +32,15 @@ Ranked by stars. GitHub reports **6,910** total repositories matching `language:
 | 26 | [JordanMartinez/purescript-cookbook](https://github.com/JordanMartinez/purescript-cookbook) | 207 | 28 | 46 | MIT | 2023-08-21 | An unofficial Cookbook for PureScript |
 | 27 | [purescript-react/purescript-react-basic-hooks](https://github.com/purescript-react/purescript-react-basic-hooks) | 204 | 32 | 11 | Apache-2.0 | 2026-11-10 | An implementation of React hooks on top of purescript-react-basic |
 | 28 | [nwolverson/purescript-language-server](https://github.com/nwolverson/purescript-language-server) | 203 | 45 | 40 | MIT | 2026-05-02 |  |
-| 29 | [nwolverson/vscode-ide-purescript](https://github.com/nwolverson/vscode-ide-purescript) | 191 | 36 | 33 | MIT | 2025-06-11 | PureScript IDE support for VS Code |
+| 29 | [nwolverson/vscode-ide-purescript](https://github.com/nwolverson/vscode-ide-purescript) | 192 | 36 | 33 | MIT | 2025-06-11 | PureScript IDE support for VS Code |
 | 30 | [JordanMartinez/learn-halogen](https://github.com/JordanMartinez/learn-halogen) | 186 | 26 | 9 | — | 2021-03-18 | Learn purescript-halogen using a bottom-up apporach via this "clone-and-play" repository |
 | 31 | [davezuch/purescript-httpure](https://github.com/davezuch/purescript-httpure) | 184 | 16 | 15 | MIT | 2026-07-30 | A web framework written in PureScript. |
 | 32 | [purescript-express/purescript-express](https://github.com/purescript-express/purescript-express) | 181 | 59 | 8 | BSD-3-Clause | 2025-04-26 | Purescript wrapper for Express.js |
 | 33 | [alpacaaa/elm-to-purescript-cheatsheet](https://github.com/alpacaaa/elm-to-purescript-cheatsheet) | 176 | 13 | 5 | — | 2020-02-25 | Purescript for Elm devs. 🚀 |
-| 34 | [purescript/purescript-prelude](https://github.com/purescript/purescript-prelude) | 169 | 90 | 28 | BSD-3-Clause | 2026-10-17 | The PureScript Prelude |
+| 34 | [purescript/purescript-prelude](https://github.com/purescript/purescript-prelude) | 169 | 91 | 29 | BSD-3-Clause | 2026-10-17 | The PureScript Prelude |
 | 35 | [lettier/lambda-lantern](https://github.com/lettier/lambda-lantern) | 167 | 9 | 3 | BSD-3-Clause | 2019-06-13 | 🧙 ‎‎ A 3D game about functional programming patterns. Uses PureScript Native, C++, and Panda3D. |
-| 36 | [paf31/purescript-sdom](https://github.com/paf31/purescript-sdom) | 162 | 13 | 7 | MIT | 2018-06-24 | An experiment in replacing the virtual DOM and avoiding diffing |
-| 37 | [natefaubion/purescript-run](https://github.com/natefaubion/purescript-run) | 162 | 17 | 8 | MIT | 2022-05-02 | An extensible-effects implementation |
+| 36 | [paf31/purescript-sdom](https://github.com/paf31/purescript-sdom) | 163 | 13 | 7 | MIT | 2018-06-24 | An experiment in replacing the virtual DOM and avoiding diffing |
+| 37 | [natefaubion/purescript-run](https://github.com/natefaubion/purescript-run) | 163 | 17 | 8 | MIT | 2022-05-02 | An extensible-effects implementation |
 | 38 | [mikesol/purescript-deku](https://github.com/mikesol/purescript-deku) | 157 | 12 | 6 | Apache-2.0 | 2026-11-05 | A PureScript web UI framework |
 | 39 | [purescript-contrib/purescript-parsing](https://github.com/purescript-contrib/purescript-parsing) | 157 | 52 | 20 | BSD-2-Clause | 2026-10-11 | A parser combinator library based on Parsec |
 | 40 | [natefaubion/purescript-spork](https://github.com/natefaubion/purescript-spork) | 155 | 8 | 6 | MIT | 2021-08-12 | Elm-like for PureScript |
@@ -75,8 +75,8 @@ Ranked by stars. GitHub reports **6,910** total repositories matching `language:
 | 69 | [purescript-react/purescript-lumi-components](https://github.com/purescript-react/purescript-lumi-components) | 105 | 4 | 49 | Apache-2.0 | 2024-03-11 | Library of our UI components |
 | 70 | [natefaubion/purescript-tidy](https://github.com/natefaubion/purescript-tidy) | 103 | 13 | 5 | MIT | 2025-10-13 | A syntax tidy-upper for PureScript. |
 | 71 | [davezuch/purescript-ocelot](https://github.com/davezuch/purescript-ocelot) | 102 | 15 | 25 | Apache-2.0 | 2026-07-30 | An opinionated component library for Halogen apps |
-| 72 | [MonoidMusician/dhall-purescript](https://github.com/MonoidMusician/dhall-purescript) | 99 | 5 | 11 | BSD-2-Clause | 2023-02-04 | Dhall implementation in PureScript |
-| 73 | [alexmingoia/pux-starter-app](https://github.com/alexmingoia/pux-starter-app) | 99 | 38 | 8 | BSD-3-Clause | 2019-03-31 | Starter Pux app w/ hot-reloading and isomorphic routing and rendering |
+| 72 | [alexmingoia/pux-starter-app](https://github.com/alexmingoia/pux-starter-app) | 100 | 38 | 8 | BSD-3-Clause | 2019-03-31 | Starter Pux app w/ hot-reloading and isomorphic routing and rendering |
+| 73 | [MonoidMusician/dhall-purescript](https://github.com/MonoidMusician/dhall-purescript) | 99 | 5 | 11 | BSD-2-Clause | 2023-02-04 | Dhall implementation in PureScript |
 | 74 | [hoodunit/purescript-payload](https://github.com/hoodunit/purescript-payload) | 97 | 12 | 14 | Apache-2.0 | 2026-11-19 | An HTTP server and client library for PureScript |
 | 75 | [purescript/purescript-free](https://github.com/purescript/purescript-free) | 97 | 26 | 3 | BSD-3-Clause | 2026-10-22 | Free monads, Cofree comonads, Yoneda and Coyoneda functors, and the Trampoline monad. |
 | 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 20 | — | 2026-12-23 | Development work related to the PureScript Registry |

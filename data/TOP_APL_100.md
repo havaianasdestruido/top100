@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-22 | High-performance, Reliable, and Parallel APL |
+| 1 | [Co-dfns/Co-dfns](https://github.com/Co-dfns/Co-dfns) | 803 | 39 | 1 | AGPL-3.0 | 2026-12-28 | High-performance, Reliable, and Parallel APL |
 | 2 | [abrudz/aplcart](https://github.com/abrudz/aplcart) | 160 | 21 | 28 | NOASSERTION | 2026-11-23 | A novel approach to finding your way in APL |
 | 3 | [BobMcDear/trap](https://github.com/BobMcDear/trap) | 111 | 6 | 0 | MIT | 2025-09-03 | Autoregressive transformers in APL |
 | 4 | [namgyaaal/avoxelgame](https://github.com/namgyaaal/avoxelgame) | 96 | 5 | 1 | MIT | 2026-10-09 | Voxel Game written in Dyalog APL and SDL3 |

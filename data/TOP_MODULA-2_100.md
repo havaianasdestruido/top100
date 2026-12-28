@@ -6,7 +6,7 @@ Ranked by stars. GitHub reports **483** total repositories matching `language:Mo
 |---|---|---|---|---|---|---|---|
 | 1 | [rochus-keller/OberonSystem3Native](https://github.com/rochus-keller/OberonSystem3Native) | 169 | 8 | 0 | NOASSERTION | 2026-10-16 | This is a version based on v2.3.7 running on emulated PC i386, native Raspi Model 3b and Zero 2, and eventually Olime... |
 | 2 | [lboasso/oberonc](https://github.com/lboasso/oberonc) | 165 | 20 | 0 | MIT | 2026-04-16 | An Oberon-07 compiler for the JVM |
-| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-26 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
+| 3 | [andreaspirklbauer/Oberon-extended](https://github.com/andreaspirklbauer/Oberon-extended) | 152 | 19 | 0 | — | 2026-12-27 | A revision of the Project Oberon 2013 operating system and a compiler for the programming language Oberon-2 (2020 Edi... |
 | 4 | [rochus-keller/OberonSystem3](https://github.com/rochus-keller/OberonSystem3) | 121 | 7 | 0 | — | 2026-03-01 | A cross-platform version of the ETH Oberon System 3 compatible with the Oberon+ compiler and IDE |
 | 5 | [Spirit-of-Oberon/ProjectOberon2013](https://github.com/Spirit-of-Oberon/ProjectOberon2013) | 121 | 18 | 1 | NOASSERTION | 2016-04-09 | Project Oberon (New Edition 2013) Unofficial Mirror |
 | 6 | [btreut/a2](https://github.com/btreut/a2) | 96 | 12 | 0 | — | 2024-04-03 | Active Oberon System (AOS), aka A2, and Bluebottle OS |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **483** total repositories matching `language:Mo
 | 73 | [norayr/diaspora2hugo](https://github.com/norayr/diaspora2hugo) | 6 | 2 | 0 | — | 2023-02-07 | diaspora to hugo migration tool. |
 | 74 | [norayr/armdicto-hack](https://github.com/norayr/armdicto-hack) | 6 | 0 | 0 | — | 2022-09-08 |  |
 | 75 | [valexey/bigbench](https://github.com/valexey/bigbench) | 6 | 6 | 0 | — | 2016-12-28 | Big file sorting benchmark. Size of file is greater then size of available RAM. |
-| 76 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-26 | Improved import/export for the Project Oberon system |
+| 76 | [andreaspirklbauer/Oberon-module-imports](https://github.com/andreaspirklbauer/Oberon-module-imports) | 6 | 1 | 1 | — | 2026-12-28 | Improved import/export for the Project Oberon system |
 | 77 | [tmartiro/voc-snake](https://github.com/tmartiro/voc-snake) | 6 | 0 | 0 | MIT | 2024-10-23 | Snake written in VOC using Raylib. |
 | 78 | [trijezdci/m2ccpim](https://github.com/trijezdci/m2ccpim) | 5 | 0 | 0 | — | 2017-06-08 | Modula-2 Core Compiler (PIM compliant sources) |
 | 79 | [andreaspirklbauer/Oberon-numeric-case-statement](https://github.com/andreaspirklbauer/Oberon-numeric-case-statement) | 5 | 1 | 0 | — | 2025-01-05 | Numeric case statement for the Oberon-07 programming language in the Project Oberon 2013 and Extended Oberon operatin... |
