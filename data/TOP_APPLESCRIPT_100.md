@@ -7,21 +7,21 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,791 | 424 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
 | 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,099 | 47 | 6 | NOASSERTION | 2026-11-28 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,103 | 47 | 6 | NOASSERTION | 2026-12-29 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 597 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-28 | Privacy DNS |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-29 | Privacy DNS |
 | 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 374 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
 | 14 | [lifepillar/CSVKeychain](https://github.com/lifepillar/CSVKeychain) | 354 | 46 | 8 | — | 2026-03-11 | Import/export between Apple Keychain.app and plain CSV file. |
 | 15 | [dtinth/YosemiteAndElCapitanSystemFontPatcher](https://github.com/dtinth/YosemiteAndElCapitanSystemFontPatcher) | 344 | 20 | 10 | — | 2015-10-05 | Change the system font of Mac OS X Yosemite. |
 | 16 | [kevin-funderburg/AppleScripts](https://github.com/kevin-funderburg/AppleScripts) | 339 | 36 | 2 | MIT | 2021-12-22 | My collection of AppleScripts I've developed or acquired over the years. |
-| 17 | [brandonpittman/OmniFocus](https://github.com/brandonpittman/OmniFocus) | 324 | 28 | 0 | — | 2020-05-25 | Scripts for OmniFocus |
-| 18 | [joebuhlig/OFScripts](https://github.com/joebuhlig/OFScripts) | 290 | 57 | 5 | GPL-2.0 | 2024-06-01 | A collection of the AppleScripts I use to extend OmniFocus. |
+| 17 | [brandonpittman/OmniFocus](https://github.com/brandonpittman/OmniFocus) | 323 | 28 | 0 | — | 2020-05-25 | Scripts for OmniFocus |
+| 18 | [joebuhlig/OFScripts](https://github.com/joebuhlig/OFScripts) | 289 | 57 | 5 | GPL-2.0 | 2024-06-01 | A collection of the AppleScripts I use to extend OmniFocus. |
 | 19 | [lemonmade/templates](https://github.com/lemonmade/templates) | 279 | 49 | 9 | MIT | 2018-04-02 | Templates Applescript for OmniFocus. |
 | 20 | [aaronfreimark/Apple-ID-AppleScript](https://github.com/aaronfreimark/Apple-ID-AppleScript) | 279 | 147 | 20 | — | 2026-06-08 | AppleScript to programatically create Apple IDs |
 | 21 | [jgallen23/layouts](https://github.com/jgallen23/layouts) | 271 | 30 | 11 | — | 2016-12-23 | an applescript and alfred extension to manage window layouts |
@@ -32,11 +32,11 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 26 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 229 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 27 | [ripperhe/bob-popclip](https://github.com/ripperhe/bob-popclip) | 227 | 16 | 6 | GPL-3.0 | 2026-05-30 | 用于快捷调用 Bob 的 PopClip 插件 |
 | 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
-| 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 221 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
+| 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 220 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
 | 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 218 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
 | 31 | [pawelgrzybek/div](https://github.com/pawelgrzybek/div) | 215 | 17 | 11 | — | 2022-05-19 | Div — a simple Alfred window manager |
 | 32 | [jeongwhanchoi/convert-ppt-to-pdf](https://github.com/jeongwhanchoi/convert-ppt-to-pdf) | 194 | 15 | 4 | — | 2026-03-17 | Batch convert ppt files to pdf files by Automator on MacOS |
-| 33 | [dbyler/omnifocus-scripts](https://github.com/dbyler/omnifocus-scripts) | 188 | 44 | 2 | MIT | 2020-02-16 | Scripts for use with OmniFocus |
+| 33 | [dbyler/omnifocus-scripts](https://github.com/dbyler/omnifocus-scripts) | 187 | 44 | 2 | MIT | 2020-02-16 | Scripts for use with OmniFocus |
 | 34 | [amoblin/gitman](https://github.com/amoblin/gitman) | 185 | 17 | 0 | — | 2017-12-11 | GitMan：基于Git的网盘式文件同步工具 |
 | 35 | [yuuiko/AquaTouch](https://github.com/yuuiko/AquaTouch) | 184 | 8 | 30 | — | 2022-05-22 | Dynamic Custom Macros for your MacBook TouchBar! (Supports 40+ Apps and Websites) |
 | 36 | [princelundgren/automator-collection](https://github.com/princelundgren/automator-collection) | 182 | 16 | 0 | — | 2023-01-20 | Various Automator and AppleScript workflow and scripts for simplifying life |
@@ -51,15 +51,15 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 45 | [noopkat/twitch-scripts](https://github.com/noopkat/twitch-scripts) | 117 | 6 | 5 | MIT | 2022-12-10 | all of the scripts I use to automate my twitch stream |
 | 46 | [mhucka/devonthink-hacks](https://github.com/mhucka/devonthink-hacks) | 116 | 9 | 1 | MIT | 2024-11-17 | Scripts and other things for working with DEVONthink, a personal information management system. |
 | 47 | [caleb531/play-song](https://github.com/caleb531/play-song) | 115 | 12 | 2 | MIT | 2026-10-28 | An Alfred workflow for quickly and easily playing music in the Apple Music app |
-| 48 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 112 | 15 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
-| 49 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 111 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
-| 50 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
+| 48 | [mermaid/alfred-dark-mode-toggle](https://github.com/mermaid/alfred-dark-mode-toggle) | 111 | 0 | 3 | — | 2020-12-03 | a script for macOS and Alfred workflow to toggle/enable/disable dark theme for macOS Mojave |
+| 49 | [rugovit/ComfyUI-Mac-Installer](https://github.com/rugovit/ComfyUI-Mac-Installer) | 111 | 9 | 8 | GPL-3.0 | 2024-04-24 | One-click installation of ComfyUI and all of its dependencies |
+| 50 | [MrSimonC/Toggle-Mac-Function-Keys](https://github.com/MrSimonC/Toggle-Mac-Function-Keys) | 111 | 15 | 0 | MIT | 2025-09-16 | This AppleScript allows you to automate the toggling of using Function Keys vs Media Keys on MacOS |
 | 51 | [pjv/open-in-sublime](https://github.com/pjv/open-in-sublime) | 107 | 11 | 0 | WTFPL | 2016-05-12 | (OS X only) Open the current finder window in Sublime Text 2 with a button click |
 | 52 | [briangonzalez/awesome-applescripts](https://github.com/briangonzalez/awesome-applescripts) | 105 | 11 | 1 | — | 2017-12-11 | A collection of awesome, useful, not-so-obvious applescripts. |
-| 53 | [iandol/bookends-tools](https://github.com/iandol/bookends-tools) | 104 | 8 | 6 | MIT | 2026-05-18 | Alfred Workflow to Integrate with Bookends, an academic reference manager/bibliography tool for macOS |
-| 54 | [Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value](https://github.com/Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value) | 104 | 13 | 9 | NOASSERTION | 2021-08-08 | A useful script to simultaneously pair a bluetooth device to your Mac in OS X and Boot Camp Windows |
-| 55 | [dataduke/mac-taskpaper](https://github.com/dataduke/mac-taskpaper) | 103 | 20 | 0 | MIT | 2014-12-05 | TaskPaper for Mac - Themes and Settings |
-| 56 | [PaperKup/csv-toicloudkeychain](https://github.com/PaperKup/csv-toicloudkeychain) | 103 | 34 | 14 | — | 2021-03-08 | Import CSV credentials to iCloud Keychain. |
+| 53 | [Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value](https://github.com/Soorma07/OS-X-Bluetooth-Pairing-Value-To-Windows-Value) | 104 | 13 | 9 | NOASSERTION | 2021-08-08 | A useful script to simultaneously pair a bluetooth device to your Mac in OS X and Boot Camp Windows |
+| 54 | [dataduke/mac-taskpaper](https://github.com/dataduke/mac-taskpaper) | 103 | 20 | 0 | MIT | 2014-12-05 | TaskPaper for Mac - Themes and Settings |
+| 55 | [PaperKup/csv-toicloudkeychain](https://github.com/PaperKup/csv-toicloudkeychain) | 103 | 34 | 14 | — | 2021-03-08 | Import CSV credentials to iCloud Keychain. |
+| 56 | [iandol/bookends-tools](https://github.com/iandol/bookends-tools) | 103 | 8 | 6 | MIT | 2026-05-18 | Alfred Workflow to Integrate with Bookends, an academic reference manager/bibliography tool for macOS |
 | 57 | [50ButtonsEach/hax-with-flic-osx](https://github.com/50ButtonsEach/hax-with-flic-osx) | 102 | 10 | 12 | — | 2022-08-03 | Basic Flic application for Mac. |
 | 58 | [jiwenxing/qimage-mac](https://github.com/jiwenxing/qimage-mac) | 101 | 11 | 11 | MIT | 2023-04-08 | Mac 版本的 Markdown 一键贴图工具，基于 Alfred 实现，支持本地文件、截图、网络图片一键上传七牛云，使用简单方便 |
 | 59 | [jamietr1/evernote-backup](https://github.com/jamietr1/evernote-backup) | 101 | 15 | 1 | MIT | 2016-02-13 | An AppleScript to backup Evernote data |
@@ -68,7 +68,7 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 62 | [sandai/madever](https://github.com/sandai/madever) | 99 | 22 | 0 | — | 2012-10-08 | EvernoteでmarkdownとHTMLの相互変換ができるAppleScriptです |
 | 63 | [ebaauw/homebridge-music](https://github.com/ebaauw/homebridge-music) | 98 | 5 | 0 | Apache-2.0 | 2026-08-29 | Homebridge plugin for iTunes with AirPlay speakers |
 | 64 | [RobTrew/txtquery-tools](https://github.com/RobTrew/txtquery-tools) | 94 | 21 | 0 | — | 2025-10-08 | Tools for generating custom perspectives & reports from FoldingText and TaskPaper docs |
-| 65 | [extracts/mac-scripting](https://github.com/extracts/mac-scripting) | 92 | 4 | 0 | MIT | 2026-01-12 | Automation scripts for macOS |
+| 65 | [extracts/mac-scripting](https://github.com/extracts/mac-scripting) | 91 | 4 | 0 | MIT | 2026-01-12 | Automation scripts for macOS |
 | 66 | [sampayo/Alfred-WorkFlows](https://github.com/sampayo/Alfred-WorkFlows) | 91 | 8 | 5 | — | 2022-09-19 | My Alfred v2 workflows |
 | 67 | [Lord-Kamina/Deluge-Magnet-Handler](https://github.com/Lord-Kamina/Deluge-Magnet-Handler) | 89 | 6 | 5 | NOASSERTION | 2019-06-13 | OSX Applescript handler to open magnet URLs in Deluge.app |
 | 68 | [wahlmanj/OpenPlex](https://github.com/wahlmanj/OpenPlex) | 88 | 14 | 1 | BSD-3-Clause | 2025-01-12 | PlexConnect installer GUI for Mac OS X 64-bit |
@@ -88,7 +88,7 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 82 | [rayman813/coda2-mode-jquery](https://github.com/rayman813/coda2-mode-jquery) | 72 | 10 | 0 | — | 2014-06-05 | jQuery Syntax Mode/Highlight/Autocomplete for Coda 2 |
 | 83 | [mgax/applescript-json](https://github.com/mgax/applescript-json) | 71 | 11 | 1 | MIT | 2017-09-08 | AppleScript JSON encoder |
 | 84 | [xeoron/foobar2000-mac](https://github.com/xeoron/foobar2000-mac) | 71 | 6 | 1 | NOASSERTION | 2019-06-29 | Run Foobar2000 on your Mac with this guide and launcher program |
-| 85 | [geekcomputers/Applescript](https://github.com/geekcomputers/Applescript) | 70 | 26 | 0 | — | 2013-10-05 | All my Applescript code I have used/developed |
+| 85 | [geekcomputers/Applescript](https://github.com/geekcomputers/Applescript) | 70 | 27 | 0 | — | 2013-10-05 | All my Applescript code I have used/developed |
 | 86 | [ttscoff/hook_goodies](https://github.com/ttscoff/hook_goodies) | 69 | 5 | 1 | — | 2022-03-16 |  |
 | 87 | [mobvoi/CBbot](https://github.com/mobvoi/CBbot) | 68 | 3 | 1 | MIT | 2026-05-15 | CBbot is a new product form within the CodeBanana ecosystem, positioned as a local-first intelligent agent with full-... |
 | 88 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 67 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |

@@ -1,6 +1,6 @@
 # Top 100 BASIC repositories on GitHub
 
-Ranked by stars. GitHub reports **2,486** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,480** total repositories matching `language:BASIC`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Ranked by stars. GitHub reports **2,486** total repositories matching `language:
 | 4 | [tilleul/apple2](https://github.com/tilleul/apple2) | 145 | 4 | 0 | NOASSERTION | 2022-11-21 | Apple ][ stuff |
 | 5 | [robhagemans/hoard-of-gwbasic](https://github.com/robhagemans/hoard-of-gwbasic) | 141 | 26 | 0 | — | 2022-07-04 | A collection of GW-BASIC code by various authors |
 | 6 | [HudsonGTV/STILLALI](https://github.com/HudsonGTV/STILLALI) | 136 | 4 | 2 | — | 2024-08-31 | A program designed to run on an 8088 based computer (preferrably with an amber monochrome CRT). Mimicks the end credi... |
-| 7 | [spiroharvey/c64](https://github.com/spiroharvey/c64) | 125 | 5 | 2 | — | 2023-01-19 | my c=64 files and code |
+| 7 | [spiroharvey/c64](https://github.com/spiroharvey/c64) | 126 | 5 | 2 | — | 2023-01-19 | my c=64 files and code |
 | 8 | [guidol70/RunCPM_RPi_Pico](https://github.com/guidol70/RunCPM_RPi_Pico) | 124 | 17 | 2 | — | 2026-07-06 | RunCPM for the Raspberry Pico |
 | 9 | [rlauzon54/PicoCalcBasic](https://github.com/rlauzon54/PicoCalcBasic) | 109 | 6 | 1 | — | 2025-10-19 | Olde Tyme BASIC programs converted to the PicoCalc |
 | 10 | [nviennot/reversing-mono4k](https://github.com/nviennot/reversing-mono4k) | 104 | 8 | 2 | — | 2022-08-08 | Reverse engineering of the Anycubic Mono 4K |
@@ -18,7 +18,7 @@ Ranked by stars. GitHub reports **2,486** total repositories matching `language:
 | 12 | [GReaperEx/bcg](https://github.com/GReaperEx/bcg) | 62 | 10 | 1 | — | 2022-08-09 | Original programs of the book "BASIC Computer Games" |
 | 13 | [CodingTrain/Nebula-AppleSoft-Basic](https://github.com/CodingTrain/Nebula-AppleSoft-Basic) | 51 | 14 | 3 | MIT | 2025-05-27 | AppleSoft Basic source code for Nebula class "What is Code?" |
 | 14 | [ChemAI-Lab/molpipx](https://github.com/ChemAI-Lab/molpipx) | 51 | 1 | 0 | Apache-2.0 | 2026-03-27 |  |
-| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-27 | Games and other software for the TRS-80 MC-10 |
+| 15 | [jggames/trs80mc10](https://github.com/jggames/trs80mc10) | 47 | 9 | 0 | — | 2026-12-29 | Games and other software for the TRS-80 MC-10 |
 | 16 | [robhagemans/basicode](https://github.com/robhagemans/basicode) | 45 | 13 | 2 | — | 2026-08-06 | A collection of BASICODE programs by various authors |
 | 17 | [JoeStrout/minibasic](https://github.com/JoeStrout/minibasic) | 43 | 8 | 2 | Unlicense | 2026-04-02 | BASIC interpreter for Mini Micro |
 | 18 | [Gagniuc/Binary-files-inside-EXCEL-VBA](https://github.com/Gagniuc/Binary-files-inside-EXCEL-VBA) | 43 | 7 | 1 | MIT | 2023-04-07 | This application converts any executable file to VBA source code that can be included as a '.bas' module in an EXCEL ... |

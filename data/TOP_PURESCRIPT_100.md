@@ -1,6 +1,6 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,913** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,916** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Ranked by stars. GitHub reports **6,913** total repositories matching `language:
 | 31 | [davezuch/purescript-httpure](https://github.com/davezuch/purescript-httpure) | 184 | 16 | 15 | MIT | 2026-07-30 | A web framework written in PureScript. |
 | 32 | [purescript-express/purescript-express](https://github.com/purescript-express/purescript-express) | 181 | 59 | 8 | BSD-3-Clause | 2025-04-26 | Purescript wrapper for Express.js |
 | 33 | [alpacaaa/elm-to-purescript-cheatsheet](https://github.com/alpacaaa/elm-to-purescript-cheatsheet) | 176 | 13 | 5 | — | 2020-02-25 | Purescript for Elm devs. 🚀 |
-| 34 | [purescript/purescript-prelude](https://github.com/purescript/purescript-prelude) | 169 | 91 | 29 | BSD-3-Clause | 2026-10-17 | The PureScript Prelude |
+| 34 | [purescript/purescript-prelude](https://github.com/purescript/purescript-prelude) | 170 | 91 | 27 | BSD-3-Clause | 2026-12-28 | The PureScript Prelude |
 | 35 | [lettier/lambda-lantern](https://github.com/lettier/lambda-lantern) | 167 | 9 | 3 | BSD-3-Clause | 2019-06-13 | 🧙 ‎‎ A 3D game about functional programming patterns. Uses PureScript Native, C++, and Panda3D. |
 | 36 | [paf31/purescript-sdom](https://github.com/paf31/purescript-sdom) | 163 | 13 | 7 | MIT | 2018-06-24 | An experiment in replacing the virtual DOM and avoiding diffing |
 | 37 | [natefaubion/purescript-run](https://github.com/natefaubion/purescript-run) | 163 | 17 | 8 | MIT | 2022-05-02 | An extensible-effects implementation |
@@ -68,7 +68,7 @@ Ranked by stars. GitHub reports **6,913** total repositories matching `language:
 | 62 | [tsirysndr/tunein-cli](https://github.com/tsirysndr/tunein-cli) | 116 | 10 | 6 | MIT | 2026-11-13 | Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨ |
 | 63 | [nwolverson/atom-ide-purescript](https://github.com/nwolverson/atom-ide-purescript) | 115 | 15 | 24 | MIT | 2023-04-16 | Atom package for PureScript build, completion, etc support |
 | 64 | [paf31/purescript-purview](https://github.com/paf31/purescript-purview) | 113 | 10 | 3 | MIT | 2018-07-11 | A UI library based on the incremental lambda calculus |
-| 65 | [purescript-contrib/purescript-css](https://github.com/purescript-contrib/purescript-css) | 109 | 42 | 45 | Apache-2.0 | 2026-11-10 | A clean, type-safe library for describing, manipulating and rendering CSS |
+| 65 | [purescript-contrib/purescript-css](https://github.com/purescript-contrib/purescript-css) | 109 | 43 | 44 | Apache-2.0 | 2026-12-29 | A clean, type-safe library for describing, manipulating and rendering CSS |
 | 66 | [purescript/purescript-quickcheck](https://github.com/purescript/purescript-quickcheck) | 109 | 42 | 14 | BSD-3-Clause | 2026-10-18 | An implementation of QuickCheck in PureScript |
 | 67 | [lettier/lda-topic-modeling](https://github.com/lettier/lda-topic-modeling) | 107 | 17 | 2 | — | 2018-03-02 | A PureScript, browser-based implementation of LDA topic modeling. |
 | 68 | [purescript-contrib/purescript-routing](https://github.com/purescript-contrib/purescript-routing) | 106 | 36 | 9 | Apache-2.0 | 2026-10-11 | A clean, type-safe routing library for PureScript. |

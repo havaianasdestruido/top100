@@ -1,15 +1,15 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,717** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,722** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 172 | 74 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 46 | 36 | Apache-2.0 | 2026-12-24 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 47 | 37 | Apache-2.0 | 2026-12-24 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
-| 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 62 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
+| 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 63 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
 | 7 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |
 | 8 | [neo4j-examples/discoveraurafree](https://github.com/neo4j-examples/discoveraurafree) | 61 | 10 | 0 | — | 2023-06-27 | A repo with examples from the Discover Neo4j AuraDB Free Live Stream |
 | 9 | [neo4j-graph-examples/movies](https://github.com/neo4j-graph-examples/movies) | 58 | 32 | 37 | — | 2025-09-24 | Built-in Movie Graph Example |
@@ -74,7 +74,7 @@ Ranked by stars. GitHub reports **2,717** total repositories matching `language:
 | 68 | [joslat/MarketMind](https://github.com/joslat/MarketMind) | 5 | 0 | 0 | Apache-2.0 | 2026-06-07 | When news breaks, the damage travels. MarketMind traces it across a Neo4j company-dependency graph — who's hit, how h... |
 | 69 | [elizarp/tdc-sp-2026-neo4j](https://github.com/elizarp/tdc-sp-2026-neo4j) | 5 | 6 | 0 | Apache-2.0 | 2026-10-08 | TDC Sao Paulo - Workshop |
 | 70 | [ContainerSolutions/oscal-neo4j](https://github.com/ContainerSolutions/oscal-neo4j) | 5 | 1 | 0 | — | 2026-11-10 |  |
-| 71 | [LtAo857/hospital](https://github.com/LtAo857/hospital) | 5 | 3 | 0 | — | 2026-12-26 | 医疗小程序、医疗挂号小程序移动端小程序为患者提供了挂号缴费、问诊等服务，并且为管理者提供了 MIS 管理平台，可以管理医疗系统各个模块的业务数据。由于采用了先 进的人脸识别和静态活体检测技术，可以识别挂号者是不是患者本人，杜绝黄牛倒卖... |
+| 71 | [LtAo857/hospital](https://github.com/LtAo857/hospital) | 5 | 3 | 0 | — | 2026-12-29 | 医疗小程序、医疗挂号小程序移动端小程序为患者提供了挂号缴费、问诊等服务，并且为管理者提供了 MIS 管理平台，可以管理医疗系统各个模块的业务数据。由于采用了先 进的人脸识别和静态活体检测技术，可以识别挂号者是不是患者本人，杜绝黄牛倒卖... |
 | 72 | [Zenika/ziem-graphanalysis](https://github.com/Zenika/ziem-graphanalysis) | 4 | 0 | 8 | Apache-2.0 | 2026-09-07 |  |
 | 73 | [LadybugDB/dataset](https://github.com/LadybugDB/dataset) | 4 | 2 | 1 | — | 2026-08-12 |  |
 | 74 | [sfrechette/azureservices-neo4j](https://github.com/sfrechette/azureservices-neo4j) | 4 | 0 | 0 | — | 2025-06-17 | Azure Cloud Services - Neo4j |

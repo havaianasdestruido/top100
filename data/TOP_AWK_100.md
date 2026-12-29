@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,639** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,641** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,547 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,783 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,786 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **3,639** total repositories matching `language:
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 32 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-25 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 13 | — | 2026-12-29 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **3,639** total repositories matching `language:
 | 45 | [alecmuffett/ready-made-twitter-searches](https://github.com/alecmuffett/ready-made-twitter-searches) | 52 | 3 | 0 | GPL-3.0 | 2025-08-19 | prefabricated twitter searches for civil society purposes |
 | 46 | [kevin-albert/awkserver](https://github.com/kevin-albert/awkserver) | 48 | 2 | 0 | — | 2015-02-28 | A minimal HTTP server that runs in GAWK |
 | 47 | [ketancmaheshwari/SMC18](https://github.com/ketancmaheshwari/SMC18) | 46 | 3 | 0 | — | 2021-09-30 | Running Awk in Parallel to process 256M records. |
-| 48 | [greencardamom/Wikiget](https://github.com/greencardamom/Wikiget) | 42 | 5 | 1 | MIT | 2026-12-20 | Awk based command-line tool to access some Wikimedia API functions |
+| 48 | [greencardamom/Wikiget](https://github.com/greencardamom/Wikiget) | 42 | 5 | 1 | MIT | 2026-12-28 | Awk based command-line tool to access some Wikimedia API functions |
 | 49 | [PacktPublishing/Learning-AWK-Programming](https://github.com/PacktPublishing/Learning-AWK-Programming) | 42 | 26 | 1 | MIT | 2023-01-30 | Learning AWK Programming, published by Packt |
 | 50 | [d3sre/Understanding_the_NDIS_6_stack](https://github.com/d3sre/Understanding_the_NDIS_6_stack) | 41 | 11 | 0 | — | 2016-06-26 | Public documents about bachelor thesis "Reverse Engineering Analysis of the NDIS 6.* stack" |
 | 51 | [cljoly/readme-in-static-site](https://github.com/cljoly/readme-in-static-site) | 41 | 5 | 3 | Apache-2.0 | 2025-03-09 | 💎 Transform and insert your GitHub readme in your static site. |
@@ -61,7 +61,7 @@ Ranked by stars. GitHub reports **3,639** total repositories matching `language:
 | 55 | [katef/logo.awk](https://github.com/katef/logo.awk) | 38 | 1 | 0 | — | 2024-12-28 | An implementation of logo in awk |
 | 56 | [aplsms/atop-graph](https://github.com/aplsms/atop-graph) | 35 | 12 | 3 | — | 2018-07-18 | graphing atop metrics using grafana/influxdb |
 | 57 | [pawel-wiejacha/tmux-picker](https://github.com/pawel-wiejacha/tmux-picker) | 35 | 18 | 6 | MIT | 2023-08-12 | Selecting and copy-pasting in terminal using Vimium-like hint mode. |
-| 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-23 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
+| 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-28 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
 | 59 | [novikovalab/piawka](https://github.com/novikovalab/piawka) | 34 | 1 | 0 | MIT | 2026-11-09 | The `awk` script to calculate population stats in VCF files: convenient, simple, flexible |
 | 60 | [prassr/gnu-linux-commands](https://github.com/prassr/gnu-linux-commands) | 31 | 14 | 6 | — | 2024-09-08 |  |
 | 61 | [lapsedtheorist/awk-for-apache-nginx-logs](https://github.com/lapsedtheorist/awk-for-apache-nginx-logs) | 31 | 10 | 0 | — | 2015-09-07 | Awk for Apache / Nginx logs |
@@ -82,11 +82,11 @@ Ranked by stars. GitHub reports **3,639** total repositories matching `language:
 | 76 | [Scripturi-pentru-Scripturi/biblia-cli](https://github.com/Scripturi-pentru-Scripturi/biblia-cli) | 25 | 2 | 0 | Unlicense | 2023-09-24 | Biblia în linia de comandă - Matei 22:29 Răspunzând, Iisus le-a zis: Vă rătăciţi neştiind Scripturile, nici puterea l... |
 | 77 | [azizyemloul/plover-france-dict](https://github.com/azizyemloul/plover-france-dict) | 25 | 2 | 1 | — | 2019-11-21 | Construction du dictionnaire sténotypique dict.json pour Plover-france |
 | 78 | [zack-bitcoin/amoveo-docs](https://github.com/zack-bitcoin/amoveo-docs) | 25 | 7 | 0 | NOASSERTION | 2026-11-29 | documentation, justification, and potential use-cases of the Amoveo blockchain. |
-| 79 | [timheilman/latin](https://github.com/timheilman/latin) | 25 | 3 | 0 | — | 2023-11-21 | Anki flashcards for Wheelock's Latin |
-| 80 | [jirutka/opensmtpd-filter-rewrite-from](https://github.com/jirutka/opensmtpd-filter-rewrite-from) | 25 | 6 | 0 | ISC | 2022-01-20 | OpenSMTPD 6.6+ filter for rewriting From address |
-| 81 | [phillbush/aoc](https://github.com/phillbush/aoc) | 24 | 0 | 0 | — | 2022-06-11 | solutions for advent of code in awk |
-| 82 | [patsie75/awk-chip8](https://github.com/patsie75/awk-chip8) | 24 | 0 | 0 | — | 2025-02-13 | CHIP-8 emulator in gawk |
-| 83 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 24 | 4 | 2 | — | 2026-12-16 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 79 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 25 | 4 | 2 | — | 2026-12-28 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 80 | [timheilman/latin](https://github.com/timheilman/latin) | 25 | 3 | 0 | — | 2023-11-21 | Anki flashcards for Wheelock's Latin |
+| 81 | [jirutka/opensmtpd-filter-rewrite-from](https://github.com/jirutka/opensmtpd-filter-rewrite-from) | 25 | 6 | 0 | ISC | 2022-01-20 | OpenSMTPD 6.6+ filter for rewriting From address |
+| 82 | [phillbush/aoc](https://github.com/phillbush/aoc) | 24 | 0 | 0 | — | 2022-06-11 | solutions for advent of code in awk |
+| 83 | [patsie75/awk-chip8](https://github.com/patsie75/awk-chip8) | 24 | 0 | 0 | — | 2025-02-13 | CHIP-8 emulator in gawk |
 | 84 | [patsie75/awk-3d](https://github.com/patsie75/awk-3d) | 24 | 0 | 0 | — | 2020-04-07 | Draw 3D objects on your terminal with awk |
 | 85 | [sevoku/doxygen-vb-filter](https://github.com/sevoku/doxygen-vb-filter) | 23 | 10 | 1 | — | 2018-10-30 | Convert Classic VB (VB6) and VB.NET code syntax to a C#-like syntax, so it can be read and understood by Doxygen. |
 | 86 | [shane-kerr/AWK-base64decode](https://github.com/shane-kerr/AWK-base64decode) | 23 | 2 | 0 | AGPL-3.0 | 2017-03-10 | Sample code to decode Base64 strings in AWK |

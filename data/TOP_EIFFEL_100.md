@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **1,172** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [kaienfr/Font](https://github.com/kaienfr/Font) | 406 | 265 | 0 | — | 2014-03-14 |  |
-| 2 | [makenowjust/quine](https://github.com/makenowjust/quine) | 348 | 11 | 0 | NOASSERTION | 2026-12-03 | Quine Museum |
+| 2 | [makenowjust/quine](https://github.com/makenowjust/quine) | 349 | 11 | 0 | NOASSERTION | 2026-12-03 | Quine Museum |
 | 3 | [uobdv/Design-Verification](https://github.com/uobdv/Design-Verification) | 70 | 22 | 0 | — | 2026-10-01 | Course content for the University of Bristol Design Verification course. |
 | 4 | [gobo-eiffel/gobo](https://github.com/gobo-eiffel/gobo) | 66 | 26 | 11 | MIT | 2026-12-04 | Gobo Eiffel is an open-source collection of compilers, tools and libraries for the Eiffel programming language. |
 | 5 | [MagerValp/ArcadeGameSelector](https://github.com/MagerValp/ArcadeGameSelector) | 62 | 8 | 5 | — | 2022-05-04 | Amiga game menu |

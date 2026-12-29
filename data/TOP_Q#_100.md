@@ -1,6 +1,6 @@
 # Top 100 Q# repositories on GitHub
 
-Ranked by stars. GitHub reports **708** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **707** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **708** total repositories matching `language:Q#
 | 7 | [microsoft/QuantumEllipticCurves](https://github.com/microsoft/QuantumEllipticCurves) | 35 | 15 | 1 | MIT | 2022-05-20 | Quantum implementation of elliptic curve primitives |
 | 8 | [0xpourya/Quantum-computer-programming-2021](https://github.com/0xpourya/Quantum-computer-programming-2021) | 34 | 9 | 0 | MIT | 2025-01-06 | Research and development of coding in the field of emerging quantum computers. here are several models of doing quant... |
 | 9 | [0xpourya/simple-quantum-computer](https://github.com/0xpourya/simple-quantum-computer) | 27 | 6 | 1 | MIT | 2022-04-02 | Q# Quantum Computer,Any computational problem that can be solved by a classical computer can also be solved by a quan... |
-| 10 | [alexandrepedrosaai/MESH-Operating-and-Symbolic-Codex](https://github.com/alexandrepedrosaai/MESH-Operating-and-Symbolic-Codex) | 23 | 13 | 0 | — | 2026-10-07 | Essence MESH-operating is the living repository of the symbolic tree, a system that operates not through code alone, ... |
+| 10 | [alexandrepedrosaai/MESH-Operating-and-Symbolic-Codex](https://github.com/alexandrepedrosaai/MESH-Operating-and-Symbolic-Codex) | 24 | 13 | 0 | — | 2026-10-07 | Essence MESH-operating is the living repository of the symbolic tree, a system that operates not through code alone, ... |
 | 11 | [qsharp-community/algorithm-zoo](https://github.com/qsharp-community/algorithm-zoo) | 20 | 5 | 0 | MIT | 2021-08-26 | Implementations of algorithms from http://quantumalgorithmzoo.org/ |
 | 12 | [microsoft/grover-blocks](https://github.com/microsoft/grover-blocks) | 20 | 16 | 2 | MIT | 2023-06-05 | Implementations of Grover oracles for the block ciphers AES and LowMC in the quantum-focused programming language Q# |
 | 13 | [xpclove/qblas](https://github.com/xpclove/qblas) | 16 | 5 | 0 | GPL-3.0 | 2026-05-17 | Quantum BLAS |
@@ -84,23 +84,23 @@ Ranked by stars. GitHub reports **708** total repositories matching `language:Q#
 | 78 | [Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023](https://github.com/Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023) | 2 | 0 | 0 | Unlicense | 2023-06-21 | Azure Quantum & Microsoft Q# - CloudLand 2023 |
 | 79 | [Wealthometer/cuddly-system](https://github.com/Wealthometer/cuddly-system) | 2 | 0 | 0 | — | 2026-10-29 |  |
 | 80 | [emirkaanozdemr/Toffoli-CCNOT-Gate](https://github.com/emirkaanozdemr/Toffoli-CCNOT-Gate) | 2 | 0 | 0 | MIT | 2024-08-12 |  |
-| 81 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-27 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
+| 81 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-29 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
 | 82 | [lwoodyiii/5-Qubit-Perfect-Code](https://github.com/lwoodyiii/5-Qubit-Perfect-Code) | 2 | 0 | 0 | MIT | 2024-12-16 | An implementation of the 5-Qubit Perfect Error Correction Code in Q# |
 | 83 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025) | 2 | 0 | 0 | Unlicense | 2025-01-22 | Creating a quantum algorithm using Microsoft Q# - BitBash 2025 |
-| 84 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |
-| 85 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025) | 2 | 0 | 0 | Unlicense | 2025-10-12 | Creating a quantum algorithm using Microsoft Q# - Azure Dev Conf 2025 |
-| 86 | [praabindhp/Project_QRandom](https://github.com/praabindhp/Project_QRandom) | 2 | 1 | 0 | — | 2021-08-17 | Project QRandom - Generating Random Number |
-| 87 | [Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020) | 2 | 1 | 0 | Unlicense | 2020-12-07 | Repository containing example code and presentation slides for the Canary Wharf .NET User Group Q# and Azure Quantum ... |
-| 88 | [filipw/2021-geneva-net-ug-demos](https://github.com/filipw/2021-geneva-net-ug-demos) | 2 | 1 | 0 | MIT | 2021-11-16 |  |
-| 89 | [Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021) | 2 | 1 | 0 | Unlicense | 2021-05-04 | Repository containing example code and presentation slides for the .NET to the Core Microsoft Q# and Azure Quantum talk |
-| 90 | [barrettotte/Qsharp-2020](https://github.com/barrettotte/Qsharp-2020) | 2 | 1 | 1 | MIT | 2024-07-09 | Learning the fundamentals of Quantum Computing with Q# and solutions to Microsoft Q# Coding Contest (Summer 2020) |
-| 91 | [chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92](https://github.com/chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92) | 2 | 0 | 1 | — | 2023-12-14 | Using quantum entanglement as a security application in a real world scenario |
-| 92 | [FellowsFreiesWissen/Ogham](https://github.com/FellowsFreiesWissen/Ogham) | 2 | 2 | 0 | MIT | 2021-06-12 | repository for ᚑᚌᚆᚐᚋ project 2020/2021 |
-| 93 | [nirajvenkat/regev-factor](https://github.com/nirajvenkat/regev-factor) | 2 | 0 | 0 | MIT | 2025-12-12 | Resource estimation of Regev's quantum algorithm for prime factorization |
-| 94 | [Eggy115/QSharp](https://github.com/Eggy115/QSharp) | 2 | 0 | 0 | GPL-3.0 | 2023-04-18 | Q# |
-| 95 | [praabindhp/Quantum_Hello](https://github.com/praabindhp/Quantum_Hello) | 2 | 1 | 0 | — | 2021-08-16 | Q# Program For Basics - Quantum Hello |
-| 96 | [Cbrra/grover-search](https://github.com/Cbrra/grover-search) | 2 | 0 | 0 | MIT | 2025-02-25 | Implementation of the Grover's algorithm in Q#. |
-| 97 | [emirkaanozdemr/Two-Qubit-Basis-Vectors](https://github.com/emirkaanozdemr/Two-Qubit-Basis-Vectors) | 2 | 0 | 0 | — | 2024-08-14 |  |
-| 98 | [emirkaanozdemr/Even-or-Odd-Basis-Vectors](https://github.com/emirkaanozdemr/Even-or-Odd-Basis-Vectors) | 2 | 1 | 0 | — | 2024-08-15 |  |
-| 99 | [AmadeusTdev/Algorithme-Quantique-de-Shor](https://github.com/AmadeusTdev/Algorithme-Quantique-de-Shor) | 2 | 0 | 0 | MIT | 2026-08-31 | Algorithme de Shor recodé en Python et Q# |
-| 100 | [LambdaQs/qsharp-samples](https://github.com/LambdaQs/qsharp-samples) | 2 | 0 | 0 | MIT | 2022-12-20 | Example Q# programs |
+| 84 | [photon-atom-bot/windows-ai-quantum-agents](https://github.com/photon-atom-bot/windows-ai-quantum-agents) | 2 | 1 | 0 | NOASSERTION | 2026-12-26 | Sandbox de validação para protótipos Q# Windows AI Quantum Agents |
+| 85 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |
+| 86 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025) | 2 | 0 | 0 | Unlicense | 2025-10-12 | Creating a quantum algorithm using Microsoft Q# - Azure Dev Conf 2025 |
+| 87 | [praabindhp/Project_QRandom](https://github.com/praabindhp/Project_QRandom) | 2 | 1 | 0 | — | 2021-08-17 | Project QRandom - Generating Random Number |
+| 88 | [Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020) | 2 | 1 | 0 | Unlicense | 2020-12-07 | Repository containing example code and presentation slides for the Canary Wharf .NET User Group Q# and Azure Quantum ... |
+| 89 | [filipw/2021-geneva-net-ug-demos](https://github.com/filipw/2021-geneva-net-ug-demos) | 2 | 1 | 0 | MIT | 2021-11-16 |  |
+| 90 | [Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021) | 2 | 1 | 0 | Unlicense | 2021-05-04 | Repository containing example code and presentation slides for the .NET to the Core Microsoft Q# and Azure Quantum talk |
+| 91 | [barrettotte/Qsharp-2020](https://github.com/barrettotte/Qsharp-2020) | 2 | 1 | 1 | MIT | 2024-07-09 | Learning the fundamentals of Quantum Computing with Q# and solutions to Microsoft Q# Coding Contest (Summer 2020) |
+| 92 | [chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92](https://github.com/chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92) | 2 | 0 | 1 | — | 2023-12-14 | Using quantum entanglement as a security application in a real world scenario |
+| 93 | [FellowsFreiesWissen/Ogham](https://github.com/FellowsFreiesWissen/Ogham) | 2 | 2 | 0 | MIT | 2021-06-12 | repository for ᚑᚌᚆᚐᚋ project 2020/2021 |
+| 94 | [nirajvenkat/regev-factor](https://github.com/nirajvenkat/regev-factor) | 2 | 0 | 0 | MIT | 2025-12-12 | Resource estimation of Regev's quantum algorithm for prime factorization |
+| 95 | [Eggy115/QSharp](https://github.com/Eggy115/QSharp) | 2 | 0 | 0 | GPL-3.0 | 2023-04-18 | Q# |
+| 96 | [praabindhp/Quantum_Hello](https://github.com/praabindhp/Quantum_Hello) | 2 | 1 | 0 | — | 2021-08-16 | Q# Program For Basics - Quantum Hello |
+| 97 | [Cbrra/grover-search](https://github.com/Cbrra/grover-search) | 2 | 0 | 0 | MIT | 2025-02-25 | Implementation of the Grover's algorithm in Q#. |
+| 98 | [emirkaanozdemr/Two-Qubit-Basis-Vectors](https://github.com/emirkaanozdemr/Two-Qubit-Basis-Vectors) | 2 | 0 | 0 | — | 2024-08-14 |  |
+| 99 | [emirkaanozdemr/Even-or-Odd-Basis-Vectors](https://github.com/emirkaanozdemr/Even-or-Odd-Basis-Vectors) | 2 | 1 | 0 | — | 2024-08-15 |  |
+| 100 | [AmadeusTdev/Algorithme-Quantique-de-Shor](https://github.com/AmadeusTdev/Algorithme-Quantique-de-Shor) | 2 | 0 | 0 | MIT | 2026-08-31 | Algorithme de Shor recodé en Python et Q# |
