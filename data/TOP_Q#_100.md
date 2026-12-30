@@ -1,6 +1,6 @@
 # Top 100 Q# repositories on GitHub
 
-Ranked by stars. GitHub reports **707** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **708** total repositories matching `language:Q#`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -30,77 +30,77 @@ Ranked by stars. GitHub reports **707** total repositories matching `language:Q#
 | 24 | [jclapis/quantum-course-labs](https://github.com/jclapis/quantum-course-labs) | 7 | 5 | 2 | NOASSERTION | 2021-07-19 | Source for the hands-on lab activities in the Intro to Quantum Software course |
 | 25 | [jwei302/quantum-counting](https://github.com/jwei302/quantum-counting) | 7 | 1 | 0 | MIT | 2023-04-08 | Quantum Software Development @ MIT Beaverworks |
 | 26 | [dennislee928/CySECurity_Example](https://github.com/dennislee928/CySECurity_Example) | 7 | 0 | 0 | — | 2026-05-05 |  |
-| 27 | [Djohnnie/QuantumComputing-BuildStuff-2020](https://github.com/Djohnnie/QuantumComputing-BuildStuff-2020) | 6 | 1 | 0 | Unlicense | 2020-11-10 | Q# examples and slide-deck for Quantum Computing Deep Dive @ BuildStuff 2020 |
-| 28 | [amitcrypto/LWC-Q](https://github.com/amitcrypto/LWC-Q) | 6 | 1 | 1 | MIT | 2020-12-08 |  |
-| 29 | [emirkaanozdemr/Some-Useful-Mathematical-Operations-for-Complex-Numbers-with-Q-Sharp](https://github.com/emirkaanozdemr/Some-Useful-Mathematical-Operations-for-Complex-Numbers-with-Q-Sharp) | 5 | 0 | 0 | MIT | 2024-07-23 | There are some useful mathematical operations for Complex Numbers with Q Sharp. |
-| 30 | [emirkaanozdemr/Distinguish-Four-Basis-States](https://github.com/emirkaanozdemr/Distinguish-Four-Basis-States) | 5 | 1 | 0 | — | 2024-09-15 | New think I learned from microsoft quantum katas. |
-| 31 | [Teddy55Codes/superdense-coding-with-teleportation](https://github.com/Teddy55Codes/superdense-coding-with-teleportation) | 5 | 1 | 0 | MIT | 2024-07-27 | Superdense coding with extra steps |
-| 32 | [emirkaanozdemr/Rotation-Gates](https://github.com/emirkaanozdemr/Rotation-Gates) | 5 | 1 | 0 | MIT | 2024-08-03 |  |
-| 33 | [amirebrahimi/qsharp-unity](https://github.com/amirebrahimi/qsharp-unity) | 5 | 3 | 0 | Apache-2.0 | 2021-05-26 | Q# <-> Unity Prototype |
-| 34 | [emirkaanozdemr/Measuring-Hadamard-States](https://github.com/emirkaanozdemr/Measuring-Hadamard-States) | 5 | 1 | 0 | — | 2024-08-23 | Measuring \|+> and \|->. |
-| 35 | [gabe-santana/quantum](https://github.com/gabe-santana/quantum) | 4 | 1 | 0 | — | 2022-11-06 | A couple of dummy code playing with Q#, a quantum physics programming language in .NET Plataform. |
-| 36 | [emirkaanozdemr/GHZ-States](https://github.com/emirkaanozdemr/GHZ-States) | 4 | 1 | 0 | MIT | 2024-08-15 |  |
-| 37 | [emirkaanozdemr/Three-Fourths-Phase](https://github.com/emirkaanozdemr/Three-Fourths-Phase) | 4 | 0 | 0 | MIT | 2024-08-02 |  |
-| 38 | [emirkaanozdemr/Arbitary-Controls](https://github.com/emirkaanozdemr/Arbitary-Controls) | 4 | 1 | 0 | — | 2024-08-13 | New think I learned from microsoft quantum katas: arbitary controlls. |
-| 39 | [gmeuli/stg-benchmark](https://github.com/gmeuli/stg-benchmark) | 4 | 0 | 0 | MIT | 2020-10-14 |  |
-| 40 | [emirkaanozdemr/Bell-States](https://github.com/emirkaanozdemr/Bell-States) | 4 | 1 | 0 | MIT | 2024-08-15 | Bell State Changes and creating Bell States from \|00> with Q#. It is impossible, creating Bell States using single-q... |
-| 41 | [saruharu/Quantumplators-Microsoft-Part2](https://github.com/saruharu/Quantumplators-Microsoft-Part2) | 4 | 2 | 0 | — | 2021-04-11 | This is the Part 2 of the challenge |
-| 42 | [lubianat/wikidata_singlecell](https://github.com/lubianat/wikidata_singlecell) | 4 | 1 | 0 | — | 2023-02-07 | Meta information about single cell RNA seq studies to Wikidata |
-| 43 | [emirkaanozdemr/Implementing-Measurement](https://github.com/emirkaanozdemr/Implementing-Measurement) | 3 | 1 | 0 | — | 2024-08-19 |  |
-| 44 | [ahelwer/quantum-experiments](https://github.com/ahelwer/quantum-experiments) | 3 | 3 | 0 | MIT | 2020-12-10 | Q# code snippets written when exploring quantum computing concepts |
-| 45 | [filipw/QSharp.Demos](https://github.com/filipw/QSharp.Demos) | 3 | 1 | 0 | MIT | 2021-08-10 |  |
-| 46 | [emirkaanozdemr/Flips-with-Q-Sharp](https://github.com/emirkaanozdemr/Flips-with-Q-Sharp) | 3 | 0 | 0 | — | 2024-08-01 | All gates are Pauli gates. |
-| 47 | [jvfe/wikidata_panglaodb](https://github.com/jvfe/wikidata_panglaodb) | 3 | 0 | 3 | BSD-2-Clause | 2024-04-09 | Research compendium for the project "Wikidata to build 5-star Linked Open biological databases: A case study of Pangl... |
-| 48 | [emirkaanozdemr/NonAdjacentQubitOperation](https://github.com/emirkaanozdemr/NonAdjacentQubitOperation) | 3 | 0 | 0 | — | 2024-08-11 | This operation swaps the first two qubits, applies CNOT between the second and third qubits, and swaps the first two ... |
-| 49 | [emirkaanozdemr/Measurement-Statistics-for-Partial-Measurement](https://github.com/emirkaanozdemr/Measurement-Statistics-for-Partial-Measurement) | 3 | 0 | 0 | — | 2024-09-22 | This demo shows that the simulated outcome probabilities and post-measurement outcomes match the theoretical values o... |
-| 50 | [seanpm2001/SNU_2D_ProgrammingTools_IDE_Q_Sharp](https://github.com/seanpm2001/SNU_2D_ProgrammingTools_IDE_Q_Sharp) | 3 | 2 | 0 | GPL-3.0 | 2022-11-16 | The Q# Programming language IDE submodule for SNU Programming Tools (2D Mode) |
-| 51 | [Djohnnie/QSharp-and-AzureQuantum-TechTrainMechelen-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-TechTrainMechelen-2021) | 3 | 1 | 0 | Unlicense | 2021-03-04 | Repository containing example code and presentation slides for the TechTrain Mechelen Microsoft Q# and Azure Quantum ... |
-| 52 | [Djohnnie/QSharp-and-AzureQuantum-ReFactor-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-ReFactor-2021) | 3 | 2 | 0 | Unlicense | 2021-06-01 | Repository containing example code and presentation slides for the Future Tech Digital 2021 Microsoft Q# and Azure Qu... |
-| 53 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-CloudBrew-2022](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-CloudBrew-2022) | 3 | 1 | 0 | Unlicense | 2022-11-14 | Creating a quantum algorithm using Microsoft Q# - CloudBrew 2022 |
-| 54 | [emirkaanozdemr/Creating-Unequal-Superposition](https://github.com/emirkaanozdemr/Creating-Unequal-Superposition) | 3 | 0 | 0 | — | 2024-08-17 |  |
-| 55 | [brenoepics/QSharp-Rand](https://github.com/brenoepics/QSharp-Rand) | 3 | 1 | 0 | MIT | 2024-05-17 | QSharp-Rand is a Quantum Computing project built with Q# that demonstrates random number generation, sorting, and pri... |
-| 56 | [amoeher/Hello-World-From-Quantum](https://github.com/amoeher/Hello-World-From-Quantum) | 3 | 3 | 0 | — | 2021-10-20 | Creating an hello world console application with Q#. |
-| 57 | [krusek/quantum](https://github.com/krusek/quantum) | 3 | 1 | 0 | — | 2024-12-25 | Notes and exercises in Quantum Computation and Quantum Information |
-| 58 | [Djohnnie/QSharp-and-AzureQuantum-DotNetDeveloperDays-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetDeveloperDays-2021) | 3 | 3 | 0 | Unlicense | 2021-10-19 | Microsoft Q# and Azure Quantum - .NET Developer Days 2021 |
-| 59 | [emirkaanozdemr/Three-Two-Qubit-Basis-States](https://github.com/emirkaanozdemr/Three-Two-Qubit-Basis-States) | 3 | 1 | 0 | — | 2024-08-18 |  |
-| 60 | [EngineersBox/Q-Grovers-Algorithm](https://github.com/EngineersBox/Q-Grovers-Algorithm) | 3 | 1 | 0 | — | 2021-10-15 | Implementation of Grover's algorithm with Q# QDK |
-| 61 | [emirkaanozdemr/Hardy-State](https://github.com/emirkaanozdemr/Hardy-State) | 3 | 0 | 0 | — | 2024-08-18 |  |
-| 62 | [Djohnnie/QSharp-and-AzureQuantum-FutureTech-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-FutureTech-2021) | 3 | 1 | 0 | Unlicense | 2021-03-21 | Repository containing example code and presentation slides for the Future Tech Digital 2021 Microsoft Q# and Azure Qu... |
-| 63 | [emirkaanozdemr/Anti-Controlled-Gates](https://github.com/emirkaanozdemr/Anti-Controlled-Gates) | 3 | 0 | 0 | — | 2024-08-13 | New think I learned from microsoft quantum katas: anti-controlled gates. |
-| 64 | [aaaronhsu/Quantum-Phase-Estimation](https://github.com/aaaronhsu/Quantum-Phase-Estimation) | 3 | 2 | 1 | MIT | 2021-07-28 | BWSI Quantum Software Final Project |
-| 65 | [emirkaanozdemr/Pauli-Gates](https://github.com/emirkaanozdemr/Pauli-Gates) | 3 | 1 | 0 | — | 2024-08-01 |  |
-| 66 | [mia-platform/quantum-synthetic-data-generator-experimemt](https://github.com/mia-platform/quantum-synthetic-data-generator-experimemt) | 3 | 0 | 0 | — | 2025-10-19 | The aim of this repo is to test q# for generating synthetic data. It is just an experiment |
-| 67 | [ErialdoDFreitas/quantumComputing](https://github.com/ErialdoDFreitas/quantumComputing) | 3 | 1 | 0 | — | 2021-01-19 | Quantum Algorithms example in Q# and Python |
-| 68 | [emirkaanozdemr/The-Qubit-Data-Type](https://github.com/emirkaanozdemr/The-Qubit-Data-Type) | 3 | 1 | 0 | — | 2024-07-29 |  |
-| 69 | [seanpm2001/Learn-QSharp](https://github.com/seanpm2001/Learn-QSharp) | 3 | 1 | 0 | GPL-3.0 | 2022-04-19 | A repository for showcasing my knowledge of the Q# programming language, and continuing to learn the language. |
-| 70 | [emirkaanozdemr/Q-Sharp-Example-Creating-a-Qubit-Superposition-and-Measuring-It](https://github.com/emirkaanozdemr/Q-Sharp-Example-Creating-a-Qubit-Superposition-and-Measuring-It) | 3 | 1 | 0 | — | 2024-07-21 | This Q# code demonstrates the basic operations of initializing a qubit, applying a Hadamard gate to put it into a sup... |
-| 71 | [Djohnnie/QSharp-and-AzureQuantum-CodePaLOUsa-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CodePaLOUsa-2021) | 3 | 1 | 0 | Unlicense | 2021-08-19 | Microsoft Q# and Azure Quantum - Code PaLOUsa 2021 |
-| 72 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-DotNetDeveloperDays-2023](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-DotNetDeveloperDays-2023) | 3 | 1 | 0 | Unlicense | 2023-10-22 | Creating a quantum algorithm using Microsoft Q# - .NET Developer Days 2023 |
-| 73 | [ihristova11/qsharp-playground](https://github.com/ihristova11/qsharp-playground) | 2 | 1 | 0 | MIT | 2020-10-09 |  |
-| 74 | [khaledallen/SimPQPennyFlip](https://github.com/khaledallen/SimPQPennyFlip) | 2 | 1 | 0 | — | 2020-10-15 | A Quantum Coin Flip Game for my Honors Thesis at CU Boulder |
-| 75 | [Glazelf/quantum-lecture](https://github.com/Glazelf/quantum-lecture) | 2 | 2 | 0 | — | 2022-10-24 |  |
-| 76 | [Djohnnie/Introducing-Microsoft-Quantum-Computing-For-Developers](https://github.com/Djohnnie/Introducing-Microsoft-Quantum-Computing-For-Developers) | 2 | 0 | 0 | MIT | 2022-02-05 | This repository contains the source code for the "Introducing Microsoft Quantum Computing for Developers" book by Apr... |
-| 77 | [Djohnnie/QSharp-and-AzureQuantum-DevSum-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DevSum-2021) | 2 | 1 | 0 | Unlicense | 2021-05-27 | Repository containing example code and presentation slides for the DevSum 2021 Microsoft Q# and Azure Quantum talk |
-| 78 | [Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023](https://github.com/Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023) | 2 | 0 | 0 | Unlicense | 2023-06-21 | Azure Quantum & Microsoft Q# - CloudLand 2023 |
-| 79 | [Wealthometer/cuddly-system](https://github.com/Wealthometer/cuddly-system) | 2 | 0 | 0 | — | 2026-10-29 |  |
-| 80 | [emirkaanozdemr/Toffoli-CCNOT-Gate](https://github.com/emirkaanozdemr/Toffoli-CCNOT-Gate) | 2 | 0 | 0 | MIT | 2024-08-12 |  |
-| 81 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-29 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
-| 82 | [lwoodyiii/5-Qubit-Perfect-Code](https://github.com/lwoodyiii/5-Qubit-Perfect-Code) | 2 | 0 | 0 | MIT | 2024-12-16 | An implementation of the 5-Qubit Perfect Error Correction Code in Q# |
-| 83 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025) | 2 | 0 | 0 | Unlicense | 2025-01-22 | Creating a quantum algorithm using Microsoft Q# - BitBash 2025 |
-| 84 | [photon-atom-bot/windows-ai-quantum-agents](https://github.com/photon-atom-bot/windows-ai-quantum-agents) | 2 | 1 | 0 | NOASSERTION | 2026-12-26 | Sandbox de validação para protótipos Q# Windows AI Quantum Agents |
-| 85 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |
-| 86 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025) | 2 | 0 | 0 | Unlicense | 2025-10-12 | Creating a quantum algorithm using Microsoft Q# - Azure Dev Conf 2025 |
-| 87 | [praabindhp/Project_QRandom](https://github.com/praabindhp/Project_QRandom) | 2 | 1 | 0 | — | 2021-08-17 | Project QRandom - Generating Random Number |
-| 88 | [Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020) | 2 | 1 | 0 | Unlicense | 2020-12-07 | Repository containing example code and presentation slides for the Canary Wharf .NET User Group Q# and Azure Quantum ... |
-| 89 | [filipw/2021-geneva-net-ug-demos](https://github.com/filipw/2021-geneva-net-ug-demos) | 2 | 1 | 0 | MIT | 2021-11-16 |  |
-| 90 | [Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021) | 2 | 1 | 0 | Unlicense | 2021-05-04 | Repository containing example code and presentation slides for the .NET to the Core Microsoft Q# and Azure Quantum talk |
-| 91 | [barrettotte/Qsharp-2020](https://github.com/barrettotte/Qsharp-2020) | 2 | 1 | 1 | MIT | 2024-07-09 | Learning the fundamentals of Quantum Computing with Q# and solutions to Microsoft Q# Coding Contest (Summer 2020) |
-| 92 | [chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92](https://github.com/chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92) | 2 | 0 | 1 | — | 2023-12-14 | Using quantum entanglement as a security application in a real world scenario |
-| 93 | [FellowsFreiesWissen/Ogham](https://github.com/FellowsFreiesWissen/Ogham) | 2 | 2 | 0 | MIT | 2021-06-12 | repository for ᚑᚌᚆᚐᚋ project 2020/2021 |
-| 94 | [nirajvenkat/regev-factor](https://github.com/nirajvenkat/regev-factor) | 2 | 0 | 0 | MIT | 2025-12-12 | Resource estimation of Regev's quantum algorithm for prime factorization |
-| 95 | [Eggy115/QSharp](https://github.com/Eggy115/QSharp) | 2 | 0 | 0 | GPL-3.0 | 2023-04-18 | Q# |
-| 96 | [praabindhp/Quantum_Hello](https://github.com/praabindhp/Quantum_Hello) | 2 | 1 | 0 | — | 2021-08-16 | Q# Program For Basics - Quantum Hello |
-| 97 | [Cbrra/grover-search](https://github.com/Cbrra/grover-search) | 2 | 0 | 0 | MIT | 2025-02-25 | Implementation of the Grover's algorithm in Q#. |
-| 98 | [emirkaanozdemr/Two-Qubit-Basis-Vectors](https://github.com/emirkaanozdemr/Two-Qubit-Basis-Vectors) | 2 | 0 | 0 | — | 2024-08-14 |  |
-| 99 | [emirkaanozdemr/Even-or-Odd-Basis-Vectors](https://github.com/emirkaanozdemr/Even-or-Odd-Basis-Vectors) | 2 | 1 | 0 | — | 2024-08-15 |  |
-| 100 | [AmadeusTdev/Algorithme-Quantique-de-Shor](https://github.com/AmadeusTdev/Algorithme-Quantique-de-Shor) | 2 | 0 | 0 | MIT | 2026-08-31 | Algorithme de Shor recodé en Python et Q# |
+| 27 | [alexandrepedrosaai/MSFT-Photonics](https://github.com/alexandrepedrosaai/MSFT-Photonics) | 6 | 3 | 0 | — | 2026-12-29 | Photonic network simulations, hollow-core fiber modeling, quantum optical circuits, dark and bright modes, MicroLED i... |
+| 28 | [Djohnnie/QuantumComputing-BuildStuff-2020](https://github.com/Djohnnie/QuantumComputing-BuildStuff-2020) | 6 | 1 | 0 | Unlicense | 2020-11-10 | Q# examples and slide-deck for Quantum Computing Deep Dive @ BuildStuff 2020 |
+| 29 | [amitcrypto/LWC-Q](https://github.com/amitcrypto/LWC-Q) | 6 | 1 | 1 | MIT | 2020-12-08 |  |
+| 30 | [emirkaanozdemr/Some-Useful-Mathematical-Operations-for-Complex-Numbers-with-Q-Sharp](https://github.com/emirkaanozdemr/Some-Useful-Mathematical-Operations-for-Complex-Numbers-with-Q-Sharp) | 5 | 0 | 0 | MIT | 2024-07-23 | There are some useful mathematical operations for Complex Numbers with Q Sharp. |
+| 31 | [emirkaanozdemr/Distinguish-Four-Basis-States](https://github.com/emirkaanozdemr/Distinguish-Four-Basis-States) | 5 | 1 | 0 | — | 2024-09-15 | New think I learned from microsoft quantum katas. |
+| 32 | [Teddy55Codes/superdense-coding-with-teleportation](https://github.com/Teddy55Codes/superdense-coding-with-teleportation) | 5 | 1 | 0 | MIT | 2024-07-27 | Superdense coding with extra steps |
+| 33 | [emirkaanozdemr/Rotation-Gates](https://github.com/emirkaanozdemr/Rotation-Gates) | 5 | 1 | 0 | MIT | 2024-08-03 |  |
+| 34 | [amirebrahimi/qsharp-unity](https://github.com/amirebrahimi/qsharp-unity) | 5 | 3 | 0 | Apache-2.0 | 2021-05-26 | Q# <-> Unity Prototype |
+| 35 | [emirkaanozdemr/Measuring-Hadamard-States](https://github.com/emirkaanozdemr/Measuring-Hadamard-States) | 5 | 1 | 0 | — | 2024-08-23 | Measuring \|+> and \|->. |
+| 36 | [gabe-santana/quantum](https://github.com/gabe-santana/quantum) | 4 | 1 | 0 | — | 2022-11-06 | A couple of dummy code playing with Q#, a quantum physics programming language in .NET Plataform. |
+| 37 | [emirkaanozdemr/GHZ-States](https://github.com/emirkaanozdemr/GHZ-States) | 4 | 1 | 0 | MIT | 2024-08-15 |  |
+| 38 | [emirkaanozdemr/Three-Fourths-Phase](https://github.com/emirkaanozdemr/Three-Fourths-Phase) | 4 | 0 | 0 | MIT | 2024-08-02 |  |
+| 39 | [emirkaanozdemr/Arbitary-Controls](https://github.com/emirkaanozdemr/Arbitary-Controls) | 4 | 1 | 0 | — | 2024-08-13 | New think I learned from microsoft quantum katas: arbitary controlls. |
+| 40 | [gmeuli/stg-benchmark](https://github.com/gmeuli/stg-benchmark) | 4 | 0 | 0 | MIT | 2020-10-14 |  |
+| 41 | [emirkaanozdemr/Bell-States](https://github.com/emirkaanozdemr/Bell-States) | 4 | 1 | 0 | MIT | 2024-08-15 | Bell State Changes and creating Bell States from \|00> with Q#. It is impossible, creating Bell States using single-q... |
+| 42 | [saruharu/Quantumplators-Microsoft-Part2](https://github.com/saruharu/Quantumplators-Microsoft-Part2) | 4 | 2 | 0 | — | 2021-04-11 | This is the Part 2 of the challenge |
+| 43 | [lubianat/wikidata_singlecell](https://github.com/lubianat/wikidata_singlecell) | 4 | 1 | 0 | — | 2023-02-07 | Meta information about single cell RNA seq studies to Wikidata |
+| 44 | [emirkaanozdemr/Implementing-Measurement](https://github.com/emirkaanozdemr/Implementing-Measurement) | 3 | 1 | 0 | — | 2024-08-19 |  |
+| 45 | [ahelwer/quantum-experiments](https://github.com/ahelwer/quantum-experiments) | 3 | 3 | 0 | MIT | 2020-12-10 | Q# code snippets written when exploring quantum computing concepts |
+| 46 | [filipw/QSharp.Demos](https://github.com/filipw/QSharp.Demos) | 3 | 1 | 0 | MIT | 2021-08-10 |  |
+| 47 | [emirkaanozdemr/Flips-with-Q-Sharp](https://github.com/emirkaanozdemr/Flips-with-Q-Sharp) | 3 | 0 | 0 | — | 2024-08-01 | All gates are Pauli gates. |
+| 48 | [jvfe/wikidata_panglaodb](https://github.com/jvfe/wikidata_panglaodb) | 3 | 0 | 3 | BSD-2-Clause | 2024-04-09 | Research compendium for the project "Wikidata to build 5-star Linked Open biological databases: A case study of Pangl... |
+| 49 | [emirkaanozdemr/NonAdjacentQubitOperation](https://github.com/emirkaanozdemr/NonAdjacentQubitOperation) | 3 | 0 | 0 | — | 2024-08-11 | This operation swaps the first two qubits, applies CNOT between the second and third qubits, and swaps the first two ... |
+| 50 | [emirkaanozdemr/Measurement-Statistics-for-Partial-Measurement](https://github.com/emirkaanozdemr/Measurement-Statistics-for-Partial-Measurement) | 3 | 0 | 0 | — | 2024-09-22 | This demo shows that the simulated outcome probabilities and post-measurement outcomes match the theoretical values o... |
+| 51 | [seanpm2001/SNU_2D_ProgrammingTools_IDE_Q_Sharp](https://github.com/seanpm2001/SNU_2D_ProgrammingTools_IDE_Q_Sharp) | 3 | 2 | 0 | GPL-3.0 | 2022-11-16 | The Q# Programming language IDE submodule for SNU Programming Tools (2D Mode) |
+| 52 | [Djohnnie/QSharp-and-AzureQuantum-TechTrainMechelen-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-TechTrainMechelen-2021) | 3 | 1 | 0 | Unlicense | 2021-03-04 | Repository containing example code and presentation slides for the TechTrain Mechelen Microsoft Q# and Azure Quantum ... |
+| 53 | [Djohnnie/QSharp-and-AzureQuantum-ReFactor-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-ReFactor-2021) | 3 | 2 | 0 | Unlicense | 2021-06-01 | Repository containing example code and presentation slides for the Future Tech Digital 2021 Microsoft Q# and Azure Qu... |
+| 54 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-CloudBrew-2022](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-CloudBrew-2022) | 3 | 1 | 0 | Unlicense | 2022-11-14 | Creating a quantum algorithm using Microsoft Q# - CloudBrew 2022 |
+| 55 | [emirkaanozdemr/Creating-Unequal-Superposition](https://github.com/emirkaanozdemr/Creating-Unequal-Superposition) | 3 | 0 | 0 | — | 2024-08-17 |  |
+| 56 | [brenoepics/QSharp-Rand](https://github.com/brenoepics/QSharp-Rand) | 3 | 1 | 0 | MIT | 2024-05-17 | QSharp-Rand is a Quantum Computing project built with Q# that demonstrates random number generation, sorting, and pri... |
+| 57 | [amoeher/Hello-World-From-Quantum](https://github.com/amoeher/Hello-World-From-Quantum) | 3 | 3 | 0 | — | 2021-10-20 | Creating an hello world console application with Q#. |
+| 58 | [krusek/quantum](https://github.com/krusek/quantum) | 3 | 1 | 0 | — | 2024-12-25 | Notes and exercises in Quantum Computation and Quantum Information |
+| 59 | [Djohnnie/QSharp-and-AzureQuantum-DotNetDeveloperDays-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetDeveloperDays-2021) | 3 | 3 | 0 | Unlicense | 2021-10-19 | Microsoft Q# and Azure Quantum - .NET Developer Days 2021 |
+| 60 | [emirkaanozdemr/Three-Two-Qubit-Basis-States](https://github.com/emirkaanozdemr/Three-Two-Qubit-Basis-States) | 3 | 1 | 0 | — | 2024-08-18 |  |
+| 61 | [EngineersBox/Q-Grovers-Algorithm](https://github.com/EngineersBox/Q-Grovers-Algorithm) | 3 | 1 | 0 | — | 2021-10-15 | Implementation of Grover's algorithm with Q# QDK |
+| 62 | [emirkaanozdemr/Hardy-State](https://github.com/emirkaanozdemr/Hardy-State) | 3 | 0 | 0 | — | 2024-08-18 |  |
+| 63 | [Djohnnie/QSharp-and-AzureQuantum-FutureTech-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-FutureTech-2021) | 3 | 1 | 0 | Unlicense | 2021-03-21 | Repository containing example code and presentation slides for the Future Tech Digital 2021 Microsoft Q# and Azure Qu... |
+| 64 | [emirkaanozdemr/Anti-Controlled-Gates](https://github.com/emirkaanozdemr/Anti-Controlled-Gates) | 3 | 0 | 0 | — | 2024-08-13 | New think I learned from microsoft quantum katas: anti-controlled gates. |
+| 65 | [aaaronhsu/Quantum-Phase-Estimation](https://github.com/aaaronhsu/Quantum-Phase-Estimation) | 3 | 2 | 1 | MIT | 2021-07-28 | BWSI Quantum Software Final Project |
+| 66 | [emirkaanozdemr/Pauli-Gates](https://github.com/emirkaanozdemr/Pauli-Gates) | 3 | 1 | 0 | — | 2024-08-01 |  |
+| 67 | [mia-platform/quantum-synthetic-data-generator-experimemt](https://github.com/mia-platform/quantum-synthetic-data-generator-experimemt) | 3 | 0 | 0 | — | 2025-10-19 | The aim of this repo is to test q# for generating synthetic data. It is just an experiment |
+| 68 | [ErialdoDFreitas/quantumComputing](https://github.com/ErialdoDFreitas/quantumComputing) | 3 | 1 | 0 | — | 2021-01-19 | Quantum Algorithms example in Q# and Python |
+| 69 | [emirkaanozdemr/The-Qubit-Data-Type](https://github.com/emirkaanozdemr/The-Qubit-Data-Type) | 3 | 1 | 0 | — | 2024-07-29 |  |
+| 70 | [seanpm2001/Learn-QSharp](https://github.com/seanpm2001/Learn-QSharp) | 3 | 1 | 0 | GPL-3.0 | 2022-04-19 | A repository for showcasing my knowledge of the Q# programming language, and continuing to learn the language. |
+| 71 | [emirkaanozdemr/Q-Sharp-Example-Creating-a-Qubit-Superposition-and-Measuring-It](https://github.com/emirkaanozdemr/Q-Sharp-Example-Creating-a-Qubit-Superposition-and-Measuring-It) | 3 | 1 | 0 | — | 2024-07-21 | This Q# code demonstrates the basic operations of initializing a qubit, applying a Hadamard gate to put it into a sup... |
+| 72 | [Djohnnie/QSharp-and-AzureQuantum-CodePaLOUsa-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CodePaLOUsa-2021) | 3 | 1 | 0 | Unlicense | 2021-08-19 | Microsoft Q# and Azure Quantum - Code PaLOUsa 2021 |
+| 73 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-DotNetDeveloperDays-2023](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-DotNetDeveloperDays-2023) | 3 | 1 | 0 | Unlicense | 2023-10-22 | Creating a quantum algorithm using Microsoft Q# - .NET Developer Days 2023 |
+| 74 | [ihristova11/qsharp-playground](https://github.com/ihristova11/qsharp-playground) | 2 | 1 | 0 | MIT | 2020-10-09 |  |
+| 75 | [khaledallen/SimPQPennyFlip](https://github.com/khaledallen/SimPQPennyFlip) | 2 | 1 | 0 | — | 2020-10-15 | A Quantum Coin Flip Game for my Honors Thesis at CU Boulder |
+| 76 | [Glazelf/quantum-lecture](https://github.com/Glazelf/quantum-lecture) | 2 | 2 | 0 | — | 2022-10-24 |  |
+| 77 | [Djohnnie/Introducing-Microsoft-Quantum-Computing-For-Developers](https://github.com/Djohnnie/Introducing-Microsoft-Quantum-Computing-For-Developers) | 2 | 0 | 0 | MIT | 2022-02-05 | This repository contains the source code for the "Introducing Microsoft Quantum Computing for Developers" book by Apr... |
+| 78 | [Djohnnie/QSharp-and-AzureQuantum-DevSum-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DevSum-2021) | 2 | 1 | 0 | Unlicense | 2021-05-27 | Repository containing example code and presentation slides for the DevSum 2021 Microsoft Q# and Azure Quantum talk |
+| 79 | [Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023](https://github.com/Djohnnie/AzureQuantum-and-QSharp-CloudLand-2023) | 2 | 0 | 0 | Unlicense | 2023-06-21 | Azure Quantum & Microsoft Q# - CloudLand 2023 |
+| 80 | [Wealthometer/cuddly-system](https://github.com/Wealthometer/cuddly-system) | 2 | 0 | 0 | — | 2026-10-29 |  |
+| 81 | [emirkaanozdemr/Toffoli-CCNOT-Gate](https://github.com/emirkaanozdemr/Toffoli-CCNOT-Gate) | 2 | 0 | 0 | MIT | 2024-08-12 |  |
+| 82 | [Aneesh495/fermion](https://github.com/Aneesh495/fermion) | 2 | 0 | 1 | MIT | 2026-12-30 | Quantum simulation lab that models interacting fermions and tests how topological error correction and anyon braiding... |
+| 83 | [lwoodyiii/5-Qubit-Perfect-Code](https://github.com/lwoodyiii/5-Qubit-Perfect-Code) | 2 | 0 | 0 | MIT | 2024-12-16 | An implementation of the 5-Qubit Perfect Error Correction Code in Q# |
+| 84 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-BitBash-2025) | 2 | 0 | 0 | Unlicense | 2025-01-22 | Creating a quantum algorithm using Microsoft Q# - BitBash 2025 |
+| 85 | [photon-atom-bot/windows-ai-quantum-agents](https://github.com/photon-atom-bot/windows-ai-quantum-agents) | 2 | 1 | 0 | NOASSERTION | 2026-12-26 | Sandbox de validação para protótipos Q# Windows AI Quantum Agents |
+| 86 | [Melyguy/qdevelopment](https://github.com/Melyguy/qdevelopment) | 2 | 0 | 0 | — | 2026-04-24 |  |
+| 87 | [Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025](https://github.com/Djohnnie/CreatingQuantumAlgorithmUsingQSharp-AzureDevConf-2025) | 2 | 0 | 0 | Unlicense | 2025-10-12 | Creating a quantum algorithm using Microsoft Q# - Azure Dev Conf 2025 |
+| 88 | [praabindhp/Project_QRandom](https://github.com/praabindhp/Project_QRandom) | 2 | 1 | 0 | — | 2021-08-17 | Project QRandom - Generating Random Number |
+| 89 | [Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020](https://github.com/Djohnnie/QSharp-and-AzureQuantum-CanaryWharf-2020) | 2 | 1 | 0 | Unlicense | 2020-12-07 | Repository containing example code and presentation slides for the Canary Wharf .NET User Group Q# and Azure Quantum ... |
+| 90 | [filipw/2021-geneva-net-ug-demos](https://github.com/filipw/2021-geneva-net-ug-demos) | 2 | 1 | 0 | MIT | 2021-11-16 |  |
+| 91 | [Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021](https://github.com/Djohnnie/QSharp-and-AzureQuantum-DotNetToTheCore-2021) | 2 | 1 | 0 | Unlicense | 2021-05-04 | Repository containing example code and presentation slides for the .NET to the Core Microsoft Q# and Azure Quantum talk |
+| 92 | [barrettotte/Qsharp-2020](https://github.com/barrettotte/Qsharp-2020) | 2 | 1 | 1 | MIT | 2024-07-09 | Learning the fundamentals of Quantum Computing with Q# and solutions to Microsoft Q# Coding Contest (Summer 2020) |
+| 93 | [chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92](https://github.com/chamiyeah/Secure-Key-Sharing-with-Quantum-Key-Distribution-Protocol---BBM92) | 2 | 0 | 1 | — | 2023-12-14 | Using quantum entanglement as a security application in a real world scenario |
+| 94 | [FellowsFreiesWissen/Ogham](https://github.com/FellowsFreiesWissen/Ogham) | 2 | 2 | 0 | MIT | 2021-06-12 | repository for ᚑᚌᚆᚐᚋ project 2020/2021 |
+| 95 | [nirajvenkat/regev-factor](https://github.com/nirajvenkat/regev-factor) | 2 | 0 | 0 | MIT | 2025-12-12 | Resource estimation of Regev's quantum algorithm for prime factorization |
+| 96 | [Eggy115/QSharp](https://github.com/Eggy115/QSharp) | 2 | 0 | 0 | GPL-3.0 | 2023-04-18 | Q# |
+| 97 | [praabindhp/Quantum_Hello](https://github.com/praabindhp/Quantum_Hello) | 2 | 1 | 0 | — | 2021-08-16 | Q# Program For Basics - Quantum Hello |
+| 98 | [Cbrra/grover-search](https://github.com/Cbrra/grover-search) | 2 | 0 | 0 | MIT | 2025-02-25 | Implementation of the Grover's algorithm in Q#. |
+| 99 | [emirkaanozdemr/Two-Qubit-Basis-Vectors](https://github.com/emirkaanozdemr/Two-Qubit-Basis-Vectors) | 2 | 0 | 0 | — | 2024-08-14 |  |
+| 100 | [emirkaanozdemr/Even-or-Odd-Basis-Vectors](https://github.com/emirkaanozdemr/Even-or-Odd-Basis-Vectors) | 2 | 1 | 0 | — | 2024-08-15 |  |

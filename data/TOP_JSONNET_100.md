@@ -1,19 +1,19 @@
 # Top 100 Jsonnet repositories on GitHub
 
-Ranked by stars. GitHub reports **3,344** total repositories matching `language:Jsonnet`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,341** total repositories matching `language:Jsonnet`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,770 | 2,054 | 204 | Apache-2.0 | 2026-12-28 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
+| 1 | [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | 7,770 | 2,054 | 205 | Apache-2.0 | 2026-12-29 | Use Prometheus to monitor Kubernetes and applications running on Kubernetes |
 | 2 | [google/jsonnet](https://github.com/google/jsonnet) | 7,615 | 488 | 234 | Apache-2.0 | 2026-03-30 | Jsonnet - The data templating language |
-| 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,506 | 680 | 39 | Apache-2.0 | 2026-12-28 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
+| 3 | [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | 2,506 | 680 | 36 | Apache-2.0 | 2026-12-29 | A set of Grafana dashboards and Prometheus alerts for Kubernetes. |
 | 4 | [monitoringartist/grafana-aws-cloudwatch-dashboards](https://github.com/monitoringartist/grafana-aws-cloudwatch-dashboards) | 2,271 | 794 | 5 | GPL-3.0 | 2026-08-28 | :cloud: 40+ Grafana dashboards for AWS CloudWatch metrics: EC2, Lambda, S3, ELB, EMR, EBS, SNS, SES, SQS, RDS, EFS, E... |
-| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,743 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
+| 5 | [argoproj/argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | 2,222 | 10,756 | 18 | — | 2026-05-19 | Example Apps to Demonstrate Argo CD |
 | 6 | [kubeflow/examples](https://github.com/kubeflow/examples) | 1,457 | 748 | 112 | Apache-2.0 | 2025-04-14 | A repository to host extended examples and tutorials |
 | 7 | [grafana-cold-storage/grafonnet-lib](https://github.com/grafana-cold-storage/grafonnet-lib) | 1,072 | 208 | 52 | Apache-2.0 | 2026-06-05 | Jsonnet library for generating Grafana dashboard files. |
 | 8 | [carlosedp/cluster-monitoring](https://github.com/carlosedp/cluster-monitoring) | 749 | 196 | 4 | MIT | 2025-08-22 | Cluster monitoring stack for clusters based on Prometheus Operator |
 | 9 | [vmware-archive/kube-prod-runtime](https://github.com/vmware-archive/kube-prod-runtime) | 749 | 127 | 94 | Apache-2.0 | 2022-12-27 | A standard infrastructure environment for Kubernetes |
-| 10 | [grafana/jsonnet-libs](https://github.com/grafana/jsonnet-libs) | 736 | 193 | 43 | NOASSERTION | 2026-12-28 | Grafana Labs' Jsonnet libraries |
+| 10 | [grafana/jsonnet-libs](https://github.com/grafana/jsonnet-libs) | 736 | 193 | 43 | NOASSERTION | 2026-12-29 | Grafana Labs' Jsonnet libraries |
 | 11 | [grafana/grafonnet](https://github.com/grafana/grafonnet) | 558 | 30 | 7 | Apache-2.0 | 2026-12-14 | Jsonnet library for generating Grafana dashboards. |
 | 12 | [thanos-io/kube-thanos](https://github.com/thanos-io/kube-thanos) | 549 | 182 | 41 | Apache-2.0 | 2026-12-21 | Kubernetes specific configuration for deploying Thanos. |
 | 13 | [rux616/karabiner-windows-mode](https://github.com/rux616/karabiner-windows-mode) | 527 | 93 | 20 | Unlicense | 2026-08-29 | Karabiner-Elements complex ruleset to make using macOS friendlier by enabling common keyboard functionality used in L... |
@@ -22,15 +22,15 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 16 | [starsuzi/Adaptive-RAG](https://github.com/starsuzi/Adaptive-RAG) | 429 | 61 | 14 | Apache-2.0 | 2024-05-02 |  |
 | 17 | [kubeflow/fairing](https://github.com/kubeflow/fairing) | 335 | 142 | 134 | Apache-2.0 | 2022-04-11 | Python SDK for building, training, and deploying ML models |
 | 18 | [kubeflow/pytorch-operator](https://github.com/kubeflow/pytorch-operator) | 308 | 142 | 63 | Apache-2.0 | 2021-12-01 | PyTorch on Kubernetes |
-| 19 | [StonyBrookNLP/ircot](https://github.com/StonyBrookNLP/ircot) | 289 | 45 | 13 | Apache-2.0 | 2024-06-12 | Repository for Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions, A... |
-| 20 | [grafana/tns](https://github.com/grafana/tns) | 241 | 64 | 28 | — | 2026-12-21 | Observability Demo App |
+| 19 | [StonyBrookNLP/ircot](https://github.com/StonyBrookNLP/ircot) | 290 | 45 | 13 | Apache-2.0 | 2024-06-12 | Repository for Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions, A... |
+| 20 | [grafana/tns](https://github.com/grafana/tns) | 241 | 64 | 31 | — | 2026-12-30 | Observability Demo App |
 | 21 | [brancz/kubernetes-grafana](https://github.com/brancz/kubernetes-grafana) | 233 | 49 | 21 | NOASSERTION | 2024-08-05 | The future of Grafana on Kubernetes with Prometheus. |
 | 22 | [jsonnet-libs/k8s-libsonnet](https://github.com/jsonnet-libs/k8s-libsonnet) | 220 | 21 | 1 | Apache-2.0 | 2026-10-20 | k8s jsonnet library |
 | 23 | [jsonnet-libs/k8s](https://github.com/jsonnet-libs/k8s) | 205 | 133 | 26 | Apache-2.0 | 2026-11-03 | Code generator for Jsonnet Kubernetes libraries. |
 | 24 | [bitnami/kube-libsonnet](https://github.com/bitnami/kube-libsonnet) | 173 | 50 | 15 | Apache-2.0 | 2023-06-20 | Bitnami's jsonnet library for building Kubernetes manifests |
 | 25 | [CGamesPlay/infra](https://github.com/CGamesPlay/infra) | 162 | 13 | 0 | — | 2026-12-21 | selfhosted infra scripts |
 | 26 | [BlackCCCat/ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) | 160 | 12 | 0 | MIT | 2026-12-21 | iOS端仓（Hamster）输入法、元书（Hamster3）输入法的自定义资源（包含自定义键盘、皮肤、脚本） |
-| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 116 | 69 | Apache-2.0 | 2026-12-29 | Earth Engine Public Data Catalog in STAC form |
+| 27 | [google/earthengine-catalog](https://github.com/google/earthengine-catalog) | 150 | 116 | 70 | Apache-2.0 | 2026-12-29 | Earth Engine Public Data Catalog in STAC form |
 | 28 | [DFKI-NLP/thermostat](https://github.com/DFKI-NLP/thermostat) | 142 | 8 | 4 | Apache-2.0 | 2023-06-26 | Collection of NLP model explanations and accompanying analysis tools |
 | 29 | [buildbarn/bb-deployments](https://github.com/buildbarn/bb-deployments) | 141 | 93 | 12 | Apache-2.0 | 2026-12-24 | Example deployments of Buildbarn on various platforms |
 | 30 | [adinhodovic/tailscale-exporter](https://github.com/adinhodovic/tailscale-exporter) | 136 | 11 | 0 | Apache-2.0 | 2026-12-20 | A Prometheus exporter that collects metrics from both Tailscale and Headscale tailnets. |
@@ -40,7 +40,7 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 34 | [adinhodovic/argo-cd-mixin](https://github.com/adinhodovic/argo-cd-mixin) | 110 | 14 | 1 | Apache-2.0 | 2026-11-16 | Monitoring mixin for ArgoCD. A set of Grafana dashboards and Prometheus rules for ArgoCD. |
 | 35 | [adinhodovic/kubernetes-autoscaling-mixin](https://github.com/adinhodovic/kubernetes-autoscaling-mixin) | 85 | 14 | 1 | Apache-2.0 | 2026-11-16 | Monitoring mixin for Kubernetes Autoscaling. A set of Grafana dashboards and Prometheus rules for Kubernetes Autoscal... |
 | 36 | [adinhodovic/django-mixin](https://github.com/adinhodovic/django-mixin) | 80 | 3 | 0 | — | 2026-04-27 | Monitoring mixin for Django-prometheus. A set of Grafana dashboards and Prometheus rules for Django. |
-| 37 | [RadxaOS-SDK/rsdk](https://github.com/RadxaOS-SDK/rsdk) | 80 | 65 | 12 | GPL-3.0 | 2026-12-28 | Managed Development Environment for RadxaOS |
+| 37 | [RadxaOS-SDK/rsdk](https://github.com/RadxaOS-SDK/rsdk) | 80 | 65 | 11 | GPL-3.0 | 2026-12-29 | Managed Development Environment for RadxaOS |
 | 38 | [luozikuan/kongshan-suying](https://github.com/luozikuan/kongshan-suying) | 79 | 15 | 0 | — | 2026-12-25 | 一款元书输入法皮肤 |
 | 39 | [kubeflow/kubebench](https://github.com/kubeflow/kubebench) | 78 | 34 | 68 | Apache-2.0 | 2024-06-17 | Repository for benchmarking |
 | 40 | [grafana-cold-storage/cortex-jsonnet](https://github.com/grafana-cold-storage/cortex-jsonnet) | 72 | 51 | 23 | Apache-2.0 | 2023-01-13 | Deprecated: see https://github.com/grafana/mimir/tree/main/operations/mimir instead |
@@ -57,7 +57,7 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 51 | [mkmik/udig](https://github.com/mkmik/udig) | 51 | 4 | 10 | Apache-2.0 | 2026-12-21 | public-key addressed TCP tunnel broker |
 | 52 | [anguslees/kustomize-libsonnet](https://github.com/anguslees/kustomize-libsonnet) | 51 | 7 | 1 | Apache-2.0 | 2021-08-31 | A jsonnet library that implements most of the kustomize operations |
 | 53 | [learnk8s/resource-review-mixin](https://github.com/learnk8s/resource-review-mixin) | 49 | 5 | 1 | Apache-2.0 | 2026-11-20 | A Grafana and Prometheus mixin for reviewing Kubernetes resource usage, requests, limits, throttling, restarts, and O... |
-| 54 | [GoogleCloudPlatform/guest-test-infra](https://github.com/GoogleCloudPlatform/guest-test-infra) | 46 | 55 | 12 | Apache-2.0 | 2026-12-24 | Compute Engine Guest OS - Test infrastructure |
+| 54 | [GoogleCloudPlatform/guest-test-infra](https://github.com/GoogleCloudPlatform/guest-test-infra) | 46 | 55 | 11 | Apache-2.0 | 2026-12-29 | Compute Engine Guest OS - Test infrastructure |
 | 55 | [tarantool/grafana-dashboard](https://github.com/tarantool/grafana-dashboard) | 45 | 15 | 13 | MIT | 2026-12-10 | Dashboard for Tarantool application and database server monitoring with Grafana |
 | 56 | [WarpCloud/walm](https://github.com/WarpCloud/walm) | 45 | 7 | 1 | Apache-2.0 | 2023-04-18 | Warp Application Lifecycle Manager，应用生命周期管理 |
 | 57 | [anguslees/k8s-home](https://github.com/anguslees/k8s-home) | 41 | 4 | 10 | Apache-2.0 | 2026-12-19 | Manifests used for home (private) k8s cluster |
@@ -67,7 +67,7 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 61 | [fiberplane/quickstart](https://github.com/fiberplane/quickstart) | 33 | 1 | 0 | — | 2023-03-10 | Get started with Fiberplane; Collaborative Notebooks for Developers |
 | 62 | [adinhodovic/blackbox-exporter-mixin](https://github.com/adinhodovic/blackbox-exporter-mixin) | 33 | 10 | 1 | MIT | 2026-12-15 | A mixin for the blackbox-exporter. A set of Grafana dashboards and Prometheus rules for the Blackbox-exporter.. |
 | 63 | [jsonnet-libs/xtd](https://github.com/jsonnet-libs/xtd) | 32 | 10 | 5 | Apache-2.0 | 2025-11-12 | Extended Jsonnet standard library |
-| 64 | [candiddev/etcha](https://github.com/candiddev/etcha) | 31 | 1 | 0 | — | 2026-11-15 | Full-Stack Configuration Management for Developers and Sysadmins |
+| 64 | [candiddev/etcha](https://github.com/candiddev/etcha) | 31 | 1 | 0 | — | 2026-12-29 | Full-Stack Configuration Management for Developers and Sysadmins |
 | 65 | [nlamirault/monitoring-mixins](https://github.com/nlamirault/monitoring-mixins) | 30 | 3 | 11 | NOASSERTION | 2026-12-22 | Hub for monitoring mixins |
 | 66 | [Taipei-HUG/workshop](https://github.com/Taipei-HUG/workshop) | 30 | 10 | 3 | — | 2022-12-09 |  |
 | 67 | [adinhodovic/opencost-mixin](https://github.com/adinhodovic/opencost-mixin) | 29 | 11 | 3 | Apache-2.0 | 2026-12-27 | Monitoring mixin for Kubernetes cost monitoring. A set of Grafana dashboards and Prometheus rules for OpenCost. |
@@ -75,8 +75,8 @@ Ranked by stars. GitHub reports **3,344** total repositories matching `language:
 | 69 | [PacktPublishing/Mastering-Prometheus](https://github.com/PacktPublishing/Mastering-Prometheus) | 29 | 17 | 2 | GPL-3.0 | 2024-11-20 | Mastering Prometheus, published by Packt |
 | 70 | [adinhodovic/ingress-nginx-mixin](https://github.com/adinhodovic/ingress-nginx-mixin) | 28 | 4 | 0 | MIT | 2025-11-23 | Monitoring mixin for Ingress-nginx. A set of Grafana dashboards and Prometheus rules for Ingress-nginx. |
 | 71 | [povilasv/coredns-mixin](https://github.com/povilasv/coredns-mixin) | 27 | 21 | 7 | Apache-2.0 | 2023-08-19 | A set of Prometheus alerts & grafana dashboards for CoreDNS. |
-| 72 | [crdsonnet/crdsonnet](https://github.com/crdsonnet/crdsonnet) | 26 | 3 | 0 | Apache-2.0 | 2026-11-17 | A library to generate a runtime Jsonnet library directly from JSON Schemas, CRDs or OpenAPI components. |
-| 73 | [moleike/haskell-jsonnet](https://github.com/moleike/haskell-jsonnet) | 26 | 6 | 9 | NOASSERTION | 2026-12-11 | 🎏 Haskell implementation of Jsonnet |
+| 72 | [moleike/haskell-jsonnet](https://github.com/moleike/haskell-jsonnet) | 27 | 6 | 9 | NOASSERTION | 2026-12-11 | 🎏 Haskell implementation of Jsonnet |
+| 73 | [crdsonnet/crdsonnet](https://github.com/crdsonnet/crdsonnet) | 26 | 3 | 0 | Apache-2.0 | 2026-11-17 | A library to generate a runtime Jsonnet library directly from JSON Schemas, CRDs or OpenAPI components. |
 | 74 | [alphagov/govuk-content-schemas](https://github.com/alphagov/govuk-content-schemas) | 26 | 12 | 7 | MIT | 2022-11-24 | Definitions of the data formats used to represent content on GOV.UK |
 | 75 | [dNationCloud/kubernetes-monitoring](https://github.com/dNationCloud/kubernetes-monitoring) | 25 | 7 | 12 | Apache-2.0 | 2026-12-18 | Monitor your Kubernetes infrastructure and applications at a glance using semaphore principle (green/orange/red) |
 | 76 | [knative-extensions/monitoring](https://github.com/knative-extensions/monitoring) | 24 | 22 | 0 | Apache-2.0 | 2026-11-03 | Monitoring support for Knative |

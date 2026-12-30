@@ -1,12 +1,12 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,507** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,514** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,395 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,397 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
 | 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,453 | 590 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,763 | 403 | 23 | — | 2023-12-24 | A repository full of malware samples. |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,762 | 403 | 23 | — | 2023-12-24 | A repository full of malware samples. |
 | 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,543 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **11,507** total repositories matching `language
 | 23 | [hackthebox/uni-ctf-2023](https://github.com/hackthebox/uni-ctf-2023) | 104 | 16 | 0 | — | 2024-12-04 | Official writeups for University CTF 2023: Brains & Bytes |
 | 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 103 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
 | 25 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
-| 26 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 90 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
+| 26 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
 | 27 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 90 | 28 | 13 | — | 2026-12-10 | Table patches for VPX Standalone |
 | 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 88 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
 | 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |

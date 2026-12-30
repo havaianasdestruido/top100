@@ -1,20 +1,20 @@
 # Top 100 AppleScript repositories on GitHub
 
-Ranked by stars. GitHub reports **4,576** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **4,579** total repositories matching `language:AppleScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [vitorgalvao/custom-alfred-iterm-scripts](https://github.com/vitorgalvao/custom-alfred-iterm-scripts) | 3,791 | 424 | 0 | BSD-3-Clause | 2026-06-13 | AppleScript for iTerm2 Alfred integration. |
-| 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 319 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
+| 2 | [vas3k/btt-touchbar-presets](https://github.com/vas3k/btt-touchbar-presets) | 1,817 | 318 | 6 | WTFPL | 2019-12-29 | BetterTouchTool Touch Bar Presets |
 | 3 | [apaszke/termtile](https://github.com/apaszke/termtile) | 1,277 | 30 | 5 | MIT | 2015-10-01 | Terminal window manager for OS X |
-| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,103 | 47 | 6 | NOASSERTION | 2026-12-29 | A macOS GUI front-end for the YT-DLP video downloader |
+| 4 | [section83/MacYTDL](https://github.com/section83/MacYTDL) | 1,105 | 47 | 7 | NOASSERTION | 2026-12-29 | A macOS GUI front-end for the YT-DLP video downloader |
 | 5 | [ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder](https://github.com/ahertel/Amazon-Fresh-Whole-Foods-delivery-slot-finder) | 1,018 | 163 | 47 | MIT | 2020-08-02 | A Mac tool that finds available delivery slots for Amazon's Whole Foods delivery and Amazon Fresh services |
 | 6 | [songhao/BetterAndBetter](https://github.com/songhao/BetterAndBetter) | 637 | 32 | 22 | — | 2020-07-29 | BetterAndBetter 是一款包含很多功能的 macOS 软件。 |
 | 7 | [franzheidl/alfred-workflows](https://github.com/franzheidl/alfred-workflows) | 597 | 57 | 5 | MIT | 2016-09-30 | Workflows for Alfred |
 | 8 | [unforswearing/applescript](https://github.com/unforswearing/applescript) | 547 | 74 | 11 | NOASSERTION | 2026-08-07 | Applescript applets, snippets, resources, and links |
 | 9 | [dronir/SpotifyControl](https://github.com/dronir/SpotifyControl) | 458 | 53 | 9 | — | 2021-08-27 | Control Spotify from the command line on macOS |
-| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-29 | Privacy DNS |
-| 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 389 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
+| 10 | [pengelana/blocklist](https://github.com/pengelana/blocklist) | 441 | 29 | 0 | MIT | 2026-12-30 | Privacy DNS |
+| 11 | [graddotdev/SketchRunner](https://github.com/graddotdev/SketchRunner) | 388 | 27 | 2 | — | 2020-03-22 | The macOS application that can launch the Sketch when its trial expired. |
 | 12 | [peterldowns/iterm2-finder-tools](https://github.com/peterldowns/iterm2-finder-tools) | 376 | 23 | 0 | — | 2018-02-19 | Open iTerm2 from the Finder |
 | 13 | [chris1111/Geforce-Kepler-patcher](https://github.com/chris1111/Geforce-Kepler-patcher) | 374 | 50 | 0 | — | 2024-05-04 | Install Nvidia binaries files on Snapshot disk for macOS Monterey 12 |
 | 14 | [lifepillar/CSVKeychain](https://github.com/lifepillar/CSVKeychain) | 354 | 46 | 8 | — | 2026-03-11 | Import/export between Apple Keychain.app and plain CSV file. |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 25 | [stisti/jenkins-app](https://github.com/stisti/jenkins-app) | 247 | 20 | 5 | — | 2014-07-20 | Make Jenkins behave like a Mac application to make it easier to manage. |
 | 26 | [theseal/ssh-askpass](https://github.com/theseal/ssh-askpass) | 229 | 43 | 4 | — | 2024-12-11 | ssh-askpass for macOS |
 | 27 | [ripperhe/bob-popclip](https://github.com/ripperhe/bob-popclip) | 227 | 16 | 6 | GPL-3.0 | 2026-05-30 | 用于快捷调用 Bob 的 PopClip 插件 |
-| 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 57 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
+| 28 | [stuartcryan/lastpass-alfred-workflow](https://github.com/stuartcryan/lastpass-alfred-workflow) | 223 | 56 | 35 | GPL-2.0 | 2022-07-29 | Simple Lastpass Workflow for Alfred |
 | 29 | [kotfu/marked-bonus-pack](https://github.com/kotfu/marked-bonus-pack) | 220 | 31 | 2 | — | 2024-05-23 | Scripts, commands, and services that make the Marked app for macOS more useful |
 | 30 | [x5iu/wemac](https://github.com/x5iu/wemac) | 218 | 24 | 0 | — | 2025-12-23 | 一个 it just works 的 Mac 版微信 RPA 群聊机器人 |
 | 31 | [pawelgrzybek/div](https://github.com/pawelgrzybek/div) | 215 | 17 | 11 | — | 2022-05-19 | Div — a simple Alfred window manager |
@@ -94,7 +94,7 @@ Ranked by stars. GitHub reports **4,576** total repositories matching `language:
 | 88 | [Bide-UK/Bides-Rekordbox-AutoCuer](https://github.com/Bide-UK/Bides-Rekordbox-AutoCuer) | 67 | 10 | 2 | GPL-3.0 | 2020-11-22 | A tool to automate adding Hot Cue and Memory points in Rekordbox. |
 | 89 | [samschloegel/qlab-scripts](https://github.com/samschloegel/qlab-scripts) | 65 | 6 | 0 | NOASSERTION | 2026-07-29 | Useful QLab-related applescripts |
 | 90 | [irmowan/Convert-ppt-to-pdf](https://github.com/irmowan/Convert-ppt-to-pdf) | 63 | 15 | 3 | — | 2018-11-16 | AppleScript to convert doc/ppt to pdf |
-| 91 | [ddeville/spillo-applescript](https://github.com/ddeville/spillo-applescript) | 61 | 9 | 1 | MIT | 2015-01-20 | AppleScript examples for Spillo |
+| 91 | [ddeville/spillo-applescript](https://github.com/ddeville/spillo-applescript) | 61 | 8 | 1 | MIT | 2015-01-20 | AppleScript examples for Spillo |
 | 92 | [derickfay/key2txt](https://github.com/derickfay/key2txt) | 61 | 5 | 0 | — | 2018-07-27 | Convert Keynote files to text (Taskpaper and Markdown) and back |
 | 93 | [geofftaylor/connect-sidecar](https://github.com/geofftaylor/connect-sidecar) | 61 | 6 | 9 | MIT | 2023-01-07 | Scripts to connect/disconnect Sidecar on macOS Catalina and Big Sur |
 | 94 | [zenangst/Coda-2-Modes](https://github.com/zenangst/Coda-2-Modes) | 61 | 16 | 1 | — | 2014-08-06 | Modes for Coda 2 |

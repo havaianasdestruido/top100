@@ -1,27 +1,27 @@
 # Top 100 HCL repositories on GitHub
 
-Ranked by stars. GitHub reports **712,940** total repositories matching `language:HCL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **713,274** total repositories matching `language:HCL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [khuedoan/homelab](https://github.com/khuedoan/homelab) | 9,796 | 887 | 1 | GPL-3.0 | 2026-12-26 | Fully automated self-hosting platform, from empty disks to running services with a single command |
-| 2 | [iam-veeramalla/Azure-zero-to-hero](https://github.com/iam-veeramalla/Azure-zero-to-hero) | 5,548 | 6,010 | 28 | MIT | 2024-07-17 | Repository to learn Azure from Zero. This repository covers the complete Azure fundamentals required for a DevOps Eng... |
-| 3 | [terraform-aws-modules/terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks) | 5,026 | 4,422 | 10 | Apache-2.0 | 2026-12-22 | Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦 |
-| 4 | [chef/bento](https://github.com/chef/bento) | 4,473 | 1,112 | 26 | Apache-2.0 | 2026-12-22 | Packer templates for building minimal Vagrant baseboxes for multiple platforms |
-| 5 | [iam-veeramalla/terraform-zero-to-hero](https://github.com/iam-veeramalla/terraform-zero-to-hero) | 4,384 | 20,114 | 100 | — | 2025-08-09 | Master Terraform in 7 days using this Zero to Hero course. |
-| 6 | [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) | 3,950 | 554 | 6 | MIT | 2026-12-19 | Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! |
+| 1 | [khuedoan/homelab](https://github.com/khuedoan/homelab) | 9,798 | 887 | 1 | GPL-3.0 | 2026-12-26 | Fully automated self-hosting platform, from empty disks to running services with a single command |
+| 2 | [iam-veeramalla/Azure-zero-to-hero](https://github.com/iam-veeramalla/Azure-zero-to-hero) | 5,549 | 6,010 | 28 | MIT | 2024-07-17 | Repository to learn Azure from Zero. This repository covers the complete Azure fundamentals required for a DevOps Eng... |
+| 3 | [terraform-aws-modules/terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks) | 5,027 | 4,421 | 10 | Apache-2.0 | 2026-12-22 | Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦 |
+| 4 | [chef/bento](https://github.com/chef/bento) | 4,474 | 1,112 | 27 | Apache-2.0 | 2026-12-22 | Packer templates for building minimal Vagrant baseboxes for multiple platforms |
+| 5 | [iam-veeramalla/terraform-zero-to-hero](https://github.com/iam-veeramalla/terraform-zero-to-hero) | 4,388 | 20,119 | 100 | — | 2025-08-09 | Master Terraform in 7 days using this Zero to Hero course. |
+| 6 | [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) | 3,951 | 553 | 6 | MIT | 2026-12-19 | Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! |
 | 7 | [moabukar/tech-vault](https://github.com/moabukar/tech-vault) | 3,605 | 777 | 6 | Apache-2.0 | 2026-03-01 | A list of many interview questions & real-world challenges in Tech! (https://tech-vault-web.vercel.app/) |
 | 8 | [terraform-aws-modules/terraform-aws-vpc](https://github.com/terraform-aws-modules/terraform-aws-vpc) | 3,291 | 4,622 | 16 | Apache-2.0 | 2026-11-25 | Terraform module to create AWS VPC resources 🇺🇦 |
 | 9 | [brikis98/terraform-up-and-running-code](https://github.com/brikis98/terraform-up-and-running-code) | 3,263 | 2,024 | 26 | MIT | 2023-12-13 | Code samples for the book "Terraform: Up & Running" by Yevgeniy Brikman |
-| 10 | [SadServers/sadservers](https://github.com/SadServers/sadservers) | 3,208 | 124 | 3 | — | 2026-12-14 | SadServers: Linux & DevOps Troubleshooting Scenarios SaaS |
+| 10 | [SadServers/sadservers](https://github.com/SadServers/sadservers) | 3,218 | 126 | 3 | — | 2026-12-14 | SadServers: Linux & DevOps Troubleshooting Scenarios SaaS |
 | 11 | [aws-ia/terraform-aws-eks-blueprints](https://github.com/aws-ia/terraform-aws-eks-blueprints) | 3,048 | 1,510 | 14 | Apache-2.0 | 2026-11-30 | Configure and deploy complete EKS clusters. |
 | 12 | [jpetazzo/ampernetacle](https://github.com/jpetazzo/ampernetacle) | 2,679 | 422 | 4 | — | 2024-06-13 |  |
-| 13 | [antonbabenko/terraform-best-practices](https://github.com/antonbabenko/terraform-best-practices) | 2,579 | 557 | 15 | NOASSERTION | 2026-03-20 | Terraform Best Practices free ebook translated into 🇬🇧🇦🇪🇧🇦🇧🇷🇫🇷🇬🇪🇩🇪🇬🇷🇮🇱🇮🇳🇮🇩🇮🇹🇯🇵🇰🇷🇵🇱🇷🇴🇨🇳🇪🇸🇹🇷🇺🇦🇵🇰 |
+| 13 | [antonbabenko/terraform-best-practices](https://github.com/antonbabenko/terraform-best-practices) | 2,579 | 558 | 15 | NOASSERTION | 2026-03-20 | Terraform Best Practices free ebook translated into 🇬🇧🇦🇪🇧🇦🇧🇷🇫🇷🇬🇪🇩🇪🇬🇷🇮🇱🇮🇳🇮🇩🇮🇹🇯🇵🇰🇷🇵🇱🇷🇴🇨🇳🇪🇸🇹🇷🇺🇦🇵🇰 |
 | 14 | [zealvora/terraform-beginner-to-advanced-resource](https://github.com/zealvora/terraform-beginner-to-advanced-resource) | 2,542 | 6,381 | 24 | — | 2026-01-04 | HashiCorp Certified Terraform Associate 2026 |
-| 15 | [techiescamp/devops-projects](https://github.com/techiescamp/devops-projects) | 2,451 | 1,648 | 11 | — | 2026-12-14 | DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced] |
+| 15 | [techiescamp/devops-projects](https://github.com/techiescamp/devops-projects) | 2,451 | 1,649 | 11 | — | 2026-12-14 | DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced] |
 | 16 | [AdminTurnedDevOps/DevOps-The-Hard-Way-AWS](https://github.com/AdminTurnedDevOps/DevOps-The-Hard-Way-AWS) | 2,432 | 1,227 | 2 | MIT | 2025-04-27 | This repository contains free labs for setting up an entire workflow and DevOps environment from a real-world perspec... |
 | 17 | [AndrewGuenther/fck-nat](https://github.com/AndrewGuenther/fck-nat) | 2,327 | 102 | 16 | MIT | 2026-07-02 | Feasible cost konfigurable NAT: An AWS NAT Instance AMI |
-| 18 | [GoogleCloudPlatform/cloud-foundation-fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) | 2,173 | 1,307 | 18 | Apache-2.0 | 2026-12-27 | End-to-end modular samples and landing zones toolkit for Terraform on GCP. |
+| 18 | [GoogleCloudPlatform/cloud-foundation-fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) | 2,174 | 1,308 | 19 | Apache-2.0 | 2026-12-27 | End-to-end modular samples and landing zones toolkit for Terraform on GCP. |
 | 19 | [okd-project/okd](https://github.com/okd-project/okd) | 2,160 | 322 | 82 | Apache-2.0 | 2026-12-08 | The self-managing, auto-upgrading, Kubernetes distribution for everyone |
 | 20 | [ChristianLempa/homelab](https://github.com/ChristianLempa/homelab) | 2,156 | 289 | 22 | MIT | 2026-08-31 | This is my entire homelab documentation files. Here you'll find notes, setups, and configurations for infrastructure,... |
 | 21 | [segmentio/stack](https://github.com/segmentio/stack) | 2,082 | 407 | 47 | MIT | 2023-04-07 | A set of Terraform modules for configuring production infrastructure with AWS |
@@ -29,35 +29,35 @@ Ranked by stars. GitHub reports **712,940** total repositories matching `languag
 | 23 | [100daysofdevops/100daysofdevops](https://github.com/100daysofdevops/100daysofdevops) | 1,990 | 1,107 | 36 | — | 2025-06-07 |  |
 | 24 | [ozbillwang/terraform-best-practices](https://github.com/ozbillwang/terraform-best-practices) | 1,846 | 361 | 2 | — | 2024-12-20 | Terraform Best Practices for AWS users |
 | 25 | [wardviaene/terraform-course](https://github.com/wardviaene/terraform-course) | 1,611 | 4,080 | 25 | — | 2025-03-03 | Course files for my Udemy course about Terraform |
-| 26 | [codeaprendiz/learn-devops](https://github.com/codeaprendiz/learn-devops) | 1,597 | 257 | 1 | — | 2024-12-15 | I am using this repository to document my devops journey. I follow the process of learning everything by tasks. Every... |
-| 27 | [btkrausen/hashicorp](https://github.com/btkrausen/hashicorp) | 1,597 | 2,290 | 2 | — | 2026-12-07 | Random code for HashiCorp related projects, training, etc. |
+| 26 | [btkrausen/hashicorp](https://github.com/btkrausen/hashicorp) | 1,598 | 2,290 | 2 | — | 2026-12-07 | Random code for HashiCorp related projects, training, etc. |
+| 27 | [codeaprendiz/learn-devops](https://github.com/codeaprendiz/learn-devops) | 1,597 | 257 | 1 | — | 2024-12-15 | I am using this repository to document my devops journey. I follow the process of learning everything by tasks. Every... |
 | 28 | [terraform-google-modules/terraform-example-foundation](https://github.com/terraform-google-modules/terraform-example-foundation) | 1,578 | 839 | 7 | Apache-2.0 | 2026-12-29 | Shows how the CFT modules can be composed to build a secure cloud foundation |
-| 29 | [sidpalas/devops-directive-terraform-course](https://github.com/sidpalas/devops-directive-terraform-course) | 1,515 | 2,501 | 16 | — | 2024-06-14 | Companion repo for complete Terraform course |
+| 29 | [sidpalas/devops-directive-terraform-course](https://github.com/sidpalas/devops-directive-terraform-course) | 1,515 | 2,502 | 16 | — | 2024-06-14 | Companion repo for complete Terraform course |
 | 30 | [hashicorp/terraform-guides](https://github.com/hashicorp/terraform-guides) | 1,505 | 1,255 | 17 | MPL-2.0 | 2026-05-11 | Example usage of HashiCorp Terraform |
 | 31 | [hashicorp/best-practices](https://github.com/hashicorp/best-practices) | 1,465 | 397 | 16 | MPL-2.0 | 2018-12-29 |  |
 | 32 | [alijahnas/CKA-practice-exercises](https://github.com/alijahnas/CKA-practice-exercises) | 1,387 | 526 | 8 | GPL-3.0 | 2024-02-18 | This is a guide for passing the CNCF Certified Kubernetes Administrator (CKA) with practice exercises. Good luck! |
-| 33 | [GoogleCloudPlatform/kubernetes-engine-samples](https://github.com/GoogleCloudPlatform/kubernetes-engine-samples) | 1,366 | 1,296 | 123 | Apache-2.0 | 2026-12-26 | Sample applications for Google Kubernetes Engine (GKE) |
-| 34 | [semgrep/semgrep-rules](https://github.com/semgrep/semgrep-rules) | 1,346 | 661 | 373 | NOASSERTION | 2026-12-28 | Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License. |
+| 33 | [GoogleCloudPlatform/kubernetes-engine-samples](https://github.com/GoogleCloudPlatform/kubernetes-engine-samples) | 1,366 | 1,296 | 123 | Apache-2.0 | 2026-12-29 | Sample applications for Google Kubernetes Engine (GKE) |
+| 34 | [semgrep/semgrep-rules](https://github.com/semgrep/semgrep-rules) | 1,347 | 663 | 374 | NOASSERTION | 2026-12-28 | Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License. |
 | 35 | [bridgecrewio/terragoat](https://github.com/bridgecrewio/terragoat) | 1,330 | 6,033 | 62 | Apache-2.0 | 2025-07-13 | TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. TerraGoat is a learning and training project t... |
-| 36 | [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) | 1,287 | 1,297 | 74 | Apache-2.0 | 2026-12-28 | Configures opinionated GKE clusters |
+| 36 | [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) | 1,287 | 1,295 | 74 | Apache-2.0 | 2026-12-29 | Configures opinionated GKE clusters |
 | 37 | [chime/terraform-aws-alternat](https://github.com/chime/terraform-aws-alternat) | 1,286 | 99 | 31 | MIT | 2026-04-16 | High availability implementation of AWS NAT instances. |
 | 38 | [HuskyHacks/PMAT-labs](https://github.com/HuskyHacks/PMAT-labs) | 1,217 | 275 | 0 | — | 2026-03-29 | Labs for Practical Malware Analysis & Triage |
 | 39 | [nozaq/terraform-aws-secure-baseline](https://github.com/nozaq/terraform-aws-secure-baseline) | 1,201 | 375 | 29 | MIT | 2026-09-13 | Terraform module to set up your AWS account with the secure baseline configuration based on CIS Amazon Web Services F... |
 | 40 | [terraform-aws-modules/terraform-aws-lambda](https://github.com/terraform-aws-modules/terraform-aws-lambda) | 1,044 | 783 | 3 | Apache-2.0 | 2026-12-07 | Terraform module, which takes care of a lot of AWS Lambda/serverless tasks (build dependencies, packages, updates, de... |
 | 41 | [iam-veeramalla/ultimate-devops-project-aws](https://github.com/iam-veeramalla/ultimate-devops-project-aws) | 1,009 | 2,580 | 17 | Apache-2.0 | 2025-02-18 | End to End DevOps project |
-| 42 | [envygeeks/jekyll-docker](https://github.com/envygeeks/jekyll-docker) | 1,008 | 273 | 2 | ISC | 2026-10-12 | ⛴ Docker images, and CI builders for Jekyll. |
-| 43 | [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) | 996 | 1,067 | 104 | Apache-2.0 | 2026-12-24 | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites |
+| 42 | [envygeeks/jekyll-docker](https://github.com/envygeeks/jekyll-docker) | 1,007 | 273 | 2 | ISC | 2026-10-12 | ⛴ Docker images, and CI builders for Jekyll. |
+| 43 | [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) | 996 | 1,067 | 103 | Apache-2.0 | 2026-12-29 | Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites |
 | 44 | [vmware/packer-examples-for-vsphere](https://github.com/vmware/packer-examples-for-vsphere) | 990 | 357 | 2 | NOASSERTION | 2026-12-26 | Packer Examples for VMware vSphere |
 | 45 | [terraform-google-modules/terraform-google-project-factory](https://github.com/terraform-google-modules/terraform-google-project-factory) | 970 | 588 | 9 | Apache-2.0 | 2026-12-12 | Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs |
-| 46 | [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | 963 | 141 | 14 | MPL-2.0 | 2026-11-04 | A collection of Agent skills and Claude Code plugins for HashiCorp products. |
-| 47 | [terraform-aws-modules/terraform-aws-rds](https://github.com/terraform-aws-modules/terraform-aws-rds) | 962 | 1,392 | 1 | Apache-2.0 | 2026-09-18 | Terraform module to create AWS RDS resources 🇺🇦 |
+| 46 | [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | 965 | 141 | 14 | MPL-2.0 | 2026-11-04 | A collection of Agent skills and Claude Code plugins for HashiCorp products. |
+| 47 | [terraform-aws-modules/terraform-aws-rds](https://github.com/terraform-aws-modules/terraform-aws-rds) | 962 | 1,391 | 1 | Apache-2.0 | 2026-09-18 | Terraform module to create AWS RDS resources 🇺🇦 |
 | 48 | [Azure/terraform-azurerm-caf-enterprise-scale](https://github.com/Azure/terraform-azurerm-caf-enterprise-scale) | 957 | 648 | 15 | MIT | 2026-09-15 | Azure landing zones Terraform module |
-| 49 | [JamesWoolfenden/pike](https://github.com/JamesWoolfenden/pike) | 941 | 49 | 8 | Apache-2.0 | 2026-12-25 | Pike is a tool for determining the permissions or policy required for IAC code |
+| 49 | [JamesWoolfenden/pike](https://github.com/JamesWoolfenden/pike) | 941 | 49 | 7 | Apache-2.0 | 2026-12-25 | Pike is a tool for determining the permissions or policy required for IAC code |
 | 50 | [Azure/terraform](https://github.com/Azure/terraform) | 932 | 931 | 71 | MIT | 2026-12-27 | Source code for the Azure Marketplace Terraform development VM package. |
 | 51 | [Coalfire-Research/Red-Baron](https://github.com/Coalfire-Research/Red-Baron) | 926 | 256 | 13 | GPL-3.0 | 2021-04-06 | Automate creating resilient, disposable, secure and agile infrastructure for Red Teams. |
-| 52 | [Rapha-Borges/oke-free](https://github.com/Rapha-Borges/oke-free) | 901 | 357 | 2 | GPL-3.0 | 2026-07-28 | Uma maneira fácil de garantir seu próprio cluster Kubernetes gratuitamente e para sempre |
-| 53 | [futurice/terraform-examples](https://github.com/futurice/terraform-examples) | 887 | 610 | 18 | MIT | 2024-05-28 | Terraform samples for all the major clouds you can copy and paste. The future, co-created. |
-| 54 | [stacksimplify/azure-aks-kubernetes-masterclass](https://github.com/stacksimplify/azure-aks-kubernetes-masterclass) | 880 | 8,674 | 33 | — | 2026-12-18 | Azure AKS Kubernetes Masterclass |
+| 52 | [Rapha-Borges/oke-free](https://github.com/Rapha-Borges/oke-free) | 901 | 356 | 2 | GPL-3.0 | 2026-07-28 | Uma maneira fácil de garantir seu próprio cluster Kubernetes gratuitamente e para sempre |
+| 53 | [futurice/terraform-examples](https://github.com/futurice/terraform-examples) | 887 | 609 | 18 | MIT | 2024-05-28 | Terraform samples for all the major clouds you can copy and paste. The future, co-created. |
+| 54 | [stacksimplify/azure-aks-kubernetes-masterclass](https://github.com/stacksimplify/azure-aks-kubernetes-masterclass) | 880 | 8,675 | 33 | — | 2026-12-18 | Azure AKS Kubernetes Masterclass |
 | 55 | [terraform-aws-modules/terraform-aws-iam](https://github.com/terraform-aws-modules/terraform-aws-iam) | 878 | 1,120 | 2 | Apache-2.0 | 2026-12-20 | Terraform module to create AWS IAM resources 🇺🇦 |
 | 56 | [gruntwork-io/terragrunt-infrastructure-live-example](https://github.com/gruntwork-io/terragrunt-infrastructure-live-example) | 863 | 484 | 23 | Apache-2.0 | 2025-05-05 | A repo used to show examples file/folder structures you can use with Terragrunt and Terraform |
 | 57 | [zopdev/opentofu-modules](https://github.com/zopdev/opentofu-modules) | 863 | 5 | 6 | — | 2026-06-09 |  |
@@ -66,41 +66,41 @@ Ranked by stars. GitHub reports **712,940** total repositories matching `languag
 | 60 | [Olivr/free-domain](https://github.com/Olivr/free-domain) | 812 | 575 | 281 | — | 2025-12-19 | Get a cluster.ws & wip.la domain for free and instantly |
 | 61 | [terraform-aws-modules/terraform-aws-ec2-instance](https://github.com/terraform-aws-modules/terraform-aws-ec2-instance) | 810 | 1,959 | 2 | Apache-2.0 | 2026-09-25 | Terraform module to create AWS EC2 instance(s) resources 🇺🇦 |
 | 62 | [arminc/terraform-ecs](https://github.com/arminc/terraform-ecs) | 807 | 363 | 18 | MIT | 2021-06-04 | AWS ECS terraform module |
-| 63 | [nccgroup/sadcloud](https://github.com/nccgroup/sadcloud) | 800 | 120 | 9 | AGPL-3.0 | 2023-10-14 | A tool for standing up (and tearing down!) purposefully insecure cloud infrastructure |
+| 63 | [nccgroup/sadcloud](https://github.com/nccgroup/sadcloud) | 799 | 120 | 9 | AGPL-3.0 | 2023-10-14 | A tool for standing up (and tearing down!) purposefully insecure cloud infrastructure |
 | 64 | [stacksimplify/terraform-on-aws-ec2](https://github.com/stacksimplify/terraform-on-aws-ec2) | 777 | 3,745 | 15 | — | 2026-10-20 | Terraform On AWS for EC2, VPC, ASG, ALB, CLB, NLB, CloudWatch, SNS, S3, CodePipeline, ACM, Route53 |
 | 65 | [stacksimplify/terraform-on-aws-eks](https://github.com/stacksimplify/terraform-on-aws-eks) | 754 | 2,268 | 11 | — | 2026-10-20 | Terraform on AWS EKS Kubernetes IaC SRE- 50 Real-World Demos |
-| 66 | [Azure/caf-terraform-landingzones](https://github.com/Azure/caf-terraform-landingzones) | 752 | 663 | 76 | MIT | 2024-08-01 | This solution, offered by the Open-Source community, will no longer receive contributions from Microsoft.  Customers ... |
-| 67 | [devopsinsiders/azure-aws-gcp-devsecops-mlops-batch-18](https://github.com/devopsinsiders/azure-aws-gcp-devsecops-mlops-batch-18) | 751 | 200 | 1 | GPL-3.0 | 2026-12-12 | Welcome to the official repository for Batch18! 📚👩‍💻 Here, you'll find a organized collection of class notes, assignm... |
+| 66 | [devopsinsiders/azure-aws-gcp-devsecops-mlops-batch-18](https://github.com/devopsinsiders/azure-aws-gcp-devsecops-mlops-batch-18) | 752 | 200 | 1 | GPL-3.0 | 2026-12-12 | Welcome to the official repository for Batch18! 📚👩‍💻 Here, you'll find a organized collection of class notes, assignm... |
+| 67 | [Azure/caf-terraform-landingzones](https://github.com/Azure/caf-terraform-landingzones) | 752 | 663 | 76 | MIT | 2024-08-01 | This solution, offered by the Open-Source community, will no longer receive contributions from Microsoft.  Customers ... |
 | 68 | [transcend-io/terragrunt-atlantis-config](https://github.com/transcend-io/terragrunt-atlantis-config) | 750 | 131 | 96 | MIT | 2026-12-02 | Generate Atlantis config for Terragrunt projects. |
 | 69 | [hcloud-k8s/terraform-hcloud-kubernetes](https://github.com/hcloud-k8s/terraform-hcloud-kubernetes) | 744 | 96 | 31 | MIT | 2026-12-28 | Terraform Module to Deploy a Highly Available, Production-Ready Talos Kubernetes Cluster on Hetzner Cloud |
 | 70 | [stacksimplify/hashicorp-certified-terraform-associate](https://github.com/stacksimplify/hashicorp-certified-terraform-associate) | 742 | 4,299 | 15 | — | 2026-10-20 | Hashicorp Certified Terraform Associate |
-| 71 | [iam-veeramalla/write_your_first_terraform_project](https://github.com/iam-veeramalla/write_your_first_terraform_project) | 727 | 2,426 | 11 | — | 2024-07-17 | helps you learn terraform and write your first project |
-| 72 | [ministryofjustice/modernisation-platform](https://github.com/ministryofjustice/modernisation-platform) | 726 | 281 | 268 | MIT | 2026-12-27 | A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform |
+| 71 | [ministryofjustice/modernisation-platform](https://github.com/ministryofjustice/modernisation-platform) | 726 | 281 | 268 | MIT | 2026-12-29 | A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform |
+| 72 | [iam-veeramalla/write_your_first_terraform_project](https://github.com/iam-veeramalla/write_your_first_terraform_project) | 726 | 2,428 | 11 | — | 2024-07-17 | helps you learn terraform and write your first project |
 | 73 | [gruntwork-io/intro-to-terraform](https://github.com/gruntwork-io/intro-to-terraform) | 724 | 517 | 0 | NOASSERTION | 2023-02-24 | Sample code for the blog post series "A Comprehensive Guide to Terraform." |
-| 74 | [kz8s/tack](https://github.com/kz8s/tack) | 716 | 142 | 40 | MIT | 2018-02-27 | Terraform module for creating Kubernetes cluster running on Container Linux by CoreOS in an AWS VPC |
+| 74 | [kz8s/tack](https://github.com/kz8s/tack) | 716 | 141 | 40 | MIT | 2018-02-27 | Terraform module for creating Kubernetes cluster running on Container Linux by CoreOS in an AWS VPC |
 | 75 | [cloudposse/terraform-null-label](https://github.com/cloudposse/terraform-null-label) | 715 | 314 | 4 | Apache-2.0 | 2026-01-01 | Terraform Module to define a consistent naming convention by (namespace, stage, name, [attributes]) |
 | 76 | [kbst/terraform-kubestack](https://github.com/kbst/terraform-kubestack) | 713 | 98 | 22 | Apache-2.0 | 2026-10-05 | Kubestack is a framework for Kubernetes platform engineering teams to define the entire cloud native stack in one Ter... |
 | 77 | [datarevenue-berlin/OpenMLOps](https://github.com/datarevenue-berlin/OpenMLOps) | 712 | 98 | 26 | MIT | 2022-09-13 |  |
-| 78 | [chainguard-images/images](https://github.com/chainguard-images/images) | 710 | 176 | 116 | Apache-2.0 | 2026-12-29 | Public Chainguard Images |
+| 78 | [chainguard-images/images](https://github.com/chainguard-images/images) | 710 | 176 | 116 | Apache-2.0 | 2026-12-30 | Public Chainguard Images |
 | 79 | [ned1313/Getting-Started-Terraform](https://github.com/ned1313/Getting-Started-Terraform) | 701 | 1,556 | 3 | MIT | 2025-08-20 | Exercise files for my Pluralsight course |
-| 80 | [gitops-bridge-dev/gitops-bridge](https://github.com/gitops-bridge-dev/gitops-bridge) | 690 | 133 | 19 | Apache-2.0 | 2024-08-08 |  |
+| 80 | [gitops-bridge-dev/gitops-bridge](https://github.com/gitops-bridge-dev/gitops-bridge) | 691 | 133 | 19 | Apache-2.0 | 2024-08-08 |  |
 | 81 | [terraform-aws-modules/terraform-aws-ecs](https://github.com/terraform-aws-modules/terraform-aws-ecs) | 679 | 670 | 1 | Apache-2.0 | 2026-12-11 | Terraform module to create AWS ECS resources 🇺🇦 |
 | 82 | [hashicorp/terraform-aws-vault](https://github.com/hashicorp/terraform-aws-vault) | 657 | 443 | 69 | Apache-2.0 | 2023-01-25 | A Terraform Module for how to run Vault on AWS using Terraform and Packer |
 | 83 | [HXSecurity/TerraformGoat](https://github.com/HXSecurity/TerraformGoat) | 641 | 93 | 8 | Apache-2.0 | 2022-11-30 | TerraformGoat is HXSecurity research lab's "Vulnerable by Design" multi cloud deployment tool. |
 | 84 | [GoogleCloudPlatform/terraform-google-examples](https://github.com/GoogleCloudPlatform/terraform-google-examples) | 640 | 344 | 7 | Apache-2.0 | 2020-07-31 | Collection of examples for using Terraform with Google Cloud Platform. |
-| 85 | [P0ssuidao/terraguard](https://github.com/P0ssuidao/terraguard) | 636 | 113 | 2 | — | 2024-04-09 | 🛡️ 🔒 This project's goal is to be simple to create and destroy your own VPN service using WireGuard. |
+| 85 | [P0ssuidao/terraguard](https://github.com/P0ssuidao/terraguard) | 636 | 112 | 2 | — | 2024-04-09 | 🛡️ 🔒 This project's goal is to be simple to create and destroy your own VPN service using WireGuard. |
 | 86 | [mkuthan/homelab-public](https://github.com/mkuthan/homelab-public) | 636 | 28 | 23 | AGPL-3.0 | 2026-12-28 | Homelab infrastructure as a code (IaaC) |
-| 87 | [aws-samples/eks-workshop-v2](https://github.com/aws-samples/eks-workshop-v2) | 635 | 620 | 138 | Apache-2.0 | 2026-12-27 | Hands-on labs for Amazon EKS |
+| 87 | [aws-samples/eks-workshop-v2](https://github.com/aws-samples/eks-workshop-v2) | 634 | 621 | 138 | Apache-2.0 | 2026-12-29 | Hands-on labs for Amazon EKS |
 | 88 | [techiescamp/kubernetes-projects](https://github.com/techiescamp/kubernetes-projects) | 632 | 328 | 1 | — | 2026-12-14 | Practical real-world hands-on projects to practice and learn Kubernetes implementations |
-| 89 | [CeInnovationTeam/OCI-Fast-Track-Linuxtips](https://github.com/CeInnovationTeam/OCI-Fast-Track-Linuxtips) | 631 | 173 | 0 | — | 2022-03-05 | Material para evento OCI Fast Track Linuxtips |
-| 90 | [cattle-ops/terraform-aws-gitlab-runner](https://github.com/cattle-ops/terraform-aws-gitlab-runner) | 628 | 353 | 20 | MIT | 2026-12-29 | Terraform module for AWS GitLab runners on ec2 (spot) instances |
-| 91 | [piyushsachdeva/Terraform-Full-Course-Aws](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws) | 627 | 965 | 767 | MIT | 2026-04-27 |  |
+| 89 | [CeInnovationTeam/OCI-Fast-Track-Linuxtips](https://github.com/CeInnovationTeam/OCI-Fast-Track-Linuxtips) | 631 | 174 | 0 | — | 2022-03-05 | Material para evento OCI Fast Track Linuxtips |
+| 90 | [cattle-ops/terraform-aws-gitlab-runner](https://github.com/cattle-ops/terraform-aws-gitlab-runner) | 628 | 353 | 20 | MIT | 2026-12-30 | Terraform module for AWS GitLab runners on ec2 (spot) instances |
+| 91 | [piyushsachdeva/Terraform-Full-Course-Aws](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws) | 627 | 968 | 768 | MIT | 2026-04-27 |  |
 | 92 | [maddevsio/aws-eks-base](https://github.com/maddevsio/aws-eks-base) | 623 | 108 | 15 | Apache-2.0 | 2025-09-02 | This boilerplate contains terraform configurations for the rapid deployment of a Kubernetes cluster, supporting servi... |
 | 93 | [datawranglerai/self-host-n8n-on-gcr](https://github.com/datawranglerai/self-host-n8n-on-gcr) | 621 | 131 | 1 | MIT | 2026-05-13 | Self-host n8n on Google Cloud without the subscription fees or server headaches - because your automation workflows s... |
 | 94 | [mandiant/Azure_Workshop](https://github.com/mandiant/Azure_Workshop) | 616 | 81 | 3 | Apache-2.0 | 2023-06-01 |  |
 | 95 | [BishopFox/iam-vulnerable](https://github.com/BishopFox/iam-vulnerable) | 608 | 112 | 0 | MIT | 2026-03-12 | Use Terraform to create your own vulnerable by design AWS IAM privilege escalation playground. |
-| 96 | [terraform-aws-modules/terraform-aws-security-group](https://github.com/terraform-aws-modules/terraform-aws-security-group) | 593 | 1,131 | 1 | NOASSERTION | 2026-08-06 | Terraform module to create AWS Security Group resources 🇺🇦 |
+| 96 | [terraform-aws-modules/terraform-aws-security-group](https://github.com/terraform-aws-modules/terraform-aws-security-group) | 593 | 1,132 | 1 | NOASSERTION | 2026-08-06 | Terraform module to create AWS Security Group resources 🇺🇦 |
 | 97 | [coreos/tectonic-installer](https://github.com/coreos/tectonic-installer) | 592 | 260 | 66 | Apache-2.0 | 2019-12-28 | Install a Kubernetes cluster the CoreOS Tectonic Way: HA, self-hosted, RBAC, etcd Operator, and more |
 | 98 | [terraform-aws-modules/terraform-aws-s3-bucket](https://github.com/terraform-aws-modules/terraform-aws-s3-bucket) | 591 | 3,795 | 3 | Apache-2.0 | 2026-11-17 | Terraform module to create AWS S3 resources 🇺🇦 |
 | 99 | [aztfmod/terraform-azurerm-caf](https://github.com/aztfmod/terraform-azurerm-caf) | 588 | 699 | 375 | MIT | 2025-03-02 | Terraform supermodule for the Terraform platform engineering for Azure |
-| 100 | [iam-veeramalla/terraform-eks](https://github.com/iam-veeramalla/terraform-eks) | 578 | 1,605 | 10 | Apache-2.0 | 2024-08-10 | A sample repository to create EKS with VPC on AWS using Terraform. |
+| 100 | [iam-veeramalla/terraform-eks](https://github.com/iam-veeramalla/terraform-eks) | 579 | 1,606 | 10 | Apache-2.0 | 2024-08-10 | A sample repository to create EKS with VPC on AWS using Terraform. |

@@ -1,12 +1,12 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,679** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,673** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,076 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
-| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,316 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
-| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,145 | 811 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
+| 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,077 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
+| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,317 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
+| 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,146 | 811 | 96 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,506 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 451 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,383 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **25,679** total repositories matching `language
 | 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 134 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
 | 27 | [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) | 393 | 38 | 1 | NOASSERTION | 2024-06-04 | Anodyne 1 Source Code |
 | 28 | [tconkling/flump](https://github.com/tconkling/flump) | 384 | 71 | 41 | MIT | 2020-01-27 | Exports Flash .FLAs to GPU-friendly formats |
-| 29 | [apache/royale-asjs](https://github.com/apache/royale-asjs) | 380 | 121 | 264 | Apache-2.0 | 2026-12-24 | Apache Royale ASJS |
+| 29 | [apache/royale-asjs](https://github.com/apache/royale-asjs) | 380 | 121 | 264 | Apache-2.0 | 2026-12-29 | Apache Royale ASJS |
 | 30 | [AlternativaPlatform/Alternativa3D](https://github.com/AlternativaPlatform/Alternativa3D) | 379 | 125 | 19 | — | 2024-05-03 | Alternativa3D Flash GPU accelerated 3D engine |
 | 31 | [apache/flex-sdk](https://github.com/apache/flex-sdk) | 376 | 146 | 4 | Apache-2.0 | 2026-11-04 | Mirror of Apache Flex SDK |
 | 32 | [WeaveTeam/Weave](https://github.com/WeaveTeam/Weave) | 366 | 68 | 8 | — | 2019-01-06 | Weave (Web-based Analysis and Visualization Environment) |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **25,679** total repositories matching `language
 | 38 | [Makeblock-official/mBlock](https://github.com/Makeblock-official/mBlock) | 330 | 238 | 47 | GPL-2.0 | 2017-02-27 | base on scratch offline v2.0 by MIT, Learn more from Makeblock official website |
 | 39 | [Gamua/Starling-Extension-Particle-System](https://github.com/Gamua/Starling-Extension-Particle-System) | 323 | 140 | 1 | NOASSERTION | 2024-07-25 | A particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com |
 | 40 | [SpikeApp/Spike](https://github.com/SpikeApp/Spike) | 322 | 202 | 42 | GPL-3.0 | 2024-11-08 | Get The Most Out Of Your CGM Transmitter |
-| 41 | [schlangster/skyui](https://github.com/schlangster/skyui) | 305 | 162 | 38 | — | 2023-05-11 | SkyUI interface mod for Skyrim. |
+| 41 | [schlangster/skyui](https://github.com/schlangster/skyui) | 305 | 163 | 38 | — | 2023-05-11 | SkyUI interface mod for Skyrim. |
 | 42 | [flowplayer/flash](https://github.com/flowplayer/flash) | 281 | 173 | 103 | — | 2016-01-30 | Flowplayer Flash, the video player for the Web |
 | 43 | [StarlingGraphics/Starling-Extension-Graphics](https://github.com/StarlingGraphics/Starling-Extension-Graphics) | 281 | 79 | 34 | MIT | 2017-03-24 | flash.display.Graphics style extension for the Starling Flash GPU rendering framework |
 | 44 | [tschneidereit/SwiftSuspenders](https://github.com/tschneidereit/SwiftSuspenders) | 277 | 85 | 10 | MIT | 2013-03-22 | NOTE: Find the offical repo at http://github.com/robotlegs/swiftsuspenders |
@@ -97,8 +97,8 @@ Ranked by stars. GitHub reports **25,679** total repositories matching `language
 | 91 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 148 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 142 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
-| 94 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |
-| 95 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 139 | 33 | 2 | GPL-3.0 | 2026-12-23 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
+| 94 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 140 | 33 | 2 | GPL-3.0 | 2026-12-23 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
+| 95 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |
 | 96 | [treefortress/SoundAS](https://github.com/treefortress/SoundAS) | 139 | 43 | 11 | WTFPL | 2023-10-02 | A modern lightweight sound manager for AS3. |
 | 97 | [sephiroth74/purePDF](https://github.com/sephiroth74/purePDF) | 139 | 59 | 9 | — | 2019-04-29 | A complete actionscript PDF library |
 | 98 | [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | 6 | MIT | 2017-04-17 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D g... |

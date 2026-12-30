@@ -1,15 +1,15 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **5,184** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,193** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ben-nour/SQL-tips-and-tricks](https://github.com/ben-nour/SQL-tips-and-tricks) | 2,314 | 110 | 2 | MIT | 2025-11-23 | SQL tips and tricks |
+| 1 | [ben-nour/SQL-tips-and-tricks](https://github.com/ben-nour/SQL-tips-and-tricks) | 2,313 | 110 | 2 | MIT | 2025-11-23 | SQL tips and tricks |
 | 2 | [cahyadsn/wilayah](https://github.com/cahyadsn/wilayah) | 1,375 | 434 | 1 | MIT | 2026-12-24 | Kode dan Data Wilayah Administrasi & Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025  dengan PHP+MySQL+... |
 | 3 | [Thomas-George-T/HackerRank-SQL-Challenges-Solutions](https://github.com/Thomas-George-T/HackerRank-SQL-Challenges-Solutions) | 817 | 241 | 6 | MIT | 2024-04-30 | The solutions of all SQL hackerrank challenges using MySQL environment |
 | 4 | [basedosdados/sdk](https://github.com/basedosdados/sdk) | 436 | 92 | 36 | MIT | 2026-12-16 | ⚙️ Código de manutenção do datalake (metadados e pacotes de acesso) \| 📖 Docs: https://basedosdados.org/docs/home |
 | 5 | [brunocampos01/banco-de-dados](https://github.com/brunocampos01/banco-de-dados) | 427 | 62 | 0 | MIT | 2026-12-12 | Aulas, exercícios e resumos sobre banco de dados |
-| 6 | [Velir/dbt-ga4](https://github.com/Velir/dbt-ga4) | 405 | 167 | 64 | MIT | 2026-09-14 | dbt Package for modeling raw data exported by Google Analytics 4. BigQuery support, only. |
+| 6 | [Velir/dbt-ga4](https://github.com/Velir/dbt-ga4) | 405 | 168 | 65 | MIT | 2026-09-14 | dbt Package for modeling raw data exported by Google Analytics 4. BigQuery support, only. |
 | 7 | [tony-landis/agilebill](https://github.com/tony-landis/agilebill) | 310 | 168 | 6 | NOASSERTION | 2014-05-18 | Open source billing and invoicing |
 | 8 | [ClickHouse/NoiSQL](https://github.com/ClickHouse/NoiSQL) | 295 | 4 | 1 | Apache-2.0 | 2024-01-01 | NoiSQL — Generating Music With SQL Queries |
 | 9 | [faizanxmulla/sql-portfolio](https://github.com/faizanxmulla/sql-portfolio) | 293 | 54 | 1 | MIT | 2025-04-28 | Repository of SQL projects, case studies, platform solutions, and learning resources to enhance SQL skills through pr... |
@@ -52,7 +52,7 @@ Ranked by stars. GitHub reports **5,184** total repositories matching `language:
 | 46 | [jhajagos/DocGraph](https://github.com/jhajagos/DocGraph) | 17 | 10 | 0 | — | 2014-05-21 | Code related to DocGraph analysis |
 | 47 | [pietdaniel/poetification](https://github.com/pietdaniel/poetification) | 17 | 3 | 0 | — | 2014-05-18 | give texts give poems |
 | 48 | [ndleah/health-analysis](https://github.com/ndleah/health-analysis) | 16 | 11 | 0 | — | 2021-09-14 | This case study is contained within the Serious SQL course by Danny Ma |
-| 49 | [theammarngp-makes/SQL-Engineering-Handbook](https://github.com/theammarngp-makes/SQL-Engineering-Handbook) | 15 | 5 | 6 | MIT | 2026-10-25 | SQL Engineeering Handbook by Mohammad Ammar . Production-ready with SQL tutorials, interview questions, real-world pr... |
+| 49 | [theammarngp-makes/SQL-Engineering-Handbook](https://github.com/theammarngp-makes/SQL-Engineering-Handbook) | 16 | 5 | 6 | MIT | 2026-10-25 | SQL Engineeering Handbook by Mohammad Ammar . Production-ready with SQL tutorials, interview questions, real-world pr... |
 | 50 | [mennamamdouh/Analysis-of-Video-Games](https://github.com/mennamamdouh/Analysis-of-Video-Games) | 15 | 2 | 0 | — | 2023-03-31 | This repository is for a data analytics project using SQL. The project is about analyzing and getting insights about ... |
 | 51 | [kolorobot/quartz-jee-demo](https://github.com/kolorobot/quartz-jee-demo) | 15 | 15 | 0 | — | 2014-05-21 | Quartz with Clustering JEE demo application |
 | 52 | [vipul-shinde/people-analytics-cs](https://github.com/vipul-shinde/people-analytics-cs) | 14 | 4 | 0 | MIT | 2021-09-25 | People Analytics Case Study - Serious SQL 🎃 |

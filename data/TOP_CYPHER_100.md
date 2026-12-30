@@ -5,7 +5,7 @@ Ranked by stars. GitHub reports **2,722** total repositories matching `language:
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 172 | 74 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 47 | 37 | Apache-2.0 | 2026-12-24 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 47 | 36 | Apache-2.0 | 2026-12-30 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
@@ -23,9 +23,9 @@ Ranked by stars. GitHub reports **2,722** total repositories matching `language:
 | 17 | [liberation-data/drivine-inspiration](https://github.com/liberation-data/drivine-inspiration) | 33 | 9 | 13 | Apache-2.0 | 2023-03-07 | Starter template (sample app) for Drivine - graph database driver for Node.js and TypeScript, using NestJS. |
 | 18 | [machinelearningzuu/The-Kalathma-Exposer](https://github.com/machinelearningzuu/The-Kalathma-Exposer) | 30 | 15 | 0 | — | 2025-04-13 |  |
 | 19 | [IgorRozani/Public-Transport-SP-Graph-Database](https://github.com/IgorRozani/Public-Transport-SP-Graph-Database) | 30 | 3 | 1 | MIT | 2023-03-20 | Metropolitan Transport Network from São Paulo mapped in a NoSQL graph database. |
-| 20 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
-| 21 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
-| 22 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 28 | 9 | 0 | — | 2026-03-02 |  |
+| 20 | [jmfloreszazo/palantir-ghotam-like](https://github.com/jmfloreszazo/palantir-ghotam-like) | 29 | 9 | 0 | — | 2026-03-02 |  |
+| 21 | [neo4j-graphacademy/courses](https://github.com/neo4j-graphacademy/courses) | 29 | 49 | 18 | — | 2026-06-29 |  |
+| 22 | [NUSCRIPT/OMOP_to_Graph](https://github.com/NUSCRIPT/OMOP_to_Graph) | 28 | 2 | 0 | MIT | 2024-12-13 | Transform the OMOP model to graph model |
 | 23 | [eka-care/BODHI](https://github.com/eka-care/BODHI) | 26 | 8 | 0 | NOASSERTION | 2026-04-13 | BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats. |
 | 24 | [huangjia2019/rag-project04-knowledgegraph](https://github.com/huangjia2019/rag-project04-knowledgegraph) | 22 | 15 | 1 | — | 2025-05-03 | [RAG训练营] u.geekbang.org/subject/airag/1009927 通过csv文件和Neo4J构建知识图谱，并增强RAG效果 |
 | 25 | [memgraph/mgmigrate](https://github.com/memgraph/mgmigrate) | 21 | 3 | 6 | GPL-3.0 | 2023-08-10 | mgmigrate is a tool for migrating data from MySQL or PostgreSQL to Memgraph and between Memgraph instances. |
@@ -38,9 +38,9 @@ Ranked by stars. GitHub reports **2,722** total repositories matching `language:
 | 32 | [ikwattro/neo4j-sso-keycloak](https://github.com/ikwattro/neo4j-sso-keycloak) | 15 | 6 | 4 | — | 2025-12-16 | Neo4j SSO with Keycloak setup on Docker |
 | 33 | [sfrechette/adventureworks-neo4j](https://github.com/sfrechette/adventureworks-neo4j) | 15 | 41 | 1 | — | 2025-06-17 | Importing AdventureWorks (SQL Server Sample Database) to Neo4j |
 | 34 | [ongdb-contrib/graph-qabot-demo](https://github.com/ongdb-contrib/graph-qabot-demo) | 14 | 4 | 1 | Apache-2.0 | 2023-04-11 | Graph QABot Demo\| 图谱问答案例 |
-| 35 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 13 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
-| 36 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
-| 37 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 13 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 35 | [tjkelly3va/SherlockHolmesOntology](https://github.com/tjkelly3va/SherlockHolmesOntology) | 14 | 3 | 0 | — | 2026-04-07 | A W3C standards compliant OWL ontology representing characters, locations, events, and relationships from the Sherloc... |
+| 36 | [msenechal/enterprise-knowledge-layer-series](https://github.com/msenechal/enterprise-knowledge-layer-series) | 13 | 2 | 0 | — | 2026-11-17 | Repository holding all the assets for the Medium series of articles on enterprise knowledge layer design and build |
+| 37 | [ikwattro/neo4j-docker-playground](https://github.com/ikwattro/neo4j-docker-playground) | 13 | 2 | 0 | — | 2026-05-11 | Neo4j Docker based examples |
 | 38 | [sidagarwal04/graph-powered-nlp-workshop](https://github.com/sidagarwal04/graph-powered-nlp-workshop) | 12 | 2 | 0 | Apache-2.0 | 2024-04-19 | Workshop content to dive into the world of graph databases by harnessing the power of natural language processing (NL... |
 | 39 | [PulsarPioneers/meal-planner-graphrag](https://github.com/PulsarPioneers/meal-planner-graphrag) | 12 | 3 | 2 | MIT | 2025-08-17 | Meal Planner GraphRAG is an AI-powered meal planning assistant that uses GraphRAG techniques, combining a Neo4j graph... |
 | 40 | [halftermeyer/semantic-lpg-neo4j](https://github.com/halftermeyer/semantic-lpg-neo4j) | 11 | 0 | 0 | — | 2025-11-06 | labeled property graph native ontologies and reasoning |

@@ -1,13 +1,13 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,641** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,637** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,547 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,548 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
 | 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,786 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,477 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
-| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 290 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
+| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 289 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 818 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
 | 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 786 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
@@ -20,9 +20,9 @@ Ranked by stars. GitHub reports **3,641** total repositories matching `language:
 | 14 | [archan937/jsonv.sh](https://github.com/archan937/jsonv.sh) | 220 | 44 | 9 | MIT | 2016-11-19 | A Bash command line tool for converting JSON to CSV |
 | 15 | [crossbowerbt/awk-webserver](https://github.com/crossbowerbt/awk-webserver) | 215 | 15 | 1 | — | 2018-03-15 | A simple webserver, written in GNU awk, that supports directory listing and download of file from the directory where... |
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
-| 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 52 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
+| 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 185 | 51 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 177 | 52 | 3 | — | 2026-12-26 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 178 | 52 | 3 | — | 2026-12-26 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
@@ -61,7 +61,7 @@ Ranked by stars. GitHub reports **3,641** total repositories matching `language:
 | 55 | [katef/logo.awk](https://github.com/katef/logo.awk) | 38 | 1 | 0 | — | 2024-12-28 | An implementation of logo in awk |
 | 56 | [aplsms/atop-graph](https://github.com/aplsms/atop-graph) | 35 | 12 | 3 | — | 2018-07-18 | graphing atop metrics using grafana/influxdb |
 | 57 | [pawel-wiejacha/tmux-picker](https://github.com/pawel-wiejacha/tmux-picker) | 35 | 18 | 6 | MIT | 2023-08-12 | Selecting and copy-pasting in terminal using Vimium-like hint mode. |
-| 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-28 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
+| 58 | [azohra/yaml.sh](https://github.com/azohra/yaml.sh) | 35 | 3 | 0 | MIT | 2026-12-29 | A portable, yq-shaped YAML processor in one readable POSIX shell + AWK file. |
 | 59 | [novikovalab/piawka](https://github.com/novikovalab/piawka) | 34 | 1 | 0 | MIT | 2026-11-09 | The `awk` script to calculate population stats in VCF files: convenient, simple, flexible |
 | 60 | [prassr/gnu-linux-commands](https://github.com/prassr/gnu-linux-commands) | 31 | 14 | 6 | — | 2024-09-08 |  |
 | 61 | [lapsedtheorist/awk-for-apache-nginx-logs](https://github.com/lapsedtheorist/awk-for-apache-nginx-logs) | 31 | 10 | 0 | — | 2015-09-07 | Awk for Apache / Nginx logs |

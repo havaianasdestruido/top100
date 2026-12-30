@@ -1,10 +1,10 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **554** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **555** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 774 | 66 | 3 | NOASSERTION | 2026-12-29 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 774 | 66 | 3 | NOASSERTION | 2026-12-30 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 472 | 220 | 16 | Apache-2.0 | 2026-12-28 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **554** total repositories matching `language:RE
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
 | 10 | [mainframed/TShOcker](https://github.com/mainframed/TShOcker) | 26 | 1 | 0 | — | 2025-02-18 | CATSO/JCL wrapper for z/OS FTP logic attack |
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
-| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 22 | NOASSERTION | 2026-12-28 | REXX Language implementation |
+| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 11 | NOASSERTION | 2026-12-29 | REXX Language implementation |
 | 13 | [IBM-Labs/zOS-BCPii](https://github.com/IBM-Labs/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 14 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
 | 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **554** total repositories matching `language:RE
 | 17 | [abend0c1/rexxxmlparser](https://github.com/abend0c1/rexxxmlparser) | 18 | 2 | 0 | — | 2021-06-08 | An XML parser written in the REXX programming language. It runs on mainframes (z/OS Rexx) as well as Windows and Linu... |
 | 18 | [moshix/rexxpanels](https://github.com/moshix/rexxpanels) | 16 | 3 | 0 | — | 2023-10-20 | examples of how to get TSO panels to work with REXX |
 | 19 | [neopragma/t-rexx](https://github.com/neopragma/t-rexx) | 15 | 4 | 3 | GPL-3.0 | 2021-07-28 | Unit testing framework for Rexx |
-| 20 | [BroadcomMFD/broadcom-product-scripts](https://github.com/BroadcomMFD/broadcom-product-scripts) | 14 | 13 | 2 | NOASSERTION | 2026-11-24 | Samples for use cases involving Broadcom products |
+| 20 | [BroadcomMFD/broadcom-product-scripts](https://github.com/BroadcomMFD/broadcom-product-scripts) | 14 | 13 | 3 | NOASSERTION | 2026-11-24 | Samples for use cases involving Broadcom products |
 | 21 | [RexxLA/rexx-repository](https://github.com/RexxLA/rexx-repository) | 13 | 1 | 0 | — | 2026-03-27 | Source and Library repository for all things Rexx |
 | 22 | [x0rcy5t/Katabatia](https://github.com/x0rcy5t/Katabatia) | 12 | 1 | 0 | NOASSERTION | 2021-10-20 | Rogue-like game for Commodore 64 |
 | 23 | [mainframed/CATMAP](https://github.com/mainframed/CATMAP) | 12 | 4 | 0 | GPL-3.0 | 2026-09-24 | Map the catalog (i.e. find /) for z/OS |

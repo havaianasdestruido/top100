@@ -1,6 +1,6 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,916** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,920** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **6,916** total repositories matching `language:
 | 73 | [MonoidMusician/dhall-purescript](https://github.com/MonoidMusician/dhall-purescript) | 99 | 5 | 11 | BSD-2-Clause | 2023-02-04 | Dhall implementation in PureScript |
 | 74 | [hoodunit/purescript-payload](https://github.com/hoodunit/purescript-payload) | 97 | 12 | 14 | Apache-2.0 | 2026-11-19 | An HTTP server and client library for PureScript |
 | 75 | [purescript/purescript-free](https://github.com/purescript/purescript-free) | 97 | 26 | 3 | BSD-3-Clause | 2026-10-22 | Free monads, Cofree comonads, Yoneda and Coyoneda functors, and the Trampoline monad. |
-| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 20 | — | 2026-12-23 | Development work related to the PureScript Registry |
+| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 21 | — | 2026-12-30 | Development work related to the PureScript Registry |
 | 77 | [natefaubion/purescript-routing-duplex](https://github.com/natefaubion/purescript-routing-duplex) | 94 | 21 | 12 | MIT | 2023-06-15 | Unified parsing and printing for routes in PureScript |
 | 78 | [bodil/purescript-smolder](https://github.com/bodil/purescript-smolder) | 93 | 37 | 15 | LGPL-3.0 | 2021-08-29 | A combinator library for generating markup |
 | 79 | [Plutonomicon/cardano-transaction-lib](https://github.com/Plutonomicon/cardano-transaction-lib) | 92 | 51 | 75 | MIT | 2026-10-28 | A Purescript library for building smart contract transactions on Cardano |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **6,916** total repositories matching `language:
 | 95 | [michaelficarra/purescript-demo-mario](https://github.com/michaelficarra/purescript-demo-mario) | 75 | 10 | 3 | BSD-3-Clause | 2017-08-28 | :turtle: implementation of Elm's Mario demo in PureScript |
 | 96 | [purescript/purescript-transformers](https://github.com/purescript/purescript-transformers) | 72 | 43 | 9 | BSD-3-Clause | 2026-10-18 | Monad and comonad transformers |
 | 97 | [collegevine/purescript-elmish](https://github.com/collegevine/purescript-elmish) | 71 | 2 | 2 | MIT | 2026-12-17 | A PureScript implementation of The Elm Architecture |
-| 98 | [thomashoneyman/purescript-overlay](https://github.com/thomashoneyman/purescript-overlay) | 71 | 16 | 0 | MIT | 2026-11-29 | PureScript core tools in Nix |
+| 98 | [thomashoneyman/purescript-overlay](https://github.com/thomashoneyman/purescript-overlay) | 71 | 16 | 1 | MIT | 2026-12-29 | PureScript core tools in Nix |
 | 99 | [i-am-tom/purescript-panda](https://github.com/i-am-tom/purescript-panda) | 70 | 5 | 1 | — | 2019-01-21 | What would TEA look like if we had no VDOM? |
 | 100 | [sigma-andex/purescript-httpurple](https://github.com/sigma-andex/purescript-httpurple) | 69 | 8 | 1 | MIT | 2026-09-23 | 🪁 A simple, type-safe http server for PureScript |

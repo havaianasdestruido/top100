@@ -1,6 +1,6 @@
 # Top 100 Vim script repositories on GitHub
 
-Ranked by stars. GitHub reports **3,463** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,464** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Ranked by stars. GitHub reports **3,463** total repositories matching `language:
 | 4 | [garybernhardt/dotfiles](https://github.com/garybernhardt/dotfiles) | 1,909 | 390 | 0 | — | 2023-05-05 | ~grb. Things in here are often interdependent. A lot of stuff relies on scripts in bin/. |
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,752 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
 | 6 | [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) | 1,422 | 190 | 0 | — | 2026-07-13 | :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim. |
-| 7 | [lambdalisue/vim-fern](https://github.com/lambdalisue/vim-fern) | 1,357 | 55 | 21 | MIT | 2026-12-27 | 🌿 General purpose asynchronous tree viewer written in Pure Vim script |
+| 7 | [lambdalisue/vim-fern](https://github.com/lambdalisue/vim-fern) | 1,358 | 55 | 21 | MIT | 2026-12-27 | 🌿 General purpose asynchronous tree viewer written in Pure Vim script |
 | 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 981 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
 | 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 887 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
@@ -46,7 +46,7 @@ Ranked by stars. GitHub reports **3,463** total repositories matching `language:
 | 40 | [2072/PHP-Indenting-for-VIm](https://github.com/2072/PHP-Indenting-for-VIm) | 130 | 29 | 3 | — | 2026-02-27 | The official VIm indent script for PHP |
 | 41 | [ahw/vim-hooks](https://github.com/ahw/vim-hooks) | 130 | 1 | 17 | MIT | 2021-05-30 | Easily hook shell scripts into Vim autocmd events. |
 | 42 | [anzhihe/Efficient-office](https://github.com/anzhihe/Efficient-office) | 128 | 25 | 0 | — | 2025-03-05 | Alfred-Workflows，Vim，Script，Mac |
-| 43 | [dbakker/vim-projectroot](https://github.com/dbakker/vim-projectroot) | 121 | 13 | 2 | — | 2024-11-05 | Find out which project a file belongs to, easy to use in scripts/mappings |
+| 43 | [dbakker/vim-projectroot](https://github.com/dbakker/vim-projectroot) | 120 | 13 | 2 | — | 2024-11-05 | Find out which project a file belongs to, easy to use in scripts/mappings |
 | 44 | [Shougo/neco-vim](https://github.com/Shougo/neco-vim) | 109 | 7 | 0 | MIT | 2025-03-06 | The Vim Script completion source for neocomplete/deoplete/ddc |
 | 45 | [mattn/vim-brain](https://github.com/mattn/vim-brain) | 99 | 1 | 0 | — | 2018-12-24 | Neural Networks written in Vim script |
 | 46 | [sunaku/vim-unbundle](https://github.com/sunaku/vim-unbundle) | 95 | 6 | 0 | — | 2022-08-21 | 🎁 Fast, filetype-lazy loader of Vim scripts & plugins |
