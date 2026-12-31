@@ -1,6 +1,6 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,177** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,184** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -8,14 +8,14 @@ Ranked by stars. GitHub reports **10,177** total repositories matching `language
 | 2 | [azac/cobol-on-wheelchair](https://github.com/azac/cobol-on-wheelchair) | 1,037 | 49 | 11 | MIT | 2024-08-10 | Micro web-framework for COBOL |
 | 3 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 706 | 64 | 22 | MIT | 2026-12-29 | A Minecraft server written in COBOL |
 | 4 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 400 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
-| 5 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 308 | 465 | 121 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
+| 5 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 308 | 467 | 121 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
 | 6 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 279 | 11 | 1 | MIT | 2026-12-08 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
 | 7 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 113 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 8 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 9 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 171 | 35 | 62 | MIT | 2026-12-16 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
 | 10 | [IonicaBizau/node.cobol](https://github.com/IonicaBizau/node.cobol) | 165 | 12 | 0 | MIT | 2026-12-04 | 📟 Run Node.js code from COBOL. |
 | 11 | [lauryndbrown/Cisp](https://github.com/lauryndbrown/Cisp) | 144 | 12 | 3 | MIT | 2017-04-28 | A Common Lisp Interpreter Built in COBOL |
-| 12 | [opensourcecobol/opensourcecobol4j](https://github.com/opensourcecobol/opensourcecobol4j) | 130 | 47 | 152 | GPL-3.0 | 2026-12-28 | A new version of opensourcecobol. Translate COBOL to Java. |
+| 12 | [opensourcecobol/opensourcecobol4j](https://github.com/opensourcecobol/opensourcecobol4j) | 130 | 47 | 153 | GPL-3.0 | 2026-12-28 | A new version of opensourcecobol. Translate COBOL to Java. |
 | 13 | [neopragma/cobol-unit-test](https://github.com/neopragma/cobol-unit-test) | 123 | 35 | 36 | GPL-3.0 | 2021-03-26 | Unit testing framework and sample code for batch Cobol programs. |
 | 14 | [eclipse-che4z/che-che4z-lsp-for-cobol](https://github.com/eclipse-che4z/che-che4z-lsp-for-cobol) | 122 | 73 | 53 | NOASSERTION | 2026-12-03 | COBOL Language Support provides autocomplete, highlighting and diagnostics for COBOL code and copybooks |
 | 15 | [moxon6/cobol-js-emscripten](https://github.com/moxon6/cobol-js-emscripten) | 116 | 5 | 11 | — | 2023-03-04 |  |
@@ -30,9 +30,9 @@ Ranked by stars. GitHub reports **10,177** total repositories matching `language
 | 24 | [IBM/Bank-of-Z](https://github.com/IBM/Bank-of-Z) | 46 | 69 | 106 | Apache-2.0 | 2026-12-30 | Sample Z application showing how to work with mainframe software. |
 | 25 | [continuous-copilot/modernize-legacy-cobol-app](https://github.com/continuous-copilot/modernize-legacy-cobol-app) | 45 | 78 | 0 | MIT | 2025-02-22 | This is a repository to modernizing a legacy software project written in Cobol using GitHub Copilot |
 | 26 | [IBM/bob-demo](https://github.com/IBM/bob-demo) | 43 | 46 | 4 | Apache-2.0 | 2026-12-28 | A playground of fun, bite-sized IBM Bob demos. Because learning works better when you push it. |
-| 27 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 43 | 8 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
+| 27 | [moshix/BRICKS_TS](https://github.com/moshix/BRICKS_TS) | 43 | 7 | 2 | NOASSERTION | 2026-11-02 | A CICS compatible transaction server |
 | 28 | [cicsdev/cics-genapp](https://github.com/cicsdev/cics-genapp) | 42 | 78 | 5 | EPL-2.0 | 2026-07-10 | Sample General Insurance Application (GenApp) for CICS® TS |
-| 29 | [skills/modernize-your-legacy-code-with-github-copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) | 41 | 28 | 1 | MIT | 2026-04-15 | Modernize a school's legacy accounting system from Cobol to Node.js with the help of GitHub Copilot. |
+| 29 | [skills/modernize-your-legacy-code-with-github-copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) | 40 | 27 | 1 | MIT | 2026-04-15 | Modernize a school's legacy accounting system from Cobol to Node.js with the help of GitHub Copilot. |
 | 30 | [etalab/taxe-fonciere](https://github.com/etalab/taxe-fonciere) | 40 | 8 | 1 | CECILL-2.1 | 2021-04-17 | Code source des taxes foncières |
 | 31 | [cloudflare/cobol-worker](https://github.com/cloudflare/cobol-worker) | 40 | 10 | 11 | MIT | 2026-04-23 |  |
 | 32 | [IBM-Labs/zOS-Client-Web-Enablement-Toolkit](https://github.com/IBM-Labs/zOS-Client-Web-Enablement-Toolkit) | 40 | 15 | 5 | Apache-2.0 | 2025-09-17 |  |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **10,177** total repositories matching `language
 | 38 | [ShaunLawrie/TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) | 32 | 5 | 0 | MIT | 2023-05-25 | ❎ A basic "game" in COBOL for learning |
 | 39 | [xawt/cobold-cli](https://github.com/xawt/cobold-cli) | 31 | 0 | 0 | MIT | 2026-04-07 | Summon AI from the depths of legacy systems. |
 | 40 | [RocketSoftware/cobol-fundamentals-training](https://github.com/RocketSoftware/cobol-fundamentals-training) | 30 | 5 | 1 | — | 2025-05-23 |  |
-| 41 | [RocketSoftwareCOBOLandMainframe/BankDemo](https://github.com/RocketSoftwareCOBOLandMainframe/BankDemo) | 30 | 42 | 2 | NOASSERTION | 2026-11-05 | This project provides tutorials and demonstrations of features in the Rocket® Enterprise Developer and Rocket® Enterp... |
+| 41 | [RocketSoftwareCOBOLandMainframe/BankDemo](https://github.com/RocketSoftwareCOBOLandMainframe/BankDemo) | 30 | 43 | 2 | NOASSERTION | 2026-11-05 | This project provides tutorials and demonstrations of features in the Rocket® Enterprise Developer and Rocket® Enterp... |
 | 42 | [tanto259/cobol-course](https://github.com/tanto259/cobol-course) | 30 | 7 | 0 | — | 2022-10-18 | :book: A repository containing codes from the Enterprise COBOL for Business Application Programming course |
 | 43 | [mishmanners/GitHub-Like-A-Boss](https://github.com/mishmanners/GitHub-Like-A-Boss) | 29 | 7 | 72 | CC0-1.0 | 2025-03-03 | Repo for demoing live content |
 | 44 | [phanikiran99/myMainframe](https://github.com/phanikiran99/myMainframe) | 27 | 11 | 1 | — | 2020-09-23 | Basic Mainframe Programs to start with |

@@ -1,18 +1,18 @@
 # Top 100 Xtend repositories on GitHub
 
-Ranked by stars. GitHub reports **1,495** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **1,494** total repositories matching `language:Xtend`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [tobykurien/WebApps](https://github.com/tobykurien/WebApps) | 251 | 33 | 87 | MIT | 2024-12-09 | DEPRECATED ⛔️ Android app to provide sandboxed (private) browsing of webapps |
-| 2 | [franca/franca](https://github.com/franca/franca) | 243 | 73 | 86 | EPL-1.0 | 2026-03-27 | A framework for defining and transforming interfaces |
+| 2 | [franca/franca](https://github.com/franca/franca) | 243 | 73 | 86 | EPL-1.0 | 2026-12-30 | A framework for defining and transforming interfaces |
 | 3 | [tobykurien/Xtendroid](https://github.com/tobykurien/Xtendroid) | 240 | 22 | 19 | MIT | 2017-02-14 | Xtendroid is a DSL (domain-specific language) for Android that greatly reduces boilerplate code while providing great... |
 | 4 | [jhipster/jhipster-ide](https://github.com/jhipster/jhipster-ide) | 131 | 36 | 4 | — | 2025-12-31 | An IDE for the JHipster Domain Language |
 | 5 | [ThomDietrich/openhab-config](https://github.com/ThomDietrich/openhab-config) | 127 | 30 | 0 | — | 2018-07-17 | My complete home automation setup as configured in openHAB 🏠💡🎚🤖 |
 | 6 | [borkdominik/bigER](https://github.com/borkdominik/bigER) | 125 | 20 | 25 | MIT | 2025-02-10 | Entity Relationship Diagram modeling tool realized as a language server that is distributed as a VS Code extension. |
 | 7 | [szabta89/IncA](https://github.com/szabta89/IncA) | 94 | 6 | 0 | EPL-2.0 | 2021-05-07 | Incremental Program Analysis Framework |
 | 8 | [COVESA/capicxx-someip-tools](https://github.com/COVESA/capicxx-someip-tools) | 94 | 53 | 16 | MPL-2.0 | 2024-10-09 | Common API C++ SOMEIP tooling |
-| 9 | [prof7bit/wallet-key-tool](https://github.com/prof7bit/wallet-key-tool) | 85 | 47 | 8 | — | 2017-01-01 | edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between dif... |
+| 9 | [prof7bit/wallet-key-tool](https://github.com/prof7bit/wallet-key-tool) | 84 | 47 | 8 | — | 2017-01-01 | edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between dif... |
 | 10 | [eclipse-cbi/targetplatform-dsl](https://github.com/eclipse-cbi/targetplatform-dsl) | 78 | 38 | 24 | EPL-2.0 | 2026-09-12 | Target Platform Definition DSL and Generator |
 | 11 | [LorenzoBettini/packtpub-xtext-book-2nd-examples](https://github.com/LorenzoBettini/packtpub-xtext-book-2nd-examples) | 74 | 26 | 1 | EPL-1.0 | 2020-04-02 | This contains the examples for the book "Implementing Domain-Specific Languages with Xtext and Xtend, 2nd edition" |
 | 12 | [tobykurien/WebMediaShare](https://github.com/tobykurien/WebMediaShare) | 70 | 11 | 9 | MIT | 2021-12-19 | DEPRECATED ⛔️ A fork of WebApps to allow sharing media from websites for the purpose of casting/sharing/downloading |
@@ -24,7 +24,7 @@ Ranked by stars. GitHub reports **1,495** total repositories matching `language:
 | 18 | [vorburger/opendaylight-eclipse-setup](https://github.com/vorburger/opendaylight-eclipse-setup) | 50 | 7 | 1 | EPL-1.0 | 2021-09-11 | Eclipse "Oomph" setup models for OpenDaylight |
 | 19 | [xtext/xtend-gradle-plugin](https://github.com/xtext/xtend-gradle-plugin) | 46 | 8 | 0 | EPL-1.0 | 2015-12-16 | Deprecated, please see the xtext-gradle-plugin instead |
 | 20 | [COVESA/franca_ara_tools](https://github.com/COVESA/franca_ara_tools) | 46 | 17 | 31 | EPL-2.0 | 2022-04-25 | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
-| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 11 | — | 2026-12-29 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
+| 21 | [ftsrg/gamma](https://github.com/ftsrg/gamma) | 40 | 27 | 11 | — | 2026-12-30 | An Eclipse-based modeling framework for the component-based design and analysis of reactive systems |
 | 22 | [splondike/polipoid](https://github.com/splondike/polipoid) | 36 | 12 | 1 | GPL-3.0 | 2017-07-31 | Android wrapper for the polipo proxy |
 | 23 | [oehme/xtend-contrib](https://github.com/oehme/xtend-contrib) | 32 | 9 | 3 | MIT | 2016-06-07 | Provides commonly requested features that are too controversial for the Xtend core library |
 | 24 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 10 | EPL-2.0 | 2026-12-23 | Server implementation for the Sprotty diagramming framework |

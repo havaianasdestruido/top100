@@ -1,13 +1,13 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,722** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,728** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 172 | 74 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 149 | 47 | 36 | Apache-2.0 | 2026-12-30 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 174 | 75 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 150 | 47 | 33 | Apache-2.0 | 2026-12-30 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
-| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 90 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
+| 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 91 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
 | 6 | [neo4j-graph-examples/fraud-detection](https://github.com/neo4j-graph-examples/fraud-detection) | 63 | 15 | 37 | — | 2024-10-08 | Fraud detection with the Paysim financial dataset, Neo4j Graph Data Science, and Neo4j Bloom |
 | 7 | [huangjia2019/rag-project02-medical-nlp-box](https://github.com/huangjia2019/rag-project02-medical-nlp-box) | 62 | 69 | 1 | — | 2025-05-10 | [RAG训练营] u.geekbang.org/subject/airag/1009927 这是一个医疗人员可以参考使用的医疗记录NLP处理工具箱。 |

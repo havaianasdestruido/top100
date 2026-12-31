@@ -1,13 +1,13 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,920** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,921** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 133 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
+| 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 132 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,606 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
-| 4 | [purescript/spago](https://github.com/purescript/spago) | 830 | 139 | 44 | BSD-3-Clause | 2026-12-19 | 🍝 PureScript package manager and build tool |
+| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 139 | 45 | BSD-3-Clause | 2026-12-30 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |
@@ -19,7 +19,7 @@ Ranked by stars. GitHub reports **6,920** total repositories matching `language:
 | 13 | [easafe/purescript-flame](https://github.com/easafe/purescript-flame) | 324 | 9 | 8 | MIT | 2026-12-15 | Fast & simple framework for building web applications |
 | 14 | [adkelley/javascript-to-purescript](https://github.com/adkelley/javascript-to-purescript) | 302 | 21 | 149 | MIT | 2023-03-07 | Tutorial Series - Make the Leap from Javascript to PureScript |
 | 15 | [purescript-contrib/purescript-aff](https://github.com/purescript-contrib/purescript-aff) | 289 | 68 | 22 | Apache-2.0 | 2026-10-11 | An asynchronous effect monad for PureScript |
-| 16 | [purescript-react/purescript-react-basic](https://github.com/purescript-react/purescript-react-basic) | 287 | 38 | 11 | Apache-2.0 | 2025-04-27 | An opinionated set of bindings to the React library, optimizing for the most basic use cases |
+| 16 | [purescript-react/purescript-react-basic](https://github.com/purescript-react/purescript-react-basic) | 288 | 38 | 11 | Apache-2.0 | 2025-04-27 | An opinionated set of bindings to the React library, optimizing for the most basic use cases |
 | 17 | [sharkdp/purescript-flare](https://github.com/sharkdp/purescript-flare) | 286 | 15 | 6 | — | 2020-07-22 | A special-purpose UI library for Purescript |
 | 18 | [purescript-hyper/hyper](https://github.com/purescript-hyper/hyper) | 277 | 27 | 20 | MPL-2.0 | 2021-03-09 | Type-safe, statically checked composition of HTTP servers |
 | 19 | [purescript-concur/purescript-concur-react](https://github.com/purescript-concur/purescript-concur-react) | 271 | 15 | 16 | MIT | 2024-12-09 | Concur UI Framework for Purescript |
@@ -45,7 +45,7 @@ Ranked by stars. GitHub reports **6,920** total repositories matching `language:
 | 39 | [purescript-contrib/purescript-parsing](https://github.com/purescript-contrib/purescript-parsing) | 157 | 52 | 20 | BSD-2-Clause | 2026-10-11 | A parser combinator library based on Parsec |
 | 40 | [natefaubion/purescript-spork](https://github.com/natefaubion/purescript-spork) | 155 | 8 | 6 | MIT | 2021-08-12 | Elm-like for PureScript |
 | 41 | [purescript-contrib/purescript-profunctor-lenses](https://github.com/purescript-contrib/purescript-profunctor-lenses) | 148 | 52 | 20 | MIT | 2026-10-11 | Pure profunctor lenses |
-| 42 | [jonasbuntinx/purescript-react-realworld](https://github.com/jonasbuntinx/purescript-react-realworld) | 147 | 17 | 3 | MIT | 2023-02-04 | A real-world application demonstrating PureScript and React |
+| 42 | [jonasbuntinx/purescript-react-realworld](https://github.com/jonasbuntinx/purescript-react-realworld) | 148 | 17 | 3 | MIT | 2023-02-04 | A real-world application demonstrating PureScript and React |
 | 43 | [purescript-spec/purescript-spec](https://github.com/purescript-spec/purescript-spec) | 141 | 46 | 13 | MIT | 2026-03-29 | Testing framework for Purescript |
 | 44 | [KSF-Media/gitlab-dashboard](https://github.com/KSF-Media/gitlab-dashboard) | 139 | 28 | 10 | MIT | 2023-07-14 | 📺 TV dashboard for a global view on Gitlab Pipelines |
 | 45 | [thomashoneyman/purescript-halogen-formless](https://github.com/thomashoneyman/purescript-halogen-formless) | 138 | 31 | 1 | MIT | 2026-12-06 | Forms for Halogen |
@@ -57,7 +57,7 @@ Ranked by stars. GitHub reports **6,920** total repositories matching `language:
 | 51 | [paf31/purescript-behaviors](https://github.com/paf31/purescript-behaviors) | 131 | 21 | 7 | MIT | 2020-11-09 | A simple push-pull FRP implementation |
 | 52 | [utkarshkukreti/purescript-hedwig](https://github.com/utkarshkukreti/purescript-hedwig) | 129 | 10 | 8 | — | 2020-06-25 | Hedwig is a fast, type safe, declarative PureScript library for building web applications. |
 | 53 | [f-o-a-m/purescript-web3](https://github.com/f-o-a-m/purescript-web3) | 126 | 20 | 0 | Apache-2.0 | 2025-01-02 | a purescript library for the web3 api |
-| 54 | [purescript-python/purescript-python](https://github.com/purescript-python/purescript-python) | 124 | 3 | 15 | MIT | 2021-12-03 | A Python backend for PureScript. |
+| 54 | [purescript-python/purescript-python](https://github.com/purescript-python/purescript-python) | 125 | 3 | 15 | MIT | 2021-12-03 | A Python backend for PureScript. |
 | 55 | [zrho/purescript-optic-ui](https://github.com/zrho/purescript-optic-ui) | 123 | 10 | 7 | — | 2016-10-10 | PureScript UI framework based on lenses. |
 | 56 | [jeprinz/pantograph](https://github.com/jeprinz/pantograph) | 122 | 5 | 0 | MIT | 2026-04-17 |  |
 | 57 | [purescript-contrib/purescript-affjax](https://github.com/purescript-contrib/purescript-affjax) | 122 | 78 | 19 | Apache-2.0 | 2026-10-11 | An asynchronous AJAX library built using Aff. |
@@ -79,7 +79,7 @@ Ranked by stars. GitHub reports **6,920** total repositories matching `language:
 | 73 | [MonoidMusician/dhall-purescript](https://github.com/MonoidMusician/dhall-purescript) | 99 | 5 | 11 | BSD-2-Clause | 2023-02-04 | Dhall implementation in PureScript |
 | 74 | [hoodunit/purescript-payload](https://github.com/hoodunit/purescript-payload) | 97 | 12 | 14 | Apache-2.0 | 2026-11-19 | An HTTP server and client library for PureScript |
 | 75 | [purescript/purescript-free](https://github.com/purescript/purescript-free) | 97 | 26 | 3 | BSD-3-Clause | 2026-10-22 | Free monads, Cofree comonads, Yoneda and Coyoneda functors, and the Trampoline monad. |
-| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 21 | — | 2026-12-30 | Development work related to the PureScript Registry |
+| 76 | [purescript/registry-dev](https://github.com/purescript/registry-dev) | 95 | 79 | 20 | — | 2026-12-30 | Development work related to the PureScript Registry |
 | 77 | [natefaubion/purescript-routing-duplex](https://github.com/natefaubion/purescript-routing-duplex) | 94 | 21 | 12 | MIT | 2023-06-15 | Unified parsing and printing for routes in PureScript |
 | 78 | [bodil/purescript-smolder](https://github.com/bodil/purescript-smolder) | 93 | 37 | 15 | LGPL-3.0 | 2021-08-29 | A combinator library for generating markup |
 | 79 | [Plutonomicon/cardano-transaction-lib](https://github.com/Plutonomicon/cardano-transaction-lib) | 92 | 51 | 75 | MIT | 2026-10-28 | A Purescript library for building smart contract transactions on Cardano |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **6,920** total repositories matching `language:
 | 95 | [michaelficarra/purescript-demo-mario](https://github.com/michaelficarra/purescript-demo-mario) | 75 | 10 | 3 | BSD-3-Clause | 2017-08-28 | :turtle: implementation of Elm's Mario demo in PureScript |
 | 96 | [purescript/purescript-transformers](https://github.com/purescript/purescript-transformers) | 72 | 43 | 9 | BSD-3-Clause | 2026-10-18 | Monad and comonad transformers |
 | 97 | [collegevine/purescript-elmish](https://github.com/collegevine/purescript-elmish) | 71 | 2 | 2 | MIT | 2026-12-17 | A PureScript implementation of The Elm Architecture |
-| 98 | [thomashoneyman/purescript-overlay](https://github.com/thomashoneyman/purescript-overlay) | 71 | 16 | 1 | MIT | 2026-12-29 | PureScript core tools in Nix |
+| 98 | [thomashoneyman/purescript-overlay](https://github.com/thomashoneyman/purescript-overlay) | 71 | 16 | 0 | MIT | 2026-12-30 | PureScript core tools in Nix |
 | 99 | [i-am-tom/purescript-panda](https://github.com/i-am-tom/purescript-panda) | 70 | 5 | 1 | — | 2019-01-21 | What would TEA look like if we had no VDOM? |
 | 100 | [sigma-andex/purescript-httpurple](https://github.com/sigma-andex/purescript-httpurple) | 69 | 8 | 1 | MIT | 2026-09-23 | 🪁 A simple, type-safe http server for PureScript |

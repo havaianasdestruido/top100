@@ -1,21 +1,21 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **555** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **557** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 774 | 66 | 3 | NOASSERTION | 2026-12-30 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 776 | 67 | 3 | NOASSERTION | 2026-12-31 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 472 | 220 | 16 | Apache-2.0 | 2026-12-28 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
-| 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 96 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
+| 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 95 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
 | 6 | [zigi/zigi](https://github.com/zigi/zigi) | 76 | 23 | 36 | GPL-3.0 | 2026-12-18 | zigi: The git interface for the rest of us! |
 | 7 | [openmainframeproject/zorow](https://github.com/openmainframeproject/zorow) | 43 | 24 | 6 | Apache-2.0 | 2024-06-03 | z/OS Open Repository of Workflows (zorow), is an open source community dedicated to contributing and collaborating on... |
 | 8 | [lnlyssg/zos](https://github.com/lnlyssg/zos) | 34 | 11 | 1 | GPL-3.0 | 2025-08-05 | RACF and z/OS tools and info |
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
 | 10 | [mainframed/TShOcker](https://github.com/mainframed/TShOcker) | 26 | 1 | 0 | — | 2025-02-18 | CATSO/JCL wrapper for z/OS FTP logic attack |
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
-| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 11 | NOASSERTION | 2026-12-29 | REXX Language implementation |
+| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 13 | NOASSERTION | 2026-12-31 | REXX Language implementation |
 | 13 | [IBM-Labs/zOS-BCPii](https://github.com/IBM-Labs/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 14 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
 | 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **555** total repositories matching `language:RE
 | 17 | [abend0c1/rexxxmlparser](https://github.com/abend0c1/rexxxmlparser) | 18 | 2 | 0 | — | 2021-06-08 | An XML parser written in the REXX programming language. It runs on mainframes (z/OS Rexx) as well as Windows and Linu... |
 | 18 | [moshix/rexxpanels](https://github.com/moshix/rexxpanels) | 16 | 3 | 0 | — | 2023-10-20 | examples of how to get TSO panels to work with REXX |
 | 19 | [neopragma/t-rexx](https://github.com/neopragma/t-rexx) | 15 | 4 | 3 | GPL-3.0 | 2021-07-28 | Unit testing framework for Rexx |
-| 20 | [BroadcomMFD/broadcom-product-scripts](https://github.com/BroadcomMFD/broadcom-product-scripts) | 14 | 13 | 3 | NOASSERTION | 2026-11-24 | Samples for use cases involving Broadcom products |
+| 20 | [BroadcomMFD/broadcom-product-scripts](https://github.com/BroadcomMFD/broadcom-product-scripts) | 14 | 13 | 3 | NOASSERTION | 2026-12-30 | Samples for use cases involving Broadcom products |
 | 21 | [RexxLA/rexx-repository](https://github.com/RexxLA/rexx-repository) | 13 | 1 | 0 | — | 2026-03-27 | Source and Library repository for all things Rexx |
 | 22 | [x0rcy5t/Katabatia](https://github.com/x0rcy5t/Katabatia) | 12 | 1 | 0 | NOASSERTION | 2021-10-20 | Rogue-like game for Commodore 64 |
 | 23 | [mainframed/CATMAP](https://github.com/mainframed/CATMAP) | 12 | 4 | 0 | GPL-3.0 | 2026-09-24 | Map the catalog (i.e. find /) for z/OS |
@@ -86,13 +86,13 @@ Ranked by stars. GitHub reports **555** total repositories matching `language:RE
 | 80 | [abend0c1/piv](https://github.com/abend0c1/piv) | 3 | 0 | 0 | GPL-3.0 | 2021-03-14 | PIV is a REXX procedure that you can run in batch to verify that a z/OS system is in the state you expect it to be af... |
 | 81 | [kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950](https://github.com/kenjennings/Amiga-ADPro-Toaster-SANYO-GVR-S950) | 2 | 0 | 0 | — | 2019-02-24 | Amiga Arexx scripts integrating Art Department Pro, Video Toaster, and Sanyo GVRS-950 SVHS single-frame video recorder. |
 | 82 | [lbdyck/showz](https://github.com/lbdyck/showz) | 2 | 0 | 0 | Unlicense | 2024-09-13 | SHOWZOS Tabular Selection Dialog |
-| 83 | [RexxLA/TextTools](https://github.com/RexxLA/TextTools) | 2 | 0 | 0 | — | 2026-12-28 | Set of Text Tools supporting different RexxLA implementations |
+| 83 | [RexxLA/TextTools](https://github.com/RexxLA/TextTools) | 2 | 0 | 0 | — | 2026-12-30 | Set of Text Tools supporting different RexxLA implementations |
 | 84 | [zhuiber/electromagnetic](https://github.com/zhuiber/electromagnetic) | 2 | 0 | 0 | — | 2024-06-11 |  |
 | 85 | [colinpaicemq/MigratingzPDT](https://github.com/colinpaicemq/MigratingzPDT) | 2 | 1 | 0 | — | 2024-01-25 | Files used to migrate to a new level of z/OS on zPDT and ADCD |
 | 86 | [lbdyck/sdsfxdd](https://github.com/lbdyck/sdsfxdd) | 2 | 1 | 0 | — | 2026-11-24 | Extract Spool Files to Datasets using SDSF - Generalized |
 | 87 | [HDJAHEDI/CRISP-R](https://github.com/HDJAHEDI/CRISP-R) | 2 | 1 | 0 | — | 2022-07-17 | REXX, zOS, REPLACE, JSON TO STEM |
 | 88 | [R1i2/GPRUsingHornAntenna](https://github.com/R1i2/GPRUsingHornAntenna) | 2 | 2 | 0 | GPL-3.0 | 2021-10-21 | Ground Penetration Radar Using Horn Antenna |
-| 89 | [RexxLA/net-oo-rexx](https://github.com/RexxLA/net-oo-rexx) | 2 | 0 | 0 | — | 2026-07-25 | The repository for the net-oo-rexx package |
+| 89 | [RexxLA/net-oo-rexx](https://github.com/RexxLA/net-oo-rexx) | 2 | 0 | 0 | — | 2026-12-30 | The repository for the net-oo-rexx package |
 | 90 | [lbdyck/githelp](https://github.com/lbdyck/githelp) | 2 | 1 | 0 | — | 2020-05-17 | ISPF application to display git help information |
 | 91 | [trothr/cmstar](https://github.com/trothr/cmstar) | 2 | 0 | 0 | GPL-2.0 | 2026-10-06 | CMS TAR |
 | 92 | [HDJAHEDI/REXX](https://github.com/HDJAHEDI/REXX) | 2 | 0 | 0 | — | 2024-12-20 |  |

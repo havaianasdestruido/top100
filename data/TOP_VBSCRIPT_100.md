@@ -1,18 +1,18 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,514** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,519** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,397 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,453 | 590 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,762 | 403 | 23 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,543 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,402 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,452 | 591 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,764 | 404 | 23 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,544 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
-| 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 604 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
+| 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 603 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
 | 8 | [bugfan/i996](https://github.com/bugfan/i996) | 336 | 31 | 2 | MIT | 2026-12-18 | 免费 免搭建 免安装 内网穿透 ssl证书签发 远程办公 居家办公工具 方便调试微信小程序(客户端无需安装任何程序拿来即用) 类似于natapp ngrok |
-| 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 302 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
+| 9 | [onx/ILOVEYOU](https://github.com/onx/ILOVEYOU) | 303 | 86 | 0 | — | 2022-09-23 | Formatted and commented source code of ILOVEYOU/Love Letter |
 | 10 | [N-able/ScriptsAndAutomationPolicies](https://github.com/N-able/ScriptsAndAutomationPolicies) | 182 | 88 | 7 | — | 2025-01-31 | Standalone scripts and N-Central automation policies |
 | 11 | [exp-3/CloudMusic.UWP-Repacked](https://github.com/exp-3/CloudMusic.UWP-Repacked) | 163 | 6 | 0 | — | 2026-10-08 | 网易云音乐UWP  去自动更新+故障修复版 |
 | 12 | [lixk/easy-window](https://github.com/lixk/easy-window) | 158 | 45 | 7 | MIT | 2020-03-23 | HTML5桌面应用程序开发通用工具 |
@@ -26,8 +26,8 @@ Ranked by stars. GitHub reports **11,514** total repositories matching `language
 | 20 | [Concept211/Google-Maps-Markers](https://github.com/Concept211/Google-Maps-Markers) | 114 | 41 | 0 | GPL-2.0 | 2026-10-20 | Updated "Visual Refresh" version of the Google Maps Marker Icons |
 | 21 | [djhohnstein/ScatterBrain](https://github.com/djhohnstein/ScatterBrain) | 111 | 18 | 0 | — | 2020-01-30 | Suite of Shellcode Running Utilities |
 | 22 | [nak1114/rbenv-win](https://github.com/nak1114/rbenv-win) | 105 | 33 | 15 | MIT | 2022-09-18 | rbenv for Windows |
-| 23 | [hackthebox/uni-ctf-2023](https://github.com/hackthebox/uni-ctf-2023) | 104 | 16 | 0 | — | 2024-12-04 | Official writeups for University CTF 2023: Brains & Bytes |
-| 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 103 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
+| 23 | [hackthebox/uni-ctf-2023](https://github.com/hackthebox/uni-ctf-2023) | 104 | 17 | 0 | — | 2024-12-04 | Official writeups for University CTF 2023: Brains & Bytes |
+| 24 | [GitMetaio/SurfingWin](https://github.com/GitMetaio/SurfingWin) | 102 | 7 | 0 | GPL-3.0 | 2025-11-29 | A lightweight Clash runtime environment for Windows built with a portable structure no installation needed、ready to r... |
 | 25 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
 | 26 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
 | 27 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 90 | 28 | 13 | — | 2026-12-10 | Table patches for VPX Standalone |
@@ -39,7 +39,7 @@ Ranked by stars. GitHub reports **11,514** total repositories matching `language
 | 33 | [6skills/-](https://github.com/6skills/-) | 73 | 20 | 4 | — | 2024-04-30 | 包含：IDEA、PhpStorm激活、PyCharm激活、WebStorm激活、CLion激活、DataGrip激活、GoLand激活 |
 | 34 | [seeumail/OfficeRTool](https://github.com/seeumail/OfficeRTool) | 66 | 11 | 0 | — | 2022-05-05 | OfficeRTool Offical GitHub Page |
 | 35 | [gobravedave/Enterprise-Architect](https://github.com/gobravedave/Enterprise-Architect) | 62 | 25 | 4 | BSD-2-Clause | 2023-03-16 | scripts and other code snippets to extend Sparxs Enterprise Architect |
-| 36 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 61 | 128 | 26 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
+| 36 | [LegendsUnchained/vpx-standalone-alp4k](https://github.com/LegendsUnchained/vpx-standalone-alp4k) | 62 | 128 | 26 | Apache-2.0 | 2026-12-23 | Settings and configs for VPX Standalone on the AtGames ALP 4K Pinball |
 | 37 | [ignamiranda/plex_debrid_zurg_scripts](https://github.com/ignamiranda/plex_debrid_zurg_scripts) | 60 | 6 | 3 | — | 2024-07-17 |  |
 | 38 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
 | 39 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |

@@ -20,7 +20,7 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 | 14 | [abrudz/dyalog-apl-extended](https://github.com/abrudz/dyalog-apl-extended) | 31 | 5 | 0 | MIT | 2024-05-14 | Dyalog APL Extended |
 | 15 | [Dyalog/link](https://github.com/Dyalog/link) | 26 | 9 | 82 | MIT | 2026-12-16 | Source code for Link – the built-in component that enables the use of text files as the primary storage mechanism for... |
 | 16 | [mattcunningham/naive-apl](https://github.com/mattcunningham/naive-apl) | 25 | 6 | 1 | — | 2018-01-21 | Naive Bayesian Classifier written in APL |
-| 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 35 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
+| 17 | [aplteam/Tatin](https://github.com/aplteam/Tatin) | 25 | 8 | 36 | MIT | 2026-12-12 | Tatin is a package manager for Dyalog APL |
 | 18 | [Co-dfns/APL-Skeleton](https://github.com/Co-dfns/APL-Skeleton) | 25 | 5 | 0 | Unlicense | 2018-02-14 | A basic APL Skeleton to get you started writing with APL |
 | 19 | [jayfoad/aoc2022apl](https://github.com/jayfoad/aoc2022apl) | 24 | 0 | 0 | — | 2022-12-29 | Advent of Code 2022 solutions in Dyalog APL |
 | 20 | [jayfoad/aoc2020apl](https://github.com/jayfoad/aoc2020apl) | 23 | 1 | 0 | — | 2020-12-27 | Advent of Code 2020 solutions in Dyalog APL |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 | 38 | [codereport/Advent-of-Code-2021](https://github.com/codereport/Advent-of-Code-2021) | 11 | 0 | 0 | — | 2022-12-01 | Solutions to Advent of Code 2021 in APL |
 | 39 | [annser/annser](https://github.com/annser/annser) | 11 | 1 | 0 | MIT | 2016-08-28 | ANNSER is A Neural Network Simulator for Education and Research. |
 | 40 | [cfloume/Simple-APL-Neural](https://github.com/cfloume/Simple-APL-Neural) | 11 | 4 | 0 | MIT | 2016-05-11 | A simple APL neural network. |
-| 41 | [aplteam/Cider](https://github.com/aplteam/Cider) | 11 | 9 | 9 | MIT | 2026-11-28 | Cider is a Project Manager for Dyalog APL |
+| 41 | [aplteam/Cider](https://github.com/aplteam/Cider) | 11 | 9 | 10 | MIT | 2026-11-28 | Cider is a Project Manager for Dyalog APL |
 | 42 | [Dyalog/JSONServer](https://github.com/Dyalog/JSONServer) | 9 | 5 | 0 | MIT | 2025-06-13 | A light-weight APL-based HTTP server to call APL code from the net by passing arguments and results as JSON. |
 | 43 | [abrudz/Stencil](https://github.com/abrudz/Stencil) | 9 | 0 | 0 | MIT | 2018-06-20 | Thin cover for Dyalog APL's ⌺ |
 | 44 | [Gianfrancoalongi/APLUnit](https://github.com/Gianfrancoalongi/APLUnit) | 9 | 5 | 7 | — | 2017-08-04 | APLUnit - a library to facilitate Unit Testing and Test Driven Development of code written  in Dyalog APL, developed ... |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 | 97 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
 | 98 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
 | 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
-| 100 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-05 | Automated documentation generation for Dyalog APL |
+| 100 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-30 | Automated documentation generation for Dyalog APL |

@@ -1,95 +1,95 @@
 # Top 100 CSS repositories on GitHub
 
-Ranked by stars. GitHub reports **11,738,298** total repositories matching `language:CSS`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,740,747** total repositories matching `language:CSS`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,179 | 15,822 | 96 | NOASSERTION | 2024-07-29 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. |
-| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73,682 | 4,339 | 104 | MIT | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| 3 | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65,597 | 3,981 | 41 | NOASSERTION | 2026-10-17 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph co... |
-| 4 | [necolas/normalize.css](https://github.com/necolas/normalize.css) | 53,461 | 10,212 | 87 | MIT | 2024-06-12 | A modern alternative to CSS resets |
-| 5 | [jgthms/bulma](https://github.com/jgthms/bulma) | 50,010 | 3,849 | 533 | MIT | 2026-11-24 | Modern CSS framework based on Flexbox |
-| 6 | [isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) | 45,556 | 5,542 | 252 | NOASSERTION | 2026-11-02 | The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++ |
-| 7 | [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40,804 | 3,384 | 0 | — | 2026-12-26 | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 |
-| 8 | [bradtraversy/50projects50days](https://github.com/bradtraversy/50projects50days) | 40,601 | 9,675 | 49 | MIT | 2025-02-26 | 50+ mini web projects using HTML, CSS & JS |
-| 9 | [FreeCodeCampChina/freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | 37,785 | 1,416 | 159 | NOASSERTION | 2023-07-16 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. |
+| 1 | [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,186 | 15,816 | 96 | NOASSERTION | 2024-07-29 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. |
+| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73,882 | 4,362 | 107 | MIT | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| 3 | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65,599 | 3,980 | 42 | NOASSERTION | 2026-10-17 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph co... |
+| 4 | [necolas/normalize.css](https://github.com/necolas/normalize.css) | 53,462 | 10,212 | 88 | MIT | 2024-06-12 | A modern alternative to CSS resets |
+| 5 | [jgthms/bulma](https://github.com/jgthms/bulma) | 50,008 | 3,849 | 533 | MIT | 2026-11-24 | Modern CSS framework based on Flexbox |
+| 6 | [isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) | 45,553 | 5,542 | 252 | NOASSERTION | 2026-11-02 | The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++ |
+| 7 | [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40,823 | 3,386 | 0 | — | 2026-12-26 | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 |
+| 8 | [bradtraversy/50projects50days](https://github.com/bradtraversy/50projects50days) | 40,597 | 9,673 | 49 | MIT | 2025-02-26 | 50+ mini web projects using HTML, CSS & JS |
+| 9 | [FreeCodeCampChina/freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | 37,783 | 1,416 | 159 | NOASSERTION | 2023-07-16 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. |
 | 10 | [houshanren/hangzhou_house_knowledge](https://github.com/houshanren/hangzhou_house_knowledge) | 26,832 | 5,134 | 103 | — | 2022-02-28 | 2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the exper... |
-| 11 | [zhishile/codex-auth-helper](https://github.com/zhishile/codex-auth-helper) | 25,354 | 1,092 | 108 | — | 2026-06-07 | Codex登陆助手：安全地在本地导出您的已登录 ChatGPT 会话配置，生成符合 Codex 规范的 auth.json 本地备份文件。 |
-| 12 | [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) | 20,470 | 1,637 | 87 | OFL-1.1 | 2025-10-28 | Monospaced font family for user interface and coding environments |
-| 13 | [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) | 19,816 | 562 | 82 | OSL-3.0 | 2026-10-07 | UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering rob... |
+| 11 | [zhishile/codex-auth-helper](https://github.com/zhishile/codex-auth-helper) | 25,488 | 1,098 | 109 | — | 2026-06-07 | Codex登陆助手：安全地在本地导出您的已登录 ChatGPT 会话配置，生成符合 Codex 规范的 auth.json 本地备份文件。 |
+| 12 | [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) | 20,468 | 1,637 | 87 | OFL-1.1 | 2025-10-28 | Monospaced font family for user interface and coding environments |
+| 13 | [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) | 19,825 | 562 | 82 | OSL-3.0 | 2026-10-07 | UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering rob... |
 | 14 | [tobiasahlin/SpinKit](https://github.com/tobiasahlin/SpinKit) | 19,327 | 1,744 | 11 | MIT | 2020-08-01 | A collection of loading indicators animated with CSS |
-| 15 | [dhg/Skeleton](https://github.com/dhg/Skeleton) | 19,320 | 3,042 | 138 | MIT | 2023-11-14 | Skeleton: A Dead Simple, Responsive Boilerplate for Mobile-Friendly Development |
-| 16 | [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) | 17,711 | 2,836 | 22 | NOASSERTION | 2026-12-04 | Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation |
-| 17 | [picocss/pico](https://github.com/picocss/pico) | 16,784 | 519 | 124 | MIT | 2026-10-04 | Minimal CSS Framework for semantic HTML |
-| 18 | [Chalarangelo/30-seconds-of-css](https://github.com/Chalarangelo/30-seconds-of-css) | 15,955 | 984 | 0 | CC-BY-4.0 | 2023-05-07 | Short CSS code snippets for all your development needs |
-| 19 | [twbs/ratchet](https://github.com/twbs/ratchet) | 14,722 | 1,401 | 221 | MIT | 2025-03-18 | Build mobile apps with simple HTML, CSS, and JavaScript components. |
-| 20 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 14,170 | 1,263 | 37 | Apache-2.0 | 2026-12-30 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI ... |
-| 21 | [chriskempson/tomorrow-theme](https://github.com/chriskempson/tomorrow-theme) | 13,976 | 3,074 | 87 | NOASSERTION | 2022-07-09 | Tomorrow Theme |
-| 22 | [philipwalton/solved-by-flexbox](https://github.com/philipwalton/solved-by-flexbox) | 12,896 | 973 | 38 | MIT | 2022-12-03 | A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox. |
-| 23 | [cocktailpeanut/dalai](https://github.com/cocktailpeanut/dalai) | 12,842 | 1,295 | 332 | — | 2024-06-18 | The simplest way to run LLaMA on your local machine |
-| 24 | [devicons/devicon](https://github.com/devicons/devicon) | 11,903 | 2,458 | 392 | MIT | 2026-12-29 | Set of icons representing programming languages, designing & development tools |
-| 25 | [IBM/plex](https://github.com/IBM/plex) | 11,874 | 633 | 84 | OFL-1.1 | 2026-12-28 | The package of IBM’s typeface, IBM Plex. |
+| 15 | [dhg/Skeleton](https://github.com/dhg/Skeleton) | 19,318 | 3,042 | 138 | MIT | 2023-11-14 | Skeleton: A Dead Simple, Responsive Boilerplate for Mobile-Friendly Development |
+| 16 | [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) | 17,717 | 2,838 | 22 | NOASSERTION | 2026-12-04 | Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation |
+| 17 | [picocss/pico](https://github.com/picocss/pico) | 16,782 | 520 | 124 | MIT | 2026-10-04 | Minimal CSS Framework for semantic HTML |
+| 18 | [Chalarangelo/30-seconds-of-css](https://github.com/Chalarangelo/30-seconds-of-css) | 15,954 | 984 | 0 | CC-BY-4.0 | 2023-05-07 | Short CSS code snippets for all your development needs |
+| 19 | [twbs/ratchet](https://github.com/twbs/ratchet) | 14,723 | 1,400 | 221 | MIT | 2025-03-18 | Build mobile apps with simple HTML, CSS, and JavaScript components. |
+| 20 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 14,201 | 1,266 | 39 | Apache-2.0 | 2026-12-31 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI ... |
+| 21 | [chriskempson/tomorrow-theme](https://github.com/chriskempson/tomorrow-theme) | 13,975 | 3,074 | 87 | NOASSERTION | 2022-07-09 | Tomorrow Theme |
+| 22 | [philipwalton/solved-by-flexbox](https://github.com/philipwalton/solved-by-flexbox) | 12,894 | 973 | 38 | MIT | 2022-12-03 | A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox. |
+| 23 | [cocktailpeanut/dalai](https://github.com/cocktailpeanut/dalai) | 12,842 | 1,294 | 332 | — | 2024-06-18 | The simplest way to run LLaMA on your local machine |
+| 24 | [devicons/devicon](https://github.com/devicons/devicon) | 11,905 | 2,459 | 393 | MIT | 2026-12-29 | Set of icons representing programming languages, designing & development tools |
+| 25 | [IBM/plex](https://github.com/IBM/plex) | 11,881 | 634 | 86 | OFL-1.1 | 2026-12-30 | The package of IBM’s typeface, IBM Plex. |
 | 26 | [tachyons-css/tachyons](https://github.com/tachyons-css/tachyons) | 11,734 | 655 | 89 | MIT | 2026-07-20 | Functional css for humans |
 | 27 | [jdan/98.css](https://github.com/jdan/98.css) | 11,690 | 388 | 44 | MIT | 2025-09-07 | A design system for building faithful recreations of old UIs |
-| 28 | [picturepan2/spectre](https://github.com/picturepan2/spectre) | 11,301 | 775 | 193 | MIT | 2024-04-11 | Spectre.css - A Lightweight, Responsive and Modern CSS Framework |
-| 29 | [Automattic/_s](https://github.com/Automattic/_s) | 10,926 | 2,962 | 20 | GPL-2.0 | 2025-09-05 | Inactive project – please visit https://themeshaper.com/block-themes/ to learn more about the future of WordPress the... |
-| 30 | [chokcoco/CSS-Inspiration](https://github.com/chokcoco/CSS-Inspiration) | 10,821 | 988 | 371 | — | 2025-02-13 | CSS Inspiration，在这里找到写 CSS 的灵感！ |
-| 31 | [h5bp/Effeckt.css](https://github.com/h5bp/Effeckt.css) | 10,788 | 1,333 | 0 | MIT | 2019-03-01 | This repo is archived. Thanks! |
-| 32 | [thewhiteh4t/seeker](https://github.com/thewhiteh4t/seeker) | 10,526 | 2,360 | 29 | MIT | 2026-10-31 | Accurately Locate Smartphones using Social Engineering |
-| 33 | [ConnorAtherton/loaders.css](https://github.com/ConnorAtherton/loaders.css) | 10,223 | 1,179 | 15 | — | 2023-05-03 | Delightful, performance-focused pure css loading animations. |
-| 34 | [connors/photon](https://github.com/connors/photon) | 10,116 | 564 | 81 | MIT | 2026-04-03 | The fastest way to build beautiful Electron apps using simple HTML and CSS |
-| 35 | [StylishThemes/GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) | 10,031 | 639 | 15 | BSD-2-Clause | 2026-12-01 | :octocat: Dark GitHub style with custom syntax themes for code, editors and notebooks |
+| 28 | [picturepan2/spectre](https://github.com/picturepan2/spectre) | 11,300 | 775 | 193 | MIT | 2024-04-11 | Spectre.css - A Lightweight, Responsive and Modern CSS Framework |
+| 29 | [Automattic/_s](https://github.com/Automattic/_s) | 10,925 | 2,962 | 20 | GPL-2.0 | 2025-09-05 | Inactive project – please visit https://themeshaper.com/block-themes/ to learn more about the future of WordPress the... |
+| 30 | [chokcoco/CSS-Inspiration](https://github.com/chokcoco/CSS-Inspiration) | 10,819 | 988 | 371 | — | 2026-12-30 | CSS Inspiration，在这里找到写 CSS 的灵感！ |
+| 31 | [h5bp/Effeckt.css](https://github.com/h5bp/Effeckt.css) | 10,788 | 1,332 | 0 | MIT | 2019-03-01 | This repo is archived. Thanks! |
+| 32 | [thewhiteh4t/seeker](https://github.com/thewhiteh4t/seeker) | 10,530 | 2,362 | 29 | MIT | 2026-10-31 | Accurately Locate Smartphones using Social Engineering |
+| 33 | [ConnorAtherton/loaders.css](https://github.com/ConnorAtherton/loaders.css) | 10,224 | 1,179 | 15 | — | 2023-05-03 | Delightful, performance-focused pure css loading animations. |
+| 34 | [connors/photon](https://github.com/connors/photon) | 10,117 | 563 | 82 | MIT | 2026-04-03 | The fastest way to build beautiful Electron apps using simple HTML and CSS |
+| 35 | [StylishThemes/GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) | 10,032 | 639 | 15 | BSD-2-Clause | 2026-12-01 | :octocat: Dark GitHub style with custom syntax themes for code, editors and notebooks |
 | 36 | [dunovank/jupyter-themes](https://github.com/dunovank/jupyter-themes) | 9,807 | 1,015 | 205 | MIT | 2025-06-22 | Custom Jupyter Notebook Themes |
-| 37 | [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) | 9,628 | 506 | 6 | — | 2026-12-20 | List of awesome CSS frameworks in 2027 |
-| 38 | [kmaasrud/awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) | 9,621 | 449 | 101 | CC0-1.0 | 2024-04-06 | 🕶️ Awesome stuff for Obsidian |
-| 39 | [vinceliuice/WhiteSur-gtk-theme](https://github.com/vinceliuice/WhiteSur-gtk-theme) | 9,535 | 739 | 559 | MIT | 2026-09-11 | MacOS like theme for all gtk based desktops |
-| 40 | [mrmrs/colors](https://github.com/mrmrs/colors) | 9,445 | 507 | 15 | NOASSERTION | 2023-07-20 | Smarter defaults for colors on the web. |
+| 37 | [kmaasrud/awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) | 9,626 | 452 | 104 | CC0-1.0 | 2024-04-06 | 🕶️ Awesome stuff for Obsidian |
+| 38 | [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) | 9,626 | 505 | 6 | — | 2026-12-20 | List of awesome CSS frameworks in 2027 |
+| 39 | [vinceliuice/WhiteSur-gtk-theme](https://github.com/vinceliuice/WhiteSur-gtk-theme) | 9,533 | 738 | 559 | MIT | 2026-09-11 | MacOS like theme for all gtk based desktops |
+| 40 | [mrmrs/colors](https://github.com/mrmrs/colors) | 9,446 | 506 | 15 | NOASSERTION | 2023-07-20 | Smarter defaults for colors on the web. |
 | 41 | [codeguy/php-the-right-way](https://github.com/codeguy/php-the-right-way) | 9,242 | 3,159 | 37 | NOASSERTION | 2026-09-30 | An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutori... |
 | 42 | [fgnass/spin.js](https://github.com/fgnass/spin.js) | 9,218 | 991 | 15 | MIT | 2024-07-19 | A spinning activity indicator |
 | 43 | [scaffold-eth/scaffold-eth](https://github.com/scaffold-eth/scaffold-eth) | 9,014 | 3,358 | 2 | MIT | 2024-06-04 | 🏗 forkable Ethereum dev stack focused on fast product iterations |
-| 44 | [sindresorhus/github-markdown-css](https://github.com/sindresorhus/github-markdown-css) | 8,971 | 2,060 | 2 | MIT | 2026-09-18 | The minimal amount of CSS to replicate the GitHub Markdown style |
-| 45 | [ai/easings.net](https://github.com/ai/easings.net) | 8,747 | 694 | 31 | GPL-3.0 | 2026-04-07 | Easing Functions Cheat Sheet |
-| 46 | [kognise/water.css](https://github.com/kognise/water.css) | 8,658 | 493 | 91 | MIT | 2024-02-11 | A drop-in collection of CSS styles to make simple websites just a little nicer |
-| 47 | [simeydotme/pokemon-cards-css](https://github.com/simeydotme/pokemon-cards-css) | 8,618 | 820 | 3 | GPL-3.0 | 2025-12-15 | A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards. |
+| 44 | [sindresorhus/github-markdown-css](https://github.com/sindresorhus/github-markdown-css) | 8,972 | 2,060 | 2 | MIT | 2026-09-18 | The minimal amount of CSS to replicate the GitHub Markdown style |
+| 45 | [ai/easings.net](https://github.com/ai/easings.net) | 8,748 | 694 | 31 | GPL-3.0 | 2026-04-07 | Easing Functions Cheat Sheet |
+| 46 | [kognise/water.css](https://github.com/kognise/water.css) | 8,657 | 493 | 91 | MIT | 2024-02-11 | A drop-in collection of CSS styles to make simple websites just a little nicer |
+| 47 | [simeydotme/pokemon-cards-css](https://github.com/simeydotme/pokemon-cards-css) | 8,619 | 819 | 3 | GPL-3.0 | 2025-12-15 | A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards. |
 | 48 | [HubSpot/offline](https://github.com/HubSpot/offline) | 8,544 | 814 | 118 | MIT | 2023-02-26 | Automatically display online/offline indication to your users |
-| 49 | [chinchang/hint.css](https://github.com/chinchang/hint.css) | 8,406 | 677 | 54 | MIT | 2024-10-17 | A CSS only tooltip library for your lovely websites. |
-| 50 | [barryclark/jekyll-now](https://github.com/barryclark/jekyll-now) | 8,393 | 34,520 | 389 | MIT | 2024-08-19 | Build a Jekyll blog in minutes, without touching the command line. |
-| 51 | [primefaces/primereact](https://github.com/primefaces/primereact) | 8,311 | 1,225 | 270 | MIT | 2026-12-03 | The Most Complete React UI Component Library |
-| 52 | [horst3180/arc-theme](https://github.com/horst3180/arc-theme) | 8,225 | 604 | 187 | GPL-3.0 | 2021-02-22 | A flat theme with transparent elements |
-| 53 | [thejsway/thejsway](https://github.com/thejsway/thejsway) | 7,877 | 784 | 8 | NOASSERTION | 2025-01-30 | The JavaScript Way book |
+| 49 | [chinchang/hint.css](https://github.com/chinchang/hint.css) | 8,405 | 677 | 54 | MIT | 2024-10-17 | A CSS only tooltip library for your lovely websites. |
+| 50 | [barryclark/jekyll-now](https://github.com/barryclark/jekyll-now) | 8,393 | 34,517 | 389 | MIT | 2024-08-19 | Build a Jekyll blog in minutes, without touching the command line. |
+| 51 | [primefaces/primereact](https://github.com/primefaces/primereact) | 8,315 | 1,225 | 270 | MIT | 2026-12-03 | The Most Complete React UI Component Library |
+| 52 | [horst3180/arc-theme](https://github.com/horst3180/arc-theme) | 8,225 | 603 | 187 | GPL-3.0 | 2021-02-22 | A flat theme with transparent elements |
+| 53 | [thejsway/thejsway](https://github.com/thejsway/thejsway) | 7,878 | 784 | 8 | NOASSERTION | 2025-01-30 | The JavaScript Way book |
 | 54 | [deeplearning-ai/machine-learning-yearning-cn](https://github.com/deeplearning-ai/machine-learning-yearning-cn) | 7,837 | 1,497 | 4 | NOASSERTION | 2022-10-06 | Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著 |
 | 55 | [cyanharlow/purecss-francine](https://github.com/cyanharlow/purecss-francine) | 7,749 | 490 | 50 | — | 2023-11-06 | HTML/CSS drawing in the style of an 18th-century oil painting. Hand-coded entirely in HTML & CSS. |
-| 56 | [json-api/json-api](https://github.com/json-api/json-api) | 7,720 | 955 | 151 | CC0-1.0 | 2026-10-04 | A specification for building JSON APIs |
+| 56 | [json-api/json-api](https://github.com/json-api/json-api) | 7,720 | 955 | 152 | CC0-1.0 | 2026-10-04 | A specification for building JSON APIs |
 | 57 | [tabulapdf/tabula](https://github.com/tabulapdf/tabula) | 7,510 | 697 | 541 | MIT | 2025-03-14 | Tabula is a tool for liberating data tables trapped inside PDF files |
 | 58 | [DataTables/DataTables](https://github.com/DataTables/DataTables) | 7,382 | 2,081 | 124 | MIT | 2026-01-30 | DataTables - legacy repo |
 | 59 | [WebStackPage/WebStackPage.github.io](https://github.com/WebStackPage/WebStackPage.github.io) | 7,361 | 2,149 | 91 | MIT | 2024-05-04 | ❤️静态响应式网址导航网站 - webstack.cc |
-| 60 | [railsgirls/guides.railsgirls.com](https://github.com/railsgirls/guides.railsgirls.com) | 7,302 | 761 | 12 | NOASSERTION | 2026-12-15 | Rails Girls Guides |
+| 60 | [railsgirls/guides.railsgirls.com](https://github.com/railsgirls/guides.railsgirls.com) | 7,303 | 761 | 12 | NOASSERTION | 2026-12-15 | Rails Girls Guides |
 | 61 | [HubSpot/odometer](https://github.com/HubSpot/odometer) | 7,277 | 688 | 94 | MIT | 2018-06-30 | Smoothly transitions numbers with ease. #hubspot-open-source |
-| 62 | [drgullin/icheck](https://github.com/drgullin/icheck) | 7,267 | 1,566 | 170 | — | 2020-12-19 | Highly customizable checkboxes and radio buttons (jQuery & Zepto) |
+| 62 | [drgullin/icheck](https://github.com/drgullin/icheck) | 7,266 | 1,566 | 170 | — | 2020-12-19 | Highly customizable checkboxes and radio buttons (jQuery & Zepto) |
 | 63 | [erikflowers/weather-icons](https://github.com/erikflowers/weather-icons) | 7,179 | 845 | 106 | — | 2023-03-19 | 215 Weather Themed Icons and CSS |
 | 64 | [lukehaas/css-loaders](https://github.com/lukehaas/css-loaders) | 7,052 | 997 | 21 | MIT | 2025-02-21 | A collection of loading spinners animated with CSS |
 | 65 | [HubSpot/vex](https://github.com/HubSpot/vex) | 6,854 | 476 | 54 | MIT | 2023-02-26 | A modern dialog library which is highly configurable and easy to style. #hubspot-open-source |
 | 66 | [adamschwartz/magic-of-css](https://github.com/adamschwartz/magic-of-css) | 6,673 | 398 | 10 | MIT | 2025-05-28 | A CSS course to turn you into a magician. |
-| 67 | [progit/progit2](https://github.com/progit/progit2) | 6,660 | 2,153 | 234 | NOASSERTION | 2026-05-25 | Pro Git 2nd Edition |
-| 68 | [Compass/compass](https://github.com/Compass/compass) | 6,646 | 1,152 | 449 | NOASSERTION | 2023-04-24 | Compass is no longer actively maintained. Compass is a Stylesheet Authoring Environment that makes your website desig... |
+| 67 | [progit/progit2](https://github.com/progit/progit2) | 6,662 | 2,153 | 234 | NOASSERTION | 2026-05-25 | Pro Git 2nd Edition |
+| 68 | [Compass/compass](https://github.com/Compass/compass) | 6,645 | 1,152 | 449 | NOASSERTION | 2023-04-24 | Compass is no longer actively maintained. Compass is a Stylesheet Authoring Environment that makes your website desig... |
 | 69 | [eastlakeside/interpy-zh](https://github.com/eastlakeside/interpy-zh) | 6,456 | 1,296 | 8 | Apache-2.0 | 2022-07-11 | 📘《Python进阶》（Intermediate Python - Chinese Version） |
-| 70 | [michidk/Unity-Script-Collection](https://github.com/michidk/Unity-Script-Collection) | 6,413 | 655 | 1 | GPL-3.0 | 2026-12-27 | A maintained collection of useful & free unity scripts / library's / plugins and extensions |
-| 71 | [xtyxtyx/sorry](https://github.com/xtyxtyx/sorry) | 6,393 | 761 | 21 | MIT | 2023-04-11 | 在线制作`sorry 为所欲为`的gif |
-| 72 | [missing-semester/missing-semester](https://github.com/missing-semester/missing-semester) | 6,303 | 1,536 | 12 | NOASSERTION | 2026-10-08 | The Missing Semester of Your CS Education 📚 |
-| 73 | [jd-opensource/micro-app](https://github.com/jd-opensource/micro-app) | 6,263 | 642 | 28 | MIT | 2026-11-20 | A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架 |
-| 74 | [Aikoyori/ProgrammingVTuberLogos](https://github.com/Aikoyori/ProgrammingVTuberLogos) | 6,239 | 298 | 152 | NOASSERTION | 2024-06-03 | High-quality PNGs for logos I made for fun |
-| 75 | [spicetify/spicetify-themes](https://github.com/spicetify/spicetify-themes) | 6,194 | 1,338 | 22 | MIT | 2026-12-14 | A community-driven collection of themes for customizing Spotify through Spicetify - https://github.com/spicetify/cli |
+| 70 | [michidk/Unity-Script-Collection](https://github.com/michidk/Unity-Script-Collection) | 6,414 | 655 | 1 | GPL-3.0 | 2026-12-27 | A maintained collection of useful & free unity scripts / library's / plugins and extensions |
+| 71 | [xtyxtyx/sorry](https://github.com/xtyxtyx/sorry) | 6,392 | 761 | 21 | MIT | 2023-04-11 | 在线制作`sorry 为所欲为`的gif |
+| 72 | [missing-semester/missing-semester](https://github.com/missing-semester/missing-semester) | 6,305 | 1,537 | 11 | NOASSERTION | 2026-10-08 | The Missing Semester of Your CS Education 📚 |
+| 73 | [jd-opensource/micro-app](https://github.com/jd-opensource/micro-app) | 6,264 | 642 | 28 | MIT | 2026-11-20 | A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架 |
+| 74 | [Aikoyori/ProgrammingVTuberLogos](https://github.com/Aikoyori/ProgrammingVTuberLogos) | 6,238 | 298 | 152 | NOASSERTION | 2024-06-03 | High-quality PNGs for logos I made for fun |
+| 75 | [spicetify/spicetify-themes](https://github.com/spicetify/spicetify-themes) | 6,189 | 1,338 | 22 | MIT | 2026-12-14 | A community-driven collection of themes for customizing Spotify through Spicetify - https://github.com/spicetify/cli |
 | 76 | [LearnOpenGL-CN/LearnOpenGL-CN](https://github.com/LearnOpenGL-CN/LearnOpenGL-CN) | 6,149 | 1,137 | 78 | — | 2026-03-20 | http://learnopengl.com 系列教程的简体中文翻译 |
 | 77 | [tictail/bounce.js](https://github.com/tictail/bounce.js) | 6,139 | 404 | 12 | MIT | 2020-09-03 | Create beautiful CSS3 powered animations in no time. |
 | 78 | [Wei-Xia/most-frequent-technology-english-words](https://github.com/Wei-Xia/most-frequent-technology-english-words) | 6,132 | 430 | 9 | MIT | 2026-04-08 | 程序员工作中常见的英语词汇 |
 | 79 | [prakhar1989/docker-curriculum](https://github.com/prakhar1989/docker-curriculum) | 6,128 | 2,223 | 23 | MIT | 2026-10-23 | :dolphin: A comprehensive tutorial on getting started with Docker! |
-| 80 | [SurviveSJTU/SurviveSJTUManual](https://github.com/SurviveSJTU/SurviveSJTUManual) | 6,119 | 601 | 14 | — | 2026-11-27 | 更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/ |
-| 81 | [kepano/obsidian-minimal](https://github.com/kepano/obsidian-minimal) | 6,019 | 327 | 189 | MIT | 2026-11-12 | A distraction-free and highly customizable theme for Obsidian. |
-| 82 | [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) | 5,933 | 581 | 15 | — | 2026-03-30 | A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical v... |
-| 83 | [basscss/basscss](https://github.com/basscss/basscss) | 5,900 | 292 | 37 | MIT | 2022-12-30 | Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library |
-| 84 | [knadh/oat](https://github.com/knadh/oat) | 5,784 | 270 | 2 | MIT | 2026-12-21 | Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz. |
-| 85 | [learntocloud/learn-to-cloud](https://github.com/learntocloud/learn-to-cloud) | 5,767 | 903 | 0 | NOASSERTION | 2026-02-14 | A courseware built on the belief that anyone can learn foundational cloud engineering skills with the right guide and... |
-| 86 | [jerrykuku/luci-theme-argon](https://github.com/jerrykuku/luci-theme-argon) | 5,761 | 951 | 66 | Apache-2.0 | 2026-12-23 | Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or vide... |
+| 80 | [SurviveSJTU/SurviveSJTUManual](https://github.com/SurviveSJTU/SurviveSJTUManual) | 6,122 | 600 | 14 | — | 2026-11-27 | 更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/ |
+| 81 | [kepano/obsidian-minimal](https://github.com/kepano/obsidian-minimal) | 6,019 | 328 | 189 | MIT | 2026-11-12 | A distraction-free and highly customizable theme for Obsidian. |
+| 82 | [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) | 5,943 | 582 | 15 | — | 2026-03-30 | A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical v... |
+| 83 | [basscss/basscss](https://github.com/basscss/basscss) | 5,901 | 292 | 37 | MIT | 2022-12-30 | Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library |
+| 84 | [knadh/oat](https://github.com/knadh/oat) | 5,787 | 270 | 2 | MIT | 2026-12-21 | Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz. |
+| 85 | [learntocloud/learn-to-cloud](https://github.com/learntocloud/learn-to-cloud) | 5,768 | 903 | 0 | NOASSERTION | 2026-02-14 | A courseware built on the belief that anyone can learn foundational cloud engineering skills with the right guide and... |
+| 86 | [jerrykuku/luci-theme-argon](https://github.com/jerrykuku/luci-theme-argon) | 5,764 | 952 | 66 | Apache-2.0 | 2026-12-23 | Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or vide... |
 | 87 | [l-hammer/You-need-to-know-css](https://github.com/l-hammer/You-need-to-know-css) | 5,439 | 613 | 53 | NOASSERTION | 2024-07-28 | 💄CSS tricks for web developers~ |
 | 88 | [froala/wysiwyg-editor](https://github.com/froala/wysiwyg-editor) | 5,398 | 4 | 284 | NOASSERTION | 2026-12-08 | The next generation Javascript WYSIWYG HTML Editor. |
 | 89 | [steshaw/plt](https://github.com/steshaw/plt) | 5,376 | 343 | 0 | — | 2024-12-02 | Programming Language Theory λΠ |
@@ -99,8 +99,8 @@ Ranked by stars. GitHub reports **11,738,298** total repositories matching `lang
 | 93 | [robb0wen/synthwave-vscode](https://github.com/robb0wen/synthwave-vscode) | 5,297 | 1,172 | 138 | MIT | 2025-07-17 | Synthwave inspired colour theme for VS Code 🌅🕶 |
 | 94 | [joshuaclayton/blueprint-css](https://github.com/joshuaclayton/blueprint-css) | 5,266 | 579 | 10 | MIT | 2016-06-27 | A CSS framework that aims to cut down on your CSS development time |
 | 95 | [safak/youtube](https://github.com/safak/youtube) | 5,241 | 5,422 | 135 | — | 2024-05-30 |  |
-| 96 | [apachecn/sklearn-doc-zh](https://github.com/apachecn/sklearn-doc-zh) | 5,232 | 1,445 | 10 | NOASSERTION | 2026-08-27 | :book: [译] scikit-learn（sklearn） 中文文档 |
-| 97 | [matt8707/hass-config](https://github.com/matt8707/hass-config) | 5,218 | 657 | 5 | MIT | 2024-08-13 | ✨ A different take on designing a Lovelace UI (Dashboard) |
+| 96 | [apachecn/sklearn-doc-zh](https://github.com/apachecn/sklearn-doc-zh) | 5,230 | 1,445 | 10 | NOASSERTION | 2026-08-27 | :book: [译] scikit-learn（sklearn） 中文文档 |
+| 97 | [matt8707/hass-config](https://github.com/matt8707/hass-config) | 5,217 | 657 | 5 | MIT | 2024-08-13 | ✨ A different take on designing a Lovelace UI (Dashboard) |
 | 98 | [DMQ/mvvm](https://github.com/DMQ/mvvm) | 5,186 | 1,213 | 11 | — | 2023-03-08 | 剖析vue实现原理，自己动手实现mvvm |
-| 99 | [BingyanStudio/LapisCV](https://github.com/BingyanStudio/LapisCV) | 5,178 | 319 | 12 | MIT | 2026-07-16 | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian |
+| 99 | [BingyanStudio/LapisCV](https://github.com/BingyanStudio/LapisCV) | 5,181 | 318 | 12 | MIT | 2026-07-16 | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian |
 | 100 | [popcorn-time/popcorn-app](https://github.com/popcorn-time/popcorn-app) | 5,138 | 1,614 | 177 | — | 2020-10-01 | An experiment using the peerflix module of nodejs and connecting a bunch of APIs. |
