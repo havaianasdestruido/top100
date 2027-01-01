@@ -1,13 +1,13 @@
 # Top 100 PureScript repositories on GitHub
 
-Ranked by stars. GitHub reports **6,921** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **6,925** total repositories matching `language:PureScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [sharkdp/insect](https://github.com/sharkdp/insect) | 3,167 | 132 | 4 | MIT | 2025-02-10 | High precision scientific calculator with support for physical units |
 | 2 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2,060 | 86 | 10 | MIT | 2026-10-11 | A puzzle game inspired by functional programming |
 | 3 | [purescript-halogen/purescript-halogen](https://github.com/purescript-halogen/purescript-halogen) | 1,606 | 217 | 75 | Apache-2.0 | 2026-10-11 | A declarative, type-safe UI library for PureScript. |
-| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 139 | 45 | BSD-3-Clause | 2026-12-30 | 🍝 PureScript package manager and build tool |
+| 4 | [purescript/spago](https://github.com/purescript/spago) | 831 | 139 | 45 | BSD-3-Clause | 2026-12-31 | 🍝 PureScript package manager and build tool |
 | 5 | [thomashoneyman/purescript-halogen-realworld](https://github.com/thomashoneyman/purescript-halogen-realworld) | 807 | 93 | 8 | MIT | 2025-04-26 | Exemplary real world application built with PureScript + Halogen |
 | 6 | [JordanMartinez/purescript-jordans-reference](https://github.com/JordanMartinez/purescript-jordans-reference) | 596 | 73 | 13 | — | 2023-12-12 | Learn PureScript with this "clone and play" repository |
 | 7 | [alexmingoia/purescript-pux](https://github.com/alexmingoia/purescript-pux) | 569 | 75 | 19 | NOASSERTION | 2023-01-12 | Build type-safe web apps with PureScript. |
@@ -32,7 +32,7 @@ Ranked by stars. GitHub reports **6,921** total repositories matching `language:
 | 26 | [JordanMartinez/purescript-cookbook](https://github.com/JordanMartinez/purescript-cookbook) | 207 | 28 | 46 | MIT | 2023-08-21 | An unofficial Cookbook for PureScript |
 | 27 | [purescript-react/purescript-react-basic-hooks](https://github.com/purescript-react/purescript-react-basic-hooks) | 204 | 32 | 11 | Apache-2.0 | 2026-11-10 | An implementation of React hooks on top of purescript-react-basic |
 | 28 | [nwolverson/purescript-language-server](https://github.com/nwolverson/purescript-language-server) | 203 | 45 | 40 | MIT | 2026-05-02 |  |
-| 29 | [nwolverson/vscode-ide-purescript](https://github.com/nwolverson/vscode-ide-purescript) | 192 | 36 | 33 | MIT | 2025-06-11 | PureScript IDE support for VS Code |
+| 29 | [nwolverson/vscode-ide-purescript](https://github.com/nwolverson/vscode-ide-purescript) | 193 | 36 | 33 | MIT | 2025-06-11 | PureScript IDE support for VS Code |
 | 30 | [JordanMartinez/learn-halogen](https://github.com/JordanMartinez/learn-halogen) | 186 | 26 | 9 | — | 2021-03-18 | Learn purescript-halogen using a bottom-up apporach via this "clone-and-play" repository |
 | 31 | [davezuch/purescript-httpure](https://github.com/davezuch/purescript-httpure) | 184 | 16 | 15 | MIT | 2026-07-30 | A web framework written in PureScript. |
 | 32 | [purescript-express/purescript-express](https://github.com/purescript-express/purescript-express) | 181 | 59 | 8 | BSD-3-Clause | 2025-04-26 | Purescript wrapper for Express.js |
@@ -44,8 +44,8 @@ Ranked by stars. GitHub reports **6,921** total repositories matching `language:
 | 38 | [mikesol/purescript-deku](https://github.com/mikesol/purescript-deku) | 157 | 12 | 6 | Apache-2.0 | 2026-11-05 | A PureScript web UI framework |
 | 39 | [purescript-contrib/purescript-parsing](https://github.com/purescript-contrib/purescript-parsing) | 157 | 52 | 20 | BSD-2-Clause | 2026-10-11 | A parser combinator library based on Parsec |
 | 40 | [natefaubion/purescript-spork](https://github.com/natefaubion/purescript-spork) | 155 | 8 | 6 | MIT | 2021-08-12 | Elm-like for PureScript |
-| 41 | [purescript-contrib/purescript-profunctor-lenses](https://github.com/purescript-contrib/purescript-profunctor-lenses) | 148 | 52 | 20 | MIT | 2026-10-11 | Pure profunctor lenses |
-| 42 | [jonasbuntinx/purescript-react-realworld](https://github.com/jonasbuntinx/purescript-react-realworld) | 148 | 17 | 3 | MIT | 2023-02-04 | A real-world application demonstrating PureScript and React |
+| 41 | [jonasbuntinx/purescript-react-realworld](https://github.com/jonasbuntinx/purescript-react-realworld) | 149 | 17 | 3 | MIT | 2023-02-04 | A real-world application demonstrating PureScript and React |
+| 42 | [purescript-contrib/purescript-profunctor-lenses](https://github.com/purescript-contrib/purescript-profunctor-lenses) | 148 | 52 | 20 | MIT | 2026-10-11 | Pure profunctor lenses |
 | 43 | [purescript-spec/purescript-spec](https://github.com/purescript-spec/purescript-spec) | 141 | 46 | 13 | MIT | 2026-03-29 | Testing framework for Purescript |
 | 44 | [KSF-Media/gitlab-dashboard](https://github.com/KSF-Media/gitlab-dashboard) | 139 | 28 | 10 | MIT | 2023-07-14 | 📺 TV dashboard for a global view on Gitlab Pipelines |
 | 45 | [thomashoneyman/purescript-halogen-formless](https://github.com/thomashoneyman/purescript-halogen-formless) | 138 | 31 | 1 | MIT | 2026-12-06 | Forms for Halogen |
@@ -65,7 +65,7 @@ Ranked by stars. GitHub reports **6,921** total repositories matching `language:
 | 59 | [thomashoneyman/purescript-halogen-hooks](https://github.com/thomashoneyman/purescript-halogen-hooks) | 119 | 12 | 5 | MIT | 2026-10-09 | Reusable stateful logic in Halogen, inspired by React Hooks |
 | 60 | [doolse/purescript-reactnative](https://github.com/doolse/purescript-reactnative) | 118 | 23 | 7 | MIT | 2022-02-11 | React Native bindings for purescript |
 | 61 | [bodil/purescript-is-magic](https://github.com/bodil/purescript-is-magic) | 118 | 13 | 2 | GPL-3.0 | 2017-04-12 | An educational game with ponies |
-| 62 | [tsirysndr/tunein-cli](https://github.com/tsirysndr/tunein-cli) | 116 | 10 | 6 | MIT | 2026-11-13 | Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨ |
+| 62 | [tsirysndr/tunein-cli](https://github.com/tsirysndr/tunein-cli) | 117 | 11 | 6 | MIT | 2026-12-31 | Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨ |
 | 63 | [nwolverson/atom-ide-purescript](https://github.com/nwolverson/atom-ide-purescript) | 115 | 15 | 24 | MIT | 2023-04-16 | Atom package for PureScript build, completion, etc support |
 | 64 | [paf31/purescript-purview](https://github.com/paf31/purescript-purview) | 113 | 10 | 3 | MIT | 2018-07-11 | A UI library based on the incremental lambda calculus |
 | 65 | [purescript-contrib/purescript-css](https://github.com/purescript-contrib/purescript-css) | 109 | 43 | 44 | Apache-2.0 | 2026-12-29 | A clean, type-safe library for describing, manipulating and rendering CSS |

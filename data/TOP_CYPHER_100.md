@@ -1,11 +1,11 @@
 # Top 100 Cypher repositories on GitHub
 
-Ranked by stars. GitHub reports **2,728** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,727** total repositories matching `language:Cypher`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 174 | 75 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
-| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 150 | 47 | 33 | Apache-2.0 | 2026-12-30 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
+| 1 | [HimanshuMohanty-Git24/gitaviswa](https://github.com/HimanshuMohanty-Git24/gitaviswa) | 174 | 74 | 0 | MIT | 2026-12-08 | GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical... |
+| 2 | [IBM/ai-atlas-nexus](https://github.com/IBM/ai-atlas-nexus) | 150 | 47 | 34 | Apache-2.0 | 2026-12-31 | AI Atlas Nexus: tooling to bring together resources related to governance of foundation models. |
 | 3 | [harblaith7/Neo4j-Crash-Course](https://github.com/harblaith7/Neo4j-Crash-Course) | 129 | 79 | 2 | — | 2023-09-03 |  |
 | 4 | [mdhabibi/one-graph-two-worlds](https://github.com/mdhabibi/one-graph-two-worlds) | 91 | 20 | 0 | NOASSERTION | 2026-12-11 | An illustrated, hands-on guide to semantic knowledge graphs and property graphs. Learn RDF, OWL, SPARQL, SHACL, Neo4j... |
 | 5 | [amberzovitis/GraphKer](https://github.com/amberzovitis/GraphKer) | 75 | 19 | 1 | — | 2023-09-08 | Open Source Tool - Cybersecurity Graph Database in Neo4j |
@@ -51,7 +51,7 @@ Ranked by stars. GitHub reports **2,728** total repositories matching `language:
 | 45 | [petras5/skygraph_graph_database](https://github.com/petras5/skygraph_graph_database) | 9 | 0 | 0 | — | 2025-06-07 | Implementation of a Google Flights-like application using Memgraph graph database and Cypher queries. Explore optimal... |
 | 46 | [JMHReif/graph-demo-datasets](https://github.com/JMHReif/graph-demo-datasets) | 9 | 4 | 0 | — | 2026-02-19 | Various data set imports for demos and other projects |
 | 47 | [CBIIT/bento-meta](https://github.com/CBIIT/bento-meta) | 9 | 2 | 6 | — | 2026-12-22 | Bento Metamodel |
-| 48 | [neo4j-examples/movies-php-client](https://github.com/neo4j-examples/movies-php-client) | 9 | 6 | 1 | Apache-2.0 | 2026-12-24 |  |
+| 48 | [neo4j-examples/movies-php-client](https://github.com/neo4j-examples/movies-php-client) | 9 | 6 | 1 | Apache-2.0 | 2026-12-31 |  |
 | 49 | [neo4j-graph-examples/fincen](https://github.com/neo4j-graph-examples/fincen) | 8 | 2 | 37 | — | 2024-10-08 | Exploring the FinCEN Files Investigation in Neo4j |
 | 50 | [microsoft/security-graph-schemas](https://github.com/microsoft/security-graph-schemas) | 8 | 3 | 0 | MIT | 2025-04-25 | Example schemas and ontologies for use in security graphs |
 | 51 | [syedhassaanahmed/neo4j-datasets](https://github.com/syedhassaanahmed/neo4j-datasets) | 8 | 3 | 0 | MIT | 2023-04-27 | Deploy publicly available Neo4j datasets on Azure Container Instances and optionally migrate them to Azure Cosmos DB |

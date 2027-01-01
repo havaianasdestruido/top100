@@ -1,11 +1,11 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,675** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,677** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [TerryCavanagh/VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8,078 | 615 | 46 | NOASSERTION | 2026-11-29 | The source code to VVVVVV! http://thelettervsixtim.es/ |
-| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,316 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
+| 2 | [open-source-flash/open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7,315 | 111 | 31 | — | 2021-02-24 | Petition to open source Flash and Shockwave spec |
 | 3 | [Gamua/Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3,148 | 810 | 97 | NOASSERTION | 2026-12-11 | The Cross Platform Game Engine |
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,506 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 451 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **25,675** total repositories matching `language
 | 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,060 | 197 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
 | 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,038 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 959 | 250 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
-| 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 948 | 203 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
+| 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 948 | 202 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
 | 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 912 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
 | 14 | [mangui/flashls](https://github.com/mangui/flashls) | 743 | 258 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
 | 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 717 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **25,675** total repositories matching `language
 | 23 | [infusion/jQuery-webcam](https://github.com/infusion/jQuery-webcam) | 513 | 267 | 34 | — | 2024-04-04 | A webcam wrapper plugin for jQuery |
 | 24 | [richardlord/Ash](https://github.com/richardlord/Ash) | 453 | 97 | 6 | NOASSERTION | 2017-04-16 | An Actionscript 3 entity system framework for game development |
 | 25 | [greensock/GreenSock-AS3](https://github.com/greensock/GreenSock-AS3) | 428 | 141 | 3 | — | 2019-05-29 | Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For A... |
-| 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 134 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
+| 26 | [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) | 394 | 134 | 69 | MIT | 2016-03-31 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to... |
 | 27 | [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) | 393 | 38 | 1 | NOASSERTION | 2024-06-04 | Anodyne 1 Source Code |
 | 28 | [tconkling/flump](https://github.com/tconkling/flump) | 384 | 71 | 41 | MIT | 2020-01-27 | Exports Flash .FLAs to GPU-friendly formats |
 | 29 | [apache/royale-asjs](https://github.com/apache/royale-asjs) | 380 | 121 | 264 | Apache-2.0 | 2026-12-30 | Apache Royale ASJS |
@@ -82,9 +82,9 @@ Ranked by stars. GitHub reports **25,675** total repositories matching `language
 | 76 | [claus/fzip](https://github.com/claus/fzip) | 183 | 62 | 5 | — | 2010-11-06 | FZip is an Actionscript 3 class library to load, modify and create standard ZIP archives. |
 | 77 | [tinyspeck/glitch-client](https://github.com/tinyspeck/glitch-client) | 180 | 94 | 0 | — | 2014-01-22 | Source for the Flash-based Glitch client |
 | 78 | [denivip/osmf-hls-plugin](https://github.com/denivip/osmf-hls-plugin) | 180 | 86 | 31 | ISC | 2016-04-04 | OSMF HLS Plugin |
-| 79 | [Ruin0x11/ElonaPlusCustom-GX](https://github.com/Ruin0x11/ElonaPlusCustom-GX) | 175 | 27 | 24 | — | 2023-01-24 | Elona+ variant based on Custom-G |
-| 80 | [drewbourne/hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) | 175 | 25 | 21 | — | 2012-03-21 | Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing ... |
-| 81 | [LePtC/AutoAni](https://github.com/LePtC/AutoAni) | 175 | 37 | 2 | GPL-3.0 | 2019-11-05 | 免编译自适应 swf 可视化模版 |
+| 79 | [drewbourne/hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) | 175 | 25 | 21 | — | 2012-03-21 | Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing ... |
+| 80 | [LePtC/AutoAni](https://github.com/LePtC/AutoAni) | 175 | 37 | 2 | GPL-3.0 | 2019-11-05 | 免编译自适应 swf 可视化模版 |
+| 81 | [Ruin0x11/ElonaPlusCustom-GX](https://github.com/Ruin0x11/ElonaPlusCustom-GX) | 174 | 27 | 24 | — | 2023-01-24 | Elona+ variant based on Custom-G |
 | 82 | [OpenRTMFP/ArcusNode](https://github.com/OpenRTMFP/ArcusNode) | 174 | 35 | 10 | GPL-3.0 | 2017-07-08 | A RTMFP Rendevouz Service For Peer Assisted Networking With Adobe Flash on Node JS |
 | 83 | [inspirit/GPUImage](https://github.com/inspirit/GPUImage) | 169 | 28 | 4 | — | 2012-09-14 | AS3 framework for GPU-based image processing |
 | 84 | [CC-Archived/promise-as3](https://github.com/CC-Archived/promise-as3) | 167 | 52 | 15 | — | 2015-10-04 | Promises/A+ compliant implementation in ActionScript 3.0 |

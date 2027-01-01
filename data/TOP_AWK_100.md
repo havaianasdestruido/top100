@@ -1,11 +1,11 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,638** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,644** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,548 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,786 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,551 | 387 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,788 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,476 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
 | 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 289 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 817 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
@@ -13,7 +13,7 @@ Ranked by stars. GitHub reports **3,638** total repositories matching `language:
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 451 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 303 | 125 | 14 | — | 2026-12-19 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 304 | 125 | 14 | — | 2026-12-19 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 2 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -22,14 +22,14 @@ Ranked by stars. GitHub reports **3,638** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 184 | 51 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 178 | 52 | 3 | — | 2026-12-31 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 52 | 3 | — | 2026-12-31 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |
 | 23 | [loteoo/icsp](https://github.com/loteoo/icsp) | 146 | 5 | 4 | MIT | 2024-07-04 | Command-line iCalendar (.ics) to TSV / CSV utility. Written in Bash + AWK |
 | 24 | [LukeSmithxyz/vul](https://github.com/LukeSmithxyz/vul) | 140 | 32 | 1 | — | 2023-03-14 | Latin Vulgate Bible on the Command Line |
 | 25 | [huijunchen9260/fm.awk](https://github.com/huijunchen9260/fm.awk) | 133 | 2 | 1 | GPL-3.0 | 2023-05-24 | File manager written in awk |
-| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 9 | — | 2026-12-29 | 蓝鲸文档中心 |
+| 26 | [TencentBlueKing/BKDocs](https://github.com/TencentBlueKing/BKDocs) | 111 | 228 | 9 | — | 2026-12-31 | 蓝鲸文档中心 |
 | 27 | [dubiousjim/awkenough](https://github.com/dubiousjim/awkenough) | 106 | 9 | 2 | MIT | 2017-09-14 | basic libraries for awk |
 | 28 | [LukeSmithxyz/grb](https://github.com/LukeSmithxyz/grb) | 105 | 18 | 0 | — | 2026-08-01 | A cli-accessible Greek Bible with the Septuagint, SBL and Apocrypha |
 | 29 | [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) | 103 | 15 | 0 | — | 2013-07-30 | A script that cleans up the php.ini file with security in mind |
@@ -76,12 +76,12 @@ Ranked by stars. GitHub reports **3,638** total repositories matching `language:
 | 70 | [wlangstroth/simple-static](https://github.com/wlangstroth/simple-static) | 27 | 6 | 1 | — | 2016-10-02 | Static site generator based on sw |
 | 71 | [0dB/dayone-json-to-obsidian](https://github.com/0dB/dayone-json-to-obsidian) | 26 | 5 | 0 | MIT | 2022-08-20 | Update Obsidian vault from Day One (“DayOne”) JSON using command line scripts. |
 | 72 | [rethab/mawkdown](https://github.com/rethab/mawkdown) | 26 | 1 | 0 | MIT | 2020-07-18 | toy markdown parser in awk |
-| 73 | [taltman/scripts](https://github.com/taltman/scripts) | 26 | 2 | 5 | NOASSERTION | 2021-04-28 | Miscellaneous scripts that serve a stand-alone purpose that might be useful for others. |
-| 74 | [pmbauer/av-obsidian](https://github.com/pmbauer/av-obsidian) | 25 | 1 | 0 | GPL-3.0 | 2021-05-26 | Authorized Version of the Bible, formatted for Obsidian |
-| 75 | [Scripturi-pentru-Scripturi/biblia-cli](https://github.com/Scripturi-pentru-Scripturi/biblia-cli) | 25 | 2 | 0 | Unlicense | 2023-09-24 | Biblia în linia de comandă - Matei 22:29 Răspunzând, Iisus le-a zis: Vă rătăciţi neştiind Scripturile, nici puterea l... |
-| 76 | [azizyemloul/plover-france-dict](https://github.com/azizyemloul/plover-france-dict) | 25 | 2 | 1 | — | 2019-11-21 | Construction du dictionnaire sténotypique dict.json pour Plover-france |
-| 77 | [zack-bitcoin/amoveo-docs](https://github.com/zack-bitcoin/amoveo-docs) | 25 | 7 | 0 | NOASSERTION | 2026-11-29 | documentation, justification, and potential use-cases of the Amoveo blockchain. |
-| 78 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 25 | 4 | 2 | — | 2026-12-28 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 73 | [nesdeq/r1metal-rabbit-r1](https://github.com/nesdeq/r1metal-rabbit-r1) | 26 | 4 | 2 | — | 2026-12-28 | r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, sev... |
+| 74 | [taltman/scripts](https://github.com/taltman/scripts) | 26 | 2 | 5 | NOASSERTION | 2021-04-28 | Miscellaneous scripts that serve a stand-alone purpose that might be useful for others. |
+| 75 | [pmbauer/av-obsidian](https://github.com/pmbauer/av-obsidian) | 25 | 1 | 0 | GPL-3.0 | 2021-05-26 | Authorized Version of the Bible, formatted for Obsidian |
+| 76 | [Scripturi-pentru-Scripturi/biblia-cli](https://github.com/Scripturi-pentru-Scripturi/biblia-cli) | 25 | 2 | 0 | Unlicense | 2023-09-24 | Biblia în linia de comandă - Matei 22:29 Răspunzând, Iisus le-a zis: Vă rătăciţi neştiind Scripturile, nici puterea l... |
+| 77 | [azizyemloul/plover-france-dict](https://github.com/azizyemloul/plover-france-dict) | 25 | 2 | 1 | — | 2019-11-21 | Construction du dictionnaire sténotypique dict.json pour Plover-france |
+| 78 | [zack-bitcoin/amoveo-docs](https://github.com/zack-bitcoin/amoveo-docs) | 25 | 7 | 0 | NOASSERTION | 2026-11-29 | documentation, justification, and potential use-cases of the Amoveo blockchain. |
 | 79 | [timheilman/latin](https://github.com/timheilman/latin) | 25 | 3 | 0 | — | 2023-11-21 | Anki flashcards for Wheelock's Latin |
 | 80 | [jirutka/opensmtpd-filter-rewrite-from](https://github.com/jirutka/opensmtpd-filter-rewrite-from) | 25 | 6 | 0 | ISC | 2022-01-20 | OpenSMTPD 6.6+ filter for rewriting From address |
 | 81 | [phillbush/aoc](https://github.com/phillbush/aoc) | 24 | 0 | 0 | — | 2022-06-11 | solutions for advent of code in awk |

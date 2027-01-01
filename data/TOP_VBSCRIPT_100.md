@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,519** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,518** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,402 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,452 | 591 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,410 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,453 | 592 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
 | 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,764 | 404 | 23 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,544 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,545 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 603 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -44,7 +44,7 @@ Ranked by stars. GitHub reports **11,519** total repositories matching `language
 | 38 | [susam/aes.vbs](https://github.com/susam/aes.vbs) | 60 | 19 | 6 | MIT | 2023-07-06 | AES-256-CBC Encrypt and Decrypt Functions in VBScript |
 | 39 | [keift/goodbyedpi](https://github.com/keift/goodbyedpi) | 58 | 3 | 0 | — | 2026-01-10 | Make GoodbyeDPI a startup application and run it in the background. |
 | 40 | [Mapaler/VBScript](https://github.com/Mapaler/VBScript) | 56 | 8 | 1 | GPL-3.0 | 2020-09-09 | 我写的VBS脚本工具 |
-| 41 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2025-03-21 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
+| 41 | [xiaokaixuan/gost-heroku](https://github.com/xiaokaixuan/gost-heroku) | 54 | 464 | 0 | — | 2026-12-31 | 一键部署 Gost(ss+mws) 到 Heroku/KubeSail |
 | 42 | [n8felton/Firefox-ADMX](https://github.com/n8felton/Firefox-ADMX) | 54 | 25 | 16 | — | 2023-10-11 | Firefox ADMX is a way of allowing centrally managed locked and/or default settings in Firefox via Group Policy and Ad... |
 | 43 | [oracle-samples/xml-sample-demo](https://github.com/oracle-samples/xml-sample-demo) | 51 | 28 | 1 | MIT | 2021-02-19 | Oracle Database XMLDB Code samples |
 | 44 | [laoqiuqiu/DOpus-Script](https://github.com/laoqiuqiu/DOpus-Script) | 47 | 8 | 3 | BSD-3-Clause | 2025-02-14 | Directory Opus Script, Button, Theme. |
@@ -53,7 +53,7 @@ Ranked by stars. GitHub reports **11,519** total repositories matching `language
 | 47 | [swissdigitalnet/AREDNstack](https://github.com/swissdigitalnet/AREDNstack) | 44 | 9 | 0 | — | 2026-04-20 |  |
 | 48 | [sverrewl/vpxtable_scripts](https://github.com/sverrewl/vpxtable_scripts) | 43 | 38 | 0 | — | 2026-09-03 | Mostly pre VPX 10.4 table scripts with misc updates. |
 | 49 | [merajmehrabi/Outlook_Calendar_MCP](https://github.com/merajmehrabi/Outlook_Calendar_MCP) | 42 | 10 | 8 | MIT | 2025-09-20 | A Model Context Protocol (MCP) server that allows Claude to access and manage your local Microsfot Outlook calendar (... |
-| 50 | [Haroun-Haeder/MalwareDatabase](https://github.com/Haroun-Haeder/MalwareDatabase) | 41 | 14 | 1 | — | 2023-12-30 | Welcome to my Database of Malware! |
+| 50 | [Haroun-Haeder/MalwareDatabase](https://github.com/Haroun-Haeder/MalwareDatabase) | 42 | 14 | 1 | — | 2023-12-30 | Welcome to my Database of Malware! |
 | 51 | [gajos112/Digital-Forensics](https://github.com/gajos112/Digital-Forensics) | 40 | 12 | 0 | — | 2021-08-27 |  |
 | 52 | [google/password-sync-support-tool](https://github.com/google/password-sync-support-tool) | 38 | 18 | 3 | Apache-2.0 | 2024-07-05 | Support tool for Password Sync for Google Workspace and Cloud Identity customers. Formerly GSPSTool. |
 | 53 | [GeertBellekens/Enterprise-Architect-VBScript-Library](https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library) | 35 | 19 | 6 | BSD-2-Clause | 2026-01-16 | Library of wrappers and scripts for Enterprise Architect automation |

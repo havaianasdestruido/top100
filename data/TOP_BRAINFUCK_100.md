@@ -1,6 +1,6 @@
 # Top 100 Brainfuck repositories on GitHub
 
-Ranked by stars. GitHub reports **2,747** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **2,752** total repositories matching `language:Brainfuck`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Ranked by stars. GitHub reports **2,747** total repositories matching `language:
 | 23 | [soirihiroka/bf-jit-rs](https://github.com/soirihiroka/bf-jit-rs) | 59 | 2 | 1 | MIT | 2026-01-26 | A Brainfuck JIT compiler written in Rust. |
 | 24 | [Alex-Velez/raybit](https://github.com/Alex-Velez/raybit) | 59 | 2 | 1 | MIT | 2024-09-10 | Brainfuck bindings for Raylib! |
 | 25 | [MrxSiN/YouTubeHideAds](https://github.com/MrxSiN/YouTubeHideAds) | 53 | 2 | 3 | GPL-3.0 | 2026-12-27 | Hide ads and SponsorBlock for YouTube, as an Xposed module with Brainfuck feature policies and XAX host bindings. |
-| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 53 | 1 | 0 | — | 2026-12-30 | Profile Config |
+| 26 | [Kourva/Kourva](https://github.com/Kourva/Kourva) | 53 | 1 | 0 | — | 2026-12-31 | Profile Config |
 | 27 | [hugopeixoto/mergesort](https://github.com/hugopeixoto/mergesort) | 50 | 18 | 4 | — | 2021-10-03 | Mergesort implemented in different languages |
 | 28 | [rdebath/LostKingdom](https://github.com/rdebath/LostKingdom) | 48 | 2 | 0 | — | 2025-04-25 | Jon Ripley's Brainfuck Lost Kingdom running in your browser. |
 | 29 | [shinbatsu/Brainfuck](https://github.com/shinbatsu/Brainfuck) | 45 | 1 | 0 | MIT | 2025-07-30 | List of Simple BrainFuck (.bf)  code examples written by me |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **2,747** total repositories matching `language:
 | 54 | [arkark/15puzzle-brainfuck](https://github.com/arkark/15puzzle-brainfuck) | 20 | 5 | 0 | MIT | 2020-10-21 | A 15 puzzle written in Brainfuck |
 | 55 | [MrxSiN/PixelPhotosEvolved](https://github.com/MrxSiN/PixelPhotosEvolved) | 19 | 1 | 0 | MIT | 2026-12-23 | Unlimited Original Backup with Video Boost and Library Management. |
 | 56 | [if-not-nil/dots](https://github.com/if-not-nil/dots) | 19 | 0 | 0 | — | 2026-10-05 | .files |
-| 57 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 19 | 11 | 0 | MIT | 2026-12-30 | OpenWrt firmware compile scripts with kernel 7.3.y |
+| 57 | [mgz0227/OpenWrt_x86](https://github.com/mgz0227/OpenWrt_x86) | 19 | 11 | 0 | MIT | 2026-12-31 | OpenWrt firmware compile scripts with kernel 7.3.y |
 | 58 | [Omnija/Medarot-9-3ds-Translations](https://github.com/Omnija/Medarot-9-3ds-Translations) | 18 | 3 | 0 | — | 2026-04-05 | Translation for Medarots 9 - Metabee/Rokusho Version |
 | 59 | [OnyedikaBenjamin/Codecraft-Core-Principles](https://github.com/OnyedikaBenjamin/Codecraft-Core-Principles) | 18 | 0 | 0 | — | 2024-03-24 |  |
 | 60 | [zhifeiyzf/aoapc-bac1nd](https://github.com/zhifeiyzf/aoapc-bac1nd) | 18 | 3 | 0 | GPL-3.0 | 2019-06-21 | 算法竞赛入门经典（第一版）例题代码 |

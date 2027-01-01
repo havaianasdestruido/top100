@@ -1,12 +1,12 @@
 # Top 100 Ballerina repositories on GitHub
 
-Ranked by stars. GitHub reports **5,635** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,634** total repositories matching `language:Ballerina`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,886 | 848 | 1,781 | Apache-2.0 | 2026-12-29 | The Ballerina Programming Language |
-| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 74 | 15 | Apache-2.0 | 2026-12-29 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
-| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,513 | Apache-2.0 | 2026-12-23 | The Ballerina Library |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,886 | 848 | 1,784 | Apache-2.0 | 2026-12-29 | The Ballerina Programming Language |
+| 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 15 | Apache-2.0 | 2026-12-29 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
+| 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,515 | Apache-2.0 | 2026-12-23 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
 | 5 | [ballerina-platform/module-ballerina-jwt](https://github.com/ballerina-platform/module-ballerina-jwt) | 130 | 35 | 5 | Apache-2.0 | 2026-12-23 | Ballerina JWT module. |
 | 6 | [ballerina-platform/module-ballerina-grpc](https://github.com/ballerina-platform/module-ballerina-grpc) | 130 | 50 | 3 | Apache-2.0 | 2026-10-22 | Ballerina gRPC Module |
@@ -20,7 +20,7 @@ Ranked by stars. GitHub reports **5,635** total repositories matching `language:
 | 14 | [ballerina-platform/openapi-connectors](https://github.com/ballerina-platform/openapi-connectors) | 119 | 64 | 4 | Apache-2.0 | 2026-11-26 | Generate Ballerina connector with OpenAPI definition |
 | 15 | [ballerina-platform/module-ballerinax-twilio](https://github.com/ballerina-platform/module-ballerinax-twilio) | 116 | 50 | 2 | Apache-2.0 | 2026-12-07 |  |
 | 16 | [ballerina-platform/module-ballerina-soap](https://github.com/ballerina-platform/module-ballerina-soap) | 116 | 35 | 1 | Apache-2.0 | 2026-10-22 |  |
-| 17 | [ballerina-platform/module-ballerinax-mysql](https://github.com/ballerina-platform/module-ballerinax-mysql) | 116 | 51 | 6 | Apache-2.0 | 2026-12-18 | Ballerina mysql Module |
+| 17 | [ballerina-platform/module-ballerinax-mysql](https://github.com/ballerina-platform/module-ballerinax-mysql) | 116 | 51 | 6 | Apache-2.0 | 2027-01-01 | Ballerina mysql Module |
 | 18 | [ballerina-platform/module-ballerinax-salesforce](https://github.com/ballerina-platform/module-ballerinax-salesforce) | 116 | 56 | 2 | Apache-2.0 | 2026-12-18 |  |
 | 19 | [ballerina-platform/module-ballerina-log](https://github.com/ballerina-platform/module-ballerina-log) | 116 | 47 | 2 | Apache-2.0 | 2026-12-23 | Ballerina log Module |
 | 20 | [ballerina-platform/module-ballerinax-java.jdbc](https://github.com/ballerina-platform/module-ballerinax-java.jdbc) | 115 | 41 | 2 | Apache-2.0 | 2026-12-09 | Ballerina JDBC Module |
@@ -101,6 +101,6 @@ Ranked by stars. GitHub reports **5,635** total repositories matching `language:
 | 95 | [ballerina-platform/module-ballerina-data.jsondata](https://github.com/ballerina-platform/module-ballerina-data.jsondata) | 21 | 20 | 6 | Apache-2.0 | 2026-12-04 | The Ballerina JSON Data Library is a comprehensive toolkit designed to facilitate the handling and manipulation of JS... |
 | 96 | [oracle/ballerina-oci](https://github.com/oracle/ballerina-oci) | 19 | 6 | 2 | Apache-2.0 | 2020-04-02 | OCI Module for Ballerina |
 | 97 | [prabath/ballerina-security](https://github.com/prabath/ballerina-security) | 18 | 10 | 0 | Apache-2.0 | 2020-01-08 | Ballerina is a cloud native programming language, which makes it easy to write microservices that integrate APIs. Her... |
-| 98 | [ballerina-guides/gcp-microservices-demo](https://github.com/ballerina-guides/gcp-microservices-demo) | 18 | 44 | 1 | Apache-2.0 | 2026-08-06 | Ballerina Implementation of GCP Online Boutique Sample |
+| 98 | [ballerina-guides/gcp-microservices-demo](https://github.com/ballerina-guides/gcp-microservices-demo) | 18 | 43 | 1 | Apache-2.0 | 2026-08-06 | Ballerina Implementation of GCP Online Boutique Sample |
 | 99 | [ballerina-platform/module-ballerina-mcp](https://github.com/ballerina-platform/module-ballerina-mcp) | 18 | 16 | 6 | Apache-2.0 | 2026-12-14 | The Model Context Protocol (MCP) is an open standard that enables AI models to securely access external data and tools. |
 | 100 | [ballerina-platform/module-ballerinax-aws.dynamodbstreams](https://github.com/ballerina-platform/module-ballerinax-aws.dynamodbstreams) | 17 | 8 | 2 | Apache-2.0 | 2026-10-15 | This Ballerina module facilitates to interact with the AWS DynamoDB Streams. |

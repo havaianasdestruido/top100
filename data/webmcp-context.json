@@ -1,10 +1,10 @@
 {
  "schema": "top100.webmcp-context/1",
- "generated_at": "2026-12-31T04:05:34Z",
+ "generated_at": "2027-01-01T04:19:49Z",
  "faq": [
   {
    "q": "What are the top GitHub repositories by stars right now?",
-   "a": "As of 31 December 2026, the most-starred repositories on GitHub are morluto/rea with 517,395 stars, public-apis/public-apis with 507,430, freeCodeCamp/freeCodeCamp with 460,737, EbookFoundation/free-programming-books with 404,616 and openclaw/openclaw with 397,157. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
+   "a": "As of 1 January 2027, the most-starred repositories on GitHub are morluto/rea with 518,498 stars, public-apis/public-apis with 507,632, freeCodeCamp/freeCodeCamp with 460,770, EbookFoundation/free-programming-books with 404,653 and openclaw/openclaw with 397,222. Top100 rebuilds this ranking daily from the GitHub Search API, so the table above is never more than a day old."
   },
   {
    "q": "Where can I find a top 100 GitHub repositories list?",
@@ -32,7 +32,7 @@
   },
   {
    "q": "What is the average number of GitHub stars and how do repos rank by stars?",
-   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 546 stars and the mean is 8,427, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,161 for Python. See the statistics table for the per-language thresholds."
+   "a": "GitHub ranks repositories by stargazers_count. Across the 9,616 repositories in Top100's lists the median is 547 stars and the mean is 8,444, but the distribution is heavily skewed: the bar to enter a top 100 ranges from 0 stars for GraphQL to 64,227 for Python. See the statistics table for the per-language thresholds."
   },
   {
    "q": "Is the Top100 dataset free to use?",
@@ -64,7 +64,7 @@
   },
   {
    "q": "How should I cite or attribute the dataset?",
-   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 31 December 2026”. The per-page refresh timestamps are the version identifier, since the data changes daily."
+   "a": "Link to this site or to the repository, and credit GitHub as the source of the metadata. A reasonable citation is “Top 100 GitHub repositories by language, havaianasdestruido/top100, data refreshed 1 January 2027”. The per-page refresh timestamps are the version identifier, since the data changes daily."
   }
  ],
  "docs": [

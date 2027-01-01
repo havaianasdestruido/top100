@@ -7,7 +7,7 @@ Ranked by stars. GitHub reports **1,173** total repositories matching `language:
 | 1 | [kaienfr/Font](https://github.com/kaienfr/Font) | 406 | 265 | 0 | — | 2014-03-14 |  |
 | 2 | [makenowjust/quine](https://github.com/makenowjust/quine) | 349 | 11 | 0 | NOASSERTION | 2026-12-03 | Quine Museum |
 | 3 | [uobdv/Design-Verification](https://github.com/uobdv/Design-Verification) | 70 | 22 | 0 | — | 2026-10-01 | Course content for the University of Bristol Design Verification course. |
-| 4 | [gobo-eiffel/gobo](https://github.com/gobo-eiffel/gobo) | 66 | 26 | 11 | MIT | 2026-12-30 | Gobo Eiffel is an open-source collection of compilers, tools and libraries for the Eiffel programming language. |
+| 4 | [gobo-eiffel/gobo](https://github.com/gobo-eiffel/gobo) | 66 | 26 | 11 | MIT | 2026-12-31 | Gobo Eiffel is an open-source collection of compilers, tools and libraries for the Eiffel programming language. |
 | 5 | [MagerValp/ArcadeGameSelector](https://github.com/MagerValp/ArcadeGameSelector) | 62 | 8 | 5 | — | 2022-05-04 | Amiga game menu |
 | 6 | [EiffelSoftware/EiffelStudio](https://github.com/EiffelSoftware/EiffelStudio) | 55 | 27 | 4 | NOASSERTION | 2025-06-25 | Public mirror of https://svn.eiffel.com/eiffelstudio-public/trunk with 12 months delay, see https://github.com/Eiffel... |
 | 7 | [EiffelWebFramework/EWF](https://github.com/EiffelWebFramework/EWF) | 46 | 26 | 65 | NOASSERTION | 2024-03-20 | Eiffel Web Framework -- Provide a common framework to build easily web server application in Eiffel (portable on vari... |

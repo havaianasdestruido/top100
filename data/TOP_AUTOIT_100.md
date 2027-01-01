@@ -1,23 +1,23 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,783** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,782** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,365 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,969 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,426 | 331 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,521 | 397 | 121 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,364 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,968 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,432 | 332 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,521 | 397 | 122 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
 | 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,275 | 809 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
-| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,530 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
+| 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,536 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,351 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 918 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
 | 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
-| 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 779 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
+| 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 778 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
 | 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 109 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
 | 12 | [Enyby/APK-Info](https://github.com/Enyby/APK-Info) | 513 | 81 | 25 | — | 2023-03-28 | APK-Info is a Windows tool to get detailed info about an apk file. |
 | 13 | [chall32/LDWin](https://github.com/chall32/LDWin) | 512 | 58 | 26 | — | 2016-11-23 | Link Discovery for Windows |
-| 14 | [KovaaK/SensitivityMatcher](https://github.com/KovaaK/SensitivityMatcher) | 482 | 29 | 14 | GPL-3.0 | 2022-10-27 | Script that can be used to convert your mouse sensitivity between different 3D games. |
+| 14 | [KovaaK/SensitivityMatcher](https://github.com/KovaaK/SensitivityMatcher) | 482 | 28 | 14 | GPL-3.0 | 2022-10-27 | Script that can be used to convert your mouse sensitivity between different 3D games. |
 | 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 459 | 88 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
 | 16 | [V1V1/OffensiveAutoIt](https://github.com/V1V1/OffensiveAutoIt) | 447 | 60 | 4 | BSD-2-Clause | 2022-02-24 | Offensive tooling notes and experiments in AutoIt v3 (https://www.autoitscript.com/site/autoit/) |
 | 17 | [KurtisLiggett/Simple-IP-Config](https://github.com/KurtisLiggett/Simple-IP-Config) | 408 | 56 | 26 | GPL-3.0 | 2023-12-07 | View and change your local IP addresses. |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **5,783** total repositories matching `language:
 | 25 | [bobsayshilol/luajit-decomp](https://github.com/bobsayshilol/luajit-decomp) | 277 | 94 | 2 | — | 2021-09-05 | LuaJIT decompiler |
 | 26 | [jschicht/LogFileParser](https://github.com/jschicht/LogFileParser) | 220 | 28 | 2 | MIT | 2026-06-05 | Parser for $LogFile on NTFS |
 | 27 | [Universal-Rom-Tools/Universal-XML-Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) | 198 | 43 | 86 | — | 2019-02-27 | Scraper de Rom |
-| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 188 | 65 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
+| 28 | [x-cod3r/Remote-administration-tools-archive](https://github.com/x-cod3r/Remote-administration-tools-archive) | 188 | 66 | 3 | — | 2023-10-03 | Here are +200 different rats some with source code |
 | 29 | [broodplank/APKtoJava](https://github.com/broodplank/APKtoJava) | 186 | 53 | 9 | — | 2014-06-01 | Decompile your APKs easily (to java/smali or/and resource) |
 | 30 | [EsportToys/TPMouse](https://github.com/EsportToys/TPMouse) | 157 | 4 | 0 | GPL-3.0 | 2025-05-13 | A virtual trackball for Windows, via vim-like homerow controls. |
 | 31 | [sucresware/voicemeeter-activator-autoit](https://github.com/sucresware/voicemeeter-activator-autoit) | 156 | 14 | 8 | — | 2020-08-01 | VoiceMeeter Potato activator, written in AutoIt3 |
@@ -49,7 +49,7 @@ Ranked by stars. GitHub reports **5,783** total repositories matching `language:
 | 43 | [jmclaren7/windows-setup-helper](https://github.com/jmclaren7/windows-setup-helper) | 95 | 15 | 2 | NOASSERTION | 2026-12-15 | GUI for Windows Installer to access tools and select installer automations from WinPE |
 | 44 | [ChackBR/MyBot_v7](https://github.com/ChackBR/MyBot_v7) | 94 | 55 | 0 | GPL-3.0 | 2021-11-24 | mybot.run v7.x.x - A Free Clash of Clans bot |
 | 45 | [xwxbug/autoit-cn](https://github.com/xwxbug/autoit-cn) | 94 | 42 | 3 | — | 2018-06-02 | AutoIt script software translate and enhancement.(EN2CHS) |
-| 46 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 88 | 3 | 17 | — | 2026-12-29 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 46 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 92 | 3 | 15 | — | 2026-12-29 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
 | 47 | [chriv/dynephant](https://github.com/chriv/dynephant) | 82 | 22 | 6 | MIT | 2025-03-01 | Dynamic DNS client for Windows (currently for dynv6) |
 | 48 | [TheAlienDoctor/minecraft-resource-pack-converter](https://github.com/TheAlienDoctor/minecraft-resource-pack-converter) | 79 | 4 | 14 | NOASSERTION | 2024-10-14 | Converts Minecraft resource packs between versions (Bedrock and Java) |
 | 49 | [xbebenk/MBR_xbebenkMod](https://github.com/xbebenk/MBR_xbebenkMod) | 79 | 33 | 1 | GPL-3.0 | 2026-12-29 |  |
@@ -60,8 +60,8 @@ Ranked by stars. GitHub reports **5,783** total repositories matching `language:
 | 54 | [codebroken/BrokenBot](https://github.com/codebroken/BrokenBot) | 74 | 52 | 25 | GPL-3.0 | 2020-10-01 | Best Free Clash of Clans Bot - Brokenbot |
 | 55 | [philpw99/Stash_Helper](https://github.com/philpw99/Stash_Helper) | 73 | 2 | 0 | MIT | 2026-02-08 | This is a little helper program for the excellent StashApp in Windows. |
 | 56 | [dragana-r/autoit-winhttp](https://github.com/dragana-r/autoit-winhttp) | 72 | 21 | 5 | — | 2021-12-08 | Automatically exported from code.google.com/p/autoit-winhttp |
-| 57 | [angel333/infinimouse](https://github.com/angel333/infinimouse) | 71 | 8 | 2 | MIT | 2016-12-09 | If you move mouse to one border, it'll come from the other. |
-| 58 | [SteamCustomizer/Manager](https://github.com/SteamCustomizer/Manager) | 70 | 10 | 7 | GPL-3.0 | 2019-10-12 |  |
+| 57 | [SteamCustomizer/Manager](https://github.com/SteamCustomizer/Manager) | 70 | 10 | 7 | GPL-3.0 | 2019-10-12 |  |
+| 58 | [angel333/infinimouse](https://github.com/angel333/infinimouse) | 70 | 8 | 2 | MIT | 2016-12-09 | If you move mouse to one border, it'll come from the other. |
 | 59 | [Devil4ngle/Idle_Slayer_Script](https://github.com/Devil4ngle/Idle_Slayer_Script) | 68 | 28 | 1 | MIT | 2026-12-28 | This project automates gameplay in the game Idle Slayer. |
 | 60 | [caustic-kronos/BotsHub](https://github.com/caustic-kronos/BotsHub) | 62 | 37 | 20 | NOASSERTION | 2026-09-03 | Hub for GW Bots |
 | 61 | [maxkingmax/OnekeyUnlock163music](https://github.com/maxkingmax/OnekeyUnlock163music) | 62 | 5 | 3 | — | 2023-07-03 | Win10系统下一键部署nondanee 的“解锁网易云音乐客户端变灰歌曲” |

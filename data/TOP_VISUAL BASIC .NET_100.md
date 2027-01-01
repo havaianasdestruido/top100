@@ -1,14 +1,14 @@
 # Top 100 Visual Basic .NET repositories on GitHub
 
-Ranked by stars. GitHub reports **25,925** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,928** total repositories matching `language:Visual Basic .NET`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 28,086 | 2,567 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
-| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,826 | 4,414 | 6,884 | MIT | 2026-12-31 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
-| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,682 | 312 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
+| 1 | [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 28,132 | 2,569 | 10 | — | 2026-06-18 | 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　... |
+| 2 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,826 | 4,415 | 6,891 | MIT | 2026-12-31 | The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. |
+| 3 | [C0nw0nk/Nginx-Lua-Anti-DDoS](https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS) | 1,683 | 312 | 0 | MIT | 2026-12-14 | A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired... |
 | 4 | [NiclasOlofsson/MiNET](https://github.com/NiclasOlofsson/MiNET) | 882 | 193 | 23 | NOASSERTION | 2026-10-21 | A (not so) basic Minecraft Pocket Edition server written in C# |
-| 5 | [NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle) | 841 | 107 | 21 | MIT | 2026-12-31 | NetSparkle is a C#, cross-platform, highly-configurable software update framework with pre-built UI for .NET develope... |
+| 5 | [NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle) | 840 | 107 | 21 | MIT | 2026-12-31 | NetSparkle is a C#, cross-platform, highly-configurable software update framework with pre-built UI for .NET develope... |
 | 6 | [CiscoDevNet/netprog_basics](https://github.com/CiscoDevNet/netprog_basics) | 772 | 458 | 14 | MIT | 2026-12-23 | Code, Examples, and Resources for the Network Programmability Basics Video Course |
 | 7 | [aliyun/aliyun-openapi-net-sdk](https://github.com/aliyun/aliyun-openapi-net-sdk) | 545 | 610 | 25 | NOASSERTION | 2026-12-30 | The Alibaba Cloud V1.0 SDK will soon enter the Basic Security Maintenance phase and is no longer recommended for use.... |
 | 8 | [kunzmi/managedCuda](https://github.com/kunzmi/managedCuda) | 509 | 91 | 49 | NOASSERTION | 2026-07-21 | ManagedCUDA aims an easy integration of NVidia's CUDA in .net applications written in C#, Visual Basic or any other .... |
@@ -19,13 +19,13 @@ Ranked by stars. GitHub reports **25,925** total repositories matching `language
 | 13 | [zszszszsz/.config](https://github.com/zszszszsz/.config) | 384 | 97 | 41 | MIT | 2023-10-05 | # # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # ... |
 | 14 | [GeorgRottensteiner/C64Studio](https://github.com/GeorgRottensteiner/C64Studio) | 352 | 45 | 11 | NOASSERTION | 2026-12-29 | C64Studio is a .NET based IDE specializing in game development for the C64 in assembler and BASIC |
 | 15 | [dotnet/vblang](https://github.com/dotnet/vblang) | 334 | 72 | 452 | — | 2024-12-18 | The home for design of the Visual Basic .NET programming language and runtime library. |
-| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 317 | 80 | 0 | MIT | 2026-12-30 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
+| 16 | [XiHanFun/XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp) | 317 | 80 | 0 | MIT | 2027-01-01 | 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Mul... |
 | 17 | [pgvector/pgvector-dotnet](https://github.com/pgvector/pgvector-dotnet) | 307 | 30 | 2 | MIT | 2026-12-30 | pgvector support for .NET (C#, F#, and Visual Basic) |
 | 18 | [Yortw/RSSDP](https://github.com/Yortw/RSSDP) | 298 | 66 | 5 | MIT | 2026-01-07 | Really Simple Service Discovery Protocol - a 100% .Net implementation of the SSDP protocol for publishing custom/basi... |
-| 19 | [craigmj/json4lua](https://github.com/craigmj/json4lua) | 292 | 159 | 8 | — | 2024-10-02 | JSON (Javascript Object Notation - http://www.json.org) encoding / decoding module for Lua, and very basic JSON RPC m... |
+| 19 | [craigmj/json4lua](https://github.com/craigmj/json4lua) | 293 | 158 | 8 | — | 2024-10-02 | JSON (Javascript Object Notation - http://www.json.org) encoding / decoding module for Lua, and very basic JSON RPC m... |
 | 20 | [otuncelli/Scalable-Vector-Graphics-Plugin-for-Paint.NET](https://github.com/otuncelli/Scalable-Vector-Graphics-Plugin-for-Paint.NET) | 274 | 24 | 2 | GPL-2.0 | 2025-04-30 | This is a paint.net filetype plugin for loading SVG (Scalable Vector Graphics) and its compressed variant SVGZ files.... |
-| 21 | [thrillfall/nextcloud-gpodder](https://github.com/thrillfall/nextcloud-gpodder) | 272 | 14 | 3 | AGPL-3.0 | 2026-12-25 | nextcloud app that replicates basic gpodder.net api |
-| 22 | [ManojKumarPatnaik/Major-project-list](https://github.com/ManojKumarPatnaik/Major-project-list) | 272 | 52 | 6 | MIT | 2025-07-29 | A list of practical projects that anyone can solve in any programming language (See solutions). These projects are di... |
+| 21 | [ManojKumarPatnaik/Major-project-list](https://github.com/ManojKumarPatnaik/Major-project-list) | 273 | 52 | 6 | MIT | 2025-07-29 | A list of practical projects that anyone can solve in any programming language (See solutions). These projects are di... |
+| 22 | [thrillfall/nextcloud-gpodder](https://github.com/thrillfall/nextcloud-gpodder) | 272 | 14 | 3 | AGPL-3.0 | 2026-12-25 | nextcloud app that replicates basic gpodder.net api |
 | 23 | [mattfeltonma/azure-network-journey](https://github.com/mattfeltonma/azure-network-journey) | 241 | 94 | 0 | MIT | 2025-01-16 | This repository contains a collection of core networking patterns starting from basic to advanced. The goal is to ass... |
 | 24 | [aspnetrun/run-aspnetcore-basics](https://github.com/aspnetrun/run-aspnetcore-basics) | 235 | 91 | 3 | MIT | 2024-03-19 | Implementation of Real-World example in One Solution - One Project for web application development with Asp.Net Core ... |
 | 25 | [netjson/netjson](https://github.com/netjson/netjson) | 203 | 24 | 19 | — | 2024-11-28 | NetJSON is a data interchange format for encoding the basic building blocks of networks. |
@@ -34,7 +34,7 @@ Ranked by stars. GitHub reports **25,925** total repositories matching `language
 | 28 | [aspnet/BasicMiddleware](https://github.com/aspnet/BasicMiddleware) | 168 | 83 | 0 | Apache-2.0 | 2018-12-04 | [Archived] Basic middleware components for ASP.NET Core. Project moved to https://github.com/aspnet/AspNetCore |
 | 29 | [jaredpar/basic-reference-assemblies](https://github.com/jaredpar/basic-reference-assemblies) | 168 | 21 | 8 | MIT | 2026-11-10 | Produce NuPkg files that have .NET Reference assemblies as resources |
 | 30 | [techwithtim/Number-Guesser-Neural-Net](https://github.com/techwithtim/Number-Guesser-Neural-Net) | 157 | 94 | 2 | — | 2024-10-17 | This program allows the user to draw a number on the screen and have the program take a guess of which digit it is. T... |
-| 31 | [Don-No7/Hack-SQL](https://github.com/Don-No7/Hack-SQL) | 156 | 25 | 7 | — | 2024-06-19 | -- -- File generated with SQLiteStudio v3.2.1 on Sun Feb 7 14:58:28 2021 -- -- Text encoding used: System -- PRAGMA f... |
+| 31 | [Don-No7/Hack-SQL](https://github.com/Don-No7/Hack-SQL) | 157 | 25 | 7 | — | 2024-06-19 | -- -- File generated with SQLiteStudio v3.2.1 on Sun Feb 7 14:58:28 2021 -- -- Text encoding used: System -- PRAGMA f... |
 | 32 | [MIC-DKFZ/basic_unet_example](https://github.com/MIC-DKFZ/basic_unet_example) | 153 | 43 | 6 | Apache-2.0 | 2024-07-25 | An example project of how to use a U-Net for segmentation on medical images with PyTorch. |
 | 33 | [FritzAndFriends/SharpSite](https://github.com/FritzAndFriends/SharpSite) | 146 | 44 | 76 | MIT | 2026-04-30 | A basic CMS built with .NET 9 and Blazor |
 | 34 | [matthewblott/simple_aspnet_auth](https://github.com/matthewblott/simple_aspnet_auth) | 146 | 14 | 0 | MIT | 2026-10-27 | Simple ASP.NET Authorisation boilerplate project. No EF, no database, no IdentityServer4 just a basic logging in syst... |

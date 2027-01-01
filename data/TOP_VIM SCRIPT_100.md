@@ -11,7 +11,7 @@ Ranked by stars. GitHub reports **3,464** total repositories matching `language:
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,752 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
 | 6 | [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) | 1,422 | 190 | 0 | — | 2026-07-13 | :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim. |
 | 7 | [lambdalisue/vim-fern](https://github.com/lambdalisue/vim-fern) | 1,358 | 55 | 21 | MIT | 2026-12-27 | 🌿 General purpose asynchronous tree viewer written in Pure Vim script |
-| 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 981 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
+| 8 | [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim) | 982 | 58 | 5 | MIT | 2026-06-18 | async completion in pure vim script for vim8 and neovim |
 | 9 | [MaxMEllon/vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | 965 | 37 | 12 | MIT | 2021-01-12 | :flashlight: [Vim script] JSX and TSX syntax pretty highlighting for vim. |
 | 10 | [lymslive/vimllearn](https://github.com/lymslive/vimllearn) | 887 | 113 | 1 | NOASSERTION | 2023-12-01 | A book for VimL Script language |
 | 11 | [Shougo/vimfiler.vim](https://github.com/Shougo/vimfiler.vim) | 883 | 77 | 2 | NOASSERTION | 2024-05-20 | :file_folder: Powerful file explorer implemented by Vim script |
@@ -87,7 +87,7 @@ Ranked by stars. GitHub reports **3,464** total repositories matching `language:
 | 81 | [mtwb47/dwmricer](https://github.com/mtwb47/dwmricer) | 38 | 9 | 0 | — | 2021-07-20 | DWM Auto Install and Ricing Script |
 | 82 | [machakann/vim-Verdin](https://github.com/machakann/vim-Verdin) | 37 | 2 | 0 | — | 2022-05-29 | An omni completion function for Vim script |
 | 83 | [khaveesh/vim-fish-syntax](https://github.com/khaveesh/vim-fish-syntax) | 37 | 1 | 1 | MIT | 2023-02-17 | Syntax and ftplugin files for fish shell scripts |
-| 84 | [joeytwiddle/dotfiles](https://github.com/joeytwiddle/dotfiles) | 35 | 6 | 0 | — | 2026-11-01 | Config scripts I use in my $HOME for various Linux apps |
+| 84 | [joeytwiddle/dotfiles](https://github.com/joeytwiddle/dotfiles) | 35 | 6 | 0 | — | 2026-12-31 | Config scripts I use in my $HOME for various Linux apps |
 | 85 | [idbrii/daveconfig](https://github.com/idbrii/daveconfig) | 35 | 4 | 0 | — | 2026-12-16 | A collection of settings and tiny scripts for many things. Note: only main branch is safe! |
 | 86 | [GatoImorrivel/GAR](https://github.com/GatoImorrivel/GAR) | 35 | 2 | 0 | MIT | 2021-10-25 | Gato's Auto Ricer - GAR |
 | 87 | [lambdalisue/vim-backslash](https://github.com/lambdalisue/vim-backslash) | 34 | 2 | 0 | MIT | 2024-02-23 | Automatically insert a leading backslash when editing Vim scripts |

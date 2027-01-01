@@ -33,7 +33,7 @@ Ranked by stars. GitHub reports **324** total repositories matching `language:Fa
 | 27 | [zkat/facile](https://github.com/zkat/facile) | 5 | 1 | 0 | — | 2015-01-13 | CouchDB view server for Factor |
 | 28 | [kusumotonorio/karakuri](https://github.com/kusumotonorio/karakuri) | 5 | 0 | 0 | — | 2020-02-09 | A hierarchical finite state machine library for Factor |
 | 29 | [eungju/factor-vocabs](https://github.com/eungju/factor-vocabs) | 5 | 1 | 0 | — | 2012-06-20 | Factor Vocabs |
-| 30 | [samueltardieu/factor-xbee](https://github.com/samueltardieu/factor-xbee) | 4 | 1 | 1 | — | 2026-12-04 | Factor XBee low-level library |
+| 30 | [samueltardieu/factor-xbee](https://github.com/samueltardieu/factor-xbee) | 4 | 1 | 2 | — | 2026-12-31 | Factor XBee low-level library |
 | 31 | [SomeUnusualGames/Flag-Wars-2](https://github.com/SomeUnusualGames/Flag-Wars-2) | 4 | 0 | 0 | — | 2023-01-21 | Source code for the game Flag Wars 2 made in Factor |
 | 32 | [mariari/Misc-Stack-Scripts](https://github.com/mariari/Misc-Stack-Scripts) | 4 | 0 | 0 | — | 2024-12-19 | Various scripts in Forth and Factor |
 | 33 | [MarkRdgOx/fr8x-editor](https://github.com/MarkRdgOx/fr8x-editor) | 4 | 4 | 2 | — | 2019-07-30 | A PC based editor for data files from the Roland FR-8x V-Accordion. |
@@ -65,34 +65,34 @@ Ranked by stars. GitHub reports **324** total repositories matching `language:Fa
 | 59 | [ruliana/Factor-101](https://github.com/ruliana/Factor-101) | 2 | 0 | 0 | — | 2012-03-25 | Learning the Factor Language |
 | 60 | [Capital-EX/bresenham](https://github.com/Capital-EX/bresenham) | 2 | 0 | 0 | — | 2022-04-09 | Implementation of bresenham's alogirthm in Factor |
 | 61 | [jdan/factor-docker](https://github.com/jdan/factor-docker) | 2 | 0 | 0 | — | 2020-10-03 | Learning what this Docker thing is by way of a Factor web server |
-| 62 | [cwalston/spotlight.factor](https://github.com/cwalston/spotlight.factor) | 2 | 0 | 0 | — | 2013-11-19 | Spotlight search wrapper for Mac OS X. |
-| 63 | [jckarter/zissou](https://github.com/jckarter/zissou) | 2 | 1 | 0 | — | 2012-03-08 | Zissou Factor Talk |
-| 64 | [factor/factor-rosetta-code](https://github.com/factor/factor-rosetta-code) | 2 | 1 | 1 | — | 2026-11-02 | Clone of RosettaCode solutions for Factor |
-| 65 | [nomennescio/coderunner-factor](https://github.com/nomennescio/coderunner-factor) | 2 | 0 | 0 | LGPL-3.0 | 2022-01-16 | Coderunner for Factor |
-| 66 | [takano32/factor-FizzBuzz](https://github.com/takano32/factor-FizzBuzz) | 2 | 0 | 0 | — | 2012-04-25 | Fizz Buzz in Factor |
-| 67 | [andreaferretti/factor-packages](https://github.com/andreaferretti/factor-packages) | 2 | 1 | 0 | — | 2014-12-17 |  |
-| 68 | [julius383/asemica-factor](https://github.com/julius383/asemica-factor) | 2 | 0 | 0 | — | 2020-04-16 | Re-implementation of linenoise/asemica a document based cipher |
-| 69 | [letoh/hello-x11-factor](https://github.com/letoh/hello-x11-factor) | 2 | 0 | 0 | — | 2012-05-27 | a starter example for factor's x11 binding |
-| 70 | [catb0t/pedant-linter](https://github.com/catb0t/pedant-linter) | 2 | 0 | 0 | NOASSERTION | 2018-02-02 | A pedant looking over your shoulder, nagging you about missing help articles and examples. |
-| 71 | [phred/qr-codes](https://github.com/phred/qr-codes) | 2 | 1 | 0 | — | 2011-01-31 | vocabulary to generate QR codes in Factor, uses Google Charts API to generate images |
-| 72 | [tohava/cpuguard](https://github.com/tohava/cpuguard) | 2 | 0 | 0 | — | 2012-06-29 | Automatically kills processes that use too much CPU |
-| 73 | [kidd/quotes](https://github.com/kidd/quotes) | 2 | 0 | 0 | — | 2020-04-29 | Display random quotes from a file |
-| 74 | [davespanton/factor-git-utils](https://github.com/davespanton/factor-git-utils) | 2 | 0 | 0 | — | 2013-09-26 |  |
-| 75 | [mdm/adventofcode2016](https://github.com/mdm/adventofcode2016) | 2 | 0 | 0 | — | 2021-11-03 | Advent of Code 2016 solutions in Factor |
-| 76 | [andreaferretti/factor-package-manager](https://github.com/andreaferretti/factor-package-manager) | 2 | 1 | 0 | — | 2014-12-18 |  |
-| 77 | [defaultxr/factor-supercollider](https://github.com/defaultxr/factor-supercollider) | 2 | 0 | 0 | — | 2025-06-23 | SuperCollider interface for Factor. |
-| 78 | [seanpm2001/Learn-Factor](https://github.com/seanpm2001/Learn-Factor) | 2 | 1 | 0 | GPL-3.0 | 2022-09-17 | A repository for showcasing my knowledge of the Factor programming language, and continuing to learn the language. |
-| 79 | [JosephOziel/5050BrainF](https://github.com/JosephOziel/5050BrainF) | 2 | 0 | 0 | MIT | 2024-05-09 | just Brainfuck but the commands + - < > have a 50% chance of doing their function or doing nothing. |
-| 80 | [defaultxr/search-by-example](https://github.com/defaultxr/search-by-example) | 1 | 0 | 0 | — | 2024-09-24 | Search Factor words by example. |
-| 81 | [phred/facsimile](https://github.com/phred/facsimile) | 1 | 0 | 0 | — | 2011-05-22 | Put your Factor image in the copy machine |
-| 82 | [obfusk/playing-with-factor](https://github.com/obfusk/playing-with-factor) | 1 | 0 | 0 | — | 2015-09-05 |  |
-| 83 | [k7f/FogFreeze](https://github.com/k7f/FogFreeze) | 1 | 0 | 0 | — | 2012-07-17 |  |
-| 84 | [ArnautDaniel/factor-jpeg](https://github.com/ArnautDaniel/factor-jpeg) | 1 | 0 | 0 | MIT | 2022-01-07 | jpeg encoding/decoder native to factor |
-| 85 | [inivekin/base16-factor](https://github.com/inivekin/base16-factor) | 1 | 0 | 0 | — | 2021-03-03 |  |
-| 86 | [cpennington/advent-of-code-2022](https://github.com/cpennington/advent-of-code-2022) | 1 | 0 | 0 | — | 2022-12-14 |  |
-| 87 | [mrjbq7/factory](https://github.com/mrjbq7/factory) | 1 | 0 | 0 | — | 2024-11-06 |  |
-| 88 | [catb0t/anticsrf.factor](https://github.com/catb0t/anticsrf.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-15 | super simple, single-file anti-cross-site request forgery (CSRF) module for server APIs |
-| 89 | [Aneesh495/venturi](https://github.com/Aneesh495/venturi) | 1 | 0 | 0 | MIT | 2026-12-30 | Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH |
+| 62 | [Aneesh495/venturi](https://github.com/Aneesh495/venturi) | 2 | 0 | 0 | MIT | 2026-12-30 | Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH |
+| 63 | [cwalston/spotlight.factor](https://github.com/cwalston/spotlight.factor) | 2 | 0 | 0 | — | 2013-11-19 | Spotlight search wrapper for Mac OS X. |
+| 64 | [jckarter/zissou](https://github.com/jckarter/zissou) | 2 | 1 | 0 | — | 2012-03-08 | Zissou Factor Talk |
+| 65 | [factor/factor-rosetta-code](https://github.com/factor/factor-rosetta-code) | 2 | 1 | 1 | — | 2026-11-02 | Clone of RosettaCode solutions for Factor |
+| 66 | [nomennescio/coderunner-factor](https://github.com/nomennescio/coderunner-factor) | 2 | 0 | 0 | LGPL-3.0 | 2022-01-16 | Coderunner for Factor |
+| 67 | [takano32/factor-FizzBuzz](https://github.com/takano32/factor-FizzBuzz) | 2 | 0 | 0 | — | 2012-04-25 | Fizz Buzz in Factor |
+| 68 | [andreaferretti/factor-packages](https://github.com/andreaferretti/factor-packages) | 2 | 1 | 0 | — | 2014-12-17 |  |
+| 69 | [julius383/asemica-factor](https://github.com/julius383/asemica-factor) | 2 | 0 | 0 | — | 2020-04-16 | Re-implementation of linenoise/asemica a document based cipher |
+| 70 | [letoh/hello-x11-factor](https://github.com/letoh/hello-x11-factor) | 2 | 0 | 0 | — | 2012-05-27 | a starter example for factor's x11 binding |
+| 71 | [catb0t/pedant-linter](https://github.com/catb0t/pedant-linter) | 2 | 0 | 0 | NOASSERTION | 2018-02-02 | A pedant looking over your shoulder, nagging you about missing help articles and examples. |
+| 72 | [phred/qr-codes](https://github.com/phred/qr-codes) | 2 | 1 | 0 | — | 2011-01-31 | vocabulary to generate QR codes in Factor, uses Google Charts API to generate images |
+| 73 | [tohava/cpuguard](https://github.com/tohava/cpuguard) | 2 | 0 | 0 | — | 2012-06-29 | Automatically kills processes that use too much CPU |
+| 74 | [kidd/quotes](https://github.com/kidd/quotes) | 2 | 0 | 0 | — | 2020-04-29 | Display random quotes from a file |
+| 75 | [davespanton/factor-git-utils](https://github.com/davespanton/factor-git-utils) | 2 | 0 | 0 | — | 2013-09-26 |  |
+| 76 | [mdm/adventofcode2016](https://github.com/mdm/adventofcode2016) | 2 | 0 | 0 | — | 2021-11-03 | Advent of Code 2016 solutions in Factor |
+| 77 | [andreaferretti/factor-package-manager](https://github.com/andreaferretti/factor-package-manager) | 2 | 1 | 0 | — | 2014-12-18 |  |
+| 78 | [defaultxr/factor-supercollider](https://github.com/defaultxr/factor-supercollider) | 2 | 0 | 0 | — | 2025-06-23 | SuperCollider interface for Factor. |
+| 79 | [seanpm2001/Learn-Factor](https://github.com/seanpm2001/Learn-Factor) | 2 | 1 | 0 | GPL-3.0 | 2022-09-17 | A repository for showcasing my knowledge of the Factor programming language, and continuing to learn the language. |
+| 80 | [JosephOziel/5050BrainF](https://github.com/JosephOziel/5050BrainF) | 2 | 0 | 0 | MIT | 2024-05-09 | just Brainfuck but the commands + - < > have a 50% chance of doing their function or doing nothing. |
+| 81 | [defaultxr/search-by-example](https://github.com/defaultxr/search-by-example) | 1 | 0 | 0 | — | 2024-09-24 | Search Factor words by example. |
+| 82 | [phred/facsimile](https://github.com/phred/facsimile) | 1 | 0 | 0 | — | 2011-05-22 | Put your Factor image in the copy machine |
+| 83 | [obfusk/playing-with-factor](https://github.com/obfusk/playing-with-factor) | 1 | 0 | 0 | — | 2015-09-05 |  |
+| 84 | [k7f/FogFreeze](https://github.com/k7f/FogFreeze) | 1 | 0 | 0 | — | 2012-07-17 |  |
+| 85 | [ArnautDaniel/factor-jpeg](https://github.com/ArnautDaniel/factor-jpeg) | 1 | 0 | 0 | MIT | 2022-01-07 | jpeg encoding/decoder native to factor |
+| 86 | [inivekin/base16-factor](https://github.com/inivekin/base16-factor) | 1 | 0 | 0 | — | 2021-03-03 |  |
+| 87 | [cpennington/advent-of-code-2022](https://github.com/cpennington/advent-of-code-2022) | 1 | 0 | 0 | — | 2022-12-14 |  |
+| 88 | [mrjbq7/factory](https://github.com/mrjbq7/factory) | 1 | 0 | 0 | — | 2024-11-06 |  |
+| 89 | [catb0t/anticsrf.factor](https://github.com/catb0t/anticsrf.factor) | 1 | 0 | 0 | GPL-3.0 | 2018-01-15 | super simple, single-file anti-cross-site request forgery (CSRF) module for server APIs |
 | 90 | [jonenst/velibwatch](https://github.com/jonenst/velibwatch) | 1 | 0 | 0 | — | 2018-02-19 | http://velibwatch.fr |
 | 91 | [tgunr/FactorWork](https://github.com/tgunr/FactorWork) | 1 | 1 | 0 | — | 2026-11-10 | Factor language projects |
 | 92 | [geoffreyd/birthday](https://github.com/geoffreyd/birthday) | 1 | 0 | 0 | — | 2011-08-04 | my first factor project |

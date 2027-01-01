@@ -1,12 +1,12 @@
 # Top 100 REXX repositories on GitHub
 
-Ranked by stars. GitHub reports **557** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **558** total repositories matching `language:REXX`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 776 | 67 | 3 | NOASSERTION | 2026-12-31 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 776 | 67 | 2 | NOASSERTION | 2027-01-01 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
-| 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 472 | 220 | 16 | Apache-2.0 | 2026-12-28 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
+| 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 473 | 220 | 16 | Apache-2.0 | 2026-12-28 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
 | 5 | [mainframed/DC30_Workshop](https://github.com/mainframed/DC30_Workshop) | 95 | 12 | 0 | — | 2024-03-02 | DEFCON 30 Mainframe buffer overlow workshop container |
 | 6 | [zigi/zigi](https://github.com/zigi/zigi) | 76 | 23 | 36 | GPL-3.0 | 2026-12-18 | zigi: The git interface for the rest of us! |
@@ -15,7 +15,7 @@ Ranked by stars. GitHub reports **557** total repositories matching `language:RE
 | 9 | [lnlyssg/IRRXUTIL](https://github.com/lnlyssg/IRRXUTIL) | 30 | 9 | 1 | MIT | 2025-09-23 | z/OS ReXX IRRXUTIL samples |
 | 10 | [mainframed/TShOcker](https://github.com/mainframed/TShOcker) | 26 | 1 | 0 | — | 2025-02-18 | CATSO/JCL wrapper for z/OS FTP logic attack |
 | 11 | [abend0c1/da](https://github.com/abend0c1/da) | 25 | 9 | 1 | GPL-3.0 | 2022-09-26 | Mainframe Disassembler in REXX. This can be very handy for mainframe sites that have somehow lost the source code to ... |
-| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 13 | NOASSERTION | 2026-12-31 | REXX Language implementation |
+| 12 | [adesutherland/CREXX](https://github.com/adesutherland/CREXX) | 23 | 6 | 4 | NOASSERTION | 2027-01-01 | REXX Language implementation |
 | 13 | [IBM-Labs/zOS-BCPii](https://github.com/IBM-Labs/zOS-BCPii) | 22 | 2 | 1 | Apache-2.0 | 2025-09-17 | zOS Base Control Program internal interface |
 | 14 | [lbdyck/ispftips](https://github.com/lbdyck/ispftips) | 21 | 2 | 0 | — | 2026-06-08 | ISPF Tips and Tricks for Developers |
 | 15 | [mainframed/BREXXTODON](https://github.com/mainframed/BREXXTODON) | 20 | 3 | 1 | — | 2023-02-05 | A REXX based mastodon reader for MVS 3.8j |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **557** total repositories matching `language:RE
 | 25 | [MVS-sysgen/MVP](https://github.com/MVS-sysgen/MVP) | 10 | 5 | 4 | — | 2026-12-07 | MVS/CE Software package manager |
 | 26 | [stevelord/umadapple](https://github.com/stevelord/umadapple) | 10 | 4 | 0 | BSD-3-Clause | 2020-07-02 | Bad Apple in Amiga Anim format, complete with a guide on how to make your own Sound Anims |
 | 27 | [KONEY/octamed-arexx-repo](https://github.com/KONEY/octamed-arexx-repo) | 10 | 1 | 2 | — | 2025-10-29 | my ARexx scripts for OctaMED SoundStudio |
-| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-28 | Exercism exercises in Rexx. |
+| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-31 | Exercism exercises in Rexx. |
 | 29 | [roblthegreat/mainframe-misc](https://github.com/roblthegreat/mainframe-misc) | 9 | 4 | 1 | — | 2020-05-13 | Random small bits of useful things for mainframes (MVS 3.8J primarily). This repo will be moving to a new organizatio... |
 | 30 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 31 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |
