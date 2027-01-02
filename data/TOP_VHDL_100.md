@@ -1,14 +1,14 @@
 # Top 100 VHDL repositories on GitHub
 
-Ranked by stars. GitHub reports **69,625** total repositories matching `language:VHDL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **69,640** total repositories matching `language:VHDL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ghdl/ghdl](https://github.com/ghdl/ghdl) | 2,960 | 449 | 294 | GPL-2.0 | 2026-12-31 | VHDL 2008/93/87 simulator |
-| 2 | [stnolting/neorv32](https://github.com/stnolting/neorv32) | 2,345 | 410 | 27 | BSD-3-Clause | 2026-12-31 | 🖥️ A size-optimized, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC w... |
+| 1 | [ghdl/ghdl](https://github.com/ghdl/ghdl) | 2,960 | 449 | 294 | GPL-2.0 | 2027-01-01 | VHDL 2008/93/87 simulator |
+| 2 | [stnolting/neorv32](https://github.com/stnolting/neorv32) | 2,347 | 411 | 30 | BSD-3-Clause | 2027-01-01 | 🖥️ A size-optimized, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC w... |
 | 3 | [progranism/Open-Source-FPGA-Bitcoin-Miner](https://github.com/progranism/Open-Source-FPGA-Bitcoin-Miner) | 1,387 | 543 | 21 | GPL-3.0 | 2022-05-16 | A completely open source implementation of a Bitcoin Miner for Altera and Xilinx FPGAs. This project hopes to promote... |
-| 4 | [open-logic/open-logic](https://github.com/open-logic/open-logic) | 1,051 | 127 | 14 | NOASSERTION | 2026-12-25 | Open Logic FPGA Standard Library |
-| 5 | [VUnit/vunit](https://github.com/VUnit/vunit) | 855 | 317 | 296 | NOASSERTION | 2026-11-22 | VUnit is a unit testing framework for VHDL/SystemVerilog |
+| 4 | [open-logic/open-logic](https://github.com/open-logic/open-logic) | 1,050 | 127 | 14 | NOASSERTION | 2026-12-25 | Open Logic FPGA Standard Library |
+| 5 | [VUnit/vunit](https://github.com/VUnit/vunit) | 854 | 317 | 297 | NOASSERTION | 2026-11-22 | VUnit is a unit testing framework for VHDL/SystemVerilog |
 | 6 | [hamsternz/FPGA_Webserver](https://github.com/hamsternz/FPGA_Webserver) | 796 | 45 | 3 | MIT | 2016-06-30 | A work-in-progress for what is to be a software-free web server for static content. |
 | 7 | [ikorb/gcvideo](https://github.com/ikorb/gcvideo) | 776 | 102 | 42 | — | 2023-12-07 | GameCube Digital AV converter |
 | 8 | [TerosTechnology/vscode-terosHDL](https://github.com/TerosTechnology/vscode-terosHDL) | 750 | 79 | 89 | GPL-3.0 | 2026-12-30 | VHDL and Verilog/SV IDE: state machine viewer, linter, documentation, snippets... and more! |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **69,625** total repositories matching `language
 | 16 | [slaclab/surf](https://github.com/slaclab/surf) | 481 | 109 | 55 | NOASSERTION | 2026-12-27 | A huge VHDL library for FPGA and digital ASIC development |
 | 17 | [UVVM/UVVM](https://github.com/UVVM/UVVM) | 472 | 120 | 4 | Apache-2.0 | 2026-12-17 | UVVM (Universal VHDL Verification Methodology) is a free and Open Source Methodology and Library for very efficient V... |
 | 18 | [Nuand/bladeRF-wiphy](https://github.com/Nuand/bladeRF-wiphy) | 467 | 65 | 9 | GPL-2.0 | 2026-10-27 | bladeRF-wiphy is an open-source IEEE 802.11 compatible software defined radio VHDL modem |
-| 19 | [agg23/openfpga-SNES](https://github.com/agg23/openfpga-SNES) | 453 | 43 | 29 | GPL-3.0 | 2027-01-01 | SNES for the Analogue Pocket |
+| 19 | [agg23/openfpga-SNES](https://github.com/agg23/openfpga-SNES) | 453 | 43 | 29 | GPL-3.0 | 2027-01-02 | SNES for the Analogue Pocket |
 | 20 | [f32c/f32c](https://github.com/f32c/f32c) | 427 | 111 | 22 | BSD-2-Clause | 2026-12-20 | A 32-bit MIPS / RISC-V core & SoC, 1.55 DMIPS/MHz, 2.96 CM/Mhz |
 | 21 | [parallella/parallella-hw](https://github.com/parallella/parallella-hw) | 425 | 174 | 6 | NOASSERTION | 2022-02-12 | Parallella board design files |
 | 22 | [gatecat/CSI2Rx](https://github.com/gatecat/CSI2Rx) | 424 | 110 | 5 | MIT | 2018-11-14 | Open Source 4k CSI-2 Rx core for Xilinx FPGAs |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **69,625** total repositories matching `language
 | 25 | [ghdl/ghdl-yosys-plugin](https://github.com/ghdl/ghdl-yosys-plugin) | 372 | 43 | 35 | GPL-3.0 | 2026-12-27 | VHDL synthesis (based on ghdl) |
 | 26 | [nandland/spi-master](https://github.com/nandland/spi-master) | 354 | 103 | 4 | MIT | 2023-08-22 | SPI Master for FPGA - VHDL and Verilog |
 | 27 | [bxinquan/zynq_cam_isp_demo](https://github.com/bxinquan/zynq_cam_isp_demo) | 351 | 112 | 6 | MIT | 2022-11-28 | 基于verilog实现了ISP图像处理IP |
-| 28 | [ztachip/ztachip](https://github.com/ztachip/ztachip) | 344 | 59 | 33 | Apache-2.0 | 2026-12-30 | Opensource software/hardware platform to build edge AI solutions deployed on FPGA or custom ASIC hardware. |
+| 28 | [ztachip/ztachip](https://github.com/ztachip/ztachip) | 344 | 59 | 33 | Apache-2.0 | 2027-01-01 | Opensource software/hardware platform to build edge AI solutions deployed on FPGA or custom ASIC hardware. |
 | 29 | [bcattle/hardh264](https://github.com/bcattle/hardh264) | 330 | 75 | 7 | NOASSERTION | 2021-05-16 | A hardware h264 video encoder written in VHDL. Designed to be synthesized into an FPGA. Initial testing is using Xili... |
 | 30 | [Ttl/fmcw3](https://github.com/Ttl/fmcw3) | 330 | 120 | 6 | Apache-2.0 | 2023-05-05 | Two RX-channel 6 GHz FMCW radar design files |
 | 31 | [Lombiq/Hastlayer-SDK](https://github.com/Lombiq/Hastlayer-SDK) | 323 | 34 | 37 | BSD-3-Clause | 2026-12-31 | Turning .NET software into FPGA hardware for faster execution and lower power usage. |
@@ -50,7 +50,7 @@ Ranked by stars. GitHub reports **69,625** total repositories matching `language
 | 44 | [zylin/zpu](https://github.com/zylin/zpu) | 254 | 34 | 1 | — | 2015-04-21 | The Zylin ZPU |
 | 45 | [Gowtham1729/Image-Processing](https://github.com/Gowtham1729/Image-Processing) | 251 | 44 | 0 | Apache-2.0 | 2025-05-20 | Image Processing Toolbox in Verilog using Basys3 FPGA |
 | 46 | [cxlisme/FPGA-proj](https://github.com/cxlisme/FPGA-proj) | 250 | 49 | 2 | — | 2022-04-05 | FPGA project |
-| 47 | [MiSTer-devel/SNES_MiSTer](https://github.com/MiSTer-devel/SNES_MiSTer) | 249 | 113 | 54 | GPL-3.0 | 2026-12-16 | SNES for MiSTer |
+| 47 | [MiSTer-devel/SNES_MiSTer](https://github.com/MiSTer-devel/SNES_MiSTer) | 249 | 113 | 55 | GPL-3.0 | 2026-12-16 | SNES for MiSTer |
 | 48 | [xesscorp/VHDL_Lib](https://github.com/xesscorp/VHDL_Lib) | 247 | 67 | 0 | MIT | 2023-10-10 | Library of VHDL components that are useful in larger designs. |
 | 49 | [openpower-cores/a2i](https://github.com/openpower-cores/a2i) | 246 | 36 | 14 | NOASSERTION | 2022-08-12 |  |
 | 50 | [Gekkio/gb-research](https://github.com/Gekkio/gb-research) | 246 | 12 | 1 | — | 2025-08-15 | Game Boy hardware research |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **69,625** total repositories matching `language
 | 54 | [stnolting/neoTRNG](https://github.com/stnolting/neoTRNG) | 234 | 28 | 0 | BSD-3-Clause | 2026-06-22 | 🎲 A Tiny and Platform-Independent True Random Number Generator for any FPGA (and ASIC). |
 | 55 | [fallingcat/HomebrewGPU](https://github.com/fallingcat/HomebrewGPU) | 232 | 11 | 1 | MIT | 2023-07-31 | HomebrewGPU is a simple ray tracing GPU built on FPGA, featuring basic ray–primitive intersection, BVH traversal, sha... |
 | 56 | [tow3rs/catapult-v3-smartnic-re](https://github.com/tow3rs/catapult-v3-smartnic-re) | 231 | 45 | 5 | — | 2023-09-09 | Documenting the Catapult v3 SmartNIC FPGA boards (Dragontails Peak & Longs Peak) |
-| 57 | [hdl-modules/hdl-modules](https://github.com/hdl-modules/hdl-modules) | 223 | 40 | 10 | BSD-3-Clause | 2026-12-28 | A collection of reusable, high-quality, peer-reviewed VHDL building blocks. |
+| 57 | [hdl-modules/hdl-modules](https://github.com/hdl-modules/hdl-modules) | 223 | 41 | 11 | BSD-3-Clause | 2026-12-28 | A collection of reusable, high-quality, peer-reviewed VHDL building blocks. |
 | 58 | [upnalab/SonicSurface](https://github.com/upnalab/SonicSurface) | 223 | 56 | 5 | MIT | 2025-08-26 | Generating Airborne Ultrasonic Amplitude Patterns Using an Open Hardware Phased Array |
 | 59 | [PacktPublishing/Learn-FPGA-Programming](https://github.com/PacktPublishing/Learn-FPGA-Programming) | 221 | 82 | 6 | MIT | 2024-06-09 | Learn FPGA Programming, published by Packt |
 | 60 | [zwenergy/gbaHD](https://github.com/zwenergy/gbaHD) | 218 | 26 | 8 | GPL-3.0 | 2024-01-19 | An open-source GBA consolizer. |
@@ -84,12 +84,12 @@ Ranked by stars. GitHub reports **69,625** total repositories matching `language
 | 78 | [c0pperdragon/LumaCode](https://github.com/c0pperdragon/LumaCode) | 157 | 4 | 22 | — | 2026-10-10 | Definition of the "LumaCode" signal standard with reference implementation |
 | 79 | [OpenResearchInstitute/dvb_fpga](https://github.com/OpenResearchInstitute/dvb_fpga) | 155 | 46 | 9 | NOASSERTION | 2026-05-25 | RTL implementation of components for DVB-S2 |
 | 80 | [ATaylorCEngFIET/Hackster](https://github.com/ATaylorCEngFIET/Hackster) | 155 | 78 | 2 | — | 2020-08-03 | Files used with hackster examples |
-| 81 | [wfjm/w11](https://github.com/wfjm/w11) | 155 | 27 | 16 | GPL-3.0 | 2026-12-31 | PDP-11/70 CPU core and SoC |
+| 81 | [wfjm/w11](https://github.com/wfjm/w11) | 155 | 27 | 16 | GPL-3.0 | 2027-01-01 | PDP-11/70 CPU core and SoC |
 | 82 | [Domipheus/TPU](https://github.com/Domipheus/TPU) | 150 | 17 | 2 | — | 2016-07-31 | TPU, The Test Processing Unit. Or Terrible Processing Unit. A simple 16-bit CPU in VHDL for education as to the dataf... |
-| 83 | [jiwoonl/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA](https://github.com/jiwoonl/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA) | 150 | 16 | 1 | MIT | 2026-12-01 | Energy-efficient Event-driven Spiking Neural Network accelerator for FPGA with PyTorch integration |
-| 84 | [Vladilit/fpga-multi-effect](https://github.com/Vladilit/fpga-multi-effect) | 149 | 28 | 1 | MIT | 2017-08-05 | FPGA-based Multi-Effects system for the electric guitar |
+| 83 | [Vladilit/fpga-multi-effect](https://github.com/Vladilit/fpga-multi-effect) | 149 | 28 | 1 | MIT | 2017-08-05 | FPGA-based Multi-Effects system for the electric guitar |
+| 84 | [jiwoonl/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA](https://github.com/jiwoonl/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA) | 149 | 16 | 1 | MIT | 2026-12-01 | Energy-efficient Event-driven Spiking Neural Network accelerator for FPGA with PyTorch integration |
 | 85 | [CMU-SAFARI/DRAM-Bender](https://github.com/CMU-SAFARI/DRAM-Bender) | 149 | 29 | 3 | MIT | 2026-12-27 | DRAM Bender is the first open source DRAM testing infrastructure that can be used to easily and comprehensively test ... |
-| 86 | [MiSTle-Dev/C64Nano](https://github.com/MiSTle-Dev/C64Nano) | 147 | 21 | 14 | GPL-3.0 | 2026-12-17 | Commodore C64 core for the Tang Nano 20K Primer 25K Mega 60k Mega 138K Pro Console60k/138k FPGA |
+| 86 | [MiSTle-Dev/C64Nano](https://github.com/MiSTle-Dev/C64Nano) | 148 | 21 | 14 | GPL-3.0 | 2026-12-17 | Commodore C64 core for the Tang Nano 20K Primer 25K Mega 60k Mega 138K Pro Console60k/138k FPGA |
 | 87 | [stnolting/fpga_puf](https://github.com/stnolting/fpga_puf) | 145 | 24 | 0 | BSD-3-Clause | 2022-11-05 | :key: Technology-agnostic Physical Unclonable Function (PUF) hardware module for any FPGA. |
 | 88 | [Nuand/bladeRF-adsb](https://github.com/Nuand/bladeRF-adsb) | 145 | 38 | 15 | MIT | 2026-10-27 | bladeRF ADS-B hardware decoder |
 | 89 | [howerj/bit-serial](https://github.com/howerj/bit-serial) | 143 | 10 | 0 | MIT | 2024-09-01 | A bit-serial CPU written in VHDL, with a simulator written in C. |

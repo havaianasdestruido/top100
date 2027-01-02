@@ -1,6 +1,6 @@
 # Top 100 SQL repositories on GitHub
 
-Ranked by stars. GitHub reports **5,203** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,210** total repositories matching `language:SQL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Ranked by stars. GitHub reports **5,203** total repositories matching `language:
 | 17 | [ndleah/8-Week-SQL-Challenge](https://github.com/ndleah/8-Week-SQL-Challenge) | 92 | 45 | 0 | — | 2022-04-08 | #8WeekSQLChallenge by Danny Ma. |
 | 18 | [avishek-choudhary/Music-Store-Analysis](https://github.com/avishek-choudhary/Music-Store-Analysis) | 87 | 31 | 2 | — | 2024-06-30 | This repository contains a SQL dataset of a music store and SQL queries to answer questions about the data. The resul... |
 | 19 | [mgramin/malewicz](https://github.com/mgramin/malewicz) | 70 | 1 | 9 | MIT | 2025-01-04 | Suprematistic hackable GUI SQL-manager written in SQL itself |
-| 20 | [cahyadsn/wilayah_boundaries](https://github.com/cahyadsn/wilayah_boundaries) | 69 | 29 | 2 | MIT | 2026-10-26 | Data boundaries wilayah administrasi pemerintahan Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 |
+| 20 | [cahyadsn/wilayah_boundaries](https://github.com/cahyadsn/wilayah_boundaries) | 69 | 30 | 2 | MIT | 2026-10-26 | Data boundaries wilayah administrasi pemerintahan Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 |
 | 21 | [sunnotes/Ali-Data-Mining](https://github.com/sunnotes/Ali-Data-Mining) | 63 | 32 | 0 | — | 2014-06-02 | 阿里巴巴大数据竞赛 |
 | 22 | [TrinityCore/TDB_4.3.4_NLU](https://github.com/TrinityCore/TDB_4.3.4_NLU) | 60 | 112 | 0 | — | 2014-10-18 | If you are looking for TDB for 4.3.4 go to: |
 | 23 | [mattDevigili/dms-smm695](https://github.com/mattDevigili/dms-smm695) | 52 | 41 | 0 | — | 2024-06-22 | Teaching material for a B-school, post-grad module on Data Management Systems |
@@ -86,14 +86,14 @@ Ranked by stars. GitHub reports **5,203** total repositories matching `language:
 | 80 | [qanhnn12/SQL-Leetcode-Challenge-Solutions](https://github.com/qanhnn12/SQL-Leetcode-Challenge-Solutions) | 9 | 7 | 0 | MIT | 2022-11-05 | Solutions for all free SQL questions on Leetcode executed on MySQL and MS SQL Server. |
 | 81 | [theammarngp-makes/ecommerce-rfm-customer-segmentation](https://github.com/theammarngp-makes/ecommerce-rfm-customer-segmentation) | 9 | 1 | 0 | MIT | 2026-10-06 | RFM (Recency, Frequency, Monetary) analysis using SQL to segment customers and identify high-value, loyal, and at-ris... |
 | 82 | [electronics4fun/PartDb-Altium-Connector](https://github.com/electronics4fun/PartDb-Altium-Connector) | 9 | 2 | 1 | MIT | 2025-10-07 | Connects PartDb with Altium using mySQL views |
-| 83 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 9 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
-| 84 | [cistoner/Lstore](https://github.com/cistoner/Lstore) | 9 | 5 | 6 | — | 2014-05-20 | This tool allows you to anonymously or publicly share contents in LAN. Clients can download contents directly from you |
-| 85 | [hacker9/Donor9](https://github.com/hacker9/Donor9) | 9 | 2 | 0 | BSD-3-Clause | 2014-06-02 |  |
-| 86 | [j-b-ferguson/relational-database-design-and-test](https://github.com/j-b-ferguson/relational-database-design-and-test) | 8 | 0 | 0 | — | 2021-02-04 | Designing and testing a relational database for The Happy Phone Company. |
-| 87 | [AlysterF/8week-SQL-challenge](https://github.com/AlysterF/8week-SQL-challenge) | 8 | 2 | 0 | — | 2021-10-31 | 8 case studies to apply SQL query solutions! |
-| 88 | [GiuseppeBellamacina/DentistBase](https://github.com/GiuseppeBellamacina/DentistBase) | 8 | 0 | 0 | — | 2024-11-05 |  |
-| 89 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
-| 90 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 8 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
+| 83 | [gdsotirov/lemans24](https://github.com/gdsotirov/lemans24) | 9 | 2 | 1 | GPL-2.0 | 2026-06-16 | A small schema for statistics on 24 Hours of Le Mans endurance race. |
+| 84 | [ndleah/bitcoin-prices-analysis](https://github.com/ndleah/bitcoin-prices-analysis) | 9 | 3 | 0 | — | 2021-09-14 | 💸 Bitcoin trading analysis |
+| 85 | [cistoner/Lstore](https://github.com/cistoner/Lstore) | 9 | 5 | 6 | — | 2014-05-20 | This tool allows you to anonymously or publicly share contents in LAN. Clients can download contents directly from you |
+| 86 | [hacker9/Donor9](https://github.com/hacker9/Donor9) | 9 | 2 | 0 | BSD-3-Clause | 2014-06-02 |  |
+| 87 | [j-b-ferguson/relational-database-design-and-test](https://github.com/j-b-ferguson/relational-database-design-and-test) | 8 | 0 | 0 | — | 2021-02-04 | Designing and testing a relational database for The Happy Phone Company. |
+| 88 | [AlysterF/8week-SQL-challenge](https://github.com/AlysterF/8week-SQL-challenge) | 8 | 2 | 0 | — | 2021-10-31 | 8 case studies to apply SQL query solutions! |
+| 89 | [GiuseppeBellamacina/DentistBase](https://github.com/GiuseppeBellamacina/DentistBase) | 8 | 0 | 0 | — | 2024-11-05 |  |
+| 90 | [artie93/When-Was-the-Golden-Age-of-Video-Games-](https://github.com/artie93/When-Was-the-Golden-Age-of-Video-Games-) | 8 | 0 | 0 | — | 2024-07-08 |  |
 | 91 | [ndleah/dvd-rental-marketing-analytics](https://github.com/ndleah/dvd-rental-marketing-analytics) | 8 | 4 | 0 | — | 2021-09-14 | 🎥 Email marketing campaign analysis |
 | 92 | [Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers](https://github.com/Oyebamiji-Micheal/SQL-Practice-Questions-and-Answers) | 8 | 2 | 0 | MIT | 2022-11-18 | This repository contains practice questions and solutions and is solely dedicated to mastering SQL |
 | 93 | [sondosaabed/TNB-MySQL](https://github.com/sondosaabed/TNB-MySQL) | 8 | 0 | 0 | — | 2024-07-08 | The MySQL code queries for The National Bank of Palestine |

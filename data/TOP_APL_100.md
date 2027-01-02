@@ -1,6 +1,6 @@
 # Top 100 APL repositories on GitHub
 
-Ranked by stars. GitHub reports **654** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **656** total repositories matching `language:APL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **654** total repositories matching `language:AP
 | 97 | [abrudz/Lazy](https://github.com/abrudz/Lazy) | 4 | 0 | 0 | Unlicense | 2023-03-24 | Lazily evaluated (late-binding) definition for Dyalog APL |
 | 98 | [dlozeve/reaction-diffusion](https://github.com/dlozeve/reaction-diffusion) | 4 | 1 | 0 | — | 2023-10-03 | Reaction-Diffusion system simulation in Dyalog APL and BQN |
 | 99 | [aplteam/Meddy](https://github.com/aplteam/Meddy) | 4 | 0 | 2 | MIT | 2026-12-09 | Markdown editor that uses MarkAPL |
-| 100 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 2 | MIT | 2026-12-30 | Automated documentation generation for Dyalog APL |
+| 100 | [aplteam/ADOC](https://github.com/aplteam/ADOC) | 4 | 1 | 4 | MIT | 2026-12-30 | Automated documentation generation for Dyalog APL |

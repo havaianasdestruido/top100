@@ -1,15 +1,15 @@
 # Top 100 COBOL repositories on GitHub
 
-Ranked by stars. GitHub reports **10,195** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **10,198** total repositories matching `language:COBOL`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,682 | 739 | 29 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
+| 1 | [openmainframeproject/cobol-programming-course](https://github.com/openmainframeproject/cobol-programming-course) | 3,682 | 740 | 31 | CC-BY-4.0 | 2026-10-15 | Training materials and labs for a "Getting Started" level course on COBOL |
 | 2 | [azac/cobol-on-wheelchair](https://github.com/azac/cobol-on-wheelchair) | 1,037 | 49 | 11 | MIT | 2024-08-10 | Micro web-framework for COBOL |
-| 3 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 706 | 64 | 22 | MIT | 2026-12-29 | A Minecraft server written in COBOL |
-| 4 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 400 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
+| 3 | [meyfa/CobolCraft](https://github.com/meyfa/CobolCraft) | 705 | 64 | 22 | MIT | 2026-12-29 | A Minecraft server written in COBOL |
+| 4 | [cloudflare/cobweb](https://github.com/cloudflare/cobweb) | 401 | 16 | 4 | MIT | 2026-04-23 | COBOL to WebAssembly compiler |
 | 5 | [aws-samples/aws-mainframe-modernization-carddemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) | 308 | 467 | 121 | Apache-2.0 | 2025-10-16 | A comprehensive COBOL mainframe credit card management application designed to showcase AWS mainframe modernization t... |
-| 6 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 279 | 11 | 1 | MIT | 2026-12-08 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
+| 6 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 280 | 11 | 1 | MIT | 2026-12-08 | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
 | 7 | [uwol/proleap-cobol-parser](https://github.com/uwol/proleap-cobol-parser) | 212 | 113 | 42 | MIT | 2026-03-01 | ProLeap ANTLR4-based parser for COBOL |
 | 8 | [jmsdnns/webbol](https://github.com/jmsdnns/webbol) | 196 | 10 | 6 | — | 2025-10-03 | A minimal static web server written in COBOL |
 | 9 | [avishek-sen-gupta/cobol-rekt](https://github.com/avishek-sen-gupta/cobol-rekt) | 171 | 35 | 62 | MIT | 2026-12-16 | An evolving toolkit of capabilities helpful for reverse engineering legacy Cobol code |
@@ -21,7 +21,7 @@ Ranked by stars. GitHub reports **10,195** total repositories matching `language
 | 15 | [moxon6/cobol-js-emscripten](https://github.com/moxon6/cobol-js-emscripten) | 116 | 5 | 11 | — | 2023-03-04 |  |
 | 16 | [Apress/beg-cobol-for-programmers](https://github.com/Apress/beg-cobol-for-programmers) | 115 | 38 | 0 | NOASSERTION | 2017-03-28 | Source code for 'Beginning COBOL for Programmers' by Michael  Coughlan |
 | 17 | [Martinfx/Cobol](https://github.com/Martinfx/Cobol) | 108 | 36 | 1 | GPL-3.0 | 2019-10-22 | Open library with source code for OpenCobol, GnuCobol AS 400 COBOL, CL, CLP, CLLE, CBLLE |
-| 18 | [kotlin-graphics/assimp](https://github.com/kotlin-graphics/assimp) | 105 | 28 | 12 | NOASSERTION | 2022-09-27 | JVM Open Asset Import Library (Assimp) |
+| 18 | [kotlin-graphics/assimp](https://github.com/kotlin-graphics/assimp) | 104 | 27 | 12 | NOASSERTION | 2022-09-27 | JVM Open Asset Import Library (Assimp) |
 | 19 | [icitry/FPS.cob](https://github.com/icitry/FPS.cob) | 99 | 3 | 5 | Apache-2.0 | 2026-06-13 |  |
 | 20 | [IBM/dbb](https://github.com/IBM/dbb) | 82 | 158 | 39 | Apache-2.0 | 2026-12-15 | The helpful and handy location for finding and sharing example IBM Dependency Based Build (DBB) scripts and snippets. |
 | 21 | [victorqribeiro/perceptronCobol](https://github.com/victorqribeiro/perceptronCobol) | 77 | 7 | 0 | MIT | 2020-09-04 | A perceptron written in COBOL |
@@ -79,11 +79,11 @@ Ranked by stars. GitHub reports **10,195** total repositories matching `language
 | 73 | [deltastreaminc/cobol-streamhouse](https://github.com/deltastreaminc/cobol-streamhouse) | 16 | 1 | 0 | — | 2025-04-04 |  |
 | 74 | [IonicaBizau/node-cobol-promises](https://github.com/IonicaBizau/node-cobol-promises) | 16 | 3 | 0 | MIT | 2026-12-04 | 🌉 COBOL bridge for Node.js with promises support. |
 | 75 | [lewisjb/snek](https://github.com/lewisjb/snek) | 15 | 4 | 3 | BSD-3-Clause | 2022-10-24 | Snake implemented in COBOL using ncurses |
-| 76 | [thospfuller/rcoboldi](https://github.com/thospfuller/rcoboldi) | 15 | 3 | 1 | LGPL-3.0 | 2024-08-07 | R COBOL DI (Data Integration) Package : Import COBOL CopyBook data files directly into R as properly structured data ... |
-| 77 | [dscobol/Cobol-Projects](https://github.com/dscobol/Cobol-Projects) | 15 | 24 | 0 | — | 2020-09-09 | This is COBOL and related code. |
-| 78 | [maxmash1/copilot-workshop](https://github.com/maxmash1/copilot-workshop) | 14 | 2 | 1 | MIT | 2024-12-04 | Use GitHub Copilot for development, analysis and more. |
-| 79 | [onepointconsulting/cobol-converter](https://github.com/onepointconsulting/cobol-converter) | 14 | 12 | 1 | — | 2023-12-03 | Simple Cobol Converter based on agents |
-| 80 | [ghuntley/cobol-emoji-rpn-calculator](https://github.com/ghuntley/cobol-emoji-rpn-calculator) | 14 | 0 | 0 | — | 2025-06-03 | A Emoji Reverse Polish Notation Calculator written in COBOL. |
+| 76 | [dscobol/Cobol-Projects](https://github.com/dscobol/Cobol-Projects) | 15 | 24 | 0 | — | 2020-09-09 | This is COBOL and related code. |
+| 77 | [maxmash1/copilot-workshop](https://github.com/maxmash1/copilot-workshop) | 14 | 2 | 1 | MIT | 2024-12-04 | Use GitHub Copilot for development, analysis and more. |
+| 78 | [onepointconsulting/cobol-converter](https://github.com/onepointconsulting/cobol-converter) | 14 | 12 | 1 | — | 2023-12-03 | Simple Cobol Converter based on agents |
+| 79 | [ghuntley/cobol-emoji-rpn-calculator](https://github.com/ghuntley/cobol-emoji-rpn-calculator) | 14 | 0 | 0 | — | 2025-06-03 | A Emoji Reverse Polish Notation Calculator written in COBOL. |
+| 80 | [thospfuller/rcoboldi](https://github.com/thospfuller/rcoboldi) | 14 | 3 | 1 | LGPL-3.0 | 2024-08-07 | R COBOL DI (Data Integration) Package : Import COBOL CopyBook data files directly into R as properly structured data ... |
 | 81 | [jjasghar/COBOL-on-openshift](https://github.com/jjasghar/COBOL-on-openshift) | 14 | 8 | 0 | NOASSERTION | 2020-10-01 | A demo repository for getting a COBOL application working on OpenShift 4 |
 | 82 | [KnowledgePending/COBOL-Fibonacci-Sequence](https://github.com/KnowledgePending/COBOL-Fibonacci-Sequence) | 14 | 11 | 0 | GPL-3.0 | 2018-10-26 | 🌀🖥️ The Fibonacci Sequence Implemented in COBOL |
 | 83 | [neopragma/cobol-samples](https://github.com/neopragma/cobol-samples) | 14 | 9 | 0 | — | 2021-01-20 |  |

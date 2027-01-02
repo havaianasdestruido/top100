@@ -1,19 +1,19 @@
 # Top 100 Awk repositories on GitHub
 
-Ranked by stars. GitHub reports **3,644** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,646** total repositories matching `language:Awk`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,551 | 387 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
-| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,788 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
+| 1 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | 7,551 | 388 | 118 | Unlicense | 2024-12-10 | :speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc. |
+| 2 | [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | 4,787 | 175 | 131 | Apache-2.0 | 2026-12-26 | Shell Superpowers for AI Agents. |
 | 3 | [TheMozg/awk-raycaster](https://github.com/TheMozg/awk-raycaster) | 2,476 | 71 | 1 | MIT | 2023-01-20 | Pseudo-3D shooter written completely in gawk using raycasting technique |
-| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 289 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
+| 4 | [mysql2sqlite/mysql2sqlite](https://github.com/mysql2sqlite/mysql2sqlite) | 1,984 | 288 | 59 | MIT | 2023-10-04 | Converts MySQL dump to SQLite3 compatible dump |
 | 5 | [djanderson/aho](https://github.com/djanderson/aho) | 817 | 16 | 1 | MIT | 2021-10-14 | A git implementation in awk |
 | 6 | [alecmuffett/eotk](https://github.com/alecmuffett/eotk) | 786 | 100 | 20 | GPL-3.0 | 2024-02-09 | Enterprise Onion Toolkit |
 | 7 | [Nudin/iptable_vis](https://github.com/Nudin/iptable_vis) | 718 | 46 | 8 | LGPL-3.0 | 2023-07-20 | visualise your iptables chains |
 | 8 | [step-/JSON.awk](https://github.com/step-/JSON.awk) | 451 | 81 | 1 | NOASSERTION | 2022-08-21 | Practical JSON parser written in awk |
 | 9 | [reconquest/shdoc](https://github.com/reconquest/shdoc) | 364 | 68 | 18 | MIT | 2026-06-02 | Documentation generator for shell scripts (bash, sh, zsh). Javadoc for shell scripts. |
-| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 304 | 125 | 14 | — | 2026-12-19 | Collection of open data related to (at least) travel, transport, tourism |
+| 10 | [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | 304 | 125 | 14 | — | 2027-01-01 | Collection of open data related to (at least) travel, transport, tourism |
 | 11 | [darius/awklisp](https://github.com/darius/awklisp) | 262 | 16 | 2 | — | 2014-05-06 | A Lisp interpreter written in Awk. |
 | 12 | [e36freak/awk-libs](https://github.com/e36freak/awk-libs) | 262 | 24 | 0 | — | 2019-02-27 | GNU awk libraries |
 | 13 | [nuex/zodiac](https://github.com/nuex/zodiac) | 249 | 21 | 7 | MIT | 2019-09-07 | A static website generator written in awk and sh. |
@@ -22,7 +22,7 @@ Ranked by stars. GitHub reports **3,644** total repositories matching `language:
 | 16 | [Arkady23/V380-Web](https://github.com/Arkady23/V380-Web) | 195 | 26 | 0 | — | 2026-05-14 | Web server for ip cameras V380 |
 | 17 | [cckpg/autoproxy2privoxy](https://github.com/cckpg/autoproxy2privoxy) | 184 | 51 | 1 | — | 2019-03-07 | Convert AutoProxy rules to Privoxy forward rules |
 | 18 | [patsie75/awk-demo](https://github.com/patsie75/awk-demo) | 182 | 4 | 1 | — | 2022-06-04 | old-skool demo in awk |
-| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 52 | 3 | — | 2026-12-31 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
+| 19 | [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) | 180 | 52 | 3 | — | 2027-01-01 | Technical reference for the original PlayStation hardware, built with MkDocs and served at psx-spx.consoledev.net. |
 | 20 | [deuill/grawkit](https://github.com/deuill/grawkit) | 176 | 18 | 4 | MIT | 2024-10-29 | The Awksome Git Graph Generator |
 | 21 | [yuriskinfo/Fortinet-tools](https://github.com/yuriskinfo/Fortinet-tools) | 173 | 48 | 1 | MIT | 2026-08-17 | Tools to help you with daily tasks of configuring/debugging/monitoring Fortinet products - Fortigate, FortiAnalyzer, ... |
 | 22 | [rethab/awk-jvm](https://github.com/rethab/awk-jvm) | 164 | 5 | 2 | MIT | 2021-10-08 | a toy jvm in awk |

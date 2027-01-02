@@ -7,7 +7,7 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 1 | [GuntherRademacher/rr](https://github.com/GuntherRademacher/rr) | 556 | 56 | 11 | Apache-2.0 | 2026-12-21 | RR - Railroad Diagram Generator |
 | 2 | [marklogic-community/roxy](https://github.com/marklogic-community/roxy) | 87 | 63 | 143 | NOASSERTION | 2018-12-23 | Deployment tool for MarkLogic applications. Also provides optional unit test and XQuery MVC structure |
 | 3 | [eeditiones/tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) | 85 | 34 | 79 | — | 2026-12-22 | The main TEI Publisher app |
-| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 108 | CC-BY-SA-4.0 | 2026-12-27 | XML Canonical resources for Latin Literature |
+| 4 | [PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) | 78 | 79 | 110 | CC-BY-SA-4.0 | 2026-12-27 | XML Canonical resources for Latin Literature |
 | 5 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | 73 | 18 | 24 | NOASSERTION | 2026-09-24 | Syntax trees, morphology, and linguistic annotations for the Greek Bible |
 | 6 | [microsoft/Dynamics365FO-AppChecker](https://github.com/microsoft/Dynamics365FO-AppChecker) | 72 | 36 | 8 | MIT | 2025-06-23 | Repository supporting the Dynamics 365 for Finance and Operations app checker |
 | 7 | [ntra00/marc2bibframe](https://github.com/ntra00/marc2bibframe) | 66 | 20 | 129 | NOASSERTION | 2016-10-14 | Convert marc to BIBFRAME 1.0 - see lcnetdev/marc2bibframe2 for current release |
@@ -36,23 +36,23 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 30 | [haggis78/Nexus](https://github.com/haggis78/Nexus) | 20 | 1 | 3 | — | 2026-09-25 | This is the GitHub meeting point for Dr. Campbell's Digital Humanities classes at Pitt-Greensburg. |
 | 31 | [sumeetsk/dbclass](https://github.com/sumeetsk/dbclass) | 20 | 22 | 0 | — | 2011-11-16 | dbclass homework |
 | 32 | [evanlenz/Carrot](https://github.com/evanlenz/Carrot) | 20 | 1 | 1 | — | 2013-04-18 | An appetizing hybrid of XQuery and XSLT |
-| 33 | [marklogic-community/marklogicworkflow](https://github.com/marklogic-community/marklogicworkflow) | 19 | 12 | 65 | NOASSERTION | 2019-09-18 | Content and Human Centric Workflow for MarkLogic NoSQL systems |
-| 34 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 19 | 8 | 10 | — | 2026-12-31 | Manuscripts descriptions |
+| 33 | [BetaMasaheft/Manuscripts](https://github.com/BetaMasaheft/Manuscripts) | 20 | 8 | 10 | — | 2026-12-31 | Manuscripts descriptions |
+| 34 | [marklogic-community/marklogicworkflow](https://github.com/marklogic-community/marklogicworkflow) | 19 | 12 | 65 | NOASSERTION | 2019-09-18 | Content and Human Centric Workflow for MarkLogic NoSQL systems |
 | 35 | [jpcs/functional.xq](https://github.com/jpcs/functional.xq) | 18 | 1 | 0 | Apache-2.0 | 2012-03-02 | XQuery 3.0 higher order functions helper library |
 | 36 | [garyvidal/xquerrail](https://github.com/garyvidal/xquerrail) | 18 | 6 | 8 | — | 2012-08-28 | Pronounced "Squirrel" - An XQuery based rails framework for rapid application development |
 | 37 | [xquery/xquery_functional_catalog](https://github.com/xquery/xquery_functional_catalog) | 17 | 2 | 0 | — | 2016-08-04 | Catalog of functional programming idioms (in XQuery 3.0) |
 | 38 | [srophe/srophe](https://github.com/srophe/srophe) | 17 | 17 | 20 | NOASSERTION | 2026-07-21 | Srophé Application. A TEI publishing application. |
 | 39 | [jpcs/data.xq](https://github.com/jpcs/data.xq) | 17 | 0 | 0 | Apache-2.0 | 2012-06-30 | An XQuery 3.0 library for defining algebraic data types, and performing structural pattern matching on them. |
 | 40 | [eXist-db/demo-apps](https://github.com/eXist-db/demo-apps) | 17 | 44 | 7 | — | 2025-05-29 | Demo Applications for eXist |
-| 41 | [Edirom/SMuFL-Browser](https://github.com/Edirom/SMuFL-Browser) | 16 | 0 | 1 | NOASSERTION | 2026-12-01 | A web based browser for the Standard Music Font Layout |
-| 42 | [synopsx/synopsx](https://github.com/synopsx/synopsx) | 16 | 8 | 13 | NOASSERTION | 2026-11-24 | SynopsX is a lightweight XML publishing framework |
-| 43 | [msDesc/consolidated-tei-schema](https://github.com/msDesc/consolidated-tei-schema) | 16 | 7 | 16 | BSD-2-Clause | 2026-05-08 | TEI Manuscript Description ODD Customisation |
-| 44 | [srophe/syriac-corpus](https://github.com/srophe/syriac-corpus) | 16 | 5 | 11 | — | 2026-03-10 | This is the development repository for The Oxford-BYU Syriac Corpus project. |
+| 41 | [srophe/syriac-corpus](https://github.com/srophe/syriac-corpus) | 17 | 5 | 11 | — | 2026-03-10 | This is the development repository for The Oxford-BYU Syriac Corpus project. |
+| 42 | [Edirom/SMuFL-Browser](https://github.com/Edirom/SMuFL-Browser) | 16 | 0 | 2 | NOASSERTION | 2027-01-01 | A web based browser for the Standard Music Font Layout |
+| 43 | [synopsx/synopsx](https://github.com/synopsx/synopsx) | 16 | 8 | 13 | NOASSERTION | 2026-11-24 | SynopsX is a lightweight XML publishing framework |
+| 44 | [msDesc/consolidated-tei-schema](https://github.com/msDesc/consolidated-tei-schema) | 16 | 7 | 16 | BSD-2-Clause | 2026-05-08 | TEI Manuscript Description ODD Customisation |
 | 45 | [line-o/xbow](https://github.com/line-o/xbow) | 15 | 1 | 12 | MIT | 2025-09-03 | Shooting arrows fast and accurately |
 | 46 | [marklogic-community/data-explorer](https://github.com/marklogic-community/data-explorer) | 15 | 4 | 75 | NOASSERTION | 2020-02-04 | Data Explorer Tool |
 | 47 | [cmsmcq/Aparecium](https://github.com/cmsmcq/Aparecium) | 14 | 5 | 1 | GPL-3.0 | 2024-06-11 | An invisible-XML processor for XQuery and XSLT |
 | 48 | [eliudmeza/OOXML-Library-XQuery-BaseXdb](https://github.com/eliudmeza/OOXML-Library-XQuery-BaseXdb) | 14 | 3 | 0 | NOASSERTION | 2026-10-26 | Library for BaseX 8.4+ to handle OOXML Workbook [ECMA-376] |
-| 49 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 41 | 69 | — | 2027-01-01 | Documentation of eXist |
+| 49 | [eXist-db/documentation](https://github.com/eXist-db/documentation) | 14 | 41 | 68 | — | 2027-01-01 | Documentation of eXist |
 | 50 | [ssire/oppidum](https://github.com/ssire/oppidum) | 14 | 9 | 43 | — | 2026-10-12 | Open source XML MVC framework for eXist-db |
 | 51 | [holmesw/isbn](https://github.com/holmesw/isbn) | 14 | 2 | 1 | — | 2016-09-07 | ISBN Function Library |
 | 52 | [joewiz/punch](https://github.com/joewiz/punch) | 14 | 1 | 2 | — | 2020-01-25 | A simple app demonstrating how to create a dynamic, searchable website for TEI text using XQuery and eXist |
@@ -60,7 +60,7 @@ Ranked by stars. GitHub reports **2,232** total repositories matching `language:
 | 54 | [jpcs/xqueryparser.xq](https://github.com/jpcs/xqueryparser.xq) | 13 | 3 | 4 | Apache-2.0 | 2016-03-08 | An parser for XQuery 3.0 and MarkLogic extensions. |
 | 55 | [inspire-eu-validation/ets-repository](https://github.com/inspire-eu-validation/ets-repository) | 13 | 28 | 74 | EUPL-1.2 | 2026-03-17 | Repository for Executable Test Suites of the INSPIRE validator (under development) |
 | 56 | [marklogic/marklogic-unit-test](https://github.com/marklogic/marklogic-unit-test) | 13 | 24 | 12 | NOASSERTION | 2026-12-16 | Automated testing for MarkLogic |
-| 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 99 | MIT | 2026-12-21 | eXistdb application for dracor.org |
+| 57 | [dracor-org/dracor-api](https://github.com/dracor-org/dracor-api) | 13 | 1 | 100 | MIT | 2027-01-01 | eXistdb application for dracor.org |
 | 58 | [lcnetdev/marcauth-to-madsrdf](https://github.com/lcnetdev/marcauth-to-madsrdf) | 13 | 0 | 0 | — | 2026-11-30 | XQuery utility to create MADS/RDF (and SKOS) from MARC Authority XML |
 | 59 | [eeditiones/jinks](https://github.com/eeditiones/jinks) | 13 | 9 | 65 | GPL-3.0 | 2026-12-31 | A new application generator for TEI Publisher |
 | 60 | [eXist-db/github-xq](https://github.com/eXist-db/github-xq) | 12 | 1 | 0 | GPL-3.0 | 2021-08-24 | eXist-db library module to interact with GitHub via the GitHub API v3 |

@@ -1,12 +1,12 @@
 # Top 100 Prolog repositories on GitHub
 
-Ranked by stars. GitHub reports **41,222** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **41,224** total repositories matching `language:Prolog`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,518 | 161 | 11 | Apache-2.0 | 2026-12-31 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
+| 1 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3,524 | 161 | 15 | Apache-2.0 | 2027-01-01 | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff,... |
 | 2 | [fossasia/pslab-hardware](https://github.com/fossasia/pslab-hardware) | 1,715 | 101 | 20 | Apache-2.0 | 2026-12-04 | PSLab Hardware Design and Schematics https://pslab.io |
-| 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,518 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
+| 3 | [fossasia/pslab-grove-shield](https://github.com/fossasia/pslab-grove-shield) | 1,517 | 8 | 0 | Apache-2.0 | 2026-04-12 | PSLab Grove Shield https://pslab.io |
 | 4 | [stipub/stixfonts](https://github.com/stipub/stixfonts) | 1,027 | 56 | 114 | OFL-1.1 | 2026-03-19 | OpenType Unicode fonts for Scientific, Technical, and Mathematical texts |
 | 5 | [hackclub/OnBoard](https://github.com/hackclub/OnBoard) | 918 | 1,021 | 23 | — | 2025-05-31 | 💡 Join 1,000 teenagers and make your first PCB with a $100 grant! |
 | 6 | [Anniepoo/prolog-examples](https://github.com/Anniepoo/prolog-examples) | 627 | 177 | 5 | — | 2022-11-04 | Some simple examples for new Prolog programmers |
@@ -14,7 +14,7 @@ Ranked by stars. GitHub reports **41,222** total repositories matching `language
 | 8 | [SWI-Prolog/swish](https://github.com/SWI-Prolog/swish) | 570 | 150 | 42 | NOASSERTION | 2026-12-23 | SWI-Prolog for SHaring: a SWI-Prolog web IDE |
 | 9 | [bitlaw-jp/the-constitution-of-japan](https://github.com/bitlaw-jp/the-constitution-of-japan) | 557 | 6 | 2 | — | 2016-02-23 |  |
 | 10 | [imchipwood/dumbpad](https://github.com/imchipwood/dumbpad) | 529 | 64 | 0 | GPL-2.0 | 2026-03-04 | Simple 4x4 numpad with rotary encoder. Powered by QMK via ATmega32u4 Pro Micro |
-| 11 | [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) | 398 | 35 | 3 | NOASSERTION | 2027-01-01 | A compact, efficient Prolog interpreter written in plain old C. |
+| 11 | [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) | 398 | 35 | 2 | NOASSERTION | 2027-01-01 | A compact, efficient Prolog interpreter written in plain old C. |
 | 12 | [LPCIC/elpi](https://github.com/LPCIC/elpi) | 390 | 51 | 62 | LGPL-2.1 | 2026-12-27 | Embeddable Lambda Prolog Interpreter |
 | 13 | [larsyencken/marelle](https://github.com/larsyencken/marelle) | 389 | 23 | 3 | BSD-2-Clause | 2018-09-22 | Test-driven system administration with a little extra logic. |
 | 14 | [ciao-lang/ciao](https://github.com/ciao-lang/ciao) | 357 | 24 | 39 | LGPL-3.0 | 2026-12-26 | Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, exten... |

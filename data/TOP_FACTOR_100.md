@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **324** total repositories matching `language:Fa
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [factor/factor](https://github.com/factor/factor) | 1,876 | 225 | 628 | BSD-2-Clause | 2026-12-30 | Factor programming language |
+| 1 | [factor/factor](https://github.com/factor/factor) | 1,877 | 225 | 628 | BSD-2-Clause | 2026-12-30 | Factor programming language |
 | 2 | [mrjbq7/re-factor](https://github.com/mrjbq7/re-factor) | 154 | 16 | 0 | NOASSERTION | 2026-12-06 | Small utilities and vocabularies implemented in the Factor programming language. |
 | 3 | [nicolas-p/skov](https://github.com/nicolas-p/skov) | 104 | 10 | 4 | NOASSERTION | 2019-08-31 | A visual programming environment. |
 | 4 | [forthnutter/USB](https://github.com/forthnutter/USB) | 67 | 24 | 0 | — | 2020-06-21 | Look at interfacing to Embeded USB Devices using Factor |
@@ -23,8 +23,8 @@ Ranked by stars. GitHub reports **324** total repositories matching `language:Fa
 | 17 | [factor/factor-talks](https://github.com/factor/factor-talks) | 8 | 1 | 0 | BSD-2-Clause | 2025-08-16 | Talks and presentations given about Factor |
 | 18 | [CORDEA/telping](https://github.com/CORDEA/telping) | 7 | 4 | 0 | Apache-2.0 | 2017-01-29 | Ping a person by phone. |
 | 19 | [Capital-EX/painter](https://github.com/Capital-EX/painter) | 7 | 0 | 0 | — | 2022-04-14 | A small painting program written in Factor |
-| 20 | [I-I/FactorLanguageBuild](https://github.com/I-I/FactorLanguageBuild) | 7 | 3 | 0 | NOASSERTION | 2012-03-18 | implementation of programming language named Factor. This branch contains work on the build system, including for CMake. |
-| 21 | [factor/factor-unmaintained](https://github.com/factor/factor-unmaintained) | 7 | 4 | 0 | NOASSERTION | 2024-07-16 | Old vocabularies that are no longer in unmaintained/ |
+| 20 | [factor/factor-unmaintained](https://github.com/factor/factor-unmaintained) | 7 | 4 | 0 | NOASSERTION | 2024-07-16 | Old vocabularies that are no longer in unmaintained/ |
+| 21 | [I-I/FactorLanguageBuild](https://github.com/I-I/FactorLanguageBuild) | 6 | 3 | 0 | NOASSERTION | 2012-03-18 | implementation of programming language named Factor. This branch contains work on the build system, including for CMake. |
 | 22 | [mecon/factor](https://github.com/mecon/factor) | 6 | 7 | 1 | NOASSERTION | 2011-10-31 | Factor programming language |
 | 23 | [q60/past](https://github.com/q60/past) | 6 | 0 | 1 | Unlicense | 2025-04-29 | Random quote fetching console utility. |
 | 24 | [phred/factor-zeromq](https://github.com/phred/factor-zeromq) | 6 | 1 | 0 | — | 2011-05-11 | ZeroMQ bindings for Factor |

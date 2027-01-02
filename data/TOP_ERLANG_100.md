@@ -1,14 +1,14 @@
 # Top 100 Erlang repositories on GitHub
 
-Ranked by stars. GitHub reports **34,552** total repositories matching `language:Erlang`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **34,558** total repositories matching `language:Erlang`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [emqx/emqx](https://github.com/emqx/emqx) | 17,039 | 2,610 | 323 | NOASSERTION | 2027-01-01 | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles |
-| 2 | [erlang/otp](https://github.com/erlang/otp) | 12,349 | 3,205 | 898 | Apache-2.0 | 2026-12-30 | Erlang/OTP |
+| 1 | [emqx/emqx](https://github.com/emqx/emqx) | 17,039 | 2,610 | 327 | NOASSERTION | 2027-01-01 | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles |
+| 2 | [erlang/otp](https://github.com/erlang/otp) | 12,350 | 3,205 | 899 | Apache-2.0 | 2026-12-30 | Erlang/OTP |
 | 3 | [ninenines/cowboy](https://github.com/ninenines/cowboy) | 7,531 | 1,179 | 57 | ISC | 2026-12-31 | Small, fast, modern HTTP server for Erlang/OTP. |
-| 4 | [apache/couchdb](https://github.com/apache/couchdb) | 7,035 | 1,101 | 375 | Apache-2.0 | 2026-12-31 | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability |
-| 5 | [processone/ejabberd](https://github.com/processone/ejabberd) | 6,772 | 1,552 | 266 | NOASSERTION | 2026-12-23 | Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server) |
+| 4 | [apache/couchdb](https://github.com/apache/couchdb) | 7,036 | 1,101 | 376 | Apache-2.0 | 2027-01-01 | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability |
+| 5 | [processone/ejabberd](https://github.com/processone/ejabberd) | 6,773 | 1,552 | 266 | NOASSERTION | 2026-12-23 | Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server) |
 | 6 | [dgiot/dgiot](https://github.com/dgiot/dgiot) | 4,883 | 969 | 4 | Apache-2.0 | 2026-10-13 | Open Source Industrial IoT Platform \| 300+ protocols \| 6-min deploy \| Modbus OPC UA MQTT \| 12K Stars |
 | 7 | [happi/theBeamBook](https://github.com/happi/theBeamBook) | 4,118 | 266 | 1 | NOASSERTION | 2026-09-25 | A description of the Erlang Runtime System ERTS and the virtual Machine BEAM. |
 | 8 | [vernemq/vernemq](https://github.com/vernemq/vernemq) | 3,671 | 441 | 171 | Apache-2.0 | 2026-12-31 | A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mis... |
@@ -22,15 +22,15 @@ Ranked by stars. GitHub reports **34,552** total repositories matching `language
 | 16 | [erlang/rebar3](https://github.com/erlang/rebar3) | 1,824 | 535 | 240 | Apache-2.0 | 2026-12-27 | Erlang build tool that makes it easy to compile and test Erlang applications and releases. |
 | 17 | [esl/MongooseIM](https://github.com/esl/MongooseIM) | 1,762 | 445 | 44 | NOASSERTION | 2026-12-18 | MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specificall... |
 | 18 | [clojerl/clojerl](https://github.com/clojerl/clojerl) | 1,723 | 47 | 14 | EPL-1.0 | 2026-11-08 | Clojure for the Erlang VM (unofficial) |
-| 19 | [discoproject/disco](https://github.com/discoproject/disco) | 1,626 | 239 | 139 | BSD-3-Clause | 2018-01-30 | a Map/Reduce framework for distributed computing |
+| 19 | [discoproject/disco](https://github.com/discoproject/disco) | 1,627 | 239 | 139 | BSD-3-Clause | 2018-01-30 | a Map/Reduce framework for distributed computing |
 | 20 | [leo-project/leofs](https://github.com/leo-project/leofs) | 1,596 | 155 | 253 | Apache-2.0 | 2026-01-05 | The LeoFS Storage System |
-| 21 | [devinus/poolboy](https://github.com/devinus/poolboy) | 1,595 | 351 | 44 | ISC | 2023-04-18 | A hunky Erlang worker pool factory |
-| 22 | [zhongwencool/observer_cli](https://github.com/zhongwencool/observer_cli) | 1,542 | 94 | 0 | MIT | 2026-10-07 | Visualize Erlang/Elixir Nodes On The Command Line |
+| 21 | [devinus/poolboy](https://github.com/devinus/poolboy) | 1,594 | 351 | 44 | ISC | 2023-04-18 | A hunky Erlang worker pool factory |
+| 22 | [zhongwencool/observer_cli](https://github.com/zhongwencool/observer_cli) | 1,543 | 94 | 0 | MIT | 2026-10-07 | Visualize Erlang/Elixir Nodes On The Command Line |
 | 23 | [webmachine/webmachine](https://github.com/webmachine/webmachine) | 1,510 | 277 | 7 | Apache-2.0 | 2026-07-24 | A REST-based system for building web applications. |
-| 24 | [alpaca-lang/alpaca](https://github.com/alpaca-lang/alpaca) | 1,468 | 48 | 34 | NOASSERTION | 2020-06-13 | Functional programming inspired by ML for the Erlang VM |
+| 24 | [alpaca-lang/alpaca](https://github.com/alpaca-lang/alpaca) | 1,469 | 48 | 34 | NOASSERTION | 2020-06-13 | Functional programming inspired by ML for the Erlang VM |
 | 25 | [basho/bitcask](https://github.com/basho/bitcask) | 1,432 | 177 | 24 | — | 2026-08-13 | because you need another a key/value storage engine |
-| 26 | [ferd/recon](https://github.com/ferd/recon) | 1,429 | 276 | 11 | BSD-3-Clause | 2026-04-23 | Collection of functions and scripts to debug Erlang in production. |
-| 27 | [benoitc/hackney](https://github.com/benoitc/hackney) | 1,418 | 461 | 16 | NOASSERTION | 2026-12-30 | simple HTTP client in Erlang |
+| 26 | [ferd/recon](https://github.com/ferd/recon) | 1,430 | 276 | 11 | BSD-3-Clause | 2026-04-23 | Collection of functions and scripts to debug Erlang in production. |
+| 27 | [benoitc/hackney](https://github.com/benoitc/hackney) | 1,418 | 461 | 16 | NOASSERTION | 2027-01-01 | simple HTTP client in Erlang |
 | 28 | [synrc/n2o](https://github.com/synrc/n2o) | 1,341 | 167 | 1 | NOASSERTION | 2026-06-04 | ⭕ N2O: Distributed WebSocket Application Server ISO 20922 |
 | 29 | [erlyaws/yaws](https://github.com/erlyaws/yaws) | 1,314 | 275 | 32 | BSD-3-Clause | 2026-12-30 | Yaws webserver |
 | 30 | [basho/riak_core](https://github.com/basho/riak_core) | 1,275 | 384 | 88 | Apache-2.0 | 2026-08-14 | Distributed systems infrastructure used by Riak. |
@@ -43,7 +43,7 @@ Ranked by stars. GitHub reports **34,552** total repositories matching `language
 | 37 | [ArweaveTeam/arweave](https://github.com/ArweaveTeam/arweave) | 1,086 | 232 | 119 | GPL-2.0 | 2026-12-02 | The Arweave server and App Developer Toolkit. |
 | 38 | [lasp-lang/partisan](https://github.com/lasp-lang/partisan) | 1,062 | 73 | 22 | Apache-2.0 | 2026-12-31 | High-performance, high-scalability distributed computing for the BEAM. |
 | 39 | [basho/rebar](https://github.com/basho/rebar) | 1,051 | 233 | 29 | Apache-2.0 | 2016-11-02 | ATTENTION: Please find the canonical repository here: |
-| 40 | [hamler-lang/hamler](https://github.com/hamler-lang/hamler) | 1,041 | 39 | 33 | BSD-3-Clause | 2022-02-03 | Haskell-style functional programming language running on Erlang VM. |
+| 40 | [hamler-lang/hamler](https://github.com/hamler-lang/hamler) | 1,042 | 39 | 33 | BSD-3-Clause | 2022-02-03 | Haskell-style functional programming language running on Erlang VM. |
 | 41 | [gotthardp/lorawan-server](https://github.com/gotthardp/lorawan-server) | 1,006 | 338 | 175 | MIT | 2023-11-25 | Compact server for private LoRaWAN networks |
 | 42 | [2600hz/kazoo](https://github.com/2600hz/kazoo) | 994 | 466 | 29 | MPL-2.0 | 2025-02-11 | The core of an open-source, distributed, highly scalable platform designed to provide robust telecom services |
 | 43 | [rabbitmq/ra](https://github.com/rabbitmq/ra) | 985 | 118 | 79 | NOASSERTION | 2026-12-02 | A Multi-Raft implementation for Erlang and Elixir that strives to be efficient and make it easier to use multiple Raf... |
@@ -55,7 +55,7 @@ Ranked by stars. GitHub reports **34,552** total repositories matching `language
 | 49 | [proper-testing/proper](https://github.com/proper-testing/proper) | 922 | 167 | 50 | GPL-3.0 | 2026-10-27 | PropEr: a QuickCheck-inspired property-based testing tool for Erlang |
 | 50 | [AntidoteDB/antidote](https://github.com/AntidoteDB/antidote) | 896 | 92 | 55 | Apache-2.0 | 2026-12-19 | A planet scale, highly available, transactional database built on CRDT technology |
 | 51 | [lasp-lang/lasp](https://github.com/lasp-lang/lasp) | 892 | 72 | 6 | Apache-2.0 | 2021-03-02 | Prototype implementation of Lasp in Erlang. |
-| 52 | [zotonic/zotonic](https://github.com/zotonic/zotonic) | 850 | 210 | 103 | Apache-2.0 | 2026-12-31 | Zotonic - The Erlang Web Framework & CMS |
+| 52 | [zotonic/zotonic](https://github.com/zotonic/zotonic) | 851 | 210 | 103 | Apache-2.0 | 2026-12-31 | Zotonic - The Erlang Web Framework & CMS |
 | 53 | [eproxus/meck](https://github.com/eproxus/meck) | 839 | 234 | 4 | Apache-2.0 | 2026-12-19 | A mocking library for Erlang |
 | 54 | [seriyps/mtproto_proxy](https://github.com/seriyps/mtproto_proxy) | 794 | 133 | 49 | Apache-2.0 | 2026-04-14 | High performance Erlang MTProto proxy that powers https://t.me/socksy_bot |
 | 55 | [tarcieri/reia](https://github.com/tarcieri/reia) | 772 | 34 | 7 | MIT | 2012-07-05 | Ruby-like hybrid OOP/functional programming language for BEAM, the Erlang VM |
@@ -76,7 +76,7 @@ Ranked by stars. GitHub reports **34,552** total repositories matching `language
 | 70 | [hdima/erlport](https://github.com/hdima/erlport) | 632 | 133 | 27 | BSD-3-Clause | 2020-08-11 | ErlPort - connect Erlang to other languages |
 | 71 | [heroku/vegur](https://github.com/heroku/vegur) | 631 | 39 | 8 | NOASSERTION | 2022-03-19 | Vegur: HTTP Proxy Library |
 | 72 | [wooga/eredis](https://github.com/wooga/eredis) | 628 | 278 | 28 | MIT | 2023-03-27 | Erlang Redis client |
-| 73 | [saleyn/erlexec](https://github.com/saleyn/erlexec) | 621 | 160 | 0 | NOASSERTION | 2026-12-16 | Execute and control OS processes from Erlang/OTP |
+| 73 | [saleyn/erlexec](https://github.com/saleyn/erlexec) | 621 | 161 | 0 | NOASSERTION | 2026-12-16 | Execute and control OS processes from Erlang/OTP |
 | 74 | [josefs/Gradualizer](https://github.com/josefs/Gradualizer) | 619 | 35 | 104 | MIT | 2026-03-24 | A Gradual type system for Erlang |
 | 75 | [WhatsApp/waraft](https://github.com/WhatsApp/waraft) | 610 | 50 | 9 | Apache-2.0 | 2026-12-30 | An Erlang implementation of RAFT from WhatsApp |
 | 76 | [helium/miner](https://github.com/helium/miner) | 604 | 248 | 149 | Apache-2.0 | 2023-05-20 | Miner for the helium blockchain |
@@ -103,4 +103,4 @@ Ranked by stars. GitHub reports **34,552** total repositories matching `language
 | 97 | [zack-bitcoin/amoveo](https://github.com/zack-bitcoin/amoveo) | 470 | 103 | 7 | NOASSERTION | 2026-08-22 | A blockchain for trust-free markets in financial derivatives |
 | 98 | [erlware/Erlang-and-OTP-in-Action-Source](https://github.com/erlware/Erlang-and-OTP-in-Action-Source) | 451 | 186 | 6 | MIT | 2016-05-19 | The official "Erlang and OTP in Action" source code - see the README below for more details |
 | 99 | [epgsql/epgsql](https://github.com/epgsql/epgsql) | 450 | 168 | 49 | BSD-3-Clause | 2026-08-16 | Erlang PostgreSQL client library. |
-| 100 | [emqx/emqtt](https://github.com/emqx/emqtt) | 445 | 177 | 42 | Apache-2.0 | 2026-12-16 | Erlang MQTT 5.0 Client |
+| 100 | [emqx/emqtt](https://github.com/emqx/emqtt) | 445 | 177 | 43 | Apache-2.0 | 2026-12-16 | Erlang MQTT 5.0 Client |

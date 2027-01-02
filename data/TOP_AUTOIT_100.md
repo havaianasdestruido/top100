@@ -1,24 +1,24 @@
 # Top 100 AutoIt repositories on GitHub
 
-Ranked by stars. GitHub reports **5,782** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **5,783** total repositories matching `language:AutoIt`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,364 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
-| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,968 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
-| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,432 | 332 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
-| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,521 | 397 | 122 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
-| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,275 | 809 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
+| 1 | [rcmaehl/WhyNotWin11](https://github.com/rcmaehl/WhyNotWin11) | 6,365 | 417 | 22 | LGPL-3.0 | 2026-05-14 | Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks! |
+| 2 | [rcmaehl/MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | 5,966 | 125 | 109 | LGPL-3.0 | 2026-11-15 | A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser |
+| 3 | [TheMythologist/GenP](https://github.com/TheMythologist/GenP) | 5,439 | 332 | 11 | — | 2026-07-26 | Automatically builds GenP executables from source |
+| 4 | [Bioruebe/UniExtract2](https://github.com/Bioruebe/UniExtract2) | 4,525 | 397 | 122 | GPL-2.0 | 2024-07-06 | Universal Extractor 2 is a tool to extract files from any type of archive or installer. |
+| 5 | [J2TEAM/idm-trial-reset](https://github.com/J2TEAM/idm-trial-reset) | 4,276 | 808 | 4 | MIT | 2023-06-17 | Use IDM forever without cracking |
 | 6 | [etherized/GenP](https://github.com/etherized/GenP) | 2,536 | 94 | 14 | — | 2026-07-28 | GenP 非官方汉化版 |
 | 7 | [Cur10s1tyByt3/GenP](https://github.com/Cur10s1tyByt3/GenP) | 1,351 | 109 | 12 | — | 2026-05-09 | This repository preserves source materials and related documentation about GenP. For archival and research purposes o... |
 | 8 | [vboxme/Portable-VirtualBox](https://github.com/vboxme/Portable-VirtualBox) | 918 | 245 | 51 | NOASSERTION | 2024-10-23 | Portable-VirtualBox is a free and open source software tool that lets you run any operating system from a usb stick w... |
-| 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 46 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
+| 9 | [rcmaehl/NotCPUCores](https://github.com/rcmaehl/NotCPUCores) | 815 | 45 | 31 | NOASSERTION | 2024-03-18 | Work, Play, Stream - Without the Stutter. Download using Releases button below |
 | 10 | [SegoCode/AutoWall](https://github.com/SegoCode/AutoWall) | 778 | 69 | 18 | GPL-3.0 | 2025-05-08 | 🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine |
-| 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 109 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
+| 11 | [cnjackchen/my-chrome](https://github.com/cnjackchen/my-chrome) | 583 | 110 | 58 | — | 2021-01-26 | MyChrome -- Make Google Chrome portable yourself |
 | 12 | [Enyby/APK-Info](https://github.com/Enyby/APK-Info) | 513 | 81 | 25 | — | 2023-03-28 | APK-Info is a Windows tool to get detailed info about an apk file. |
 | 13 | [chall32/LDWin](https://github.com/chall32/LDWin) | 512 | 58 | 26 | — | 2016-11-23 | Link Discovery for Windows |
 | 14 | [KovaaK/SensitivityMatcher](https://github.com/KovaaK/SensitivityMatcher) | 482 | 28 | 14 | GPL-3.0 | 2022-10-27 | Script that can be used to convert your mouse sensitivity between different 3D games. |
-| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 459 | 88 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
+| 15 | [jschicht/RunAsTI](https://github.com/jschicht/RunAsTI) | 460 | 88 | 6 | MIT | 2019-09-28 | Launch processes with TrustedInstaller privilege |
 | 16 | [V1V1/OffensiveAutoIt](https://github.com/V1V1/OffensiveAutoIt) | 447 | 60 | 4 | BSD-2-Clause | 2022-02-24 | Offensive tooling notes and experiments in AutoIt v3 (https://www.autoitscript.com/site/autoit/) |
 | 17 | [KurtisLiggett/Simple-IP-Config](https://github.com/KurtisLiggett/Simple-IP-Config) | 408 | 56 | 26 | GPL-3.0 | 2023-12-07 | View and change your local IP addresses. |
 | 18 | [RattletraPM/Snickerstream](https://github.com/RattletraPM/Snickerstream) | 385 | 24 | 88 | GPL-3.0 | 2022-08-14 | Unified NTR and HzMod streaming client for the 3DS |
@@ -46,10 +46,10 @@ Ranked by stars. GitHub reports **5,782** total repositories matching `language:
 | 40 | [Danp2/au3WebDriver](https://github.com/Danp2/au3WebDriver) | 114 | 23 | 30 | MIT | 2026-07-25 | Web Driver UDF for AutoIt |
 | 41 | [jschicht/ExtractUsnJrnl](https://github.com/jschicht/ExtractUsnJrnl) | 112 | 20 | 1 | NOASSERTION | 2019-07-30 | Tool to extract the $UsnJrnl from an NTFS volume |
 | 42 | [9aylas/Shortcut-Payload-Generator](https://github.com/9aylas/Shortcut-Payload-Generator) | 107 | 24 | 0 | — | 2018-02-06 | AutoIt HackTool, Shortcuts .lnk Payloads Generator As LNK-KISSER. |
-| 43 | [jmclaren7/windows-setup-helper](https://github.com/jmclaren7/windows-setup-helper) | 95 | 15 | 2 | NOASSERTION | 2026-12-15 | GUI for Windows Installer to access tools and select installer automations from WinPE |
-| 44 | [ChackBR/MyBot_v7](https://github.com/ChackBR/MyBot_v7) | 94 | 55 | 0 | GPL-3.0 | 2021-11-24 | mybot.run v7.x.x - A Free Clash of Clans bot |
-| 45 | [xwxbug/autoit-cn](https://github.com/xwxbug/autoit-cn) | 94 | 42 | 3 | — | 2018-06-02 | AutoIt script software translate and enhancement.(EN2CHS) |
-| 46 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 92 | 3 | 15 | — | 2026-12-29 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 43 | [painsko/GenP-Auto](https://github.com/painsko/GenP-Auto) | 99 | 3 | 13 | — | 2027-01-02 | GenP-Auto - Adobe and Topaz download, install, migration and patch automation (community build, maintained by Pyno) |
+| 44 | [jmclaren7/windows-setup-helper](https://github.com/jmclaren7/windows-setup-helper) | 95 | 15 | 2 | NOASSERTION | 2026-12-15 | GUI for Windows Installer to access tools and select installer automations from WinPE |
+| 45 | [ChackBR/MyBot_v7](https://github.com/ChackBR/MyBot_v7) | 94 | 55 | 0 | GPL-3.0 | 2021-11-24 | mybot.run v7.x.x - A Free Clash of Clans bot |
+| 46 | [xwxbug/autoit-cn](https://github.com/xwxbug/autoit-cn) | 94 | 42 | 3 | — | 2018-06-02 | AutoIt script software translate and enhancement.(EN2CHS) |
 | 47 | [chriv/dynephant](https://github.com/chriv/dynephant) | 82 | 22 | 6 | MIT | 2025-03-01 | Dynamic DNS client for Windows (currently for dynv6) |
 | 48 | [TheAlienDoctor/minecraft-resource-pack-converter](https://github.com/TheAlienDoctor/minecraft-resource-pack-converter) | 79 | 4 | 14 | NOASSERTION | 2024-10-14 | Converts Minecraft resource packs between versions (Bedrock and Java) |
 | 49 | [xbebenk/MBR_xbebenkMod](https://github.com/xbebenk/MBR_xbebenkMod) | 79 | 33 | 1 | GPL-3.0 | 2026-12-29 |  |

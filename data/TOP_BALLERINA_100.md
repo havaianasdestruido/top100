@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **5,634** total repositories matching `language:
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,886 | 848 | 1,784 | Apache-2.0 | 2026-12-29 | The Ballerina Programming Language |
+| 1 | [ballerina-platform/ballerina-lang](https://github.com/ballerina-platform/ballerina-lang) | 3,886 | 848 | 1,791 | Apache-2.0 | 2026-12-29 | The Ballerina Programming Language |
 | 2 | [ballerina-platform/module-ballerina-graphql](https://github.com/ballerina-platform/module-ballerina-graphql) | 144 | 73 | 15 | Apache-2.0 | 2026-12-29 | The Ballerina GraphQL module is part of the Ballerina Standard Library. It is a spec-compliant, production-ready Grap... |
 | 3 | [ballerina-platform/ballerina-library](https://github.com/ballerina-platform/ballerina-library) | 143 | 117 | 1,515 | Apache-2.0 | 2026-12-23 | The Ballerina Library |
 | 4 | [ballerina-platform/nballerina](https://github.com/ballerina-platform/nballerina) | 141 | 48 | 88 | Apache-2.0 | 2024-10-23 | Ballerina compiler that generates native executables. |
@@ -20,7 +20,7 @@ Ranked by stars. GitHub reports **5,634** total repositories matching `language:
 | 14 | [ballerina-platform/openapi-connectors](https://github.com/ballerina-platform/openapi-connectors) | 119 | 64 | 4 | Apache-2.0 | 2026-11-26 | Generate Ballerina connector with OpenAPI definition |
 | 15 | [ballerina-platform/module-ballerinax-twilio](https://github.com/ballerina-platform/module-ballerinax-twilio) | 116 | 50 | 2 | Apache-2.0 | 2026-12-07 |  |
 | 16 | [ballerina-platform/module-ballerina-soap](https://github.com/ballerina-platform/module-ballerina-soap) | 116 | 35 | 1 | Apache-2.0 | 2026-10-22 |  |
-| 17 | [ballerina-platform/module-ballerinax-mysql](https://github.com/ballerina-platform/module-ballerinax-mysql) | 116 | 51 | 6 | Apache-2.0 | 2027-01-01 | Ballerina mysql Module |
+| 17 | [ballerina-platform/module-ballerinax-mysql](https://github.com/ballerina-platform/module-ballerinax-mysql) | 116 | 51 | 7 | Apache-2.0 | 2027-01-01 | Ballerina mysql Module |
 | 18 | [ballerina-platform/module-ballerinax-salesforce](https://github.com/ballerina-platform/module-ballerinax-salesforce) | 116 | 56 | 2 | Apache-2.0 | 2026-12-18 |  |
 | 19 | [ballerina-platform/module-ballerina-log](https://github.com/ballerina-platform/module-ballerina-log) | 116 | 47 | 2 | Apache-2.0 | 2026-12-23 | Ballerina log Module |
 | 20 | [ballerina-platform/module-ballerinax-java.jdbc](https://github.com/ballerina-platform/module-ballerinax-java.jdbc) | 115 | 41 | 2 | Apache-2.0 | 2026-12-09 | Ballerina JDBC Module |

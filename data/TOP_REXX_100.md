@@ -4,7 +4,7 @@ Ranked by stars. GitHub reports **558** total repositories matching `language:RE
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 776 | 67 | 2 | NOASSERTION | 2027-01-01 | Automatically created C2 Feeds |
+| 1 | [drb-ra/C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) | 777 | 67 | 2 | NOASSERTION | 2027-01-02 | Automatically created C2 Feeds |
 | 2 | [acmeism/RosettaCodeData](https://github.com/acmeism/RosettaCodeData) | 557 | 185 | 17 | — | 2026-07-16 | RosettaCode Data Project |
 | 3 | [IBM/IBM-Z-zOS](https://github.com/IBM/IBM-Z-zOS) | 473 | 220 | 16 | Apache-2.0 | 2026-12-28 | The helpful and handy location for finding and sharing z/OS files, which are not included in the product. |
 | 4 | [abend0c1/hidrdd](https://github.com/abend0c1/hidrdd) | 117 | 16 | 1 | — | 2024-04-25 | USB Human Interface Device (HID) Report Descriptor Decoder. This will convert a binary or printable hex report descri... |
@@ -31,14 +31,14 @@ Ranked by stars. GitHub reports **558** total repositories matching `language:RE
 | 25 | [MVS-sysgen/MVP](https://github.com/MVS-sysgen/MVP) | 10 | 5 | 4 | — | 2026-12-07 | MVS/CE Software package manager |
 | 26 | [stevelord/umadapple](https://github.com/stevelord/umadapple) | 10 | 4 | 0 | BSD-3-Clause | 2020-07-02 | Bad Apple in Amiga Anim format, complete with a guide on how to make your own Sound Anims |
 | 27 | [KONEY/octamed-arexx-repo](https://github.com/KONEY/octamed-arexx-repo) | 10 | 1 | 2 | — | 2025-10-29 | my ARexx scripts for OctaMED SoundStudio |
-| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2026-12-31 | Exercism exercises in Rexx. |
+| 28 | [exercism/rexx](https://github.com/exercism/rexx) | 10 | 10 | 3 | MIT | 2027-01-02 | Exercism exercises in Rexx. |
 | 29 | [roblthegreat/mainframe-misc](https://github.com/roblthegreat/mainframe-misc) | 9 | 4 | 1 | — | 2020-05-13 | Random small bits of useful things for mainframes (MVS 3.8J primarily). This repo will be moving to a new organizatio... |
 | 30 | [lbdyck/xmitip](https://github.com/lbdyck/xmitip) | 8 | 2 | 0 | — | 2026-08-07 | z/OS e-mail client |
 | 31 | [kej715/cmsmail](https://github.com/kej715/cmsmail) | 8 | 2 | 3 | Apache-2.0 | 2026-12-09 | BITNet-like email utilities for VM/CMS and RSCS |
 | 32 | [GerardWassink/SCEPSIS](https://github.com/GerardWassink/SCEPSIS) | 7 | 1 | 0 | GPL-3.0 | 2021-06-27 | Simple CPU Emulator Program (Student Instruction System) |
 | 33 | [IBM-Labs/CSM-Rexx-Collection](https://github.com/IBM-Labs/CSM-Rexx-Collection) | 7 | 1 | 0 | Apache-2.0 | 2022-04-06 | Collection of z/OS Rexx scripts and tools for automation of IBM Copy Services Manager |
 | 34 | [lbdyck/pdsegen](https://github.com/lbdyck/pdsegen) | 7 | 3 | 2 | — | 2026-10-02 | PDSE Version 2 Member Generation ISPF Application |
-| 35 | [frank-e/rexx-fan](https://github.com/frank-e/rexx-fan) | 7 | 2 | 0 | NOASSERTION | 2020-04-17 | Stand-alone Rexx tools: ooRexx or Regina not limited to Windows NT |
+| 35 | [frank-e/rexx-fan](https://github.com/frank-e/rexx-fan) | 7 | 1 | 0 | NOASSERTION | 2020-04-17 | Stand-alone Rexx tools: ooRexx or Regina not limited to Windows NT |
 | 36 | [RexOps/rex-build](https://github.com/RexOps/rex-build) | 7 | 1 | 10 | — | 2018-06-15 | Rex Build and Test Scripts |
 | 37 | [lbdyck/zfstools](https://github.com/lbdyck/zfstools) | 7 | 5 | 1 | — | 2026-04-25 | Useful ZFS Tools for use under ISPF |
 | 38 | [ndt98/Db2z](https://github.com/ndt98/Db2z) | 6 | 6 | 1 | — | 2022-02-14 | Db2 z rexx codes |

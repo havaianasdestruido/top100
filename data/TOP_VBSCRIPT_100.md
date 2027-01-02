@@ -1,13 +1,13 @@
 # Top 100 VBScript repositories on GitHub
 
-Ranked by stars. GitHub reports **11,518** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **11,523** total repositories matching `language:VBScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,410 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
-| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,453 | 592 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
-| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,764 | 404 | 23 | — | 2023-12-24 | A repository full of malware samples. |
-| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,545 | 290 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
+| 1 | [abbodi1406/vcredist](https://github.com/abbodi1406/vcredist) | 8,414 | 437 | 9 | Unlicense | 2026-11-10 | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes |
+| 2 | [pyenv-win/pyenv-win](https://github.com/pyenv-win/pyenv-win) | 7,452 | 592 | 168 | MIT | 2026-12-28 | pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versi... |
+| 3 | [Da2dalus/The-MALWARE-Repo](https://github.com/Da2dalus/The-MALWARE-Repo) | 1,765 | 404 | 23 | — | 2023-12-24 | A repository full of malware samples. |
+| 4 | [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) | 1,547 | 291 | 5 | — | 2026-12-12 | Collection of batch scripts utilities for Windows |
 | 5 | [rootclay/WMIHACKER](https://github.com/rootclay/WMIHACKER) | 1,465 | 234 | 10 | Apache-2.0 | 2025-01-20 | A Bypass Anti-virus Software Lateral Movement Command Execution Tool |
 | 6 | [sailay1996/awesome_windows_logical_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs) | 603 | 78 | 1 | — | 2026-07-15 | collect for learning cases |
 | 7 | [z1un/Z1-AggressorScripts](https://github.com/z1un/Z1-AggressorScripts) | 554 | 113 | 1 | — | 2021-05-30 | 适用于Cobalt Strike的插件 |
@@ -31,7 +31,7 @@ Ranked by stars. GitHub reports **11,518** total repositories matching `language
 | 25 | [ElectricRCAircraftGuy/Windows_Proxy_Toggler](https://github.com/ElectricRCAircraftGuy/Windows_Proxy_Toggler) | 101 | 12 | 2 | MIT | 2023-02-15 | A clickable icon on your Windows desktop to toggle your proxy on and off. |
 | 26 | [huangsuming/iptv](https://github.com/huangsuming/iptv) | 91 | 14 | 0 | — | 2026-09-26 | IPTV直播源 |
 | 27 | [jsm174/vpx-standalone-scripts](https://github.com/jsm174/vpx-standalone-scripts) | 90 | 28 | 13 | — | 2026-12-10 | Table patches for VPX Standalone |
-| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 88 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
+| 28 | [NJUPTFreeExams/NJUPT-TE-Free-Exams](https://github.com/NJUPTFreeExams/NJUPT-TE-Free-Exams) | 89 | 16 | 2 | — | 2024-11-26 | 南京邮电大学通信工程专业历年考试资料 |
 | 29 | [bitsadmin/revbshell](https://github.com/bitsadmin/revbshell) | 87 | 29 | 1 | BSD-3-Clause | 2025-10-22 | ReVBShell - Reverse VBS Shell |
 | 30 | [bewhale/BurpLoaderKeygen-Modified](https://github.com/bewhale/BurpLoaderKeygen-Modified) | 87 | 24 | 0 | — | 2023-02-12 | BurpLoaderKeygen Modified |
 | 31 | [aikoncwd/win10script](https://github.com/aikoncwd/win10script) | 78 | 30 | 4 | — | 2022-07-13 | Windows 10 Script |
@@ -52,8 +52,8 @@ Ranked by stars. GitHub reports **11,518** total repositories matching `language
 | 46 | [NDevTK/UACSpoof](https://github.com/NDevTK/UACSpoof) | 44 | 5 | 0 | MIT | 2025-05-16 | Spoofing the Windows UAC "verified" publisher :) |
 | 47 | [swissdigitalnet/AREDNstack](https://github.com/swissdigitalnet/AREDNstack) | 44 | 9 | 0 | — | 2026-04-20 |  |
 | 48 | [sverrewl/vpxtable_scripts](https://github.com/sverrewl/vpxtable_scripts) | 43 | 38 | 0 | — | 2026-09-03 | Mostly pre VPX 10.4 table scripts with misc updates. |
-| 49 | [merajmehrabi/Outlook_Calendar_MCP](https://github.com/merajmehrabi/Outlook_Calendar_MCP) | 42 | 10 | 8 | MIT | 2025-09-20 | A Model Context Protocol (MCP) server that allows Claude to access and manage your local Microsfot Outlook calendar (... |
-| 50 | [Haroun-Haeder/MalwareDatabase](https://github.com/Haroun-Haeder/MalwareDatabase) | 42 | 14 | 1 | — | 2023-12-30 | Welcome to my Database of Malware! |
+| 49 | [Haroun-Haeder/MalwareDatabase](https://github.com/Haroun-Haeder/MalwareDatabase) | 42 | 14 | 1 | — | 2023-12-30 | Welcome to my Database of Malware! |
+| 50 | [merajmehrabi/Outlook_Calendar_MCP](https://github.com/merajmehrabi/Outlook_Calendar_MCP) | 42 | 10 | 8 | MIT | 2025-09-20 | A Model Context Protocol (MCP) server that allows Claude to access and manage your local Microsfot Outlook calendar (... |
 | 51 | [gajos112/Digital-Forensics](https://github.com/gajos112/Digital-Forensics) | 40 | 12 | 0 | — | 2021-08-27 |  |
 | 52 | [google/password-sync-support-tool](https://github.com/google/password-sync-support-tool) | 38 | 18 | 3 | Apache-2.0 | 2024-07-05 | Support tool for Password Sync for Google Workspace and Cloud Identity customers. Formerly GSPSTool. |
 | 53 | [GeertBellekens/Enterprise-Architect-VBScript-Library](https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library) | 35 | 19 | 6 | BSD-2-Clause | 2026-01-16 | Library of wrappers and scripts for Enterprise Architect automation |

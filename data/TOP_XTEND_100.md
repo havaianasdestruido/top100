@@ -30,14 +30,14 @@ Ranked by stars. GitHub reports **1,494** total repositories matching `language:
 | 24 | [eclipse-sprotty/sprotty-server](https://github.com/eclipse-sprotty/sprotty-server) | 27 | 20 | 10 | EPL-2.0 | 2026-12-23 | Server implementation for the Sprotty diagramming framework |
 | 25 | [svenefftinge/xtext-lsp-workshop](https://github.com/svenefftinge/xtext-lsp-workshop) | 27 | 11 | 3 | — | 2023-07-15 | Tutorial: Building a language server for your DSL with Xtext |
 | 26 | [UBC-Stat-ML/blangSDK](https://github.com/UBC-Stat-ML/blangSDK) | 26 | 6 | 47 | BSD-2-Clause | 2025-11-26 | Blang's software development kit |
-| 27 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 16 | Apache-2.0 | 2026-12-28 | Write code generators for any language, based on the rosetta DSL |
+| 27 | [REGnosys/rosetta-code-generators](https://github.com/REGnosys/rosetta-code-generators) | 25 | 33 | 16 | Apache-2.0 | 2027-01-01 | Write code generators for any language, based on the rosetta DSL |
 | 28 | [Guite/MostGenerator](https://github.com/Guite/MostGenerator) | 24 | 2 | 2 | — | 2026-11-02 | Transformation cartridges for generating Symfony bundles from ModuleStudio models. |
 | 29 | [ssi-schaefer/lcdsl](https://github.com/ssi-schaefer/lcdsl) | 24 | 16 | 10 | EPL-1.0 | 2026-08-26 | Eclipse Launch Configuration DSL (Xtext based) |
 | 30 | [oddgen/oddgen](https://github.com/oddgen/oddgen) | 24 | 7 | 8 | Apache-2.0 | 2024-12-02 | SQL Developer extension to invoke dictionary driven code generators |
 | 31 | [tobykurien/Sparkler](https://github.com/tobykurien/Sparkler) | 23 | 4 | 2 | MIT | 2023-11-29 | Sparkler is an attempt to bring developer-friendliness to Java web development by using Rails/Sinatra-style Java libr... |
-| 32 | [dragos/typesafe-config-eclipse](https://github.com/dragos/typesafe-config-eclipse) | 23 | 6 | 8 | Apache-2.0 | 2017-09-08 | An Eclipse plugin for Typesafe Config files |
-| 33 | [itemis/jbc](https://github.com/itemis/jbc) | 22 | 5 | 1 | EPL-1.0 | 2018-06-21 | Java Byte Code Editor Eclipse Plugin |
-| 34 | [blueneogeo/xtend-tools](https://github.com/blueneogeo/xtend-tools) | 22 | 2 | 1 | Apache-2.0 | 2021-04-27 | Some nice tools and Xtend extensions that make life with Xtend better |
+| 32 | [itemis/jbc](https://github.com/itemis/jbc) | 22 | 5 | 1 | EPL-1.0 | 2018-06-21 | Java Byte Code Editor Eclipse Plugin |
+| 33 | [blueneogeo/xtend-tools](https://github.com/blueneogeo/xtend-tools) | 22 | 2 | 1 | Apache-2.0 | 2021-04-27 | Some nice tools and Xtend extensions that make life with Xtend better |
+| 34 | [dragos/typesafe-config-eclipse](https://github.com/dragos/typesafe-config-eclipse) | 22 | 6 | 8 | Apache-2.0 | 2017-09-08 | An Eclipse plugin for Typesafe Config files |
 | 35 | [graph-quilt/graphql-xtext](https://github.com/graph-quilt/graphql-xtext) | 21 | 6 | 4 | NOASSERTION | 2023-10-30 | A GraphQL SDL lexer, parser, and validator that can read GraphQL grammar and produce executable JVM runtime objects. |
 | 36 | [sirolf2009/samurai](https://github.com/sirolf2009/samurai) | 20 | 6 | 3 | NOASSERTION | 2019-03-21 |  |
 | 37 | [szschaler/GridGames](https://github.com/szschaler/GridGames) | 20 | 5 | 2 | MIT | 2023-01-04 | A DSL for developing grid-based arcade-style games. Because, .... fun! |

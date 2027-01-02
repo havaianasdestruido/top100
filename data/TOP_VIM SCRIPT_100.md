@@ -1,11 +1,11 @@
 # Top 100 Vim script repositories on GitHub
 
-Ranked by stars. GitHub reports **3,464** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **3,463** total repositories matching `language:Vim script`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
 | 1 | [mileszs/ack.vim](https://github.com/mileszs/ack.vim) | 3,071 | 383 | 85 | NOASSERTION | 2024-03-12 | Vim plugin for the Perl module / CLI script 'ack' |
-| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,651 | 160 | 31 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
+| 2 | [godlygeek/tabular](https://github.com/godlygeek/tabular) | 2,650 | 160 | 31 | NOASSERTION | 2024-07-03 | Vim script for text filtering and alignment |
 | 3 | [msanders/snipmate.vim](https://github.com/msanders/snipmate.vim) | 2,007 | 719 | 40 | — | 2020-08-20 | snipMate.vim aims to be a concise vim script that implements some of TextMate's snippets features in Vim. |
 | 4 | [garybernhardt/dotfiles](https://github.com/garybernhardt/dotfiles) | 1,909 | 390 | 0 | — | 2023-05-05 | ~grb. Things in here are often interdependent. A lot of stuff relies on scripts in bin/. |
 | 5 | [kchmck/vim-coffee-script](https://github.com/kchmck/vim-coffee-script) | 1,752 | 199 | 35 | NOASSERTION | 2020-12-20 | CoffeeScript support for vim |
@@ -72,8 +72,8 @@ Ranked by stars. GitHub reports **3,464** total repositories matching `language:
 | 66 | [LukeSmithxyz/vimling](https://github.com/LukeSmithxyz/vimling) | 54 | 12 | 2 | GPL-3.0 | 2023-09-20 | Small vim scripts for writing IPA and other special characters |
 | 67 | [vsbuffalo/dotfiles_archived](https://github.com/vsbuffalo/dotfiles_archived) | 53 | 11 | 0 | — | 2026-03-02 | My dotfiles, with simple install script. |
 | 68 | [jeffbuttars/Vimdown](https://github.com/jeffbuttars/Vimdown) | 53 | 0 | 8 | — | 2021-06-02 | A dirty tool to convert .vimrc and .vim script files to markdown |
-| 69 | [theduckchannel/bspwm-install](https://github.com/theduckchannel/bspwm-install) | 52 | 18 | 1 | GPL-3.0 | 2021-12-22 | Script for setup a lightweight bspwm environment on Arch Linux |
-| 70 | [ingydotnet/yaml-vim](https://github.com/ingydotnet/yaml-vim) | 51 | 16 | 4 | — | 2016-10-20 | YAML Highlight script for VIM editor |
+| 69 | [ingydotnet/yaml-vim](https://github.com/ingydotnet/yaml-vim) | 51 | 16 | 4 | — | 2016-10-20 | YAML Highlight script for VIM editor |
+| 70 | [theduckchannel/bspwm-install](https://github.com/theduckchannel/bspwm-install) | 51 | 18 | 1 | GPL-3.0 | 2021-12-22 | Script for setup a lightweight bspwm environment on Arch Linux |
 | 71 | [captbaritone/better-indent-support-for-php-with-html](https://github.com/captbaritone/better-indent-support-for-php-with-html) | 50 | 8 | 1 | — | 2015-09-01 | This script allows you to indent HTML sections in PHP files |
 | 72 | [haya14busa/vim-debugger](https://github.com/haya14busa/vim-debugger) | 49 | 3 | 1 | — | 2016-01-17 | :feet: Vim script debugger :bug: |
 | 73 | [rbtnn/vim-rabbit-ui](https://github.com/rbtnn/vim-rabbit-ui) | 48 | 2 | 1 | MIT | 2020-01-28 | Rich UI Vim script Library |

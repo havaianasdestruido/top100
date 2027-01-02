@@ -1,104 +1,104 @@
 # Top 100 Lua repositories on GitHub
 
-Ranked by stars. GitHub reports **820,470** total repositories matching `language:Lua`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **821,336** total repositories matching `language:Lua`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
-| 1 | [Kong/kong](https://github.com/Kong/kong) | 44,596 | 5,266 | 261 | Apache-2.0 | 2026-12-25 | 🦍 The API and AI Gateway |
-| 2 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 38,541 | 2,824 | 763 | NOASSERTION | 2026-12-31 |  |
-| 3 | [koreader/koreader](https://github.com/koreader/koreader) | 32,207 | 2,164 | 1,436 | AGPL-3.0 | 2027-01-01 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo... |
-| 4 | [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31,792 | 45,936 | 21 | MIT | 2026-12-21 | A launch point for your personal nvim configuration |
-| 5 | [NvChad/NvChad](https://github.com/NvChad/NvChad) | 28,598 | 2,196 | 3 | GPL-3.0 | 2026-12-24 | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. |
-| 6 | [nagadomi/waifu2x](https://github.com/nagadomi/waifu2x) | 28,271 | 2,641 | 154 | MIT | 2023-05-04 | Image Super-Resolution for Anime-Style Art |
-| 7 | [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) | 28,126 | 1,838 | 96 | Apache-2.0 | 2026-12-26 | Neovim config for the lazy |
-| 8 | [folke/lazy.nvim](https://github.com/folke/lazy.nvim) | 21,952 | 684 | 79 | Apache-2.0 | 2026-12-24 | 💤 A modern plugin manager for Neovim |
-| 9 | [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | 21,018 | 1,236 | 18 | GPL-3.0 | 2026-12-23 | Rime 配置：雾凇拼音 \| 长期维护的简体词库 |
-| 10 | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 20,021 | 990 | 387 | MIT | 2026-12-19 | Find, Filter, Preview, Pick. All lua, all the time. |
+| 1 | [Kong/kong](https://github.com/Kong/kong) | 44,600 | 5,269 | 264 | Apache-2.0 | 2026-12-25 | 🦍 The API and AI Gateway |
+| 2 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 38,573 | 2,827 | 771 | NOASSERTION | 2026-12-31 |  |
+| 3 | [koreader/koreader](https://github.com/koreader/koreader) | 32,229 | 2,170 | 1,441 | AGPL-3.0 | 2027-01-02 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo... |
+| 4 | [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31,789 | 45,934 | 14 | MIT | 2027-01-01 | A launch point for your personal nvim configuration |
+| 5 | [NvChad/NvChad](https://github.com/NvChad/NvChad) | 28,594 | 2,196 | 3 | GPL-3.0 | 2026-12-24 | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. |
+| 6 | [nagadomi/waifu2x](https://github.com/nagadomi/waifu2x) | 28,274 | 2,641 | 154 | MIT | 2023-05-04 | Image Super-Resolution for Anime-Style Art |
+| 7 | [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) | 28,125 | 1,837 | 96 | Apache-2.0 | 2026-12-26 | Neovim config for the lazy |
+| 8 | [folke/lazy.nvim](https://github.com/folke/lazy.nvim) | 21,955 | 683 | 79 | Apache-2.0 | 2026-12-24 | 💤 A modern plugin manager for Neovim |
+| 9 | [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | 21,031 | 1,237 | 18 | GPL-3.0 | 2026-12-23 | Rime 配置：雾凇拼音 \| 长期维护的简体词库 |
+| 10 | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 20,028 | 990 | 388 | MIT | 2026-12-19 | Find, Filter, Preview, Pick. All lua, all the time. |
 | 11 | [LunarVim/LunarVim](https://github.com/LunarVim/LunarVim) | 19,233 | 1,477 | 34 | GPL-3.0 | 2025-06-05 | 🌙 LunarVim is an IDE layer for Neovim. Completely free and community driven. |
 | 12 | [jcjohnson/neural-style](https://github.com/jcjohnson/neural-style) | 18,264 | 2,614 | 318 | MIT | 2018-02-23 | Torch implementation of neural style algorithm |
-| 13 | [avante-corp/avante.nvim](https://github.com/avante-corp/avante.nvim) | 18,227 | 891 | 53 | Apache-2.0 | 2026-12-26 | Use your Neovim like using Cursor AI IDE! |
-| 14 | [apache/apisix](https://github.com/apache/apisix) | 17,500 | 3,057 | 334 | Apache-2.0 | 2026-12-31 | The Cloud-Native API Gateway and AI Gateway |
+| 13 | [avante-corp/avante.nvim](https://github.com/avante-corp/avante.nvim) | 18,224 | 893 | 55 | Apache-2.0 | 2026-12-26 | Use your Neovim like using Cursor AI IDE! |
+| 14 | [apache/apisix](https://github.com/apache/apisix) | 17,500 | 3,059 | 336 | Apache-2.0 | 2026-12-31 | The Cloud-Native API Gateway and AI Gateway |
 | 15 | [cmusatyalab/openface](https://github.com/cmusatyalab/openface) | 15,457 | 3,536 | 4 | Apache-2.0 | 2026-10-30 | Face recognition with deep neural networks. |
-| 16 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | 14,739 | 1,459 | 91 | Apache-2.0 | 2026-12-31 | Nvim Treesitter configurations and abstraction layer |
+| 16 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | 14,743 | 1,460 | 92 | Apache-2.0 | 2027-01-01 | Nvim Treesitter configurations and abstraction layer |
 | 17 | [AstroNvim/AstroNvim](https://github.com/AstroNvim/AstroNvim) | 14,505 | 941 | 0 | GPL-3.0 | 2026-12-23 | AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins |
-| 18 | [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | 14,042 | 2,529 | 38 | Apache-2.0 | 2027-01-01 | Quickstart configs for Nvim LSP |
-| 19 | [junyanz/CycleGAN](https://github.com/junyanz/CycleGAN) | 12,872 | 1,941 | 59 | NOASSERTION | 2023-09-12 | Software that can generate photos from paintings,  turn horses into zebras,  perform style transfer, and more. |
-| 20 | [xmake-io/xmake](https://github.com/xmake-io/xmake) | 12,427 | 981 | 305 | Apache-2.0 | 2027-01-01 | 🔥 A cross-platform build utility based on Lua |
-| 21 | [karpathy/char-rnn](https://github.com/karpathy/char-rnn) | 12,164 | 2,618 | 112 | — | 2023-10-24 | Multi-layer Recurrent Neural Networks (LSTM, GRU, RNN) for character-level language models in Torch |
-| 22 | [Sjj1024/PakePlus-Android](https://github.com/Sjj1024/PakePlus-Android) | 11,822 | 8,058 | 4 | MIT | 2026-09-16 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
-| 23 | [phillipi/pix2pix](https://github.com/phillipi/pix2pix) | 10,672 | 1,726 | 93 | NOASSERTION | 2021-06-06 | Image-to-image translation with conditional adversarial nets |
-| 24 | [mason-org/mason.nvim](https://github.com/mason-org/mason.nvim) | 10,629 | 356 | 282 | Apache-2.0 | 2026-06-19 | Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP serv... |
-| 25 | [Openwrt-Passwall/openwrt-passwall](https://github.com/Openwrt-Passwall/openwrt-passwall) | 10,115 | 2,951 | 2 | GPL-3.0 | 2027-01-01 |  |
-| 26 | [nvim-mini/mini.nvim](https://github.com/nvim-mini/mini.nvim) | 9,729 | 321 | 38 | MIT | 2026-12-31 | Library of 45+ independent Lua modules improving Neovim experience with minimal effort |
-| 27 | [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | 9,542 | 449 | 314 | MIT | 2026-11-05 | A completion plugin for neovim coded in Lua. |
+| 18 | [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | 14,039 | 2,530 | 38 | Apache-2.0 | 2027-01-01 | Quickstart configs for Nvim LSP |
+| 19 | [junyanz/CycleGAN](https://github.com/junyanz/CycleGAN) | 12,873 | 1,940 | 59 | NOASSERTION | 2023-09-12 | Software that can generate photos from paintings,  turn horses into zebras,  perform style transfer, and more. |
+| 20 | [xmake-io/xmake](https://github.com/xmake-io/xmake) | 12,435 | 981 | 301 | Apache-2.0 | 2027-01-01 | 🔥 A cross-platform build utility based on Lua |
+| 21 | [karpathy/char-rnn](https://github.com/karpathy/char-rnn) | 12,166 | 2,618 | 112 | — | 2023-10-24 | Multi-layer Recurrent Neural Networks (LSTM, GRU, RNN) for character-level language models in Torch |
+| 22 | [Sjj1024/PakePlus-Android](https://github.com/Sjj1024/PakePlus-Android) | 11,833 | 8,067 | 4 | MIT | 2026-09-16 | Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML... |
+| 23 | [phillipi/pix2pix](https://github.com/phillipi/pix2pix) | 10,673 | 1,725 | 93 | NOASSERTION | 2021-06-06 | Image-to-image translation with conditional adversarial nets |
+| 24 | [mason-org/mason.nvim](https://github.com/mason-org/mason.nvim) | 10,629 | 356 | 283 | Apache-2.0 | 2026-06-19 | Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP serv... |
+| 25 | [Openwrt-Passwall/openwrt-passwall](https://github.com/Openwrt-Passwall/openwrt-passwall) | 10,114 | 2,952 | 2 | GPL-3.0 | 2027-01-01 |  |
+| 26 | [nvim-mini/mini.nvim](https://github.com/nvim-mini/mini.nvim) | 9,730 | 321 | 38 | MIT | 2027-01-01 | Library of 45+ independent Lua modules improving Neovim experience with minimal effort |
+| 27 | [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | 9,541 | 449 | 314 | MIT | 2026-11-05 | A completion plugin for neovim coded in Lua. |
 | 28 | [ThePrimeagen/harpoon](https://github.com/ThePrimeagen/harpoon) | 9,244 | 493 | 149 | MIT | 2025-10-31 |  |
-| 29 | [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) | 8,706 | 643 | 107 | NOASSERTION | 2027-01-01 | A file explorer tree for neovim written in lua |
-| 30 | [ntop/ntopng](https://github.com/ntop/ntopng) | 8,445 | 787 | 291 | GPL-3.0 | 2026-12-31 | Web-based Traffic and Cybersecurity Network Traffic Monitoring |
-| 31 | [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | 8,371 | 560 | 27 | Apache-2.0 | 2026-12-16 | 🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes addition... |
-| 32 | [folke/snacks.nvim](https://github.com/folke/snacks.nvim) | 8,291 | 551 | 195 | Apache-2.0 | 2026-12-31 | 🍿 A collection of QoL plugins for Neovim |
-| 33 | [rxi/lite](https://github.com/rxi/lite) | 8,252 | 394 | 114 | MIT | 2023-09-20 | A lightweight text editor written in Lua |
-| 34 | [nvim-lualine/lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | 8,222 | 557 | 276 | MIT | 2026-05-31 | A blazing fast and easy to configure neovim statusline plugin written in pure lua. |
+| 29 | [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) | 8,707 | 643 | 108 | NOASSERTION | 2027-01-02 | A file explorer tree for neovim written in lua |
+| 30 | [ntop/ntopng](https://github.com/ntop/ntopng) | 8,446 | 787 | 295 | GPL-3.0 | 2027-01-01 | Web-based Traffic and Cybersecurity Network Traffic Monitoring |
+| 31 | [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | 8,372 | 560 | 27 | Apache-2.0 | 2026-12-16 | 🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes addition... |
+| 32 | [folke/snacks.nvim](https://github.com/folke/snacks.nvim) | 8,292 | 552 | 197 | Apache-2.0 | 2026-12-31 | 🍿 A collection of QoL plugins for Neovim |
+| 33 | [rxi/lite](https://github.com/rxi/lite) | 8,252 | 393 | 114 | MIT | 2023-09-20 | A lightweight text editor written in Lua |
+| 34 | [nvim-lualine/lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | 8,221 | 557 | 276 | MIT | 2026-05-31 | A blazing fast and easy to configure neovim statusline plugin written in pure lua. |
 | 35 | [wbthomason/packer.nvim](https://github.com/wbthomason/packer.nvim) | 8,073 | 259 | 299 | MIT | 2024-03-05 | A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lu... |
-| 36 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | 7,696 | 342 | 13 | MIT | 2026-12-20 | 🍨 Soothing pastel theme for Neovim |
-| 37 | [nvim-neorg/neorg](https://github.com/nvim-neorg/neorg) | 7,524 | 247 | 228 | GPL-3.0 | 2026-08-14 | Modernity meets insane extensibility. The future of organizing your life in Neovim. |
+| 36 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | 7,695 | 342 | 13 | MIT | 2026-12-20 | 🍨 Soothing pastel theme for Neovim |
+| 37 | [nvim-neorg/neorg](https://github.com/nvim-neorg/neorg) | 7,526 | 247 | 228 | GPL-3.0 | 2026-08-14 | Modernity meets insane extensibility. The future of organizing your life in Neovim. |
 | 38 | [docker-archive-public/docker.dockercraft](https://github.com/docker-archive-public/docker.dockercraft) | 7,500 | 402 | 17 | Apache-2.0 | 2021-06-15 | Docker + Minecraft = Dockercraft |
-| 39 | [folke/which-key.nvim](https://github.com/folke/which-key.nvim) | 7,448 | 279 | 45 | Apache-2.0 | 2025-10-28 | 💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings... |
-| 40 | [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles) | 7,443 | 1,153 | 19 | MIT | 2026-12-29 | My personal dotfiles |
-| 41 | [mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap) | 7,348 | 269 | 35 | GPL-3.0 | 2026-12-10 | Debug Adapter Protocol client implementation for Neovim |
-| 42 | [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | 7,335 | 319 | 34 | MIT | 2026-12-17 | Git integration for buffers |
-| 43 | [stevearc/oil.nvim](https://github.com/stevearc/oil.nvim) | 7,123 | 287 | 175 | MIT | 2026-12-13 | Neovim file explorer: edit your filesystem like a buffer |
+| 39 | [folke/which-key.nvim](https://github.com/folke/which-key.nvim) | 7,449 | 279 | 45 | Apache-2.0 | 2025-10-28 | 💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings... |
+| 40 | [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles) | 7,441 | 1,154 | 19 | MIT | 2026-12-29 | My personal dotfiles |
+| 41 | [mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap) | 7,348 | 270 | 35 | GPL-3.0 | 2026-12-10 | Debug Adapter Protocol client implementation for Neovim |
+| 42 | [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | 7,337 | 320 | 35 | MIT | 2026-12-17 | Git integration for buffers |
+| 43 | [stevearc/oil.nvim](https://github.com/stevearc/oil.nvim) | 7,124 | 286 | 175 | MIT | 2026-12-13 | Neovim file explorer: edit your filesystem like a buffer |
 | 44 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7,024 | 642 | 565 | GPL-2.0 | 2026-12-27 | awesome window manager |
 | 45 | [folke/trouble.nvim](https://github.com/folke/trouble.nvim) | 7,006 | 223 | 23 | Apache-2.0 | 2026-12-08 | 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble y... |
-| 46 | [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) | 7,001 | 483 | 18 | Apache-2.0 | 2026-12-30 | ✨ AI Coding, Vim Style |
-| 47 | [saghen/blink.cmp](https://github.com/saghen/blink.cmp) | 6,726 | 378 | 115 | MIT | 2026-12-31 | Performant, batteries-included completion plugin for Neovim |
-| 48 | [lite-xl/lite-xl](https://github.com/lite-xl/lite-xl) | 6,633 | 341 | 318 | MIT | 2026-12-31 | A lightweight text editor written in Lua |
-| 49 | [rebelot/kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) | 6,487 | 239 | 94 | MIT | 2026-05-10 | NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai. |
+| 46 | [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) | 7,001 | 483 | 20 | Apache-2.0 | 2026-12-30 | ✨ AI Coding, Vim Style |
+| 47 | [saghen/blink.cmp](https://github.com/saghen/blink.cmp) | 6,728 | 379 | 115 | MIT | 2027-01-01 | Performant, batteries-included completion plugin for Neovim |
+| 48 | [lite-xl/lite-xl](https://github.com/lite-xl/lite-xl) | 6,631 | 341 | 316 | MIT | 2026-12-31 | A lightweight text editor written in Lua |
+| 49 | [rebelot/kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) | 6,488 | 239 | 94 | MIT | 2026-05-10 | NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai. |
 | 50 | [epwalsh/obsidian.nvim](https://github.com/epwalsh/obsidian.nvim) | 6,221 | 247 | 195 | Apache-2.0 | 2026-06-04 | Obsidian 🤝 Neovim |
 | 51 | [lsyncd/lsyncd](https://github.com/lsyncd/lsyncd) | 6,078 | 475 | 181 | GPL-2.0 | 2024-11-27 | Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets |
 | 52 | [alexazhou/VeryNginx](https://github.com/alexazhou/VeryNginx) | 5,963 | 931 | 111 | LGPL-3.0 | 2020-06-30 | A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashb... |
-| 53 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | 5,913 | 200 | 131 | NOASSERTION | 2024-08-02 | Single tabpage interface for easily cycling through diffs for all modified files for any git rev. |
+| 53 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | 5,914 | 200 | 131 | NOASSERTION | 2024-08-02 | Single tabpage interface for easily cycling through diffs for all modified files for any git rev. |
 | 54 | [folke/noice.nvim](https://github.com/folke/noice.nvim) | 5,833 | 188 | 48 | Apache-2.0 | 2025-11-03 | 💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu. |
-| 55 | [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit) | 5,688 | 390 | 228 | MIT | 2026-12-31 | An interactive and powerful Git interface for Neovim, inspired by Magit |
-| 56 | [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | 5,680 | 330 | 192 | MIT | 2026-12-14 | Neovim plugin to manage the file system and other tree like structures. |
-| 57 | [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | 5,649 | 2,513 | 1,120 | NOASSERTION | 2027-01-01 | Offline build planner for Path of Exile. |
-| 58 | [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) | 5,627 | 206 | 94 | GPL-3.0 | 2025-03-09 | A neovim lua plugin to help easily manage multiple terminal windows |
+| 55 | [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit) | 5,688 | 390 | 231 | MIT | 2026-12-31 | An interactive and powerful Git interface for Neovim, inspired by Magit |
+| 56 | [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | 5,679 | 331 | 192 | MIT | 2026-12-14 | Neovim plugin to manage the file system and other tree like structures. |
+| 57 | [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | 5,650 | 2,514 | 1,121 | NOASSERTION | 2027-01-01 | Offline build planner for Path of Exile. |
+| 58 | [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) | 5,625 | 206 | 94 | GPL-3.0 | 2025-03-09 | A neovim lua plugin to help easily manage multiple terminal windows |
 | 59 | [LunarVim/Neovim-from-scratch](https://github.com/LunarVim/Neovim-from-scratch) | 5,562 | 1,066 | 77 | GPL-3.0 | 2024-07-22 | 📚 A Neovim config designed from scratch to be understandable |
-| 60 | [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) | 5,524 | 192 | 14 | CC-BY-4.0 | 2027-01-01 | 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 |
-| 61 | [stevearc/conform.nvim](https://github.com/stevearc/conform.nvim) | 5,519 | 343 | 109 | MIT | 2026-12-13 | Lightweight yet powerful formatter plugin for Neovim |
-| 62 | [MeanderingProgrammer/render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim) | 5,372 | 167 | 22 | MIT | 2026-12-26 | Improve viewing Markdown in Neovim |
-| 63 | [Mintimate/oh-my-rime](https://github.com/Mintimate/oh-my-rime) | 5,079 | 319 | 3 | GPL-3.0 | 2026-12-29 | The Simple Config Template Of Rime By Mintimate. |
+| 60 | [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) | 5,534 | 191 | 16 | CC-BY-4.0 | 2027-01-02 | 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 |
+| 61 | [stevearc/conform.nvim](https://github.com/stevearc/conform.nvim) | 5,517 | 344 | 111 | MIT | 2026-12-13 | Lightweight yet powerful formatter plugin for Neovim |
+| 62 | [MeanderingProgrammer/render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim) | 5,373 | 167 | 22 | MIT | 2026-12-26 | Improve viewing Markdown in Neovim |
+| 63 | [Mintimate/oh-my-rime](https://github.com/Mintimate/oh-my-rime) | 5,078 | 319 | 3 | GPL-3.0 | 2026-12-29 | The Simple Config Template Of Rime By Mintimate. |
 | 64 | [lukas-reineke/indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim) | 5,026 | 129 | 30 | MIT | 2026-12-02 | Indent guides  for Neovim |
 | 65 | [liuzhuang13/DenseNet](https://github.com/liuzhuang13/DenseNet) | 4,882 | 1,061 | 30 | BSD-3-Clause | 2024-01-09 | Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award). |
 | 66 | [ThePrimeagen/99](https://github.com/ThePrimeagen/99) | 4,861 | 259 | 25 | — | 2026-06-12 | Neovim AI agent done right |
-| 67 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4,792 | 480 | 243 | NOASSERTION | 2026-12-31 | Open source clone of Theme Hospital |
-| 68 | [numToStr/Comment.nvim](https://github.com/numToStr/Comment.nvim) | 4,657 | 192 | 87 | MIT | 2024-08-19 | :brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down... |
+| 67 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4,793 | 480 | 245 | NOASSERTION | 2027-01-01 | Open source clone of Theme Hospital |
+| 68 | [numToStr/Comment.nvim](https://github.com/numToStr/Comment.nvim) | 4,656 | 192 | 87 | MIT | 2024-08-19 | :brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down... |
 | 69 | [ThePrimeagen/vim-be-good](https://github.com/ThePrimeagen/vim-be-good) | 4,590 | 186 | 54 | — | 2024-12-05 | vim-be-good is a nvim plugin designed to make you better at Vim Movements. |
-| 70 | [ibhagwan/fzf-lua](https://github.com/ibhagwan/fzf-lua) | 4,525 | 276 | 9 | MIT | 2027-01-01 | Improved fzf.vim written in lua |
-| 71 | [L3MON4D3/LuaSnip](https://github.com/L3MON4D3/LuaSnip) | 4,509 | 274 | 143 | Apache-2.0 | 2026-12-09 | Snippet Engine for Neovim written in Lua. |
-| 72 | [LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server) | 4,447 | 467 | 724 | NOASSERTION | 2026-12-31 | A language server that offers Lua language support - programmed in Lua |
-| 73 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | 4,408 | 241 | 104 | GPL-3.0 | 2025-01-14 | A snazzy bufferline for Neovim |
-| 74 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4,407 | 727 | 792 | NOASSERTION | 2027-01-01 | Main game repository for Beyond All Reason. |
+| 70 | [ibhagwan/fzf-lua](https://github.com/ibhagwan/fzf-lua) | 4,524 | 276 | 7 | MIT | 2027-01-01 | Improved fzf.vim written in lua |
+| 71 | [L3MON4D3/LuaSnip](https://github.com/L3MON4D3/LuaSnip) | 4,508 | 274 | 143 | Apache-2.0 | 2026-12-09 | Snippet Engine for Neovim written in Lua. |
+| 72 | [LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server) | 4,448 | 467 | 314 | NOASSERTION | 2027-01-02 | A language server that offers Lua language support - programmed in Lua |
+| 73 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4,411 | 727 | 796 | NOASSERTION | 2027-01-02 | Main game repository for Beyond All Reason. |
+| 74 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | 4,408 | 241 | 104 | GPL-3.0 | 2025-01-14 | A snazzy bufferline for Neovim |
 | 75 | [jdhao/nvim-config](https://github.com/jdhao/nvim-config) | 4,405 | 604 | 8 | MIT | 2026-12-18 | A modern Neovim configuration with full battery for Python, Lua, golang, Markdown, LaTeX, and more... |
 | 76 | [jcjohnson/fast-neural-style](https://github.com/jcjohnson/fast-neural-style) | 4,359 | 801 | 136 | — | 2023-10-03 | Feedforward style transfer |
-| 77 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) | 4,327 | 392 | 13 | NOASSERTION | 2026-12-31 | Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke |
-| 78 | [kylechui/nvim-surround](https://github.com/kylechui/nvim-surround) | 4,320 | 83 | 12 | MIT | 2026-06-08 | Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua. |
-| 79 | [folke/flash.nvim](https://github.com/folke/flash.nvim) | 4,302 | 104 | 31 | Apache-2.0 | 2026-08-22 | Navigate your code with search labels, enhanced character motions and Treesitter integration |
+| 77 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) | 4,335 | 392 | 35 | NOASSERTION | 2027-01-01 | Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke |
+| 78 | [kylechui/nvim-surround](https://github.com/kylechui/nvim-surround) | 4,319 | 83 | 12 | MIT | 2026-06-08 | Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua. |
+| 79 | [folke/flash.nvim](https://github.com/folke/flash.nvim) | 4,301 | 104 | 31 | Apache-2.0 | 2026-08-22 | Navigate your code with search labels, enhanced character motions and Treesitter integration |
 | 80 | [folke/todo-comments.nvim](https://github.com/folke/todo-comments.nvim) | 4,234 | 147 | 30 | Apache-2.0 | 2025-11-10 | ✅  Highlight, list and search todo comments in your projects |
 | 81 | [josean-dev/dev-environment-files](https://github.com/josean-dev/dev-environment-files) | 4,154 | 883 | 47 | — | 2026-05-28 |  |
-| 82 | [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs) | 4,117 | 152 | 17 | MIT | 2026-12-18 | autopairs for neovim written in lua |
+| 82 | [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs) | 4,118 | 152 | 17 | MIT | 2026-12-18 | autopairs for neovim written in lua |
 | 83 | [EdenEast/nightfox.nvim](https://github.com/EdenEast/nightfox.nvim) | 4,117 | 170 | 39 | MIT | 2026-07-04 | 🦊A highly customizable theme for vim and neovim with support for lsp, treesitter and a variety of plugins. |
-| 84 | [zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua) | 4,099 | 161 | 18 | MIT | 2026-12-24 | Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot |
+| 84 | [zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua) | 4,098 | 161 | 18 | MIT | 2026-12-24 | Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot |
 | 85 | [smtp4dev/smtp4dev](https://github.com/smtp4dev/smtp4dev) | 4,051 | 436 | 20 | BSD-3-Clause | 2026-12-30 | smtp4dev - the fake smtp email server for development and testing |
-| 86 | [ThePrimeagen/init.lua](https://github.com/ThePrimeagen/init.lua) | 4,023 | 674 | 63 | — | 2026-11-12 |  |
+| 86 | [ThePrimeagen/init.lua](https://github.com/ThePrimeagen/init.lua) | 4,020 | 673 | 63 | — | 2026-11-12 |  |
 | 87 | [loveshell/ngx_lua_waf](https://github.com/loveshell/ngx_lua_waf) | 4,017 | 1,443 | 84 | — | 2024-03-17 | ngx_lua_waf是一个基于lua-nginx-module(openresty)的web应用防火墙 |
 | 88 | [jackMort/ChatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim) | 3,983 | 310 | 111 | Apache-2.0 | 2026-01-13 | ChatGPT Neovim Plugin: Effortless Natural Language Generation with OpenAI's ChatGPT API |
-| 89 | [luvit/luvit](https://github.com/luvit/luvit) | 3,973 | 375 | 98 | Apache-2.0 | 2026-11-26 | Lua + libUV + jIT = pure awesomesauce |
-| 90 | [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode) | 3,972 | 196 | 147 | MIT | 2026-11-28 | Org mode clone written in Lua for Neovim 0.12.0+. |
-| 91 | [mason-org/mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim) | 3,960 | 232 | 92 | Apache-2.0 | 2026-12-28 | Extension to mason.nvim that makes it easier to use lspconfig with mason.nvim. |
-| 92 | [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) | 3,958 | 162 | 7 | MIT | 2026-12-30 | Neovim 🤝 OpenCode, in the flow that you already know. |
+| 89 | [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode) | 3,972 | 196 | 147 | MIT | 2026-11-28 | Org mode clone written in Lua for Neovim 0.12.0+. |
+| 90 | [luvit/luvit](https://github.com/luvit/luvit) | 3,972 | 375 | 98 | Apache-2.0 | 2026-11-26 | Lua + libUV + jIT = pure awesomesauce |
+| 91 | [mason-org/mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim) | 3,959 | 232 | 92 | Apache-2.0 | 2026-12-28 | Extension to mason.nvim that makes it easier to use lspconfig with mason.nvim. |
+| 92 | [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) | 3,957 | 163 | 7 | MIT | 2026-12-30 | Neovim 🤝 OpenCode, in the flow that you already know. |
 | 93 | [VonHeikemen/lsp-zero.nvim](https://github.com/VonHeikemen/lsp-zero.nvim) | 3,957 | 88 | 0 | MIT | 2025-07-11 | A starting point to setup some lsp related features in neovim. |
 | 94 | [ejoy/ant](https://github.com/ejoy/ant) | 3,933 | 403 | 14 | MIT | 2025-11-17 | Ant game engine |
-| 95 | [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) | 3,931 | 778 | 20 | GPL-3.0 | 2026-12-31 | A simple powerful OpenWrt LuCI proxy application. |
+| 95 | [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) | 3,933 | 779 | 25 | GPL-3.0 | 2027-01-01 | A simple powerful OpenWrt LuCI proxy application. |
 | 96 | [m4xshen/hardtime.nvim](https://github.com/m4xshen/hardtime.nvim) | 3,912 | 51 | 12 | MIT | 2026-10-02 | Break bad habits, master Vim motions |
 | 97 | [elenapan/dotfiles](https://github.com/elenapan/dotfiles) | 3,907 | 170 | 17 | GPL-2.0 | 2025-09-17 | There is no place like ~/ |
 | 98 | [scipag/vulscan](https://github.com/scipag/vulscan) | 3,810 | 683 | 7 | NOASSERTION | 2026-02-06 | Advanced vulnerability scanning with Nmap NSE |

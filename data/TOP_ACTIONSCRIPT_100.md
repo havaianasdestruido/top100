@@ -1,6 +1,6 @@
 # Top 100 ActionScript repositories on GitHub
 
-Ranked by stars. GitHub reports **25,677** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
+Ranked by stars. GitHub reports **25,686** total repositories matching `language:ActionScript`. Generated automatically by the `top-repos` workflow.
 
 | # | Repository | ⭐ Stars | 🍴 Forks | 🐛 Open Issues | License | Last Push | Description |
 |---|---|---|---|---|---|---|---|
@@ -10,17 +10,17 @@ Ranked by stars. GitHub reports **25,677** total repositories matching `language
 | 4 | [jhuckaby/webcamjs](https://github.com/jhuckaby/webcamjs) | 2,506 | 1,090 | 164 | MIT | 2020-04-22 | HTML5 Webcam Image Capture Library with Flash Fallback |
 | 5 | [mikechambers/as3corelib](https://github.com/mikechambers/as3corelib) | 1,506 | 451 | 122 | — | 2024-08-18 | An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These inc... |
 | 6 | [amitp/mapgen2](https://github.com/amitp/mapgen2) | 1,383 | 212 | 2 | NOASSERTION | 2025-05-07 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates islan... |
-| 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,356 | 525 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
+| 7 | [scratchfoundation/scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1,356 | 526 | 0 | GPL-2.0 | 2019-02-05 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scra... |
 | 8 | [AdamAtomic/flixel](https://github.com/AdamAtomic/flixel) | 1,143 | 196 | 75 | NOASSERTION | 2015-11-05 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over... |
 | 9 | [robertpenner/as3-signals](https://github.com/robertpenner/as3-signals) | 1,060 | 197 | 9 | MIT | 2025-05-19 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt. |
-| 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,038 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
+| 10 | [increpare/bfxr](https://github.com/increpare/bfxr) | 1,039 | 93 | 10 | — | 2025-04-17 | Flash + AIR sound effects generator.   Based on Sfxr. |
 | 11 | [robotlegs/robotlegs-framework](https://github.com/robotlegs/robotlegs-framework) | 959 | 250 | 19 | MIT | 2020-06-16 | An ActionScript 3 application framework for Flash and Flex |
 | 12 | [InQuest/malware-samples](https://github.com/InQuest/malware-samples) | 948 | 202 | 0 | MIT | 2024-03-26 | A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inques... |
 | 13 | [feathersui/feathersui-starling](https://github.com/feathersui/feathersui-starling) | 912 | 374 | 169 | NOASSERTION | 2026-08-20 | User interface components for Starling Framework, ActionScript 3, and Adobe AIR |
-| 14 | [mangui/flashls](https://github.com/mangui/flashls) | 743 | 258 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
+| 14 | [mangui/flashls](https://github.com/mangui/flashls) | 742 | 258 | 169 | MPL-2.0 | 2026-08-07 | HLS Flash Plugin/Player (Chromeless,OSMF,FlowPlayer,mediaelement.js,video.js,Clappr) |
 | 15 | [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 717 | 51 | 31 | — | 2019-09-24 | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" |
-| 16 | [grapefrukt/juicy-breakout](https://github.com/grapefrukt/juicy-breakout) | 698 | 133 | 0 | Zlib | 2017-03-24 |  |
-| 17 | [nesbox/emulator](https://github.com/nesbox/emulator) | 665 | 257 | 91 | MIT | 2015-08-02 | Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles |
+| 16 | [grapefrukt/juicy-breakout](https://github.com/grapefrukt/juicy-breakout) | 699 | 134 | 0 | Zlib | 2017-03-24 |  |
+| 17 | [nesbox/emulator](https://github.com/nesbox/emulator) | 666 | 257 | 91 | MIT | 2015-08-02 | Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles |
 | 18 | [away3d/away3d-core-fp11](https://github.com/away3d/away3d-core-fp11) | 642 | 265 | 111 | NOASSERTION | 2024-06-03 | Away3D engine for Flash Player 11 |
 | 19 | [TerryCavanagh/boscaceoil](https://github.com/TerryCavanagh/boscaceoil) | 596 | 69 | 50 | — | 2024-07-11 | A simple music making program |
 | 20 | [DaVikingCode/Citrus-Engine](https://github.com/DaVikingCode/Citrus-Engine) | 555 | 218 | 65 | NOASSERTION | 2026-03-06 | Modern AS3 Game Engine |
@@ -70,7 +70,7 @@ Ranked by stars. GitHub reports **25,677** total repositories matching `language
 | 64 | [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO) | 209 | 70 | 13 | — | 2016-09-22 | Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers. |
 | 65 | [kutu/GrindPlayer](https://github.com/kutu/GrindPlayer) | 207 | 59 | 7 | MIT | 2014-10-02 | OSMF + Flex based flash video player, which provides most needed functionality in nowadays |
 | 66 | [devon-o/Starling-Filters](https://github.com/devon-o/Starling-Filters) | 206 | 47 | 0 | — | 2017-12-12 | A collection of filters for use with the Starling AS3 framework. |
-| 67 | [cure53/Flashbang](https://github.com/cure53/Flashbang) | 205 | 46 | 14 | MPL-2.0 | 2015-04-19 | Project "Flashbang" - An open-source Flash-security helper |
+| 67 | [cure53/Flashbang](https://github.com/cure53/Flashbang) | 205 | 45 | 14 | MPL-2.0 | 2015-04-19 | Project "Flashbang" - An open-source Flash-security helper |
 | 68 | [flex-users/flexlib](https://github.com/flex-users/flexlib) | 203 | 86 | 285 | MIT | 2017-05-29 | Open Source Flex components library. |
 | 69 | [grapefrukt/grapefrukt-export](https://github.com/grapefrukt/grapefrukt-export) | 199 | 27 | 5 | — | 2013-02-27 | a set of actionscript tools to export animations and graphic assets made in flash authoring to other formats. |
 | 70 | [DragonBones/DesignPanel](https://github.com/DragonBones/DesignPanel) | 194 | 95 | 20 | MIT | 2021-04-20 | DragonBones DesignPanel |
@@ -81,7 +81,7 @@ Ranked by stars. GitHub reports **25,677** total repositories matching `language
 | 75 | [tinyspeck/glitch-items](https://github.com/tinyspeck/glitch-items) | 184 | 95 | 1 | — | 2013-12-16 | Items, Inhabitants, and other assorted things from www.glitchthegame.com |
 | 76 | [claus/fzip](https://github.com/claus/fzip) | 183 | 62 | 5 | — | 2010-11-06 | FZip is an Actionscript 3 class library to load, modify and create standard ZIP archives. |
 | 77 | [tinyspeck/glitch-client](https://github.com/tinyspeck/glitch-client) | 180 | 94 | 0 | — | 2014-01-22 | Source for the Flash-based Glitch client |
-| 78 | [denivip/osmf-hls-plugin](https://github.com/denivip/osmf-hls-plugin) | 180 | 86 | 31 | ISC | 2016-04-04 | OSMF HLS Plugin |
+| 78 | [denivip/osmf-hls-plugin](https://github.com/denivip/osmf-hls-plugin) | 179 | 86 | 31 | ISC | 2016-04-04 | OSMF HLS Plugin |
 | 79 | [drewbourne/hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) | 175 | 25 | 21 | — | 2012-03-21 | Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing ... |
 | 80 | [LePtC/AutoAni](https://github.com/LePtC/AutoAni) | 175 | 37 | 2 | GPL-3.0 | 2019-11-05 | 免编译自适应 swf 可视化模版 |
 | 81 | [Ruin0x11/ElonaPlusCustom-GX](https://github.com/Ruin0x11/ElonaPlusCustom-GX) | 174 | 27 | 24 | — | 2023-01-24 | Elona+ variant based on Custom-G |
@@ -93,13 +93,13 @@ Ranked by stars. GitHub reports **25,677** total repositories matching `language
 | 87 | [nodename/as3delaunay](https://github.com/nodename/as3delaunay) | 158 | 104 | 3 | MIT | 2015-06-26 | Delaunay triangulation and Voronoi diagram for Flash (Flash Builder 4 project) |
 | 88 | [st33d/red-rogue](https://github.com/st33d/red-rogue) | 151 | 17 | 3 | GPL-3.0 | 2019-01-15 | flex roguelike |
 | 89 | [wardi/django-filebrowser-no-grappelli](https://github.com/wardi/django-filebrowser-no-grappelli) | 150 | 110 | 26 | NOASSERTION | 2021-05-04 | django-filebrowser for default Django admin site.  Based on https://github.com/sehmaschine/django-filebrowser v3.1 (b... |
-| 90 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 149 | 58 | 38 | NOASSERTION | 2026-12-24 | The Backyard Monsters preservation project 🎮 |
+| 90 | [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) | 150 | 58 | 38 | NOASSERTION | 2026-12-24 | The Backyard Monsters preservation project 🎮 |
 | 91 | [joelhooks/signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 148 | 41 | 4 | MIT | 2011-09-07 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands |
 | 92 | [drewbourne/mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | 27 | MIT | 2012-07-18 | fake chocolate, mock objects and test spies for AS3 |
 | 93 | [TheAllenChou/numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 142 | 12 | 0 | MIT | 2020-04-18 | Precise & designer-friendly numeric springing algorithms |
-| 94 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 141 | 33 | 1 | GPL-3.0 | 2026-12-30 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
+| 94 | [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 142 | 33 | 1 | GPL-3.0 | 2026-12-30 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 |
 | 95 | [Moonshine-IDE/Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | 306 | NOASSERTION | 2026-08-19 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apac... |
-| 96 | [treefortress/SoundAS](https://github.com/treefortress/SoundAS) | 139 | 43 | 11 | WTFPL | 2023-10-02 | A modern lightweight sound manager for AS3. |
+| 96 | [treefortress/SoundAS](https://github.com/treefortress/SoundAS) | 139 | 42 | 11 | WTFPL | 2023-10-02 | A modern lightweight sound manager for AS3. |
 | 97 | [sephiroth74/purePDF](https://github.com/sephiroth74/purePDF) | 139 | 59 | 9 | — | 2019-04-29 | A complete actionscript PDF library |
 | 98 | [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | 6 | MIT | 2017-04-17 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D g... |
 | 99 | [WordPress/secure-swfupload](https://github.com/WordPress/secure-swfupload) | 136 | 45 | 2 | — | 2020-06-19 | A fork of the long-abandoned SWFUpload project, maintained by WordPress and others to ensure that a secure version of... |
